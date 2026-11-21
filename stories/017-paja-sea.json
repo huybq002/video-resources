@@ -1,0 +1,194 @@
+{
+ "id": "017-paja-sea",
+ "title": "The Ancient Sea With a Bigger Food Web Than Ours",
+ "lang": "en",
+ "style": "B2",
+ "lane": "news",
+ "topic": "news",
+ "news_date": "2026-11-08",
+ "idea": "A McGill-led study of the Paja Formation in Colombia describes a crowded Early Cretaceous sea with a seven-level food web and proposes a 'biotic inflection'; what it says and what is unknown",
+ "keyword": "paleontology discovery",
+ "format": "explainer",
+ "duration_min": 2,
+ "mood": "hopeful",
+ "sources": [
+  "https://sciencedaily.com/releases/2026/11/261106174535.htm (8 Nov 2026, read 22 Nov 2026)",
+  "https://paleo.pan.pl/news-details/giant-predators-in-a-tropical-cretaceous-sea.html (30 Jun 2026, read 22 Nov 2026)",
+  "https://www.eurekalert.org/news-releases/1149826 (29 Oct 2026, read 22 Nov 2026)",
+  "Frontiers in Ecology and Evolution, DOI 10.3389/fevo.2026.1848892"
+ ],
+ "narrator": {
+  "name": "Narrator",
+  "gender": "female"
+ },
+ "cast": [
+  {
+   "id": "nico",
+   "name": "Nico",
+   "gender": "male",
+   "look": "young museum visitor in an orange shirt, short dark hair, a sketchbook under his arm"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "A sea that is now a hillside",
+   "place": "A sunny hillside of pale rock above a green valley, Nico sits on a stone with a sketchbook",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Once, this hillside was the floor of a sea.",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "And it just changed a big idea in evolution.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Reported on the eighth of November, from a study in Frontiers in Ecology and Evolution.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "The place is the Paja Formation, near Villa de Leyva. The rock is about a hundred and twenty million years old.",
+     "emote": "think"
+    },
+    {
+     "who": "nico",
+     "t": "A sea? Up here?",
+     "emote": "surprise"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Who lived there",
+   "place": "A bright museum hall with a big window and a long table, a drawing of a huge sea reptile on a board",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The fossils show a crowd of sea animals. Pliosaurs, more than ten meters long, plus long-necked elasmosaurs, ichthyosaurs, turtles, fishes and ammonites.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Even early crabs, and a few dinosaurs.",
+     "emote": "calm"
+    },
+    {
+     "who": "nico",
+     "t": "That sounds like a lot of predators.",
+     "emote": "doubt"
+    },
+    {
+     "who": "narrator",
+     "t": "It was. The authors describe a food web with seven levels.",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "More than the six seen in the most complex modern ecosystems.",
+     "emote": "surprise"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "A name for the overlap",
+   "place": "A sunny hillside of pale rock above a green valley, two simple drawings on Nico's sketchbook page: old animals fading, new animals growing",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Here is the new idea. The researchers call it a biotic inflection.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "It is a period when old lineages close to dying out live beside new groups.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Groups that will later spread.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "And their point is that a big change in life can happen like that, without a mass extinction wiping the board clean.",
+     "emote": "think"
+    },
+    {
+     "who": "nico",
+     "t": "So the old and the new just shared the water.",
+     "emote": "confused"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Why so rich",
+   "place": "A bright museum hall, a drawing of a warm shallow sea on a board with arrows between two oceans",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Why was this sea so rich? The authors point to a mix of causes.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Hot greenhouse temperatures, high sea level, nutrient-rich coastal water, and new sea links between the eastern Pacific and the early Atlantic.",
+     "emote": "think"
+    },
+    {
+     "who": "nico",
+     "t": "That is a lot of things lining up.",
+     "emote": "happy"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "What is still unknown",
+   "place": "A sunny hillside of pale rock above a green valley, Nico closes the sketchbook and looks at the sky",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "But this is one place.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "The authors say more fossil sampling, more precise dating, and comparisons with other sites are needed.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "The name and the pattern are their interpretation. They are not settled fact.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "If a figure here is out of date, the sources in the description are the reference.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "So which other old sea would you want them to check next?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}
