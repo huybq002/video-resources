@@ -15,6 +15,7 @@ Steps (each skipped when its output is newer than its inputs):
 publish_release.py picks up <out>/output.mp4 and bundles the folder (film.json, models, stills).
 """
 import argparse, json, os, pathlib, subprocess, sys, shutil, time
+from review import body_review
 
 HERE = pathlib.Path(__file__).resolve().parent
 
@@ -52,11 +53,23 @@ def main():
     if a.seconds: mids = [m for m in mids if m < a.seconds]
     step = max(1, len(mids) // 36); mids = mids[::step]
     st = out / "stills"; shutil.rmtree(st, ignore_errors=True); st.mkdir()
+    for stale in (out / "out").glob("still-*.png"):
+        stale.unlink()
     run(["node", HERE / "tools/render.mjs", out, "--size", a.size, "--still", ",".join(map(str, mids))])
     for p in (out / "out").glob("still-*.png"): p.replace(st / p.name)
     tile = f"tile=6x{(len(mids) + 5) // 6}"
     run(["ffmpeg", "-y", "-loglevel", "error", "-pattern_type", "glob", "-i", str(st / "still-*.png"), "-vf", f"scale=480:-1,{tile}", "-frames:v", "1", str(st / "contact-sheet.png")]) if os.name != "nt" else None
     print("contact sheet:", st / "contact-sheet.png", flush=True)
+    # The story camera may intentionally crop legs. Review the actual cast/poses in a separate full-body cut too.
+    bodies, body_times = body_review(film, a.seconds)
+    if body_times:
+        body_dir = st / "bodies"; body_dir.mkdir()
+        (body_dir / "film.json").write_text(json.dumps(bodies, ensure_ascii=False), encoding="utf-8")
+        run(["node", HERE / "tools/render.mjs", body_dir, "--size", a.size, "--still", ",".join(map(str, body_times))])
+        if os.name != "nt":
+            run(["ffmpeg", "-y", "-loglevel", "error", "-pattern_type", "glob", "-i", str(body_dir / "out/still-*.png"),
+                 "-vf", f"scale=480:-1,tile=4x{(len(body_times)+3)//4}", "-frames:v", "1", str(st / "body-sheet.png")])
+        print("full-body review:", st / "body-sheet.png", flush=True)
     if a.stills_only: return
     run(["node", HERE / "tools/score.mjs", out])
     rargs = ["node", HERE / "tools/render.mjs", out, "--size", a.size, "--fps", a.fps, "--workers", a.workers]

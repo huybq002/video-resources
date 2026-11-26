@@ -4,13 +4,14 @@
 import { Application, Container, Sprite, Texture, Graphics } from 'pixi.js';
 import { initP5, paintPlace, paintProp, paintGrain, W, HGT, PS } from './places.js';
 import { Actor } from './rig.js';
+import { stageFrame } from './staging.js';
 import { drawAmbient } from './env.js';
 import { initPhysics, simulateSpills, simulateHangers } from './physics.js';
 import { ParticleLayer } from './particles.js';
 import { Post } from './post.js';
 import { Insert3D } from './three3d.js';
 import { Overlay } from './overlay.js';
-import { clamp, lerp, easeInOut, smooth, noise1, hash, keyed } from './util.js';
+import { clamp, lerp, easeInOut, smooth, noise1, hash, keyed, hex } from './util.js';
 import { springStep, SPRING } from './springs.js';
 
 const DEPTH = { sky: 0.08, far: 0.35, mid: 1, act: 1, near: 1.3 };
@@ -77,7 +78,8 @@ async function boot() {
       const sp = new Sprite(Texture.from(layer.canvas)); sp.x = layer.area[0]; sp.y = layer.area[1];
       (p.near ? layers.partNear : layers.partFar).addChild(sp); parts.push({ layer, sp, t0: p.t0 ?? sc.t0, t1: p.t1 ?? sc.t1 });
     }
-    scenes[sc.id] = { sc, place, root, layers, amb, ambient, actors, props, spillSprites, hangSprites, parts };
+    const grips=new Graphics();layers.act.addChild(grips);
+    scenes[sc.id] = { sc, place, root, layers, amb, ambient, actors, props, spillSprites, hangSprites, parts, grips };
   }
 
   // ---- one frame of one shot into the Pixi canvas
@@ -89,23 +91,29 @@ async function boot() {
     for (const e of S.ambient) byDepth[e.depth || (e.type === 'wheat' ? 'near' : e.type === 'clouds' || e.type === 'birds' ? 'far' : 'mid')].push(e);
     drawAmbient(S.amb.far, lt, byDepth.far); drawAmbient(S.amb.mid, lt, byDepth.mid); drawAmbient(S.amb.near, lt, byDepth.near);
     // actors (depth sort by feet y)
+    const staged=stageFrame(sc,S.actors,t,shot.hide||[]);
     const drawn = [];
     for (const [id, a] of Object.entries(S.actors)) {
-      const hide = (shot.hide || []).includes(id) || (sc.enter?.[id] != null && t < sc.enter[id]) || (sc.exit?.[id] != null && t > sc.exit[id]);
-      a.view.visible = !hide; if (hide) continue;
-      a.draw(t, a.home[0], a.home[1], a.s); drawn.push(a);
+      const frame=staged.frames[id];
+      a.view.visible=frame.visible;if(!frame.visible)continue;
+      a.drawFrame(frame);drawn.push(a);
     }
     drawn.sort((p, q) => p.at.y - q.at.y).forEach((a, i) => S.layers.act.setChildIndex(a.view, Math.min(i, S.layers.act.children.length - 1)));
     // props: placed, held in a hand, or handed over
+    S.grips.clear();
     for (const p of S.props) {
-      const vis = (p.from == null || t >= p.from) && (p.until == null || t <= p.until); p.sp.visible = vis; if (!vis) continue;
-      let x = p.x, y = p.y, s = p.s ?? 0.5, rot = p.rot ?? 0;
-      const hold = (p.held || []).find(hh => t >= hh.t0 && t <= hh.t1);
-      if (hold && S.actors[hold.who]?.hands) { const hd = S.actors[hold.who].hands; const pt = hd[hold.hand || 'front']; x = pt[0]; y = pt[1] + (hold.dy ?? 10) * hd.scale; s = (p.s ?? 0.5) * hd.scale; }
-      else if (p.follow && S.actors[p.follow.who]?.at) { const at = S.actors[p.follow.who].at; x = at.x + (p.follow.dx ?? 0) * at.facing; y = at.y + (p.follow.dy ?? 0); }
-      else if (p.keys) { const K = n => keyed(p.keys.filter(k => k[n] != null).map(k => ({ t: k.t, v: k[n] })), t); x = K('x') || x; y = K('y') || y; if (p.keys.some(k => k.s != null)) s = K('s'); if (p.keys.some(k => k.r != null)) rot = K('r'); }
+      const state=staged.props[p.id];p.sp.visible=state.visible;if(!state.visible)continue;
+      let {x,y,s,rot}=state;
+      p.sp.anchor.set(...state.anchor);
+      if (!state.owner && p.keys) { const K = n => keyed(p.keys.filter(k => k[n] != null).map(k => ({ t: k.t, v: k[n] })), t); if(p.keys.some(k=>k.x!=null))x=K('x');if(p.keys.some(k=>k.y!=null))y=K('y');if(p.keys.some(k=>k.s!=null))s=K('s');if(p.keys.some(k=>k.r!=null))rot=K('r'); }
       if (p.pop != null) s *= clamp(springStep(t - p.pop, SPRING.wobbly), 0, 1.3);
-      p.sp.x = x; p.sp.y = y; p.sp.scale.set(s * 0.5); if (p.follow?.flip && S.actors[p.follow.who]?.at) p.sp.scale.x = s * 0.5 * S.actors[p.follow.who].at.facing; p.sp.rotation = rot;
+      p.sp.x=x;p.sp.y=y;p.sp.scale.set(s*.5);p.sp.scale.x*=state.flip||1;p.sp.rotation=rot;
+      if(state.hand) {
+        const a=S.actors[state.owner],f=staged.frames[state.owner],pt=f.joints[state.hand==='back'?'armBack':'armFront'][2],k=f.scale;
+        S.grips.circle(pt[0],pt[1],8.5*k).fill(hex(a.look.skin||'#f1c9a0')).stroke({width:2.4*k,color:0x2b2622});
+        S.grips.moveTo(pt[0]-3*k,pt[1]-3*k).lineTo(pt[0]+4*k,pt[1]-3*k)
+          .moveTo(pt[0]-3*k,pt[1]+k).lineTo(pt[0]+4*k,pt[1]+k).stroke({width:k,color:0x9b7050,alpha:.65});
+      }
     }
     for (const ss of S.spillSprites) { const fr = spills.sample(ss.id, t); ss.sprites.forEach((sp, i) => { sp.visible = !!fr; if (fr) { sp.x = fr[i].x; sp.y = fr[i].y; sp.rotation = fr[i].a; } }); }
     for (const hs of S.hangSprites) { const b = hangers.sample(hs.id, t); if (!b) continue; hs.rope.clear().moveTo(hs.h.x, hs.h.y).lineTo(b.x, b.y - 20).stroke({ width: 3, color: 0x2b2622 }); hs.sp.x = b.x; hs.sp.y = b.y - 30; hs.sp.rotation = -b.a; }
@@ -126,6 +134,14 @@ async function boot() {
     const c = shot.cam || {}, u = (c.ease === 'linear' ? (x => x) : easeInOut)(clamp((t - shot.t0) / Math.max(0.01, shot.t1 - shot.t0)));
     const zz = c.z || [1, 1.05], cc = c.c || [[W / 2, HGT / 2]];
     let z = lerp(zz[0], zz[1] ?? zz[0], u), x = lerp(cc[0][0], (cc[1] || cc[0])[0], u), y = lerp(cc[0][1], (cc[1] || cc[0])[1], u);
+    // Frame the rendered pose, rather than an assumed standing head position.
+    const subject = c.subject && S.actors[c.subject];
+    if (subject?.hands && subject.view.visible) {
+      const { head, hip } = subject.hands, face = subject.at.facing;
+      x = subject.at.x + face * (c.lookroom ?? 0.10) * W / z + lerp(-(c.pan || 0), c.pan || 0, u);
+      y = c.framing === 'close' ? head[1] + 25 * subject.s : lerp(head[1], hip[1], 0.62);
+      if (c.partner && S.actors[c.partner]?.at) x = lerp(x, S.actors[c.partner].at.x, 0.20);
+    }
     if (c.follow && S.actors[c.follow]?.at) { const a = S.actors[c.follow]; x = a.at.x + (c.lead ?? 0) * a.at.facing; y = (c.followY ?? (a.at.y - 170 * a.s)); }
     if (c.shake) { x += noise1(t * 9, 1) * c.shake; y += noise1(t * 9, 2) * c.shake; }
     // never show outside the painted world

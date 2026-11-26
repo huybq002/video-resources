@@ -44,7 +44,25 @@ def tavern(**o):
         "look": {"grade": "warm", "vignette": 0.5, "light": [0.3, 0.25, 0.12]}, **o}
 
 
-def street(sky="overcast", **o):
+def street(sky="overcast", modern=False, **o):
+    if modern:
+        return {
+            "sky": _sky(sky),
+            "far": [{"type": "townhouse", "x": x, "y": 785, "w": w, "h": h, "wall": wall, "roof": roof, "door": door}
+                    for x,w,h,wall,roof,door in [(-65,430,560,"#b4b4a4","#686b68","#63766e"),
+                    (415,490,530,"#c7bba3","#7c6c61","#766351"),(955,430,580,"#bdc0b1","#656d68","#5a736f"),
+                    (1430,480,540,"#c4b5a2","#7c655a","#536b65")]],
+            "mid": [{"type":"paving","y":800},{"type":"gardenbed","x":80,"y":850,"w":220,"h":65},
+                    {"type":"gardenbed","x":1550,"y":845,"w":260,"h":70}],
+            "near": [],
+            "ambient": [{"type":"clouds","n":3,"color":"#e3e1dc","y":45},
+                        {"type":"birds","n":3,"every":12,"y":130},
+                        {"type":"smoke","x":760,"y":140,"depth":"far"},
+                        {"type":"passers","y":802,"every":8,"color":"#858c82","depth":"far"},
+                        {"type":"foliage","x":170,"y":845,"s":1.05,"depth":"mid"},
+                        {"type":"cloth","x":1420,"y":470,"w":125,"h":75,"color":"#b0b6a5","depth":"far"}],
+            "particles": [{"preset":"leaves","number":9,"area":[40,330,1840,650]}],
+            "look": {"grade":"night" if sky=="night" else "grey","vignette":.16}, **o}
     return {
         "sky": _sky(sky),
         "far": [{"type": "house", "x": -60, "y": 700, "w": 420, "h": 380, "wall": "#c9bfae", "roof": "#8a6a5a"}, {"type": "house", "x": 1440, "y": 700, "w": 520, "h": 360, "wall": "#bdb3a0", "roof": "#7a5a4a"}],
@@ -109,3 +127,56 @@ def gate_night(**o):
     p["particles"] = [{"preset": "fireflies", "number": 40}]
     p["look"] = {"grade": "night", "vignette": 0.55, "light": [0.75, 0.62, 0.16]}
     p.update(o); return p
+
+
+def room(sky="day", wall="#e8ddca", floor="#b58b64", accent="#688c84", **o):
+    """A room with a clear floor plane and an open acting area (x=650..1300, feet y=900).
+
+    Change furnishings and props for the story. Large furniture stays at the sides,
+    behind actors; use front only for deliberate foreground occlusion.
+    """
+    night = sky == "night"
+    return {
+        "sky": _sky(sky),
+        "marks": {"left": {"x": 810, "y": 920, "s": 0.90, "facing": 1},
+                  "right": {"x": 1160, "y": 920, "s": 1.0, "facing": -1},
+                  "center": {"x": 980, "y": 920, "s": 1.0}},
+        "surfaces": {"desk": {"x": 1445, "y": 718, "w": 340}},
+        "far": [{"type": "room", "wall": wall, "floor": floor, "y": 730},
+                {"type": "window", "x": 380, "y": 190, "w": 290, "h": 290, "glass": "#263b65" if night else "#b8dce0"},
+                {"type": "picture", "x": 815, "y": 390, "w": 150, "h": 105},
+                {"type": "bookcase", "x": 1300, "y": 706, "w": 330, "h": 420},
+                {"type": "wall_clock", "x": 1020, "y": 280, "r": 46},
+                *([] if night else [{"type":"sunbeam","x":390,"y":455,"w":230,"h":480,"alpha":.14}])],
+        "mid": [{"type": "rug", "x": 600, "y": 1000, "w": 740, "h": 190, "color": accent},
+                {"type": "desk", "x": 1430, "y": 740, "w": 380, "h": 120},
+                {"type": "desk_items", "x": 1600, "y": 698},
+                {"type": "plant", "x": 390, "y": 830, "s": 1.0}],
+        "near": [],
+        "ambient": [{"type":"curtain","x":365,"y":172,"w":58,"h":305,"color":"#af9f87","depth":"mid"},
+                    {"type":"curtain","x":640,"y":172,"w":56,"h":305,"color":"#af9f87","phase":1.4,"depth":"mid"},
+                    {"type":"glow","lights":[[1730,638,110]],"color":"#ffe4a0","depth":"mid"}],
+        "particles": [{"preset":"dust","number":24,"area":[420,400,700,450]}],
+        "look": {"grade": "night" if night else "warm", "vignette": 0.22,
+                 "light": [0.27, 0.32, 0.10]}, **o}
+
+
+def courtyard(sky="dusk", **o):
+    """Modern courtyard: open central acting area, architecture and planting at the edges."""
+    return {
+        "sky": {"top":"#637088","bottom":"#e8bd93","sun":[430,630,68],"sunColor":"#f8d79e"} if sky=="dusk" else _sky(sky),
+        "far": [{"type":"hills","y":670,"amp":55,"color":"#8a9a89"},
+                {"type":"townhouse","x":1370,"y":850,"w":460,"h":460,"wall":"#c7b294","roof":"#7a635b","door":"#667564","glass":"#e7c78c"}],
+        "mid": [{"type":"paving","y":830,"color":"#bcb5a4"},
+                {"type":"courtyard_wall","x":0,"y":850,"w":540,"h":195},
+                {"type":"courtyard_wall","x":1330,"y":850,"w":590,"h":195},
+                {"type":"gate","x":1350,"y":880,"w":250},
+                {"type":"gardenbed","x":60,"y":900,"w":430,"h":105,"flower":"#d8b5a0"},
+                {"type":"gardenbed","x":1480,"y":905,"w":410,"h":110,"flower":"#cbb991"}],
+        "near": [{"type":"grass","y":1030,"density":.10,"color":"#8d9b70","dark":"#6c7e58"}],
+        "ambient": [{"type":"clouds","n":2,"color":"#d8c5b6","y":85},{"type":"birds","n":2,"every":12,"y":180},
+                    {"type":"foliage","x":625,"y":850,"s":.92,"color":"#748a64","depth":"mid"},
+                    {"type":"foliage","x":1320,"y":850,"s":.85,"color":"#6d8461","seed":92,"depth":"mid"},
+                    {"type":"glow","lights":[[1440,685,125],[1630,660,90]],"color":"#ffd18b","depth":"mid"}],
+        "particles": [{"preset":"fireflies","number":12,"area":[80,620,1760,360]}],
+        "look": {"grade":"night" if sky=="night" else "warm","vignette":.25,"light":[.24,.7,.12]}, **o}

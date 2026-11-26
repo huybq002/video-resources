@@ -1,0 +1,297 @@
+{
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 16,
+ "cast": {
+  "hero": {
+   "shirt": "#d65b48",
+   "bottom": "shorts",
+   "bottomColor": "#334a70",
+   "hair": "#4a3024"
+  },
+  "friend": {
+   "shirt": "#508d86",
+   "bottom": "skirt",
+   "bottomColor": "#6a4b88",
+   "hairStyle": "long"
+  }
+ },
+ "places": {
+  "room": {
+   "sky": {
+    "top": "#a7d8f0",
+    "bottom": "#eef3e6",
+    "sun": [
+     1600,
+     160,
+     60
+    ]
+   },
+   "marks": {
+    "left": {
+     "x": 810,
+     "y": 920,
+     "s": 0.9,
+     "facing": 1
+    },
+    "right": {
+     "x": 1160,
+     "y": 920,
+     "s": 1.0,
+     "facing": -1
+    },
+    "center": {
+     "x": 980,
+     "y": 920,
+     "s": 1.0
+    }
+   },
+   "surfaces": {
+    "desk": {
+     "x": 1445,
+     "y": 718,
+     "w": 340
+    }
+   },
+   "far": [
+    {
+     "type": "room",
+     "wall": "#e8ddca",
+     "floor": "#b58b64",
+     "y": 730
+    },
+    {
+     "type": "window",
+     "x": 380,
+     "y": 190,
+     "w": 290,
+     "h": 290,
+     "glass": "#b8dce0"
+    },
+    {
+     "type": "picture",
+     "x": 940,
+     "y": 230,
+     "w": 260,
+     "h": 180
+    },
+    {
+     "type": "shelf",
+     "x": 1370,
+     "y": 380,
+     "w": 340,
+     "n": 5
+    }
+   ],
+   "mid": [
+    {
+     "type": "rug",
+     "x": 600,
+     "y": 1000,
+     "w": 740,
+     "h": 190,
+     "color": "#688c84"
+    },
+    {
+     "type": "desk",
+     "x": 1430,
+     "y": 740,
+     "w": 380,
+     "h": 120
+    },
+    {
+     "type": "plant",
+     "x": 390,
+     "y": 830,
+     "s": 1.0
+    }
+   ],
+   "near": [],
+   "ambient": [],
+   "particles": [],
+   "look": {
+    "grade": "warm",
+    "vignette": 0.22,
+    "light": [
+     0.27,
+     0.32,
+     0.1
+    ]
+   }
+  }
+ },
+ "scenes": [
+  {
+   "id": "study",
+   "place": "room",
+   "t0": 0,
+   "t1": 16,
+   "cast": {
+    "hero": {
+     "y": 920,
+     "x": 810,
+     "s": 0.9,
+     "facing": 1
+    },
+    "friend": {
+     "y": 920,
+     "x": 1160,
+     "s": 1.0,
+     "facing": -1
+    }
+   },
+   "actions": [
+    {
+     "who": "hero",
+     "verb": "point",
+     "t0": 4,
+     "t1": 8,
+     "emotion": "worried"
+    },
+    {
+     "who": "friend",
+     "verb": "sit",
+     "t0": 8,
+     "t1": 12,
+     "emotion": "sad"
+    },
+    {
+     "who": "friend",
+     "verb": "give",
+     "t0": 12,
+     "t1": 16
+    }
+   ],
+   "props": [
+    {
+     "id": "missing-bag",
+     "prop": "bag",
+     "x": 1525.0,
+     "y": 677.68,
+     "s": 0.45
+    }
+   ],
+   "spills": [],
+   "hangers": [],
+   "ambient": [],
+   "particles": []
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4,
+   "scene": "study",
+   "cam": {
+    "z": [
+     1.0,
+     1.04
+    ],
+    "c": [
+     [
+      960,
+      560
+     ],
+     [
+      960,
+      560
+     ]
+    ]
+   },
+   "kind": "wide"
+  },
+  {
+   "t0": 4,
+   "t1": 8,
+   "scene": "study",
+   "cam": {
+    "z": [
+     2.5555555555555554,
+     2.5955555555555554
+    ],
+    "c": [
+     [
+      810,
+      741.8
+     ],
+     [
+      810,
+      741.8
+     ]
+    ],
+    "subject": "hero",
+    "framing": "medium",
+    "lookroom": 0.1,
+    "pan": 0
+   },
+   "kind": "medium",
+   "hide": [
+    "friend"
+   ]
+  },
+  {
+   "t0": 8,
+   "t1": 12,
+   "scene": "study",
+   "cam": {
+    "z": [
+     4.0,
+     4.032
+    ],
+    "c": [
+     [
+      1160,
+      610.4
+     ],
+     [
+      1160,
+      610.4
+     ]
+    ],
+    "subject": "friend",
+    "framing": "close",
+    "lookroom": 0.1,
+    "pan": 0
+   },
+   "kind": "close"
+  },
+  {
+   "t0": 12,
+   "t1": 16,
+   "scene": "study",
+   "cam": {
+    "z": [
+     2.28,
+     2.3
+    ],
+    "c": [
+     [
+      989.0,
+      740.0
+     ],
+     [
+      989.0,
+      740.0
+     ]
+    ]
+   },
+   "kind": "two"
+  }
+ ],
+ "captions": [],
+ "words": [],
+ "cards": [],
+ "events": [],
+ "score": {
+  "root": 50,
+  "sections": [],
+  "hits": []
+ },
+ "models": {},
+ "theme": {
+  "size": 44
+ }
+}
