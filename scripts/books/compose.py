@@ -39,6 +39,8 @@ def illustration(kind):
 
 def compose(summary_path, project, visual_plan=None):
     data = json.loads(summary_path.read_text(encoding='utf-8'))
+    if data.get('genre', 'book-summary') != 'book-summary':
+        raise ValueError('Book composer only: storytelling needs a full-frame authored composition; see .github/prompts/storytelling.md')
     timing = json.loads((project / 'timeline.json').read_text())
     cues = timing['cues']
     plans = None
@@ -65,7 +67,7 @@ def compose(summary_path, project, visual_plan=None):
         captions = ''.join(f'<div class="caption" id="cap{i}-{j}">{html.escape(chunk)}</div>' for j,chunk in enumerate(chunks))
         art = scene(plans[i], f'scenic-{i}') if plans else illustration(beat.get('visual', 'compass'))
         artbox = '0 0 1080 1080' if plans else '0 0 1000 900'
-        scenes.append(f'<section id="scene{i}" class="scene clip" data-start="{start}" data-duration="{length}"><div class="eyebrow">{html.escape(beat.get("label", "TÓM TẮT & BÌNH LUẬN"))}</div><h1>{html.escape(beat.get("heading", data["title"]))}</h1><svg class="art" viewBox="{artbox}" aria-label="Minh họa gốc cho ý chính">{art}</svg>{captions}<div class="chapter">{i+1:02d} <span>/ {len(cues):02d}</span></div></section>')
+        scenes.append(f'<section id="scene{i}" class="scene clip" data-start="{start}" data-duration="{length}"><div class="eyebrow">{html.escape(beat.get("label", ""))}</div><h1>{html.escape(beat.get("heading", data["title"]))}</h1><svg class="art" viewBox="{artbox}" aria-label="Minh họa gốc cho ý chính">{art}</svg>{captions}</section>')
         animations.extend([f'tl.set("#scene{i}",{{opacity:1}},{start});', f'tl.fromTo("#scene{i} .art",{{y:18,scale:.96}},{{y:-12,scale:1.025,duration:{length},ease:"none"}},{start});', f'tl.fromTo("#scene{i} h1",{{y:28,opacity:0}},{{y:0,opacity:1,duration:.55,ease:"power2.out"}},{start});'])
         if plans:
             animations.extend(actions(plans[i], f'#scene{i}', start, length))
@@ -85,21 +87,24 @@ def compose(summary_path, project, visual_plan=None):
 h1{position:absolute;left:90px;top:300px;width:800px;margin:0;font-size:76px;line-height:1.18;font-weight:700;letter-spacing:-2px}
 .art{position:absolute;left:30px;top:570px;width:960px;height:840px;transform-origin:center}
 .caption{position:absolute;left:96px;top:1370px;width:785px;min-height:180px;opacity:0;font-size:48px;line-height:1.45;text-align:left;color:#fff3df;font-weight:500;text-shadow:0 2px 14px #10222b}
-.chapter{position:absolute;left:96px;top:1640px;font-size:25px;color:#ebce9b}.chapter span{color:#99aaa7}
-.footer{position:absolute;left:96px;top:1740px;font-size:22px;letter-spacing:1px;color:#d9e1d2}
-.progress{position:absolute;left:96px;top:1700px;width:784px;height:3px;background:#40535a}.progress b{display:block;width:100%;height:100%;background:#edc88d;transform-origin:left;transform:scaleX(0)}
 </style></head><body><div id="root" data-composition-id="book" data-width="1080" data-height="1920" data-start="0" data-duration="DURATION">
 <svg class="background" viewBox="0 0 1080 1920"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b202d"/><stop offset="1" stop-color="#24444b"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#sky)"/><circle cx="830" cy="800" r="180" fill="#ecc68a" opacity=".11"/><path d="M0 1150Q280 950 700 1170T1080 1100V1920H0Z" fill="#b38759" opacity=".14"/><path d="M0 1280Q480 1050 1080 1330V1920H0Z" fill="#d9ae74" opacity=".09"/></svg>
-<div class="brand">MỖI CUỐN SÁCH · MỘT HÀNH TRÌNH</div><div class="series">01 / 03</div>
+<div class="brand">BOOK_CREDIT</div>SERIES_LABEL
 SCENES
-<div class="progress"><b></b></div><div class="footer">NHÀ GIẢ KIM · PAULO COELHO<br><small>Tóm tắt & bình luận · Giọng AI VieNeu · Có tiết lộ nội dung</small></div>
 <audio id="voice" src="voiceover.wav" data-start="0" data-duration="DURATION" data-track-index="0"></audio>
 <script>const tl=gsap.timeline({paused:true});ANIMATIONS
-tl.to('.progress b',{scaleX:1,duration:DURATION,ease:'none'},0);window.__timelines={book:tl};</script></div></body></html>'''
+window.__timelines={book:tl};</script></div></body></html>'''
     if plans:
-        scenic_css = '<style>h1{top:285px;font-size:52px;line-height:1.2;width:800px;letter-spacing:-1px}.eyebrow{top:233px;font-size:23px}.art{left:0;top:450px;width:1080px;height:1080px;overflow:hidden}.caption{top:1490px;left:88px;width:800px;font-size:43px;line-height:1.35;padding:16px 20px;background:#15303c;border-radius:12px;min-height:145px}.chapter{top:1655px}.world{transform-box:view-box}</style>'
+        scenic_css = '<style>h1{top:285px;font-size:52px;line-height:1.2;width:800px;letter-spacing:-1px}.eyebrow{top:233px;font-size:23px}.art{left:0;top:450px;width:1080px;height:1080px;overflow:hidden}.caption{top:1490px;left:88px;width:800px;font-size:43px;line-height:1.35;padding:16px 20px;background:#15303c;border-radius:12px;min-height:145px}.world{transform-box:view-box}</style>'
         document = document.replace('</head>', scenic_css+'</head>')
-    document = document.replace('Nhà giả kim · phần 1', html.escape(data['title']) + f' · phần {part}').replace('01 / 03', f'{part:02d} / {total:02d}').replace('NHÀ GIẢ KIM · PAULO COELHO', html.escape(data['title'].upper() + ' · ' + data['author'].upper()))
+    if data.get('video_format') == 'youtube':
+        if not plans:
+            raise ValueError('YouTube requires an authored scenic plan')
+        landscape_css = '<style>#root{width:1920px;height:1080px}.background{width:1920px;height:1080px}.art{left:0;top:0;width:1080px;height:1080px}.brand{left:1150px;top:75px;width:650px;font-size:23px;letter-spacing:2px}.series{display:none}.eyebrow{left:1150px;top:180px;width:650px;font-size:23px}h1{left:1150px;top:240px;width:650px;font-size:58px;line-height:1.2}.caption{left:1130px;top:540px;width:650px;min-height:210px;font-size:48px;padding:25px;line-height:1.5}</style>'
+        document = document.replace('</head>', landscape_css+'</head>').replace('data-width="1080" data-height="1920"', 'data-width="1920" data-height="1080"')
+    document = document.replace('Nhà giả kim · phần 1', html.escape(data['title']) + f' · phần {part}')
+    document = document.replace('BOOK_CREDIT', html.escape(data['title'].upper() + ' · ' + data['author'].upper()))
+    document = document.replace('SERIES_LABEL', f'<div class="series">{part:02d} / {total:02d}</div>' if total > 1 else '')
     document = document.replace('DURATION', str(duration)).replace('SCENES', '\n'.join(scenes)).replace('ANIMATIONS','\n'.join(animations))
     (project / 'index.html').write_text(document,encoding='utf-8')
     (project / 'hyperframes.json').write_text(json.dumps({'$schema':'https://hyperframes.heygen.com/schema/hyperframes.json','paths':{'assets':'assets','compositions':'compositions'}}))

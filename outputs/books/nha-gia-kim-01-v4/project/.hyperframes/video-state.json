@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "historyId": "3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087",
+      "content": "/home/huybq1/.cache/hyperframes/history/3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7/blobs/28/28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087"
+    },
+    "hyperframes.json": {
+      "hash": "d8f14b30c1ba50a3e651a4e9636522ded9abb97b965e223cf9bb5ec4616dedc6",
+      "content": "/home/huybq1/.cache/hyperframes/history/3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7/blobs/d8/d8f14b30c1ba50a3e651a4e9636522ded9abb97b965e223cf9bb5ec4616dedc6"
+    },
+    "index.html": {
+      "hash": "67af09b5aeaf1d49b80573748dfd3f9c877c0c9b9cd24f9ae34a3b23840d9e5c",
+      "content": "/home/huybq1/.cache/hyperframes/history/3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7/blobs/67/67af09b5aeaf1d49b80573748dfd3f9c877c0c9b9cd24f9ae34a3b23840d9e5c"
+    },
+    "summary.json": {
+      "hash": "5ebac9e4f88cfb5ddcd7aa00c4eb95202ae4b5da6ed18837cf7a73d78599c2cf",
+      "content": "/home/huybq1/.cache/hyperframes/history/3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7/blobs/5e/5ebac9e4f88cfb5ddcd7aa00c4eb95202ae4b5da6ed18837cf7a73d78599c2cf"
+    },
+    "timeline.json": {
+      "hash": "d17507e79a6ea9902a329def8f9bc75eee72bb96e37383c2b77db3ee2a4b55b1",
+      "content": "/home/huybq1/.cache/hyperframes/history/3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7/blobs/d1/d17507e79a6ea9902a329def8f9bc75eee72bb96e37383c2b77db3ee2a4b55b1"
+    },
+    "voiceover.wav": {
+      "hash": "56fd069faf72b61dd52b6f78ab75da996980fbaf74406d0348aceaa2a0c3500b",
+      "content": "/home/huybq1/.cache/hyperframes/history/3b447756-0fab-4a6d-88a6-fe7a2f8e8ad7/blobs/56/56fd069faf72b61dd52b6f78ab75da996980fbaf74406d0348aceaa2a0c3500b"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "528fc87c-5720-4738-a4af-b5fe2c62c385"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "528fc87c-5720-4738-a4af-b5fe2c62c385",
+        "scope": "project",
+        "report": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/project/.hyperframes/artifacts/checks/528fc87c-5720-4738-a4af-b5fe2c62c385.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795786024712,
+        "contentHash": "71786cb25f4570643622c31eb71509285819c8d4a2eb393e8c6de5486a552caf",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-6"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-0",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-00-at-31s.png",
+        "time": 31,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "5665e7054bb2e1e68f13bf6b826e5e99205d032437dcc1fcdbd3eba251628052",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-1",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-01-at-34s.png",
+        "time": 34,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "bf3d8b4efb0c81e2a5e00a63315192b7516c9304f5982554c2c759c3f15c1b92",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-2",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-02-at-59s.png",
+        "time": 59,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "60158caa9d7656aab1d2d5aa250145f5fa14f36ff1674382a106cf8a2cf97cf0",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-3",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-03-at-62s.png",
+        "time": 62,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "97ee8036e6d0ff59b0dcd2ef7f08dbf00ab6e58484ade694dedd932ac2847ea9",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-4",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-04-at-95s.png",
+        "time": 95,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "ef92c336ae6e6de74b757bcbbfcf7d98e803075fba20ef657eb624df8cbbee68",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-5",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-05-at-99s.png",
+        "time": 99,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "6ae0d197c5f8f4ee0e58c60421b4022cb818645113012fd8c275212a31858532",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "80b9dfb8-b433-46d5-91e2-48f4d0518c94-6",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-06-at-152.49s.png",
+        "time": 152.49,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795785940337,
+        "contentHash": "b4aaaef18cae748bf0b7637b8f1ddb2746cdaba9f39b7567fb11c07be0c7039d",
+        "revision": null,
+        "inputFingerprint": "43277d4ea2ca90ad72d5f0b8e755b132b74fdf258ca854c012d6c55b8077ba3d",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "01bd5bb7-cac4-4932-a2d0-d913e43c1262",
+      "completedAt": 1795786190036,
+      "output": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/project/output.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

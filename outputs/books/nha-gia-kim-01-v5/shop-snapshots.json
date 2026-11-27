@@ -1,0 +1,27 @@
+{
+  "ok": true,
+  "outputDir": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/shop-review",
+  "frames": [
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/shop-review/frame-00-at-91s.png",
+      "time": 91
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/shop-review/frame-01-at-98s.png",
+      "time": 98
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/shop-review/frame-02-at-152.49s.png",
+      "time": 152.49
+    }
+  ],
+  "contactSheets": [
+    "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/shop-review/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T13:25:35.281Z"
+  }
+}

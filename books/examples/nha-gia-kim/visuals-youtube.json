@@ -1,0 +1,295 @@
+{
+  "book": "nha-gia-kim",
+  "beats": [
+    {
+      "set": "ruins",
+      "pan": -8,
+      "action": "Santiago ngủ bên đàn cừu trong phế tích có cây sung",
+      "location": "Phế tích nhà thờ ở Andalusia, ban đêm",
+      "environment_layers": [
+        "Tiền cảnh: cỏ, đá và tấm lót ngủ",
+        "Trung cảnh: cây sung xuyên mái, bậc đá, gạch nứt và đàn cừu",
+        "Hậu cảnh: đồi và trời sao"
+      ]
+    },
+    {
+      "set": "dream",
+      "pan": -20,
+      "action": "Đứa trẻ chỉ đường, kho báu dần hiện trước kim tự tháp"
+    },
+    {
+      "set": "fortune",
+      "pan": 12,
+      "action": "Santiago tìm bà lão giải mộng trong căn phòng ánh đèn"
+    },
+    {
+      "set": "king",
+      "pan": -12,
+      "action": "Ông vua già giải thích cho Santiago tại quảng trường",
+      "location": "Quảng trường thị trấn",
+      "environment_layers": [
+        "Tiền cảnh: mặt lát đá, ghế và chum",
+        "Trung cảnh: cửa vòm, cửa chớp, cây ban công và mái che",
+        "Hậu cảnh: các lớp mái nhà, bờ biển và thuyền"
+      ]
+    },
+    {
+      "set": "stones",
+      "pan": -15,
+      "action": "Ông lão đưa hai viên đá đen trắng",
+      "location": "Cùng quảng trường với cuộc gặp ông vua",
+      "environment_layers": [
+        "Giữ ghế và các cửa nhà để nối không gian",
+        "Hai viên đá và đôi tay là tâm điểm",
+        "Thị trấn và bờ biển ở xa"
+      ]
+    },
+    {
+      "set": "field",
+      "pan": -10,
+      "action": "Santiago và đàn cừu trước lúc chia tay",
+      "location": "Đồng cỏ trước khi rời đàn cừu",
+      "environment_layers": [
+        "Cỏ, đá và đường mòn ở tiền cảnh",
+        "Đàn cừu, tường đá thấp và cây ở trung cảnh",
+        "Nông trại nhỏ và đồi xa"
+      ]
+    },
+    {
+      "set": "market",
+      "pan": -20,
+      "action": "Kẻ lừa mang túi tiền rời khỏi khu chợ đông đúc",
+      "location": "Chợ Tangier khi còn họp",
+      "environment_layers": [
+        "Chum, lối lát đá và hành lang thoát của kẻ lừa",
+        "Quầy hàng, bao hàng, mái vải, cửa vòm và người mua bán",
+        "Các tầng nhà và đường bờ biển xa"
+      ]
+    },
+    {
+      "set": "empty_market",
+      "pan": 10,
+      "action": "Santiago một mình giữa khu chợ khi chiều xuống",
+      "location": "Cùng chợ Tangier lúc vãn chợ",
+      "environment_layers": [
+        "Giữ bố cục quầy và đường đi của cảnh trước",
+        "Quầy đóng bằng ván, vắng người, Santiago cô độc",
+        "Trời tối, mái nhà và bờ biển xa"
+      ]
+    },
+    {
+      "set": "shop",
+      "pan": -12,
+      "action": "Santiago lau pha lê để đổi lấy bữa ăn"
+    },
+    {
+      "set": "display",
+      "pan": -10,
+      "action": "Một kệ trưng bày mới xuất hiện trước mắt chủ tiệm",
+      "location": "Sân trước tiệm pha lê trên đồi",
+      "environment_layers": [
+        "Sân lát và kệ trưng bày trước cửa",
+        "Mặt tiền, cửa kính bày pha lê, ngưỡng cửa và mái hiên",
+        "Nhìn xuống thị trấn và bờ biển"
+      ]
+    },
+    {
+      "set": "tea",
+      "pan": -20,
+      "action": "Rót trà vào cốc pha lê, hơi trà bốc lên",
+      "location": "Sân trước cùng tiệm pha lê",
+      "environment_layers": [
+        "Bàn trà, bình rót và cốc ở tiền cảnh",
+        "Mặt tiền, kính bày hàng, mái che và chậu cây",
+        "Thị trấn phía dưới tạo cảm giác vị trí trên đồi"
+      ]
+    },
+    {
+      "set": "merchant",
+      "pan": 10,
+      "action": "Người chủ nhớ đến giấc mơ hành hương Mecca"
+    },
+    {
+      "set": "savings",
+      "pan": -18,
+      "action": "Tiền tích cóp trên quầy và sổ ghi chép"
+    },
+    {
+      "set": "decision",
+      "pan": -20,
+      "action": "Hai viên đá hiện ra cạnh hành lý của Santiago"
+    },
+    {
+      "set": "caravan",
+      "pan": -20,
+      "action": "Santiago gặp đoàn lữ hành ở cửa ngõ sa mạc",
+      "location": "Cửa ngõ sa mạc và đường đoàn lữ hành",
+      "environment_layers": [
+        "Dấu chân, cỏ khô, đá và cát",
+        "Người, lạc đà có hành lý và các dải cồn",
+        "Trại nhỏ, chum nước, đồ tiếp tế và các lớp đồi cát"
+      ]
+    },
+    {
+      "set": "caravan",
+      "pan": 10,
+      "action": "Đoàn lữ hành tiến vào những lớp cồn cát",
+      "location": "Cửa ngõ sa mạc và đường đoàn lữ hành",
+      "environment_layers": [
+        "Dấu chân, cỏ khô, đá và cát",
+        "Người, lạc đà có hành lý và các dải cồn",
+        "Trại nhỏ, chum nước, đồ tiếp tế và các lớp đồi cát"
+      ]
+    },
+    {
+      "set": "caravan",
+      "action": "VƯỢT QUA BIỂN CÁT",
+      "pan": 12
+    },
+    {
+      "set": "englishman",
+      "action": "NGƯỜI BẠN CÙNG ĐƯỜNG",
+      "pan": -12
+    },
+    {
+      "set": "books",
+      "action": "SÁCH VÀ ĐỜI SỐNG",
+      "pan": 12
+    },
+    {
+      "set": "camp",
+      "action": "CHỈ CÒN HIỆN TẠI",
+      "pan": -12
+    },
+    {
+      "set": "war_route",
+      "action": "CHIẾN SỰ TRÊN ĐƯỜNG",
+      "pan": 12
+    },
+    {
+      "set": "oasis",
+      "action": "ỐC ĐẢO AL FAYOUM",
+      "pan": -12
+    },
+    {
+      "set": "well",
+      "action": "CUỘC GẶP BÊN GIẾNG",
+      "pan": 12
+    },
+    {
+      "set": "fatima",
+      "action": "ĐIỀU GÌ GIỮ CẬU LẠI",
+      "pan": -12
+    },
+    {
+      "set": "alchemy_student",
+      "action": "NGƯỜI ANH BẮT ĐẦU THỬ",
+      "pan": 12
+    },
+    {
+      "set": "hawks",
+      "action": "HAI CON CHIM TRÊN TRỜI",
+      "pan": -12
+    },
+    {
+      "set": "chiefs",
+      "action": "MỘT LỜI CẢNH BÁO",
+      "pan": 12
+    },
+    {
+      "set": "oasis_defense",
+      "action": "ỐC ĐẢO ĐƯỢC BẢO VỆ",
+      "pan": -12
+    },
+    {
+      "set": "alchemist",
+      "action": "NHÀ GIẢ KIM XUẤT HIỆN",
+      "pan": 12
+    },
+    {
+      "set": "stars",
+      "action": "CÁI GIÁ CỦA VIỆC DỪNG",
+      "pan": -12
+    },
+    {
+      "set": "farewell",
+      "action": "LỜI HẸN VỚI FATIMA",
+      "pan": 12
+    },
+    {
+      "set": "stars",
+      "action": "LẮNG NGHE NỖI SỢ",
+      "pan": -12
+    },
+    {
+      "set": "war_camp",
+      "action": "BỊ CHẶN GIỮA SA MẠC",
+      "pan": 12
+    },
+    {
+      "set": "cliff",
+      "action": "BA NGÀY ĐỂ TÌM ĐÁP ÁN",
+      "pan": -12
+    },
+    {
+      "set": "wind",
+      "action": "CUỘC ĐỐI THOẠI VỚI GIÓ",
+      "pan": 12
+    },
+    {
+      "set": "storm",
+      "action": "CƠN GIÓ ĐỔI THAY",
+      "pan": -12
+    },
+    {
+      "set": "monastery",
+      "action": "DỪNG CHÂN Ở TU VIỆN",
+      "pan": 12
+    },
+    {
+      "set": "pyramids",
+      "action": "CHẶNG CUỐI ĐI MỘT MÌNH",
+      "pan": -12
+    },
+    {
+      "set": "digging",
+      "action": "ĐÀO XUỐNG LÒNG CÁT",
+      "pan": 12
+    },
+    {
+      "set": "thieves",
+      "action": "LẠI MẤT NHỮNG GÌ ĐANG CÓ",
+      "pan": -12
+    },
+    {
+      "set": "reveal",
+      "action": "GIẤC MƠ CỦA KẺ KHÁC",
+      "pan": 12
+    },
+    {
+      "set": "return",
+      "action": "MỌI THỨ NỐI LẠI",
+      "pan": -12
+    },
+    {
+      "set": "treasure_home",
+      "action": "KHO BÁU DƯỚI GỐC CÂY",
+      "pan": 12
+    },
+    {
+      "set": "reflection",
+      "action": "VÌ SAO PHẢI ĐI XA",
+      "pan": -12
+    },
+    {
+      "set": "reflection",
+      "action": "GIỮ MỘT KHOẢNG TỈNH TÁO",
+      "pan": 12
+    },
+    {
+      "set": "home_sunset",
+      "action": "MỘT HÀNH TRÌNH KHÉP LẠI",
+      "pan": -12
+    }
+  ]
+}

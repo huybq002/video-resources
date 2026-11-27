@@ -1,0 +1,41 @@
+{
+  "source": {
+    "voice_sha256": "aabde11ebe3a25fe6f807b8a7a14f69c780f3af0cfd820fb1f6d9a918c75d5d9",
+    "video_sha256": "3f67c7378ccb2b0ef5c8fe02b5a0c11d0f7db826b5857aa5dd6c6b9d26cdd1c8",
+    "mix_sha256": "e06fed1e076245b1dbcfe0c71d32c2b98bf49f507dd3a3968941398b3143cfa3"
+  },
+  "files": {
+    "output.mp4": {
+      "sha256": "3f67c7378ccb2b0ef5c8fe02b5a0c11d0f7db826b5857aa5dd6c6b9d26cdd1c8",
+      "duration": 133.882,
+      "audio_codec": "aac",
+      "mean_volume_db": -20.8
+    },
+    "voiceover.mp3": {
+      "sha256": "25d6a0409e342c898dcafa95f03bc5baa8b0977bb6f5bbf50c093e649299e4b9",
+      "duration": 133.896,
+      "audio_codec": "mp3",
+      "mean_volume_db": -21.1
+    },
+    "output-mp3.mp4": {
+      "sha256": "bcb7533477d3a77f8b1a978c430e1a288ac5a1fc2c71b4808f5505bc8226dd4b",
+      "duration": 133.896,
+      "audio_codec": "mp3",
+      "mean_volume_db": -21.0
+    },
+    "output-opus.webm": {
+      "sha256": "9dc9a353d30debd097f8ebfb27f78e09e5146db4c543ef8db4df7983167e3231",
+      "duration": 133.873,
+      "audio_codec": "opus",
+      "mean_volume_db": -20.7
+    },
+    "soundtrack.mp3": {
+      "sha256": "a4758438c99da5bf4b69d5e41ceed9def2a2296f48c04392bf60004a14f879d6",
+      "duration": 133.896,
+      "audio_codec": "mp3",
+      "mean_volume_db": -21.0
+    }
+  },
+  "mp3_payload_identical": true,
+  "note": "Decoded audio checked; playback compatibility still depends on the player."
+}

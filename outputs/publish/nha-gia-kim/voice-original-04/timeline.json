@@ -1,0 +1,3292 @@
+{
+  "audio": "voiceover.wav",
+  "durationMs": 144510,
+  "sampleRate": 48000,
+  "language": "vi",
+  "cues": [
+    {
+      "index": 1,
+      "text": "Phần cuối của Nhà giả kim tiếp nối thử thách biến thành gió. Santiago đã hướng lòng mình đến sự gắn bó giữa mọi vật. Một cơn gió dữ dội cuốn qua doanh trại; khi nó lắng xuống, cậu xuất hiện ở một vị trí khác. Hai thầy trò được thả đi. Đây là chi tiết huyền nhiệm trong tiểu thuyết.",
+      "startMs": 0,
+      "endMs": 14480,
+      "durMs": 14480,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Phần",
+          "startMs": 0,
+          "endMs": 237
+        },
+        {
+          "text": "cuối",
+          "startMs": 237,
+          "endMs": 475
+        },
+        {
+          "text": "của",
+          "startMs": 475,
+          "endMs": 712
+        },
+        {
+          "text": "Nhà",
+          "startMs": 712,
+          "endMs": 950
+        },
+        {
+          "text": "giả",
+          "startMs": 950,
+          "endMs": 1187
+        },
+        {
+          "text": "kim",
+          "startMs": 1187,
+          "endMs": 1424
+        },
+        {
+          "text": "tiếp",
+          "startMs": 1424,
+          "endMs": 1662
+        },
+        {
+          "text": "nối",
+          "startMs": 1662,
+          "endMs": 1899
+        },
+        {
+          "text": "thử",
+          "startMs": 1899,
+          "endMs": 2136
+        },
+        {
+          "text": "thách",
+          "startMs": 2136,
+          "endMs": 2374
+        },
+        {
+          "text": "biến",
+          "startMs": 2374,
+          "endMs": 2611
+        },
+        {
+          "text": "thành",
+          "startMs": 2611,
+          "endMs": 2849
+        },
+        {
+          "text": "gió.",
+          "startMs": 2849,
+          "endMs": 3086
+        },
+        {
+          "text": "Santiago",
+          "startMs": 3086,
+          "endMs": 3323
+        },
+        {
+          "text": "đã",
+          "startMs": 3323,
+          "endMs": 3561
+        },
+        {
+          "text": "hướng",
+          "startMs": 3561,
+          "endMs": 3798
+        },
+        {
+          "text": "lòng",
+          "startMs": 3798,
+          "endMs": 4035
+        },
+        {
+          "text": "mình",
+          "startMs": 4035,
+          "endMs": 4273
+        },
+        {
+          "text": "đến",
+          "startMs": 4273,
+          "endMs": 4510
+        },
+        {
+          "text": "sự",
+          "startMs": 4510,
+          "endMs": 4748
+        },
+        {
+          "text": "gắn",
+          "startMs": 4748,
+          "endMs": 4985
+        },
+        {
+          "text": "bó",
+          "startMs": 4985,
+          "endMs": 5222
+        },
+        {
+          "text": "giữa",
+          "startMs": 5222,
+          "endMs": 5460
+        },
+        {
+          "text": "mọi",
+          "startMs": 5460,
+          "endMs": 5697
+        },
+        {
+          "text": "vật.",
+          "startMs": 5697,
+          "endMs": 5934
+        },
+        {
+          "text": "Một",
+          "startMs": 5934,
+          "endMs": 6172
+        },
+        {
+          "text": "cơn",
+          "startMs": 6172,
+          "endMs": 6409
+        },
+        {
+          "text": "gió",
+          "startMs": 6409,
+          "endMs": 6647
+        },
+        {
+          "text": "dữ",
+          "startMs": 6647,
+          "endMs": 6884
+        },
+        {
+          "text": "dội",
+          "startMs": 6884,
+          "endMs": 7121
+        },
+        {
+          "text": "cuốn",
+          "startMs": 7121,
+          "endMs": 7359
+        },
+        {
+          "text": "qua",
+          "startMs": 7359,
+          "endMs": 7596
+        },
+        {
+          "text": "doanh",
+          "startMs": 7596,
+          "endMs": 7833
+        },
+        {
+          "text": "trại;",
+          "startMs": 7833,
+          "endMs": 8071
+        },
+        {
+          "text": "khi",
+          "startMs": 8071,
+          "endMs": 8308
+        },
+        {
+          "text": "nó",
+          "startMs": 8308,
+          "endMs": 8546
+        },
+        {
+          "text": "lắng",
+          "startMs": 8546,
+          "endMs": 8783
+        },
+        {
+          "text": "xuống,",
+          "startMs": 8783,
+          "endMs": 9020
+        },
+        {
+          "text": "cậu",
+          "startMs": 9020,
+          "endMs": 9258
+        },
+        {
+          "text": "xuất",
+          "startMs": 9258,
+          "endMs": 9495
+        },
+        {
+          "text": "hiện",
+          "startMs": 9495,
+          "endMs": 9732
+        },
+        {
+          "text": "ở",
+          "startMs": 9732,
+          "endMs": 9970
+        },
+        {
+          "text": "một",
+          "startMs": 9970,
+          "endMs": 10207
+        },
+        {
+          "text": "vị",
+          "startMs": 10207,
+          "endMs": 10445
+        },
+        {
+          "text": "trí",
+          "startMs": 10445,
+          "endMs": 10682
+        },
+        {
+          "text": "khác.",
+          "startMs": 10682,
+          "endMs": 10919
+        },
+        {
+          "text": "Hai",
+          "startMs": 10919,
+          "endMs": 11157
+        },
+        {
+          "text": "thầy",
+          "startMs": 11157,
+          "endMs": 11394
+        },
+        {
+          "text": "trò",
+          "startMs": 11394,
+          "endMs": 11631
+        },
+        {
+          "text": "được",
+          "startMs": 11631,
+          "endMs": 11869
+        },
+        {
+          "text": "thả",
+          "startMs": 11869,
+          "endMs": 12106
+        },
+        {
+          "text": "đi.",
+          "startMs": 12106,
+          "endMs": 12344
+        },
+        {
+          "text": "Đây",
+          "startMs": 12344,
+          "endMs": 12581
+        },
+        {
+          "text": "là",
+          "startMs": 12581,
+          "endMs": 12818
+        },
+        {
+          "text": "chi",
+          "startMs": 12818,
+          "endMs": 13056
+        },
+        {
+          "text": "tiết",
+          "startMs": 13056,
+          "endMs": 13293
+        },
+        {
+          "text": "huyền",
+          "startMs": 13293,
+          "endMs": 13530
+        },
+        {
+          "text": "nhiệm",
+          "startMs": 13530,
+          "endMs": 13768
+        },
+        {
+          "text": "trong",
+          "startMs": 13768,
+          "endMs": 14005
+        },
+        {
+          "text": "tiểu",
+          "startMs": 14005,
+          "endMs": 14243
+        },
+        {
+          "text": "thuyết.",
+          "startMs": 14243,
+          "endMs": 14480
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Gần đích đến, họ ghé một tu viện. Nhà giả kim dùng một lượng nhỏ thứ mình mang theo để biến chì thành vàng. Ông chia vàng cho vị tu sĩ, cho Santiago và cho mình, đồng thời gửi lại một phần dành cho cậu nếu về sau cần đến.",
+      "startMs": 14480,
+      "endMs": 25920,
+      "durMs": 11440,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Gần",
+          "startMs": 14480,
+          "endMs": 14709
+        },
+        {
+          "text": "đích",
+          "startMs": 14709,
+          "endMs": 14938
+        },
+        {
+          "text": "đến,",
+          "startMs": 14938,
+          "endMs": 15166
+        },
+        {
+          "text": "họ",
+          "startMs": 15166,
+          "endMs": 15395
+        },
+        {
+          "text": "ghé",
+          "startMs": 15395,
+          "endMs": 15624
+        },
+        {
+          "text": "một",
+          "startMs": 15624,
+          "endMs": 15853
+        },
+        {
+          "text": "tu",
+          "startMs": 15853,
+          "endMs": 16082
+        },
+        {
+          "text": "viện.",
+          "startMs": 16082,
+          "endMs": 16310
+        },
+        {
+          "text": "Nhà",
+          "startMs": 16310,
+          "endMs": 16539
+        },
+        {
+          "text": "giả",
+          "startMs": 16539,
+          "endMs": 16768
+        },
+        {
+          "text": "kim",
+          "startMs": 16768,
+          "endMs": 16997
+        },
+        {
+          "text": "dùng",
+          "startMs": 16997,
+          "endMs": 17226
+        },
+        {
+          "text": "một",
+          "startMs": 17226,
+          "endMs": 17454
+        },
+        {
+          "text": "lượng",
+          "startMs": 17454,
+          "endMs": 17683
+        },
+        {
+          "text": "nhỏ",
+          "startMs": 17683,
+          "endMs": 17912
+        },
+        {
+          "text": "thứ",
+          "startMs": 17912,
+          "endMs": 18141
+        },
+        {
+          "text": "mình",
+          "startMs": 18141,
+          "endMs": 18370
+        },
+        {
+          "text": "mang",
+          "startMs": 18370,
+          "endMs": 18598
+        },
+        {
+          "text": "theo",
+          "startMs": 18598,
+          "endMs": 18827
+        },
+        {
+          "text": "để",
+          "startMs": 18827,
+          "endMs": 19056
+        },
+        {
+          "text": "biến",
+          "startMs": 19056,
+          "endMs": 19285
+        },
+        {
+          "text": "chì",
+          "startMs": 19285,
+          "endMs": 19514
+        },
+        {
+          "text": "thành",
+          "startMs": 19514,
+          "endMs": 19742
+        },
+        {
+          "text": "vàng.",
+          "startMs": 19742,
+          "endMs": 19971
+        },
+        {
+          "text": "Ông",
+          "startMs": 19971,
+          "endMs": 20200
+        },
+        {
+          "text": "chia",
+          "startMs": 20200,
+          "endMs": 20429
+        },
+        {
+          "text": "vàng",
+          "startMs": 20429,
+          "endMs": 20658
+        },
+        {
+          "text": "cho",
+          "startMs": 20658,
+          "endMs": 20886
+        },
+        {
+          "text": "vị",
+          "startMs": 20886,
+          "endMs": 21115
+        },
+        {
+          "text": "tu",
+          "startMs": 21115,
+          "endMs": 21344
+        },
+        {
+          "text": "sĩ,",
+          "startMs": 21344,
+          "endMs": 21573
+        },
+        {
+          "text": "cho",
+          "startMs": 21573,
+          "endMs": 21802
+        },
+        {
+          "text": "Santiago",
+          "startMs": 21802,
+          "endMs": 22030
+        },
+        {
+          "text": "và",
+          "startMs": 22030,
+          "endMs": 22259
+        },
+        {
+          "text": "cho",
+          "startMs": 22259,
+          "endMs": 22488
+        },
+        {
+          "text": "mình,",
+          "startMs": 22488,
+          "endMs": 22717
+        },
+        {
+          "text": "đồng",
+          "startMs": 22717,
+          "endMs": 22946
+        },
+        {
+          "text": "thời",
+          "startMs": 22946,
+          "endMs": 23174
+        },
+        {
+          "text": "gửi",
+          "startMs": 23174,
+          "endMs": 23403
+        },
+        {
+          "text": "lại",
+          "startMs": 23403,
+          "endMs": 23632
+        },
+        {
+          "text": "một",
+          "startMs": 23632,
+          "endMs": 23861
+        },
+        {
+          "text": "phần",
+          "startMs": 23861,
+          "endMs": 24090
+        },
+        {
+          "text": "dành",
+          "startMs": 24090,
+          "endMs": 24318
+        },
+        {
+          "text": "cho",
+          "startMs": 24318,
+          "endMs": 24547
+        },
+        {
+          "text": "cậu",
+          "startMs": 24547,
+          "endMs": 24776
+        },
+        {
+          "text": "nếu",
+          "startMs": 24776,
+          "endMs": 25005
+        },
+        {
+          "text": "về",
+          "startMs": 25005,
+          "endMs": 25234
+        },
+        {
+          "text": "sau",
+          "startMs": 25234,
+          "endMs": 25462
+        },
+        {
+          "text": "cần",
+          "startMs": 25462,
+          "endMs": 25691
+        },
+        {
+          "text": "đến.",
+          "startMs": 25691,
+          "endMs": 25920
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Nhà giả kim dừng đồng hành. Santiago phải tự đi nốt chặng cuối đến những kim tự tháp. Khi nhìn thấy chúng, cậu xúc động vì giấc mơ tưởng xa vời đã thành một địa điểm trước mắt. Nhưng đến được nơi đã mơ chưa có nghĩa là kho báu lập tức xuất hiện.",
+      "startMs": 25920,
+      "endMs": 38640,
+      "durMs": 12720,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Nhà",
+          "startMs": 25920,
+          "endMs": 26156
+        },
+        {
+          "text": "giả",
+          "startMs": 26156,
+          "endMs": 26391
+        },
+        {
+          "text": "kim",
+          "startMs": 26391,
+          "endMs": 26627
+        },
+        {
+          "text": "dừng",
+          "startMs": 26627,
+          "endMs": 26862
+        },
+        {
+          "text": "đồng",
+          "startMs": 26862,
+          "endMs": 27098
+        },
+        {
+          "text": "hành.",
+          "startMs": 27098,
+          "endMs": 27333
+        },
+        {
+          "text": "Santiago",
+          "startMs": 27333,
+          "endMs": 27569
+        },
+        {
+          "text": "phải",
+          "startMs": 27569,
+          "endMs": 27804
+        },
+        {
+          "text": "tự",
+          "startMs": 27804,
+          "endMs": 28040
+        },
+        {
+          "text": "đi",
+          "startMs": 28040,
+          "endMs": 28276
+        },
+        {
+          "text": "nốt",
+          "startMs": 28276,
+          "endMs": 28511
+        },
+        {
+          "text": "chặng",
+          "startMs": 28511,
+          "endMs": 28747
+        },
+        {
+          "text": "cuối",
+          "startMs": 28747,
+          "endMs": 28982
+        },
+        {
+          "text": "đến",
+          "startMs": 28982,
+          "endMs": 29218
+        },
+        {
+          "text": "những",
+          "startMs": 29218,
+          "endMs": 29453
+        },
+        {
+          "text": "kim",
+          "startMs": 29453,
+          "endMs": 29689
+        },
+        {
+          "text": "tự",
+          "startMs": 29689,
+          "endMs": 29924
+        },
+        {
+          "text": "tháp.",
+          "startMs": 29924,
+          "endMs": 30160
+        },
+        {
+          "text": "Khi",
+          "startMs": 30160,
+          "endMs": 30396
+        },
+        {
+          "text": "nhìn",
+          "startMs": 30396,
+          "endMs": 30631
+        },
+        {
+          "text": "thấy",
+          "startMs": 30631,
+          "endMs": 30867
+        },
+        {
+          "text": "chúng,",
+          "startMs": 30867,
+          "endMs": 31102
+        },
+        {
+          "text": "cậu",
+          "startMs": 31102,
+          "endMs": 31338
+        },
+        {
+          "text": "xúc",
+          "startMs": 31338,
+          "endMs": 31573
+        },
+        {
+          "text": "động",
+          "startMs": 31573,
+          "endMs": 31809
+        },
+        {
+          "text": "vì",
+          "startMs": 31809,
+          "endMs": 32044
+        },
+        {
+          "text": "giấc",
+          "startMs": 32044,
+          "endMs": 32280
+        },
+        {
+          "text": "mơ",
+          "startMs": 32280,
+          "endMs": 32516
+        },
+        {
+          "text": "tưởng",
+          "startMs": 32516,
+          "endMs": 32751
+        },
+        {
+          "text": "xa",
+          "startMs": 32751,
+          "endMs": 32987
+        },
+        {
+          "text": "vời",
+          "startMs": 32987,
+          "endMs": 33222
+        },
+        {
+          "text": "đã",
+          "startMs": 33222,
+          "endMs": 33458
+        },
+        {
+          "text": "thành",
+          "startMs": 33458,
+          "endMs": 33693
+        },
+        {
+          "text": "một",
+          "startMs": 33693,
+          "endMs": 33929
+        },
+        {
+          "text": "địa",
+          "startMs": 33929,
+          "endMs": 34164
+        },
+        {
+          "text": "điểm",
+          "startMs": 34164,
+          "endMs": 34400
+        },
+        {
+          "text": "trước",
+          "startMs": 34400,
+          "endMs": 34636
+        },
+        {
+          "text": "mắt.",
+          "startMs": 34636,
+          "endMs": 34871
+        },
+        {
+          "text": "Nhưng",
+          "startMs": 34871,
+          "endMs": 35107
+        },
+        {
+          "text": "đến",
+          "startMs": 35107,
+          "endMs": 35342
+        },
+        {
+          "text": "được",
+          "startMs": 35342,
+          "endMs": 35578
+        },
+        {
+          "text": "nơi",
+          "startMs": 35578,
+          "endMs": 35813
+        },
+        {
+          "text": "đã",
+          "startMs": 35813,
+          "endMs": 36049
+        },
+        {
+          "text": "mơ",
+          "startMs": 36049,
+          "endMs": 36284
+        },
+        {
+          "text": "chưa",
+          "startMs": 36284,
+          "endMs": 36520
+        },
+        {
+          "text": "có",
+          "startMs": 36520,
+          "endMs": 36756
+        },
+        {
+          "text": "nghĩa",
+          "startMs": 36756,
+          "endMs": 36991
+        },
+        {
+          "text": "là",
+          "startMs": 36991,
+          "endMs": 37227
+        },
+        {
+          "text": "kho",
+          "startMs": 37227,
+          "endMs": 37462
+        },
+        {
+          "text": "báu",
+          "startMs": 37462,
+          "endMs": 37698
+        },
+        {
+          "text": "lập",
+          "startMs": 37698,
+          "endMs": 37933
+        },
+        {
+          "text": "tức",
+          "startMs": 37933,
+          "endMs": 38169
+        },
+        {
+          "text": "xuất",
+          "startMs": 38169,
+          "endMs": 38404
+        },
+        {
+          "text": "hiện.",
+          "startMs": 38404,
+          "endMs": 38640
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Santiago nhận ra một dấu hiệu ở nơi nước mắt mình rơi xuống và bắt đầu đào. Cậu đào rất lâu, vẫn chưa thấy vàng. Những gì đã trải qua không giúp cậu tránh được mệt mỏi hay thất vọng. Chính lúc tưởng sắp hoàn thành, cậu lại rơi vào nguy hiểm.",
+      "startMs": 38640,
+      "endMs": 51040,
+      "durMs": 12400,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Santiago",
+          "startMs": 38640,
+          "endMs": 38878
+        },
+        {
+          "text": "nhận",
+          "startMs": 38878,
+          "endMs": 39117
+        },
+        {
+          "text": "ra",
+          "startMs": 39117,
+          "endMs": 39355
+        },
+        {
+          "text": "một",
+          "startMs": 39355,
+          "endMs": 39594
+        },
+        {
+          "text": "dấu",
+          "startMs": 39594,
+          "endMs": 39832
+        },
+        {
+          "text": "hiệu",
+          "startMs": 39832,
+          "endMs": 40071
+        },
+        {
+          "text": "ở",
+          "startMs": 40071,
+          "endMs": 40309
+        },
+        {
+          "text": "nơi",
+          "startMs": 40309,
+          "endMs": 40548
+        },
+        {
+          "text": "nước",
+          "startMs": 40548,
+          "endMs": 40786
+        },
+        {
+          "text": "mắt",
+          "startMs": 40786,
+          "endMs": 41025
+        },
+        {
+          "text": "mình",
+          "startMs": 41025,
+          "endMs": 41263
+        },
+        {
+          "text": "rơi",
+          "startMs": 41263,
+          "endMs": 41502
+        },
+        {
+          "text": "xuống",
+          "startMs": 41502,
+          "endMs": 41740
+        },
+        {
+          "text": "và",
+          "startMs": 41740,
+          "endMs": 41978
+        },
+        {
+          "text": "bắt",
+          "startMs": 41978,
+          "endMs": 42217
+        },
+        {
+          "text": "đầu",
+          "startMs": 42217,
+          "endMs": 42455
+        },
+        {
+          "text": "đào.",
+          "startMs": 42455,
+          "endMs": 42694
+        },
+        {
+          "text": "Cậu",
+          "startMs": 42694,
+          "endMs": 42932
+        },
+        {
+          "text": "đào",
+          "startMs": 42932,
+          "endMs": 43171
+        },
+        {
+          "text": "rất",
+          "startMs": 43171,
+          "endMs": 43409
+        },
+        {
+          "text": "lâu,",
+          "startMs": 43409,
+          "endMs": 43648
+        },
+        {
+          "text": "vẫn",
+          "startMs": 43648,
+          "endMs": 43886
+        },
+        {
+          "text": "chưa",
+          "startMs": 43886,
+          "endMs": 44125
+        },
+        {
+          "text": "thấy",
+          "startMs": 44125,
+          "endMs": 44363
+        },
+        {
+          "text": "vàng.",
+          "startMs": 44363,
+          "endMs": 44602
+        },
+        {
+          "text": "Những",
+          "startMs": 44602,
+          "endMs": 44840
+        },
+        {
+          "text": "gì",
+          "startMs": 44840,
+          "endMs": 45078
+        },
+        {
+          "text": "đã",
+          "startMs": 45078,
+          "endMs": 45317
+        },
+        {
+          "text": "trải",
+          "startMs": 45317,
+          "endMs": 45555
+        },
+        {
+          "text": "qua",
+          "startMs": 45555,
+          "endMs": 45794
+        },
+        {
+          "text": "không",
+          "startMs": 45794,
+          "endMs": 46032
+        },
+        {
+          "text": "giúp",
+          "startMs": 46032,
+          "endMs": 46271
+        },
+        {
+          "text": "cậu",
+          "startMs": 46271,
+          "endMs": 46509
+        },
+        {
+          "text": "tránh",
+          "startMs": 46509,
+          "endMs": 46748
+        },
+        {
+          "text": "được",
+          "startMs": 46748,
+          "endMs": 46986
+        },
+        {
+          "text": "mệt",
+          "startMs": 46986,
+          "endMs": 47225
+        },
+        {
+          "text": "mỏi",
+          "startMs": 47225,
+          "endMs": 47463
+        },
+        {
+          "text": "hay",
+          "startMs": 47463,
+          "endMs": 47702
+        },
+        {
+          "text": "thất",
+          "startMs": 47702,
+          "endMs": 47940
+        },
+        {
+          "text": "vọng.",
+          "startMs": 47940,
+          "endMs": 48178
+        },
+        {
+          "text": "Chính",
+          "startMs": 48178,
+          "endMs": 48417
+        },
+        {
+          "text": "lúc",
+          "startMs": 48417,
+          "endMs": 48655
+        },
+        {
+          "text": "tưởng",
+          "startMs": 48655,
+          "endMs": 48894
+        },
+        {
+          "text": "sắp",
+          "startMs": 48894,
+          "endMs": 49132
+        },
+        {
+          "text": "hoàn",
+          "startMs": 49132,
+          "endMs": 49371
+        },
+        {
+          "text": "thành,",
+          "startMs": 49371,
+          "endMs": 49609
+        },
+        {
+          "text": "cậu",
+          "startMs": 49609,
+          "endMs": 49848
+        },
+        {
+          "text": "lại",
+          "startMs": 49848,
+          "endMs": 50086
+        },
+        {
+          "text": "rơi",
+          "startMs": 50086,
+          "endMs": 50325
+        },
+        {
+          "text": "vào",
+          "startMs": 50325,
+          "endMs": 50563
+        },
+        {
+          "text": "nguy",
+          "startMs": 50563,
+          "endMs": 50802
+        },
+        {
+          "text": "hiểm.",
+          "startMs": 50802,
+          "endMs": 51040
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Một nhóm người kéo đến, lấy vàng và đánh cậu để hỏi còn giấu gì. Santiago buộc phải kể về giấc mơ dẫn mình tới đây. Chúng cho rằng cậu ngây ngô. Khoảnh khắc cậu gần như trắng tay lần nữa lại mở ra manh mối quan trọng nhất của toàn bộ chuyến đi.",
+      "startMs": 51040,
+      "endMs": 63920,
+      "durMs": 12880,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Một",
+          "startMs": 51040,
+          "endMs": 51279
+        },
+        {
+          "text": "nhóm",
+          "startMs": 51279,
+          "endMs": 51517
+        },
+        {
+          "text": "người",
+          "startMs": 51517,
+          "endMs": 51756
+        },
+        {
+          "text": "kéo",
+          "startMs": 51756,
+          "endMs": 51994
+        },
+        {
+          "text": "đến,",
+          "startMs": 51994,
+          "endMs": 52233
+        },
+        {
+          "text": "lấy",
+          "startMs": 52233,
+          "endMs": 52471
+        },
+        {
+          "text": "vàng",
+          "startMs": 52471,
+          "endMs": 52710
+        },
+        {
+          "text": "và",
+          "startMs": 52710,
+          "endMs": 52948
+        },
+        {
+          "text": "đánh",
+          "startMs": 52948,
+          "endMs": 53187
+        },
+        {
+          "text": "cậu",
+          "startMs": 53187,
+          "endMs": 53425
+        },
+        {
+          "text": "để",
+          "startMs": 53425,
+          "endMs": 53664
+        },
+        {
+          "text": "hỏi",
+          "startMs": 53664,
+          "endMs": 53902
+        },
+        {
+          "text": "còn",
+          "startMs": 53902,
+          "endMs": 54141
+        },
+        {
+          "text": "giấu",
+          "startMs": 54141,
+          "endMs": 54379
+        },
+        {
+          "text": "gì.",
+          "startMs": 54379,
+          "endMs": 54618
+        },
+        {
+          "text": "Santiago",
+          "startMs": 54618,
+          "endMs": 54856
+        },
+        {
+          "text": "buộc",
+          "startMs": 54856,
+          "endMs": 55095
+        },
+        {
+          "text": "phải",
+          "startMs": 55095,
+          "endMs": 55333
+        },
+        {
+          "text": "kể",
+          "startMs": 55333,
+          "endMs": 55572
+        },
+        {
+          "text": "về",
+          "startMs": 55572,
+          "endMs": 55810
+        },
+        {
+          "text": "giấc",
+          "startMs": 55810,
+          "endMs": 56049
+        },
+        {
+          "text": "mơ",
+          "startMs": 56049,
+          "endMs": 56287
+        },
+        {
+          "text": "dẫn",
+          "startMs": 56287,
+          "endMs": 56526
+        },
+        {
+          "text": "mình",
+          "startMs": 56526,
+          "endMs": 56764
+        },
+        {
+          "text": "tới",
+          "startMs": 56764,
+          "endMs": 57003
+        },
+        {
+          "text": "đây.",
+          "startMs": 57003,
+          "endMs": 57241
+        },
+        {
+          "text": "Chúng",
+          "startMs": 57241,
+          "endMs": 57480
+        },
+        {
+          "text": "cho",
+          "startMs": 57480,
+          "endMs": 57719
+        },
+        {
+          "text": "rằng",
+          "startMs": 57719,
+          "endMs": 57957
+        },
+        {
+          "text": "cậu",
+          "startMs": 57957,
+          "endMs": 58196
+        },
+        {
+          "text": "ngây",
+          "startMs": 58196,
+          "endMs": 58434
+        },
+        {
+          "text": "ngô.",
+          "startMs": 58434,
+          "endMs": 58673
+        },
+        {
+          "text": "Khoảnh",
+          "startMs": 58673,
+          "endMs": 58911
+        },
+        {
+          "text": "khắc",
+          "startMs": 58911,
+          "endMs": 59150
+        },
+        {
+          "text": "cậu",
+          "startMs": 59150,
+          "endMs": 59388
+        },
+        {
+          "text": "gần",
+          "startMs": 59388,
+          "endMs": 59627
+        },
+        {
+          "text": "như",
+          "startMs": 59627,
+          "endMs": 59865
+        },
+        {
+          "text": "trắng",
+          "startMs": 59865,
+          "endMs": 60104
+        },
+        {
+          "text": "tay",
+          "startMs": 60104,
+          "endMs": 60342
+        },
+        {
+          "text": "lần",
+          "startMs": 60342,
+          "endMs": 60581
+        },
+        {
+          "text": "nữa",
+          "startMs": 60581,
+          "endMs": 60819
+        },
+        {
+          "text": "lại",
+          "startMs": 60819,
+          "endMs": 61058
+        },
+        {
+          "text": "mở",
+          "startMs": 61058,
+          "endMs": 61296
+        },
+        {
+          "text": "ra",
+          "startMs": 61296,
+          "endMs": 61535
+        },
+        {
+          "text": "manh",
+          "startMs": 61535,
+          "endMs": 61773
+        },
+        {
+          "text": "mối",
+          "startMs": 61773,
+          "endMs": 62012
+        },
+        {
+          "text": "quan",
+          "startMs": 62012,
+          "endMs": 62250
+        },
+        {
+          "text": "trọng",
+          "startMs": 62250,
+          "endMs": 62489
+        },
+        {
+          "text": "nhất",
+          "startMs": 62489,
+          "endMs": 62727
+        },
+        {
+          "text": "của",
+          "startMs": 62727,
+          "endMs": 62966
+        },
+        {
+          "text": "toàn",
+          "startMs": 62966,
+          "endMs": 63204
+        },
+        {
+          "text": "bộ",
+          "startMs": 63204,
+          "endMs": 63443
+        },
+        {
+          "text": "chuyến",
+          "startMs": 63443,
+          "endMs": 63681
+        },
+        {
+          "text": "đi.",
+          "startMs": 63681,
+          "endMs": 63920
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Trước khi bỏ đi, một người kể rằng hắn cũng từng mơ thấy kho báu. Trong giấc mơ ấy có một nhà thờ đổ nát ở Tây Ban Nha và một cái cây mọc nơi từng là phòng áo lễ. Hắn không đời nào đi xa chỉ để tin vào một giấc mơ như vậy.",
+      "startMs": 63920,
+      "endMs": 75920,
+      "durMs": 12000,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Trước",
+          "startMs": 63920,
+          "endMs": 64138
+        },
+        {
+          "text": "khi",
+          "startMs": 64138,
+          "endMs": 64356
+        },
+        {
+          "text": "bỏ",
+          "startMs": 64356,
+          "endMs": 64575
+        },
+        {
+          "text": "đi,",
+          "startMs": 64575,
+          "endMs": 64793
+        },
+        {
+          "text": "một",
+          "startMs": 64793,
+          "endMs": 65011
+        },
+        {
+          "text": "người",
+          "startMs": 65011,
+          "endMs": 65229
+        },
+        {
+          "text": "kể",
+          "startMs": 65229,
+          "endMs": 65447
+        },
+        {
+          "text": "rằng",
+          "startMs": 65447,
+          "endMs": 65665
+        },
+        {
+          "text": "hắn",
+          "startMs": 65665,
+          "endMs": 65884
+        },
+        {
+          "text": "cũng",
+          "startMs": 65884,
+          "endMs": 66102
+        },
+        {
+          "text": "từng",
+          "startMs": 66102,
+          "endMs": 66320
+        },
+        {
+          "text": "mơ",
+          "startMs": 66320,
+          "endMs": 66538
+        },
+        {
+          "text": "thấy",
+          "startMs": 66538,
+          "endMs": 66756
+        },
+        {
+          "text": "kho",
+          "startMs": 66756,
+          "endMs": 66975
+        },
+        {
+          "text": "báu.",
+          "startMs": 66975,
+          "endMs": 67193
+        },
+        {
+          "text": "Trong",
+          "startMs": 67193,
+          "endMs": 67411
+        },
+        {
+          "text": "giấc",
+          "startMs": 67411,
+          "endMs": 67629
+        },
+        {
+          "text": "mơ",
+          "startMs": 67629,
+          "endMs": 67847
+        },
+        {
+          "text": "ấy",
+          "startMs": 67847,
+          "endMs": 68065
+        },
+        {
+          "text": "có",
+          "startMs": 68065,
+          "endMs": 68284
+        },
+        {
+          "text": "một",
+          "startMs": 68284,
+          "endMs": 68502
+        },
+        {
+          "text": "nhà",
+          "startMs": 68502,
+          "endMs": 68720
+        },
+        {
+          "text": "thờ",
+          "startMs": 68720,
+          "endMs": 68938
+        },
+        {
+          "text": "đổ",
+          "startMs": 68938,
+          "endMs": 69156
+        },
+        {
+          "text": "nát",
+          "startMs": 69156,
+          "endMs": 69375
+        },
+        {
+          "text": "ở",
+          "startMs": 69375,
+          "endMs": 69593
+        },
+        {
+          "text": "Tây",
+          "startMs": 69593,
+          "endMs": 69811
+        },
+        {
+          "text": "Ban",
+          "startMs": 69811,
+          "endMs": 70029
+        },
+        {
+          "text": "Nha",
+          "startMs": 70029,
+          "endMs": 70247
+        },
+        {
+          "text": "và",
+          "startMs": 70247,
+          "endMs": 70465
+        },
+        {
+          "text": "một",
+          "startMs": 70465,
+          "endMs": 70684
+        },
+        {
+          "text": "cái",
+          "startMs": 70684,
+          "endMs": 70902
+        },
+        {
+          "text": "cây",
+          "startMs": 70902,
+          "endMs": 71120
+        },
+        {
+          "text": "mọc",
+          "startMs": 71120,
+          "endMs": 71338
+        },
+        {
+          "text": "nơi",
+          "startMs": 71338,
+          "endMs": 71556
+        },
+        {
+          "text": "từng",
+          "startMs": 71556,
+          "endMs": 71775
+        },
+        {
+          "text": "là",
+          "startMs": 71775,
+          "endMs": 71993
+        },
+        {
+          "text": "phòng",
+          "startMs": 71993,
+          "endMs": 72211
+        },
+        {
+          "text": "áo",
+          "startMs": 72211,
+          "endMs": 72429
+        },
+        {
+          "text": "lễ.",
+          "startMs": 72429,
+          "endMs": 72647
+        },
+        {
+          "text": "Hắn",
+          "startMs": 72647,
+          "endMs": 72865
+        },
+        {
+          "text": "không",
+          "startMs": 72865,
+          "endMs": 73084
+        },
+        {
+          "text": "đời",
+          "startMs": 73084,
+          "endMs": 73302
+        },
+        {
+          "text": "nào",
+          "startMs": 73302,
+          "endMs": 73520
+        },
+        {
+          "text": "đi",
+          "startMs": 73520,
+          "endMs": 73738
+        },
+        {
+          "text": "xa",
+          "startMs": 73738,
+          "endMs": 73956
+        },
+        {
+          "text": "chỉ",
+          "startMs": 73956,
+          "endMs": 74175
+        },
+        {
+          "text": "để",
+          "startMs": 74175,
+          "endMs": 74393
+        },
+        {
+          "text": "tin",
+          "startMs": 74393,
+          "endMs": 74611
+        },
+        {
+          "text": "vào",
+          "startMs": 74611,
+          "endMs": 74829
+        },
+        {
+          "text": "một",
+          "startMs": 74829,
+          "endMs": 75047
+        },
+        {
+          "text": "giấc",
+          "startMs": 75047,
+          "endMs": 75265
+        },
+        {
+          "text": "mơ",
+          "startMs": 75265,
+          "endMs": 75484
+        },
+        {
+          "text": "như",
+          "startMs": 75484,
+          "endMs": 75702
+        },
+        {
+          "text": "vậy.",
+          "startMs": 75702,
+          "endMs": 75920
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Santiago hiểu ngay đó là nơi mình từng ngủ cùng đàn cừu. Kho báu không nằm dưới những kim tự tháp, mà ở gốc cây tại điểm khởi đầu. Cậu có thể quay về lấy vàng; nhưng chỉ sau cả hành trình, cậu mới có được manh mối để nhận ra chính nơi quen thuộc ấy.",
+      "startMs": 75920,
+      "endMs": 88480,
+      "durMs": 12560,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Santiago",
+          "startMs": 75920,
+          "endMs": 76144
+        },
+        {
+          "text": "hiểu",
+          "startMs": 76144,
+          "endMs": 76369
+        },
+        {
+          "text": "ngay",
+          "startMs": 76369,
+          "endMs": 76593
+        },
+        {
+          "text": "đó",
+          "startMs": 76593,
+          "endMs": 76817
+        },
+        {
+          "text": "là",
+          "startMs": 76817,
+          "endMs": 77041
+        },
+        {
+          "text": "nơi",
+          "startMs": 77041,
+          "endMs": 77266
+        },
+        {
+          "text": "mình",
+          "startMs": 77266,
+          "endMs": 77490
+        },
+        {
+          "text": "từng",
+          "startMs": 77490,
+          "endMs": 77714
+        },
+        {
+          "text": "ngủ",
+          "startMs": 77714,
+          "endMs": 77939
+        },
+        {
+          "text": "cùng",
+          "startMs": 77939,
+          "endMs": 78163
+        },
+        {
+          "text": "đàn",
+          "startMs": 78163,
+          "endMs": 78387
+        },
+        {
+          "text": "cừu.",
+          "startMs": 78387,
+          "endMs": 78611
+        },
+        {
+          "text": "Kho",
+          "startMs": 78611,
+          "endMs": 78836
+        },
+        {
+          "text": "báu",
+          "startMs": 78836,
+          "endMs": 79060
+        },
+        {
+          "text": "không",
+          "startMs": 79060,
+          "endMs": 79284
+        },
+        {
+          "text": "nằm",
+          "startMs": 79284,
+          "endMs": 79509
+        },
+        {
+          "text": "dưới",
+          "startMs": 79509,
+          "endMs": 79733
+        },
+        {
+          "text": "những",
+          "startMs": 79733,
+          "endMs": 79957
+        },
+        {
+          "text": "kim",
+          "startMs": 79957,
+          "endMs": 80181
+        },
+        {
+          "text": "tự",
+          "startMs": 80181,
+          "endMs": 80406
+        },
+        {
+          "text": "tháp,",
+          "startMs": 80406,
+          "endMs": 80630
+        },
+        {
+          "text": "mà",
+          "startMs": 80630,
+          "endMs": 80854
+        },
+        {
+          "text": "ở",
+          "startMs": 80854,
+          "endMs": 81079
+        },
+        {
+          "text": "gốc",
+          "startMs": 81079,
+          "endMs": 81303
+        },
+        {
+          "text": "cây",
+          "startMs": 81303,
+          "endMs": 81527
+        },
+        {
+          "text": "tại",
+          "startMs": 81527,
+          "endMs": 81751
+        },
+        {
+          "text": "điểm",
+          "startMs": 81751,
+          "endMs": 81976
+        },
+        {
+          "text": "khởi",
+          "startMs": 81976,
+          "endMs": 82200
+        },
+        {
+          "text": "đầu.",
+          "startMs": 82200,
+          "endMs": 82424
+        },
+        {
+          "text": "Cậu",
+          "startMs": 82424,
+          "endMs": 82649
+        },
+        {
+          "text": "có",
+          "startMs": 82649,
+          "endMs": 82873
+        },
+        {
+          "text": "thể",
+          "startMs": 82873,
+          "endMs": 83097
+        },
+        {
+          "text": "quay",
+          "startMs": 83097,
+          "endMs": 83321
+        },
+        {
+          "text": "về",
+          "startMs": 83321,
+          "endMs": 83546
+        },
+        {
+          "text": "lấy",
+          "startMs": 83546,
+          "endMs": 83770
+        },
+        {
+          "text": "vàng;",
+          "startMs": 83770,
+          "endMs": 83994
+        },
+        {
+          "text": "nhưng",
+          "startMs": 83994,
+          "endMs": 84219
+        },
+        {
+          "text": "chỉ",
+          "startMs": 84219,
+          "endMs": 84443
+        },
+        {
+          "text": "sau",
+          "startMs": 84443,
+          "endMs": 84667
+        },
+        {
+          "text": "cả",
+          "startMs": 84667,
+          "endMs": 84891
+        },
+        {
+          "text": "hành",
+          "startMs": 84891,
+          "endMs": 85116
+        },
+        {
+          "text": "trình,",
+          "startMs": 85116,
+          "endMs": 85340
+        },
+        {
+          "text": "cậu",
+          "startMs": 85340,
+          "endMs": 85564
+        },
+        {
+          "text": "mới",
+          "startMs": 85564,
+          "endMs": 85789
+        },
+        {
+          "text": "có",
+          "startMs": 85789,
+          "endMs": 86013
+        },
+        {
+          "text": "được",
+          "startMs": 86013,
+          "endMs": 86237
+        },
+        {
+          "text": "manh",
+          "startMs": 86237,
+          "endMs": 86461
+        },
+        {
+          "text": "mối",
+          "startMs": 86461,
+          "endMs": 86686
+        },
+        {
+          "text": "để",
+          "startMs": 86686,
+          "endMs": 86910
+        },
+        {
+          "text": "nhận",
+          "startMs": 86910,
+          "endMs": 87134
+        },
+        {
+          "text": "ra",
+          "startMs": 87134,
+          "endMs": 87359
+        },
+        {
+          "text": "chính",
+          "startMs": 87359,
+          "endMs": 87583
+        },
+        {
+          "text": "nơi",
+          "startMs": 87583,
+          "endMs": 87807
+        },
+        {
+          "text": "quen",
+          "startMs": 87807,
+          "endMs": 88031
+        },
+        {
+          "text": "thuộc",
+          "startMs": 88031,
+          "endMs": 88256
+        },
+        {
+          "text": "ấy.",
+          "startMs": 88256,
+          "endMs": 88480
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Trở lại ngôi nhà thờ, Santiago đào dưới gốc cây và tìm thấy rương châu báu. Cậu nhớ lời hứa chia một phần cho bà lão giải mộng. Cậu cũng hướng lòng mình về Fatima và việc trở lại ốc đảo. Chuyến đi kết thúc ở một nơi cũ, nhưng con người trở về đã thay đổi.",
+      "startMs": 88480,
+      "endMs": 102400,
+      "durMs": 13920,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Trở",
+          "startMs": 88480,
+          "endMs": 88724
+        },
+        {
+          "text": "lại",
+          "startMs": 88724,
+          "endMs": 88968
+        },
+        {
+          "text": "ngôi",
+          "startMs": 88968,
+          "endMs": 89213
+        },
+        {
+          "text": "nhà",
+          "startMs": 89213,
+          "endMs": 89457
+        },
+        {
+          "text": "thờ,",
+          "startMs": 89457,
+          "endMs": 89701
+        },
+        {
+          "text": "Santiago",
+          "startMs": 89701,
+          "endMs": 89945
+        },
+        {
+          "text": "đào",
+          "startMs": 89945,
+          "endMs": 90189
+        },
+        {
+          "text": "dưới",
+          "startMs": 90189,
+          "endMs": 90434
+        },
+        {
+          "text": "gốc",
+          "startMs": 90434,
+          "endMs": 90678
+        },
+        {
+          "text": "cây",
+          "startMs": 90678,
+          "endMs": 90922
+        },
+        {
+          "text": "và",
+          "startMs": 90922,
+          "endMs": 91166
+        },
+        {
+          "text": "tìm",
+          "startMs": 91166,
+          "endMs": 91411
+        },
+        {
+          "text": "thấy",
+          "startMs": 91411,
+          "endMs": 91655
+        },
+        {
+          "text": "rương",
+          "startMs": 91655,
+          "endMs": 91899
+        },
+        {
+          "text": "châu",
+          "startMs": 91899,
+          "endMs": 92143
+        },
+        {
+          "text": "báu.",
+          "startMs": 92143,
+          "endMs": 92387
+        },
+        {
+          "text": "Cậu",
+          "startMs": 92387,
+          "endMs": 92632
+        },
+        {
+          "text": "nhớ",
+          "startMs": 92632,
+          "endMs": 92876
+        },
+        {
+          "text": "lời",
+          "startMs": 92876,
+          "endMs": 93120
+        },
+        {
+          "text": "hứa",
+          "startMs": 93120,
+          "endMs": 93364
+        },
+        {
+          "text": "chia",
+          "startMs": 93364,
+          "endMs": 93608
+        },
+        {
+          "text": "một",
+          "startMs": 93608,
+          "endMs": 93853
+        },
+        {
+          "text": "phần",
+          "startMs": 93853,
+          "endMs": 94097
+        },
+        {
+          "text": "cho",
+          "startMs": 94097,
+          "endMs": 94341
+        },
+        {
+          "text": "bà",
+          "startMs": 94341,
+          "endMs": 94585
+        },
+        {
+          "text": "lão",
+          "startMs": 94585,
+          "endMs": 94829
+        },
+        {
+          "text": "giải",
+          "startMs": 94829,
+          "endMs": 95074
+        },
+        {
+          "text": "mộng.",
+          "startMs": 95074,
+          "endMs": 95318
+        },
+        {
+          "text": "Cậu",
+          "startMs": 95318,
+          "endMs": 95562
+        },
+        {
+          "text": "cũng",
+          "startMs": 95562,
+          "endMs": 95806
+        },
+        {
+          "text": "hướng",
+          "startMs": 95806,
+          "endMs": 96051
+        },
+        {
+          "text": "lòng",
+          "startMs": 96051,
+          "endMs": 96295
+        },
+        {
+          "text": "mình",
+          "startMs": 96295,
+          "endMs": 96539
+        },
+        {
+          "text": "về",
+          "startMs": 96539,
+          "endMs": 96783
+        },
+        {
+          "text": "Fatima",
+          "startMs": 96783,
+          "endMs": 97027
+        },
+        {
+          "text": "và",
+          "startMs": 97027,
+          "endMs": 97272
+        },
+        {
+          "text": "việc",
+          "startMs": 97272,
+          "endMs": 97516
+        },
+        {
+          "text": "trở",
+          "startMs": 97516,
+          "endMs": 97760
+        },
+        {
+          "text": "lại",
+          "startMs": 97760,
+          "endMs": 98004
+        },
+        {
+          "text": "ốc",
+          "startMs": 98004,
+          "endMs": 98248
+        },
+        {
+          "text": "đảo.",
+          "startMs": 98248,
+          "endMs": 98493
+        },
+        {
+          "text": "Chuyến",
+          "startMs": 98493,
+          "endMs": 98737
+        },
+        {
+          "text": "đi",
+          "startMs": 98737,
+          "endMs": 98981
+        },
+        {
+          "text": "kết",
+          "startMs": 98981,
+          "endMs": 99225
+        },
+        {
+          "text": "thúc",
+          "startMs": 99225,
+          "endMs": 99469
+        },
+        {
+          "text": "ở",
+          "startMs": 99469,
+          "endMs": 99714
+        },
+        {
+          "text": "một",
+          "startMs": 99714,
+          "endMs": 99958
+        },
+        {
+          "text": "nơi",
+          "startMs": 99958,
+          "endMs": 100202
+        },
+        {
+          "text": "cũ,",
+          "startMs": 100202,
+          "endMs": 100446
+        },
+        {
+          "text": "nhưng",
+          "startMs": 100446,
+          "endMs": 100691
+        },
+        {
+          "text": "con",
+          "startMs": 100691,
+          "endMs": 100935
+        },
+        {
+          "text": "người",
+          "startMs": 100935,
+          "endMs": 101179
+        },
+        {
+          "text": "trở",
+          "startMs": 101179,
+          "endMs": 101423
+        },
+        {
+          "text": "về",
+          "startMs": 101423,
+          "endMs": 101667
+        },
+        {
+          "text": "đã",
+          "startMs": 101667,
+          "endMs": 101912
+        },
+        {
+          "text": "thay",
+          "startMs": 101912,
+          "endMs": 102156
+        },
+        {
+          "text": "đổi.",
+          "startMs": 102156,
+          "endMs": 102400
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Theo cách đọc của phần tóm tắt này, cú đảo cuối không đơn giản khuyên ta chỉ cần tìm quanh nhà. Santiago phải đi để học cách làm việc, quan sát, yêu và hành động trong sợ hãi. Kho báu vật chất có thật trong truyện, nhưng năng lực hiểu những gì xảy ra cũng là một phần thành quả.",
+      "startMs": 102400,
+      "endMs": 116220,
+      "durMs": 13820,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Theo",
+          "startMs": 102400,
+          "endMs": 102630
+        },
+        {
+          "text": "cách",
+          "startMs": 102630,
+          "endMs": 102861
+        },
+        {
+          "text": "đọc",
+          "startMs": 102861,
+          "endMs": 103091
+        },
+        {
+          "text": "của",
+          "startMs": 103091,
+          "endMs": 103321
+        },
+        {
+          "text": "phần",
+          "startMs": 103321,
+          "endMs": 103552
+        },
+        {
+          "text": "tóm",
+          "startMs": 103552,
+          "endMs": 103782
+        },
+        {
+          "text": "tắt",
+          "startMs": 103782,
+          "endMs": 104012
+        },
+        {
+          "text": "này,",
+          "startMs": 104012,
+          "endMs": 104243
+        },
+        {
+          "text": "cú",
+          "startMs": 104243,
+          "endMs": 104473
+        },
+        {
+          "text": "đảo",
+          "startMs": 104473,
+          "endMs": 104703
+        },
+        {
+          "text": "cuối",
+          "startMs": 104703,
+          "endMs": 104934
+        },
+        {
+          "text": "không",
+          "startMs": 104934,
+          "endMs": 105164
+        },
+        {
+          "text": "đơn",
+          "startMs": 105164,
+          "endMs": 105394
+        },
+        {
+          "text": "giản",
+          "startMs": 105394,
+          "endMs": 105625
+        },
+        {
+          "text": "khuyên",
+          "startMs": 105625,
+          "endMs": 105855
+        },
+        {
+          "text": "ta",
+          "startMs": 105855,
+          "endMs": 106085
+        },
+        {
+          "text": "chỉ",
+          "startMs": 106085,
+          "endMs": 106316
+        },
+        {
+          "text": "cần",
+          "startMs": 106316,
+          "endMs": 106546
+        },
+        {
+          "text": "tìm",
+          "startMs": 106546,
+          "endMs": 106776
+        },
+        {
+          "text": "quanh",
+          "startMs": 106776,
+          "endMs": 107007
+        },
+        {
+          "text": "nhà.",
+          "startMs": 107007,
+          "endMs": 107237
+        },
+        {
+          "text": "Santiago",
+          "startMs": 107237,
+          "endMs": 107467
+        },
+        {
+          "text": "phải",
+          "startMs": 107467,
+          "endMs": 107698
+        },
+        {
+          "text": "đi",
+          "startMs": 107698,
+          "endMs": 107928
+        },
+        {
+          "text": "để",
+          "startMs": 107928,
+          "endMs": 108158
+        },
+        {
+          "text": "học",
+          "startMs": 108158,
+          "endMs": 108389
+        },
+        {
+          "text": "cách",
+          "startMs": 108389,
+          "endMs": 108619
+        },
+        {
+          "text": "làm",
+          "startMs": 108619,
+          "endMs": 108849
+        },
+        {
+          "text": "việc,",
+          "startMs": 108849,
+          "endMs": 109080
+        },
+        {
+          "text": "quan",
+          "startMs": 109080,
+          "endMs": 109310
+        },
+        {
+          "text": "sát,",
+          "startMs": 109310,
+          "endMs": 109540
+        },
+        {
+          "text": "yêu",
+          "startMs": 109540,
+          "endMs": 109771
+        },
+        {
+          "text": "và",
+          "startMs": 109771,
+          "endMs": 110001
+        },
+        {
+          "text": "hành",
+          "startMs": 110001,
+          "endMs": 110231
+        },
+        {
+          "text": "động",
+          "startMs": 110231,
+          "endMs": 110462
+        },
+        {
+          "text": "trong",
+          "startMs": 110462,
+          "endMs": 110692
+        },
+        {
+          "text": "sợ",
+          "startMs": 110692,
+          "endMs": 110922
+        },
+        {
+          "text": "hãi.",
+          "startMs": 110922,
+          "endMs": 111153
+        },
+        {
+          "text": "Kho",
+          "startMs": 111153,
+          "endMs": 111383
+        },
+        {
+          "text": "báu",
+          "startMs": 111383,
+          "endMs": 111613
+        },
+        {
+          "text": "vật",
+          "startMs": 111613,
+          "endMs": 111844
+        },
+        {
+          "text": "chất",
+          "startMs": 111844,
+          "endMs": 112074
+        },
+        {
+          "text": "có",
+          "startMs": 112074,
+          "endMs": 112304
+        },
+        {
+          "text": "thật",
+          "startMs": 112304,
+          "endMs": 112535
+        },
+        {
+          "text": "trong",
+          "startMs": 112535,
+          "endMs": 112765
+        },
+        {
+          "text": "truyện,",
+          "startMs": 112765,
+          "endMs": 112995
+        },
+        {
+          "text": "nhưng",
+          "startMs": 112995,
+          "endMs": 113226
+        },
+        {
+          "text": "năng",
+          "startMs": 113226,
+          "endMs": 113456
+        },
+        {
+          "text": "lực",
+          "startMs": 113456,
+          "endMs": 113686
+        },
+        {
+          "text": "hiểu",
+          "startMs": 113686,
+          "endMs": 113917
+        },
+        {
+          "text": "những",
+          "startMs": 113917,
+          "endMs": 114147
+        },
+        {
+          "text": "gì",
+          "startMs": 114147,
+          "endMs": 114377
+        },
+        {
+          "text": "xảy",
+          "startMs": 114377,
+          "endMs": 114608
+        },
+        {
+          "text": "ra",
+          "startMs": 114608,
+          "endMs": 114838
+        },
+        {
+          "text": "cũng",
+          "startMs": 114838,
+          "endMs": 115068
+        },
+        {
+          "text": "là",
+          "startMs": 115068,
+          "endMs": 115299
+        },
+        {
+          "text": "một",
+          "startMs": 115299,
+          "endMs": 115529
+        },
+        {
+          "text": "phần",
+          "startMs": 115529,
+          "endMs": 115759
+        },
+        {
+          "text": "thành",
+          "startMs": 115759,
+          "endMs": 115990
+        },
+        {
+          "text": "quả.",
+          "startMs": 115990,
+          "endMs": 116220
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Thông điệp về theo đuổi giấc mơ giàu sức khích lệ, nhưng đây là một câu chuyện ngụ ngôn. Ngoài đời, nỗ lực không bảo đảm phần thưởng, và dấu hiệu không thay thế được thông tin hay chuẩn bị. Có thể trân trọng khát vọng của Santiago mà không biến câu chuyện thành một lời hứa chắc chắn.",
+      "startMs": 116220,
+      "endMs": 129790,
+      "durMs": 13570,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Thông",
+          "startMs": 116220,
+          "endMs": 116450
+        },
+        {
+          "text": "điệp",
+          "startMs": 116450,
+          "endMs": 116680
+        },
+        {
+          "text": "về",
+          "startMs": 116680,
+          "endMs": 116910
+        },
+        {
+          "text": "theo",
+          "startMs": 116910,
+          "endMs": 117140
+        },
+        {
+          "text": "đuổi",
+          "startMs": 117140,
+          "endMs": 117370
+        },
+        {
+          "text": "giấc",
+          "startMs": 117370,
+          "endMs": 117600
+        },
+        {
+          "text": "mơ",
+          "startMs": 117600,
+          "endMs": 117830
+        },
+        {
+          "text": "giàu",
+          "startMs": 117830,
+          "endMs": 118060
+        },
+        {
+          "text": "sức",
+          "startMs": 118060,
+          "endMs": 118290
+        },
+        {
+          "text": "khích",
+          "startMs": 118290,
+          "endMs": 118520
+        },
+        {
+          "text": "lệ,",
+          "startMs": 118520,
+          "endMs": 118750
+        },
+        {
+          "text": "nhưng",
+          "startMs": 118750,
+          "endMs": 118980
+        },
+        {
+          "text": "đây",
+          "startMs": 118980,
+          "endMs": 119210
+        },
+        {
+          "text": "là",
+          "startMs": 119210,
+          "endMs": 119440
+        },
+        {
+          "text": "một",
+          "startMs": 119440,
+          "endMs": 119670
+        },
+        {
+          "text": "câu",
+          "startMs": 119670,
+          "endMs": 119900
+        },
+        {
+          "text": "chuyện",
+          "startMs": 119900,
+          "endMs": 120130
+        },
+        {
+          "text": "ngụ",
+          "startMs": 120130,
+          "endMs": 120360
+        },
+        {
+          "text": "ngôn.",
+          "startMs": 120360,
+          "endMs": 120590
+        },
+        {
+          "text": "Ngoài",
+          "startMs": 120590,
+          "endMs": 120820
+        },
+        {
+          "text": "đời,",
+          "startMs": 120820,
+          "endMs": 121050
+        },
+        {
+          "text": "nỗ",
+          "startMs": 121050,
+          "endMs": 121280
+        },
+        {
+          "text": "lực",
+          "startMs": 121280,
+          "endMs": 121510
+        },
+        {
+          "text": "không",
+          "startMs": 121510,
+          "endMs": 121740
+        },
+        {
+          "text": "bảo",
+          "startMs": 121740,
+          "endMs": 121970
+        },
+        {
+          "text": "đảm",
+          "startMs": 121970,
+          "endMs": 122200
+        },
+        {
+          "text": "phần",
+          "startMs": 122200,
+          "endMs": 122430
+        },
+        {
+          "text": "thưởng,",
+          "startMs": 122430,
+          "endMs": 122660
+        },
+        {
+          "text": "và",
+          "startMs": 122660,
+          "endMs": 122890
+        },
+        {
+          "text": "dấu",
+          "startMs": 122890,
+          "endMs": 123120
+        },
+        {
+          "text": "hiệu",
+          "startMs": 123120,
+          "endMs": 123350
+        },
+        {
+          "text": "không",
+          "startMs": 123350,
+          "endMs": 123580
+        },
+        {
+          "text": "thay",
+          "startMs": 123580,
+          "endMs": 123810
+        },
+        {
+          "text": "thế",
+          "startMs": 123810,
+          "endMs": 124040
+        },
+        {
+          "text": "được",
+          "startMs": 124040,
+          "endMs": 124270
+        },
+        {
+          "text": "thông",
+          "startMs": 124270,
+          "endMs": 124500
+        },
+        {
+          "text": "tin",
+          "startMs": 124500,
+          "endMs": 124730
+        },
+        {
+          "text": "hay",
+          "startMs": 124730,
+          "endMs": 124960
+        },
+        {
+          "text": "chuẩn",
+          "startMs": 124960,
+          "endMs": 125190
+        },
+        {
+          "text": "bị.",
+          "startMs": 125190,
+          "endMs": 125420
+        },
+        {
+          "text": "Có",
+          "startMs": 125420,
+          "endMs": 125650
+        },
+        {
+          "text": "thể",
+          "startMs": 125650,
+          "endMs": 125880
+        },
+        {
+          "text": "trân",
+          "startMs": 125880,
+          "endMs": 126110
+        },
+        {
+          "text": "trọng",
+          "startMs": 126110,
+          "endMs": 126340
+        },
+        {
+          "text": "khát",
+          "startMs": 126340,
+          "endMs": 126570
+        },
+        {
+          "text": "vọng",
+          "startMs": 126570,
+          "endMs": 126800
+        },
+        {
+          "text": "của",
+          "startMs": 126800,
+          "endMs": 127030
+        },
+        {
+          "text": "Santiago",
+          "startMs": 127030,
+          "endMs": 127260
+        },
+        {
+          "text": "mà",
+          "startMs": 127260,
+          "endMs": 127490
+        },
+        {
+          "text": "không",
+          "startMs": 127490,
+          "endMs": 127720
+        },
+        {
+          "text": "biến",
+          "startMs": 127720,
+          "endMs": 127950
+        },
+        {
+          "text": "câu",
+          "startMs": 127950,
+          "endMs": 128180
+        },
+        {
+          "text": "chuyện",
+          "startMs": 128180,
+          "endMs": 128410
+        },
+        {
+          "text": "thành",
+          "startMs": 128410,
+          "endMs": 128640
+        },
+        {
+          "text": "một",
+          "startMs": 128640,
+          "endMs": 128870
+        },
+        {
+          "text": "lời",
+          "startMs": 128870,
+          "endMs": 129100
+        },
+        {
+          "text": "hứa",
+          "startMs": 129100,
+          "endMs": 129330
+        },
+        {
+          "text": "chắc",
+          "startMs": 129330,
+          "endMs": 129560
+        },
+        {
+          "text": "chắn.",
+          "startMs": 129560,
+          "endMs": 129790
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "text": "Ba phần đã đi từ đàn cừu ở Andalusia, qua tiệm pha lê, sa mạc và tình yêu ở ốc đảo, đến kho báu dưới gốc cây. Câu hỏi còn lại là: điều gì trong cuộc sống của bạn đang bị bỏ qua chỉ vì quá quen thuộc, và một hành trình có thể giúp bạn nhìn nó khác đi như thế nào?",
+      "startMs": 129790,
+      "endMs": 144010,
+      "durMs": 14220,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Ba",
+          "startMs": 129790,
+          "endMs": 130016
+        },
+        {
+          "text": "phần",
+          "startMs": 130016,
+          "endMs": 130241
+        },
+        {
+          "text": "đã",
+          "startMs": 130241,
+          "endMs": 130467
+        },
+        {
+          "text": "đi",
+          "startMs": 130467,
+          "endMs": 130693
+        },
+        {
+          "text": "từ",
+          "startMs": 130693,
+          "endMs": 130919
+        },
+        {
+          "text": "đàn",
+          "startMs": 130919,
+          "endMs": 131144
+        },
+        {
+          "text": "cừu",
+          "startMs": 131144,
+          "endMs": 131370
+        },
+        {
+          "text": "ở",
+          "startMs": 131370,
+          "endMs": 131596
+        },
+        {
+          "text": "Andalusia,",
+          "startMs": 131596,
+          "endMs": 131821
+        },
+        {
+          "text": "qua",
+          "startMs": 131821,
+          "endMs": 132047
+        },
+        {
+          "text": "tiệm",
+          "startMs": 132047,
+          "endMs": 132273
+        },
+        {
+          "text": "pha",
+          "startMs": 132273,
+          "endMs": 132499
+        },
+        {
+          "text": "lê,",
+          "startMs": 132499,
+          "endMs": 132724
+        },
+        {
+          "text": "sa",
+          "startMs": 132724,
+          "endMs": 132950
+        },
+        {
+          "text": "mạc",
+          "startMs": 132950,
+          "endMs": 133176
+        },
+        {
+          "text": "và",
+          "startMs": 133176,
+          "endMs": 133401
+        },
+        {
+          "text": "tình",
+          "startMs": 133401,
+          "endMs": 133627
+        },
+        {
+          "text": "yêu",
+          "startMs": 133627,
+          "endMs": 133853
+        },
+        {
+          "text": "ở",
+          "startMs": 133853,
+          "endMs": 134079
+        },
+        {
+          "text": "ốc",
+          "startMs": 134079,
+          "endMs": 134304
+        },
+        {
+          "text": "đảo,",
+          "startMs": 134304,
+          "endMs": 134530
+        },
+        {
+          "text": "đến",
+          "startMs": 134530,
+          "endMs": 134756
+        },
+        {
+          "text": "kho",
+          "startMs": 134756,
+          "endMs": 134981
+        },
+        {
+          "text": "báu",
+          "startMs": 134981,
+          "endMs": 135207
+        },
+        {
+          "text": "dưới",
+          "startMs": 135207,
+          "endMs": 135433
+        },
+        {
+          "text": "gốc",
+          "startMs": 135433,
+          "endMs": 135659
+        },
+        {
+          "text": "cây.",
+          "startMs": 135659,
+          "endMs": 135884
+        },
+        {
+          "text": "Câu",
+          "startMs": 135884,
+          "endMs": 136110
+        },
+        {
+          "text": "hỏi",
+          "startMs": 136110,
+          "endMs": 136336
+        },
+        {
+          "text": "còn",
+          "startMs": 136336,
+          "endMs": 136561
+        },
+        {
+          "text": "lại",
+          "startMs": 136561,
+          "endMs": 136787
+        },
+        {
+          "text": "là:",
+          "startMs": 136787,
+          "endMs": 137013
+        },
+        {
+          "text": "điều",
+          "startMs": 137013,
+          "endMs": 137239
+        },
+        {
+          "text": "gì",
+          "startMs": 137239,
+          "endMs": 137464
+        },
+        {
+          "text": "trong",
+          "startMs": 137464,
+          "endMs": 137690
+        },
+        {
+          "text": "cuộc",
+          "startMs": 137690,
+          "endMs": 137916
+        },
+        {
+          "text": "sống",
+          "startMs": 137916,
+          "endMs": 138141
+        },
+        {
+          "text": "của",
+          "startMs": 138141,
+          "endMs": 138367
+        },
+        {
+          "text": "bạn",
+          "startMs": 138367,
+          "endMs": 138593
+        },
+        {
+          "text": "đang",
+          "startMs": 138593,
+          "endMs": 138819
+        },
+        {
+          "text": "bị",
+          "startMs": 138819,
+          "endMs": 139044
+        },
+        {
+          "text": "bỏ",
+          "startMs": 139044,
+          "endMs": 139270
+        },
+        {
+          "text": "qua",
+          "startMs": 139270,
+          "endMs": 139496
+        },
+        {
+          "text": "chỉ",
+          "startMs": 139496,
+          "endMs": 139721
+        },
+        {
+          "text": "vì",
+          "startMs": 139721,
+          "endMs": 139947
+        },
+        {
+          "text": "quá",
+          "startMs": 139947,
+          "endMs": 140173
+        },
+        {
+          "text": "quen",
+          "startMs": 140173,
+          "endMs": 140399
+        },
+        {
+          "text": "thuộc,",
+          "startMs": 140399,
+          "endMs": 140624
+        },
+        {
+          "text": "và",
+          "startMs": 140624,
+          "endMs": 140850
+        },
+        {
+          "text": "một",
+          "startMs": 140850,
+          "endMs": 141076
+        },
+        {
+          "text": "hành",
+          "startMs": 141076,
+          "endMs": 141301
+        },
+        {
+          "text": "trình",
+          "startMs": 141301,
+          "endMs": 141527
+        },
+        {
+          "text": "có",
+          "startMs": 141527,
+          "endMs": 141753
+        },
+        {
+          "text": "thể",
+          "startMs": 141753,
+          "endMs": 141979
+        },
+        {
+          "text": "giúp",
+          "startMs": 141979,
+          "endMs": 142204
+        },
+        {
+          "text": "bạn",
+          "startMs": 142204,
+          "endMs": 142430
+        },
+        {
+          "text": "nhìn",
+          "startMs": 142430,
+          "endMs": 142656
+        },
+        {
+          "text": "nó",
+          "startMs": 142656,
+          "endMs": 142881
+        },
+        {
+          "text": "khác",
+          "startMs": 142881,
+          "endMs": 143107
+        },
+        {
+          "text": "đi",
+          "startMs": 143107,
+          "endMs": 143333
+        },
+        {
+          "text": "như",
+          "startMs": 143333,
+          "endMs": 143559
+        },
+        {
+          "text": "thế",
+          "startMs": 143559,
+          "endMs": 143784
+        },
+        {
+          "text": "nào?",
+          "startMs": 143784,
+          "endMs": 144010
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "sceneIndex": 1,
+      "startMs": 0,
+      "endMs": 25920,
+      "sceneDurationMs": 25920,
+      "cueRange": [
+        1,
+        2
+      ],
+      "text": "Phần cuối của Nhà giả kim tiếp nối thử thách biến thành gió. Santiago đã hướng lòng mình đến sự gắn bó giữa mọi vật. Một cơn gió dữ dội cuốn qua doanh trại; khi nó lắng xuống, cậu xuất hiện ở một vị trí khác. Hai thầy trò được thả đi. Đây là chi tiết huyền nhiệm trong tiểu thuyết. Gần đích đến, họ ghé một tu viện. Nhà giả kim dùng một lượng nhỏ thứ mình mang theo để biến chì thành vàng. Ông chia vàng cho vị tu sĩ, cho Santiago và cho mình, đồng thời gửi lại một phần dành cho cậu nếu về sau cần đến."
+    },
+    {
+      "sceneIndex": 2,
+      "startMs": 25920,
+      "endMs": 51040,
+      "sceneDurationMs": 25120,
+      "cueRange": [
+        3,
+        4
+      ],
+      "text": "Nhà giả kim dừng đồng hành. Santiago phải tự đi nốt chặng cuối đến những kim tự tháp. Khi nhìn thấy chúng, cậu xúc động vì giấc mơ tưởng xa vời đã thành một địa điểm trước mắt. Nhưng đến được nơi đã mơ chưa có nghĩa là kho báu lập tức xuất hiện. Santiago nhận ra một dấu hiệu ở nơi nước mắt mình rơi xuống và bắt đầu đào. Cậu đào rất lâu, vẫn chưa thấy vàng. Những gì đã trải qua không giúp cậu tránh được mệt mỏi hay thất vọng. Chính lúc tưởng sắp hoàn thành, cậu lại rơi vào nguy hiểm."
+    },
+    {
+      "sceneIndex": 3,
+      "startMs": 51040,
+      "endMs": 75920,
+      "sceneDurationMs": 24880,
+      "cueRange": [
+        5,
+        6
+      ],
+      "text": "Một nhóm người kéo đến, lấy vàng và đánh cậu để hỏi còn giấu gì. Santiago buộc phải kể về giấc mơ dẫn mình tới đây. Chúng cho rằng cậu ngây ngô. Khoảnh khắc cậu gần như trắng tay lần nữa lại mở ra manh mối quan trọng nhất của toàn bộ chuyến đi. Trước khi bỏ đi, một người kể rằng hắn cũng từng mơ thấy kho báu. Trong giấc mơ ấy có một nhà thờ đổ nát ở Tây Ban Nha và một cái cây mọc nơi từng là phòng áo lễ. Hắn không đời nào đi xa chỉ để tin vào một giấc mơ như vậy."
+    },
+    {
+      "sceneIndex": 4,
+      "startMs": 75920,
+      "endMs": 102400,
+      "sceneDurationMs": 26480,
+      "cueRange": [
+        7,
+        8
+      ],
+      "text": "Santiago hiểu ngay đó là nơi mình từng ngủ cùng đàn cừu. Kho báu không nằm dưới những kim tự tháp, mà ở gốc cây tại điểm khởi đầu. Cậu có thể quay về lấy vàng; nhưng chỉ sau cả hành trình, cậu mới có được manh mối để nhận ra chính nơi quen thuộc ấy. Trở lại ngôi nhà thờ, Santiago đào dưới gốc cây và tìm thấy rương châu báu. Cậu nhớ lời hứa chia một phần cho bà lão giải mộng. Cậu cũng hướng lòng mình về Fatima và việc trở lại ốc đảo. Chuyến đi kết thúc ở một nơi cũ, nhưng con người trở về đã thay đổi."
+    },
+    {
+      "sceneIndex": 5,
+      "startMs": 102400,
+      "endMs": 129790,
+      "sceneDurationMs": 27390,
+      "cueRange": [
+        9,
+        10
+      ],
+      "text": "Theo cách đọc của phần tóm tắt này, cú đảo cuối không đơn giản khuyên ta chỉ cần tìm quanh nhà. Santiago phải đi để học cách làm việc, quan sát, yêu và hành động trong sợ hãi. Kho báu vật chất có thật trong truyện, nhưng năng lực hiểu những gì xảy ra cũng là một phần thành quả. Thông điệp về theo đuổi giấc mơ giàu sức khích lệ, nhưng đây là một câu chuyện ngụ ngôn. Ngoài đời, nỗ lực không bảo đảm phần thưởng, và dấu hiệu không thay thế được thông tin hay chuẩn bị. Có thể trân trọng khát vọng của Santiago mà không biến câu chuyện thành một lời hứa chắc chắn."
+    },
+    {
+      "sceneIndex": 6,
+      "startMs": 129790,
+      "endMs": 144010,
+      "sceneDurationMs": 14220,
+      "cueRange": [
+        11,
+        11
+      ],
+      "text": "Ba phần đã đi từ đàn cừu ở Andalusia, qua tiệm pha lê, sa mạc và tình yêu ở ốc đảo, đến kho báu dưới gốc cây. Câu hỏi còn lại là: điều gì trong cuộc sống của bạn đang bị bỏ qua chỉ vì quá quen thuộc, và một hành trình có thể giúp bạn nhìn nó khác đi như thế nào?"
+    }
+  ],
+  "metadata": {}
+}

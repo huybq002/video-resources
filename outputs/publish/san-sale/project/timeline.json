@@ -1,0 +1,1824 @@
+{
+  "audio": "voiceover.wav",
+  "durationMs": 75380,
+  "sampleRate": 48000,
+  "language": "vi",
+  "cues": [
+    {
+      "index": 1,
+      "text": "Mình chỉ định mua một cái đèn bàn. Nhưng ứng dụng bảo mình sắp tiết kiệm được rất nhiều tiền. Nghe đến tiết kiệm, mình lập tức ngồi thẳng lưng.",
+      "startMs": 0,
+      "endMs": 7280,
+      "durMs": 7280,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Mình",
+          "startMs": 0,
+          "endMs": 243
+        },
+        {
+          "text": "chỉ",
+          "startMs": 243,
+          "endMs": 485
+        },
+        {
+          "text": "định",
+          "startMs": 485,
+          "endMs": 728
+        },
+        {
+          "text": "mua",
+          "startMs": 728,
+          "endMs": 971
+        },
+        {
+          "text": "một",
+          "startMs": 971,
+          "endMs": 1213
+        },
+        {
+          "text": "cái",
+          "startMs": 1213,
+          "endMs": 1456
+        },
+        {
+          "text": "đèn",
+          "startMs": 1456,
+          "endMs": 1699
+        },
+        {
+          "text": "bàn.",
+          "startMs": 1699,
+          "endMs": 1941
+        },
+        {
+          "text": "Nhưng",
+          "startMs": 1941,
+          "endMs": 2184
+        },
+        {
+          "text": "ứng",
+          "startMs": 2184,
+          "endMs": 2427
+        },
+        {
+          "text": "dụng",
+          "startMs": 2427,
+          "endMs": 2669
+        },
+        {
+          "text": "bảo",
+          "startMs": 2669,
+          "endMs": 2912
+        },
+        {
+          "text": "mình",
+          "startMs": 2912,
+          "endMs": 3155
+        },
+        {
+          "text": "sắp",
+          "startMs": 3155,
+          "endMs": 3397
+        },
+        {
+          "text": "tiết",
+          "startMs": 3397,
+          "endMs": 3640
+        },
+        {
+          "text": "kiệm",
+          "startMs": 3640,
+          "endMs": 3883
+        },
+        {
+          "text": "được",
+          "startMs": 3883,
+          "endMs": 4125
+        },
+        {
+          "text": "rất",
+          "startMs": 4125,
+          "endMs": 4368
+        },
+        {
+          "text": "nhiều",
+          "startMs": 4368,
+          "endMs": 4611
+        },
+        {
+          "text": "tiền.",
+          "startMs": 4611,
+          "endMs": 4853
+        },
+        {
+          "text": "Nghe",
+          "startMs": 4853,
+          "endMs": 5096
+        },
+        {
+          "text": "đến",
+          "startMs": 5096,
+          "endMs": 5339
+        },
+        {
+          "text": "tiết",
+          "startMs": 5339,
+          "endMs": 5581
+        },
+        {
+          "text": "kiệm,",
+          "startMs": 5581,
+          "endMs": 5824
+        },
+        {
+          "text": "mình",
+          "startMs": 5824,
+          "endMs": 6067
+        },
+        {
+          "text": "lập",
+          "startMs": 6067,
+          "endMs": 6309
+        },
+        {
+          "text": "tức",
+          "startMs": 6309,
+          "endMs": 6552
+        },
+        {
+          "text": "ngồi",
+          "startMs": 6552,
+          "endMs": 6795
+        },
+        {
+          "text": "thẳng",
+          "startMs": 6795,
+          "endMs": 7037
+        },
+        {
+          "text": "lưng.",
+          "startMs": 7037,
+          "endMs": 7280
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "text": "Cái đèn thì đã chọn xong. Đến bước thanh toán, ứng dụng nhắc: mua thêm một chút nữa là được miễn phí giao hàng. Mình nghĩ, phí ship là khoản tiền rất không có tương lai.",
+      "startMs": 7280,
+      "endMs": 15200,
+      "durMs": 7920,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Cái",
+          "startMs": 7280,
+          "endMs": 7500
+        },
+        {
+          "text": "đèn",
+          "startMs": 7500,
+          "endMs": 7720
+        },
+        {
+          "text": "thì",
+          "startMs": 7720,
+          "endMs": 7940
+        },
+        {
+          "text": "đã",
+          "startMs": 7940,
+          "endMs": 8160
+        },
+        {
+          "text": "chọn",
+          "startMs": 8160,
+          "endMs": 8380
+        },
+        {
+          "text": "xong.",
+          "startMs": 8380,
+          "endMs": 8600
+        },
+        {
+          "text": "Đến",
+          "startMs": 8600,
+          "endMs": 8820
+        },
+        {
+          "text": "bước",
+          "startMs": 8820,
+          "endMs": 9040
+        },
+        {
+          "text": "thanh",
+          "startMs": 9040,
+          "endMs": 9260
+        },
+        {
+          "text": "toán,",
+          "startMs": 9260,
+          "endMs": 9480
+        },
+        {
+          "text": "ứng",
+          "startMs": 9480,
+          "endMs": 9700
+        },
+        {
+          "text": "dụng",
+          "startMs": 9700,
+          "endMs": 9920
+        },
+        {
+          "text": "nhắc:",
+          "startMs": 9920,
+          "endMs": 10140
+        },
+        {
+          "text": "mua",
+          "startMs": 10140,
+          "endMs": 10360
+        },
+        {
+          "text": "thêm",
+          "startMs": 10360,
+          "endMs": 10580
+        },
+        {
+          "text": "một",
+          "startMs": 10580,
+          "endMs": 10800
+        },
+        {
+          "text": "chút",
+          "startMs": 10800,
+          "endMs": 11020
+        },
+        {
+          "text": "nữa",
+          "startMs": 11020,
+          "endMs": 11240
+        },
+        {
+          "text": "là",
+          "startMs": 11240,
+          "endMs": 11460
+        },
+        {
+          "text": "được",
+          "startMs": 11460,
+          "endMs": 11680
+        },
+        {
+          "text": "miễn",
+          "startMs": 11680,
+          "endMs": 11900
+        },
+        {
+          "text": "phí",
+          "startMs": 11900,
+          "endMs": 12120
+        },
+        {
+          "text": "giao",
+          "startMs": 12120,
+          "endMs": 12340
+        },
+        {
+          "text": "hàng.",
+          "startMs": 12340,
+          "endMs": 12560
+        },
+        {
+          "text": "Mình",
+          "startMs": 12560,
+          "endMs": 12780
+        },
+        {
+          "text": "nghĩ,",
+          "startMs": 12780,
+          "endMs": 13000
+        },
+        {
+          "text": "phí",
+          "startMs": 13000,
+          "endMs": 13220
+        },
+        {
+          "text": "ship",
+          "startMs": 13220,
+          "endMs": 13440
+        },
+        {
+          "text": "là",
+          "startMs": 13440,
+          "endMs": 13660
+        },
+        {
+          "text": "khoản",
+          "startMs": 13660,
+          "endMs": 13880
+        },
+        {
+          "text": "tiền",
+          "startMs": 13880,
+          "endMs": 14100
+        },
+        {
+          "text": "rất",
+          "startMs": 14100,
+          "endMs": 14320
+        },
+        {
+          "text": "không",
+          "startMs": 14320,
+          "endMs": 14540
+        },
+        {
+          "text": "có",
+          "startMs": 14540,
+          "endMs": 14760
+        },
+        {
+          "text": "tương",
+          "startMs": 14760,
+          "endMs": 14980
+        },
+        {
+          "text": "lai.",
+          "startMs": 14980,
+          "endMs": 15200
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "text": "Thế là mình thêm một cái cốc. Nhưng thêm cốc xong, ứng dụng lại tặng mã cho đơn lớn hơn. Một người có trách nhiệm với tài chính như mình, sao có thể bỏ phí một cái mã.",
+      "startMs": 15200,
+      "endMs": 23200,
+      "durMs": 8000,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Thế",
+          "startMs": 15200,
+          "endMs": 15411
+        },
+        {
+          "text": "là",
+          "startMs": 15411,
+          "endMs": 15621
+        },
+        {
+          "text": "mình",
+          "startMs": 15621,
+          "endMs": 15832
+        },
+        {
+          "text": "thêm",
+          "startMs": 15832,
+          "endMs": 16042
+        },
+        {
+          "text": "một",
+          "startMs": 16042,
+          "endMs": 16253
+        },
+        {
+          "text": "cái",
+          "startMs": 16253,
+          "endMs": 16463
+        },
+        {
+          "text": "cốc.",
+          "startMs": 16463,
+          "endMs": 16674
+        },
+        {
+          "text": "Nhưng",
+          "startMs": 16674,
+          "endMs": 16884
+        },
+        {
+          "text": "thêm",
+          "startMs": 16884,
+          "endMs": 17095
+        },
+        {
+          "text": "cốc",
+          "startMs": 17095,
+          "endMs": 17305
+        },
+        {
+          "text": "xong,",
+          "startMs": 17305,
+          "endMs": 17516
+        },
+        {
+          "text": "ứng",
+          "startMs": 17516,
+          "endMs": 17726
+        },
+        {
+          "text": "dụng",
+          "startMs": 17726,
+          "endMs": 17937
+        },
+        {
+          "text": "lại",
+          "startMs": 17937,
+          "endMs": 18147
+        },
+        {
+          "text": "tặng",
+          "startMs": 18147,
+          "endMs": 18358
+        },
+        {
+          "text": "mã",
+          "startMs": 18358,
+          "endMs": 18568
+        },
+        {
+          "text": "cho",
+          "startMs": 18568,
+          "endMs": 18779
+        },
+        {
+          "text": "đơn",
+          "startMs": 18779,
+          "endMs": 18989
+        },
+        {
+          "text": "lớn",
+          "startMs": 18989,
+          "endMs": 19200
+        },
+        {
+          "text": "hơn.",
+          "startMs": 19200,
+          "endMs": 19411
+        },
+        {
+          "text": "Một",
+          "startMs": 19411,
+          "endMs": 19621
+        },
+        {
+          "text": "người",
+          "startMs": 19621,
+          "endMs": 19832
+        },
+        {
+          "text": "có",
+          "startMs": 19832,
+          "endMs": 20042
+        },
+        {
+          "text": "trách",
+          "startMs": 20042,
+          "endMs": 20253
+        },
+        {
+          "text": "nhiệm",
+          "startMs": 20253,
+          "endMs": 20463
+        },
+        {
+          "text": "với",
+          "startMs": 20463,
+          "endMs": 20674
+        },
+        {
+          "text": "tài",
+          "startMs": 20674,
+          "endMs": 20884
+        },
+        {
+          "text": "chính",
+          "startMs": 20884,
+          "endMs": 21095
+        },
+        {
+          "text": "như",
+          "startMs": 21095,
+          "endMs": 21305
+        },
+        {
+          "text": "mình,",
+          "startMs": 21305,
+          "endMs": 21516
+        },
+        {
+          "text": "sao",
+          "startMs": 21516,
+          "endMs": 21726
+        },
+        {
+          "text": "có",
+          "startMs": 21726,
+          "endMs": 21937
+        },
+        {
+          "text": "thể",
+          "startMs": 21937,
+          "endMs": 22147
+        },
+        {
+          "text": "bỏ",
+          "startMs": 22147,
+          "endMs": 22358
+        },
+        {
+          "text": "phí",
+          "startMs": 22358,
+          "endMs": 22568
+        },
+        {
+          "text": "một",
+          "startMs": 22568,
+          "endMs": 22779
+        },
+        {
+          "text": "cái",
+          "startMs": 22779,
+          "endMs": 22989
+        },
+        {
+          "text": "mã.",
+          "startMs": 22989,
+          "endMs": 23200
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "text": "Mình mua thêm hộp đựng đồ. Chưa có đồ để đựng cũng không sao. Vì mình đang mua thêm đồ rồi mà. Lần đầu tiên, mình thấy kế hoạch của mình chặt chẽ như vậy.",
+      "startMs": 23200,
+      "endMs": 30480,
+      "durMs": 7280,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Mình",
+          "startMs": 23200,
+          "endMs": 23408
+        },
+        {
+          "text": "mua",
+          "startMs": 23408,
+          "endMs": 23616
+        },
+        {
+          "text": "thêm",
+          "startMs": 23616,
+          "endMs": 23824
+        },
+        {
+          "text": "hộp",
+          "startMs": 23824,
+          "endMs": 24032
+        },
+        {
+          "text": "đựng",
+          "startMs": 24032,
+          "endMs": 24240
+        },
+        {
+          "text": "đồ.",
+          "startMs": 24240,
+          "endMs": 24448
+        },
+        {
+          "text": "Chưa",
+          "startMs": 24448,
+          "endMs": 24656
+        },
+        {
+          "text": "có",
+          "startMs": 24656,
+          "endMs": 24864
+        },
+        {
+          "text": "đồ",
+          "startMs": 24864,
+          "endMs": 25072
+        },
+        {
+          "text": "để",
+          "startMs": 25072,
+          "endMs": 25280
+        },
+        {
+          "text": "đựng",
+          "startMs": 25280,
+          "endMs": 25488
+        },
+        {
+          "text": "cũng",
+          "startMs": 25488,
+          "endMs": 25696
+        },
+        {
+          "text": "không",
+          "startMs": 25696,
+          "endMs": 25904
+        },
+        {
+          "text": "sao.",
+          "startMs": 25904,
+          "endMs": 26112
+        },
+        {
+          "text": "Vì",
+          "startMs": 26112,
+          "endMs": 26320
+        },
+        {
+          "text": "mình",
+          "startMs": 26320,
+          "endMs": 26528
+        },
+        {
+          "text": "đang",
+          "startMs": 26528,
+          "endMs": 26736
+        },
+        {
+          "text": "mua",
+          "startMs": 26736,
+          "endMs": 26944
+        },
+        {
+          "text": "thêm",
+          "startMs": 26944,
+          "endMs": 27152
+        },
+        {
+          "text": "đồ",
+          "startMs": 27152,
+          "endMs": 27360
+        },
+        {
+          "text": "rồi",
+          "startMs": 27360,
+          "endMs": 27568
+        },
+        {
+          "text": "mà.",
+          "startMs": 27568,
+          "endMs": 27776
+        },
+        {
+          "text": "Lần",
+          "startMs": 27776,
+          "endMs": 27984
+        },
+        {
+          "text": "đầu",
+          "startMs": 27984,
+          "endMs": 28192
+        },
+        {
+          "text": "tiên,",
+          "startMs": 28192,
+          "endMs": 28400
+        },
+        {
+          "text": "mình",
+          "startMs": 28400,
+          "endMs": 28608
+        },
+        {
+          "text": "thấy",
+          "startMs": 28608,
+          "endMs": 28816
+        },
+        {
+          "text": "kế",
+          "startMs": 28816,
+          "endMs": 29024
+        },
+        {
+          "text": "hoạch",
+          "startMs": 29024,
+          "endMs": 29232
+        },
+        {
+          "text": "của",
+          "startMs": 29232,
+          "endMs": 29440
+        },
+        {
+          "text": "mình",
+          "startMs": 29440,
+          "endMs": 29648
+        },
+        {
+          "text": "chặt",
+          "startMs": 29648,
+          "endMs": 29856
+        },
+        {
+          "text": "chẽ",
+          "startMs": 29856,
+          "endMs": 30064
+        },
+        {
+          "text": "như",
+          "startMs": 30064,
+          "endMs": 30272
+        },
+        {
+          "text": "vậy.",
+          "startMs": 30272,
+          "endMs": 30480
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "text": "Ba hôm sau, chuông cửa reo liên tục. Anh giao hàng ban đầu hỏi tên mình. Đến chuyến thứ tư, anh chỉ nhìn mình, thở dài, rồi tự biết đặt thùng vào đâu.",
+      "startMs": 30480,
+      "endMs": 38240,
+      "durMs": 7760,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Ba",
+          "startMs": 30480,
+          "endMs": 30715
+        },
+        {
+          "text": "hôm",
+          "startMs": 30715,
+          "endMs": 30950
+        },
+        {
+          "text": "sau,",
+          "startMs": 30950,
+          "endMs": 31185
+        },
+        {
+          "text": "chuông",
+          "startMs": 31185,
+          "endMs": 31421
+        },
+        {
+          "text": "cửa",
+          "startMs": 31421,
+          "endMs": 31656
+        },
+        {
+          "text": "reo",
+          "startMs": 31656,
+          "endMs": 31891
+        },
+        {
+          "text": "liên",
+          "startMs": 31891,
+          "endMs": 32126
+        },
+        {
+          "text": "tục.",
+          "startMs": 32126,
+          "endMs": 32361
+        },
+        {
+          "text": "Anh",
+          "startMs": 32361,
+          "endMs": 32596
+        },
+        {
+          "text": "giao",
+          "startMs": 32596,
+          "endMs": 32832
+        },
+        {
+          "text": "hàng",
+          "startMs": 32832,
+          "endMs": 33067
+        },
+        {
+          "text": "ban",
+          "startMs": 33067,
+          "endMs": 33302
+        },
+        {
+          "text": "đầu",
+          "startMs": 33302,
+          "endMs": 33537
+        },
+        {
+          "text": "hỏi",
+          "startMs": 33537,
+          "endMs": 33772
+        },
+        {
+          "text": "tên",
+          "startMs": 33772,
+          "endMs": 34007
+        },
+        {
+          "text": "mình.",
+          "startMs": 34007,
+          "endMs": 34242
+        },
+        {
+          "text": "Đến",
+          "startMs": 34242,
+          "endMs": 34478
+        },
+        {
+          "text": "chuyến",
+          "startMs": 34478,
+          "endMs": 34713
+        },
+        {
+          "text": "thứ",
+          "startMs": 34713,
+          "endMs": 34948
+        },
+        {
+          "text": "tư,",
+          "startMs": 34948,
+          "endMs": 35183
+        },
+        {
+          "text": "anh",
+          "startMs": 35183,
+          "endMs": 35418
+        },
+        {
+          "text": "chỉ",
+          "startMs": 35418,
+          "endMs": 35653
+        },
+        {
+          "text": "nhìn",
+          "startMs": 35653,
+          "endMs": 35888
+        },
+        {
+          "text": "mình,",
+          "startMs": 35888,
+          "endMs": 36124
+        },
+        {
+          "text": "thở",
+          "startMs": 36124,
+          "endMs": 36359
+        },
+        {
+          "text": "dài,",
+          "startMs": 36359,
+          "endMs": 36594
+        },
+        {
+          "text": "rồi",
+          "startMs": 36594,
+          "endMs": 36829
+        },
+        {
+          "text": "tự",
+          "startMs": 36829,
+          "endMs": 37064
+        },
+        {
+          "text": "biết",
+          "startMs": 37064,
+          "endMs": 37299
+        },
+        {
+          "text": "đặt",
+          "startMs": 37299,
+          "endMs": 37535
+        },
+        {
+          "text": "thùng",
+          "startMs": 37535,
+          "endMs": 37770
+        },
+        {
+          "text": "vào",
+          "startMs": 37770,
+          "endMs": 38005
+        },
+        {
+          "text": "đâu.",
+          "startMs": 38005,
+          "endMs": 38240
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "text": "Phòng mình bắt đầu chật. May quá, đúng lúc đó mình thấy một cái kệ đang giảm giá. Mình mua kệ để xếp những món đồ đã mua để được giảm giá.",
+      "startMs": 38240,
+      "endMs": 45040,
+      "durMs": 6800,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Phòng",
+          "startMs": 38240,
+          "endMs": 38452
+        },
+        {
+          "text": "mình",
+          "startMs": 38452,
+          "endMs": 38665
+        },
+        {
+          "text": "bắt",
+          "startMs": 38665,
+          "endMs": 38878
+        },
+        {
+          "text": "đầu",
+          "startMs": 38878,
+          "endMs": 39090
+        },
+        {
+          "text": "chật.",
+          "startMs": 39090,
+          "endMs": 39302
+        },
+        {
+          "text": "May",
+          "startMs": 39302,
+          "endMs": 39515
+        },
+        {
+          "text": "quá,",
+          "startMs": 39515,
+          "endMs": 39728
+        },
+        {
+          "text": "đúng",
+          "startMs": 39728,
+          "endMs": 39940
+        },
+        {
+          "text": "lúc",
+          "startMs": 39940,
+          "endMs": 40152
+        },
+        {
+          "text": "đó",
+          "startMs": 40152,
+          "endMs": 40365
+        },
+        {
+          "text": "mình",
+          "startMs": 40365,
+          "endMs": 40578
+        },
+        {
+          "text": "thấy",
+          "startMs": 40578,
+          "endMs": 40790
+        },
+        {
+          "text": "một",
+          "startMs": 40790,
+          "endMs": 41002
+        },
+        {
+          "text": "cái",
+          "startMs": 41002,
+          "endMs": 41215
+        },
+        {
+          "text": "kệ",
+          "startMs": 41215,
+          "endMs": 41428
+        },
+        {
+          "text": "đang",
+          "startMs": 41428,
+          "endMs": 41640
+        },
+        {
+          "text": "giảm",
+          "startMs": 41640,
+          "endMs": 41852
+        },
+        {
+          "text": "giá.",
+          "startMs": 41852,
+          "endMs": 42065
+        },
+        {
+          "text": "Mình",
+          "startMs": 42065,
+          "endMs": 42278
+        },
+        {
+          "text": "mua",
+          "startMs": 42278,
+          "endMs": 42490
+        },
+        {
+          "text": "kệ",
+          "startMs": 42490,
+          "endMs": 42702
+        },
+        {
+          "text": "để",
+          "startMs": 42702,
+          "endMs": 42915
+        },
+        {
+          "text": "xếp",
+          "startMs": 42915,
+          "endMs": 43128
+        },
+        {
+          "text": "những",
+          "startMs": 43128,
+          "endMs": 43340
+        },
+        {
+          "text": "món",
+          "startMs": 43340,
+          "endMs": 43552
+        },
+        {
+          "text": "đồ",
+          "startMs": 43552,
+          "endMs": 43765
+        },
+        {
+          "text": "đã",
+          "startMs": 43765,
+          "endMs": 43978
+        },
+        {
+          "text": "mua",
+          "startMs": 43978,
+          "endMs": 44190
+        },
+        {
+          "text": "để",
+          "startMs": 44190,
+          "endMs": 44402
+        },
+        {
+          "text": "được",
+          "startMs": 44402,
+          "endMs": 44615
+        },
+        {
+          "text": "giảm",
+          "startMs": 44615,
+          "endMs": 44828
+        },
+        {
+          "text": "giá.",
+          "startMs": 44828,
+          "endMs": 45040
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "text": "Đến lúc kiểm tra số dư, mình đứng hình. Tiền đã đi đâu hết? Mình nhìn quanh phòng. À. Tiền vẫn ở đây. Chỉ là bây giờ nó có hình cái cốc, cái hộp, và một chiếc kệ.",
+      "startMs": 45040,
+      "endMs": 53920,
+      "durMs": 8880,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Đến",
+          "startMs": 45040,
+          "endMs": 45274
+        },
+        {
+          "text": "lúc",
+          "startMs": 45274,
+          "endMs": 45507
+        },
+        {
+          "text": "kiểm",
+          "startMs": 45507,
+          "endMs": 45741
+        },
+        {
+          "text": "tra",
+          "startMs": 45741,
+          "endMs": 45975
+        },
+        {
+          "text": "số",
+          "startMs": 45975,
+          "endMs": 46208
+        },
+        {
+          "text": "dư,",
+          "startMs": 46208,
+          "endMs": 46442
+        },
+        {
+          "text": "mình",
+          "startMs": 46442,
+          "endMs": 46676
+        },
+        {
+          "text": "đứng",
+          "startMs": 46676,
+          "endMs": 46909
+        },
+        {
+          "text": "hình.",
+          "startMs": 46909,
+          "endMs": 47143
+        },
+        {
+          "text": "Tiền",
+          "startMs": 47143,
+          "endMs": 47377
+        },
+        {
+          "text": "đã",
+          "startMs": 47377,
+          "endMs": 47611
+        },
+        {
+          "text": "đi",
+          "startMs": 47611,
+          "endMs": 47844
+        },
+        {
+          "text": "đâu",
+          "startMs": 47844,
+          "endMs": 48078
+        },
+        {
+          "text": "hết?",
+          "startMs": 48078,
+          "endMs": 48312
+        },
+        {
+          "text": "Mình",
+          "startMs": 48312,
+          "endMs": 48545
+        },
+        {
+          "text": "nhìn",
+          "startMs": 48545,
+          "endMs": 48779
+        },
+        {
+          "text": "quanh",
+          "startMs": 48779,
+          "endMs": 49013
+        },
+        {
+          "text": "phòng.",
+          "startMs": 49013,
+          "endMs": 49246
+        },
+        {
+          "text": "À.",
+          "startMs": 49246,
+          "endMs": 49480
+        },
+        {
+          "text": "Tiền",
+          "startMs": 49480,
+          "endMs": 49714
+        },
+        {
+          "text": "vẫn",
+          "startMs": 49714,
+          "endMs": 49947
+        },
+        {
+          "text": "ở",
+          "startMs": 49947,
+          "endMs": 50181
+        },
+        {
+          "text": "đây.",
+          "startMs": 50181,
+          "endMs": 50415
+        },
+        {
+          "text": "Chỉ",
+          "startMs": 50415,
+          "endMs": 50648
+        },
+        {
+          "text": "là",
+          "startMs": 50648,
+          "endMs": 50882
+        },
+        {
+          "text": "bây",
+          "startMs": 50882,
+          "endMs": 51116
+        },
+        {
+          "text": "giờ",
+          "startMs": 51116,
+          "endMs": 51349
+        },
+        {
+          "text": "nó",
+          "startMs": 51349,
+          "endMs": 51583
+        },
+        {
+          "text": "có",
+          "startMs": 51583,
+          "endMs": 51817
+        },
+        {
+          "text": "hình",
+          "startMs": 51817,
+          "endMs": 52051
+        },
+        {
+          "text": "cái",
+          "startMs": 52051,
+          "endMs": 52284
+        },
+        {
+          "text": "cốc,",
+          "startMs": 52284,
+          "endMs": 52518
+        },
+        {
+          "text": "cái",
+          "startMs": 52518,
+          "endMs": 52752
+        },
+        {
+          "text": "hộp,",
+          "startMs": 52752,
+          "endMs": 52985
+        },
+        {
+          "text": "và",
+          "startMs": 52985,
+          "endMs": 53219
+        },
+        {
+          "text": "một",
+          "startMs": 53219,
+          "endMs": 53453
+        },
+        {
+          "text": "chiếc",
+          "startMs": 53453,
+          "endMs": 53686
+        },
+        {
+          "text": "kệ.",
+          "startMs": 53686,
+          "endMs": 53920
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "text": "Mình quyết định sửa sai bằng cách bán bớt đồ. Lần này mình rất tỉnh táo. Không mua gì nữa. Chỉ chụp ảnh, đăng bán, rồi lấy tiền về.",
+      "startMs": 53920,
+      "endMs": 60800,
+      "durMs": 6880,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Mình",
+          "startMs": 53920,
+          "endMs": 54157
+        },
+        {
+          "text": "quyết",
+          "startMs": 54157,
+          "endMs": 54394
+        },
+        {
+          "text": "định",
+          "startMs": 54394,
+          "endMs": 54632
+        },
+        {
+          "text": "sửa",
+          "startMs": 54632,
+          "endMs": 54869
+        },
+        {
+          "text": "sai",
+          "startMs": 54869,
+          "endMs": 55106
+        },
+        {
+          "text": "bằng",
+          "startMs": 55106,
+          "endMs": 55343
+        },
+        {
+          "text": "cách",
+          "startMs": 55343,
+          "endMs": 55581
+        },
+        {
+          "text": "bán",
+          "startMs": 55581,
+          "endMs": 55818
+        },
+        {
+          "text": "bớt",
+          "startMs": 55818,
+          "endMs": 56055
+        },
+        {
+          "text": "đồ.",
+          "startMs": 56055,
+          "endMs": 56292
+        },
+        {
+          "text": "Lần",
+          "startMs": 56292,
+          "endMs": 56530
+        },
+        {
+          "text": "này",
+          "startMs": 56530,
+          "endMs": 56767
+        },
+        {
+          "text": "mình",
+          "startMs": 56767,
+          "endMs": 57004
+        },
+        {
+          "text": "rất",
+          "startMs": 57004,
+          "endMs": 57241
+        },
+        {
+          "text": "tỉnh",
+          "startMs": 57241,
+          "endMs": 57479
+        },
+        {
+          "text": "táo.",
+          "startMs": 57479,
+          "endMs": 57716
+        },
+        {
+          "text": "Không",
+          "startMs": 57716,
+          "endMs": 57953
+        },
+        {
+          "text": "mua",
+          "startMs": 57953,
+          "endMs": 58190
+        },
+        {
+          "text": "gì",
+          "startMs": 58190,
+          "endMs": 58428
+        },
+        {
+          "text": "nữa.",
+          "startMs": 58428,
+          "endMs": 58665
+        },
+        {
+          "text": "Chỉ",
+          "startMs": 58665,
+          "endMs": 58902
+        },
+        {
+          "text": "chụp",
+          "startMs": 58902,
+          "endMs": 59139
+        },
+        {
+          "text": "ảnh,",
+          "startMs": 59139,
+          "endMs": 59377
+        },
+        {
+          "text": "đăng",
+          "startMs": 59377,
+          "endMs": 59614
+        },
+        {
+          "text": "bán,",
+          "startMs": 59614,
+          "endMs": 59851
+        },
+        {
+          "text": "rồi",
+          "startMs": 59851,
+          "endMs": 60088
+        },
+        {
+          "text": "lấy",
+          "startMs": 60088,
+          "endMs": 60326
+        },
+        {
+          "text": "tiền",
+          "startMs": 60326,
+          "endMs": 60563
+        },
+        {
+          "text": "về.",
+          "startMs": 60563,
+          "endMs": 60800
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "text": "Nhưng ảnh chụp tối quá, nên cần đèn. Gửi hàng thì cần hộp. In đơn thì cần máy. Còn bán cho đúng cách, chắc phải học một khóa bán hàng.",
+      "startMs": 60800,
+      "endMs": 67520,
+      "durMs": 6720,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Nhưng",
+          "startMs": 60800,
+          "endMs": 61024
+        },
+        {
+          "text": "ảnh",
+          "startMs": 61024,
+          "endMs": 61248
+        },
+        {
+          "text": "chụp",
+          "startMs": 61248,
+          "endMs": 61472
+        },
+        {
+          "text": "tối",
+          "startMs": 61472,
+          "endMs": 61696
+        },
+        {
+          "text": "quá,",
+          "startMs": 61696,
+          "endMs": 61920
+        },
+        {
+          "text": "nên",
+          "startMs": 61920,
+          "endMs": 62144
+        },
+        {
+          "text": "cần",
+          "startMs": 62144,
+          "endMs": 62368
+        },
+        {
+          "text": "đèn.",
+          "startMs": 62368,
+          "endMs": 62592
+        },
+        {
+          "text": "Gửi",
+          "startMs": 62592,
+          "endMs": 62816
+        },
+        {
+          "text": "hàng",
+          "startMs": 62816,
+          "endMs": 63040
+        },
+        {
+          "text": "thì",
+          "startMs": 63040,
+          "endMs": 63264
+        },
+        {
+          "text": "cần",
+          "startMs": 63264,
+          "endMs": 63488
+        },
+        {
+          "text": "hộp.",
+          "startMs": 63488,
+          "endMs": 63712
+        },
+        {
+          "text": "In",
+          "startMs": 63712,
+          "endMs": 63936
+        },
+        {
+          "text": "đơn",
+          "startMs": 63936,
+          "endMs": 64160
+        },
+        {
+          "text": "thì",
+          "startMs": 64160,
+          "endMs": 64384
+        },
+        {
+          "text": "cần",
+          "startMs": 64384,
+          "endMs": 64608
+        },
+        {
+          "text": "máy.",
+          "startMs": 64608,
+          "endMs": 64832
+        },
+        {
+          "text": "Còn",
+          "startMs": 64832,
+          "endMs": 65056
+        },
+        {
+          "text": "bán",
+          "startMs": 65056,
+          "endMs": 65280
+        },
+        {
+          "text": "cho",
+          "startMs": 65280,
+          "endMs": 65504
+        },
+        {
+          "text": "đúng",
+          "startMs": 65504,
+          "endMs": 65728
+        },
+        {
+          "text": "cách,",
+          "startMs": 65728,
+          "endMs": 65952
+        },
+        {
+          "text": "chắc",
+          "startMs": 65952,
+          "endMs": 66176
+        },
+        {
+          "text": "phải",
+          "startMs": 66176,
+          "endMs": 66400
+        },
+        {
+          "text": "học",
+          "startMs": 66400,
+          "endMs": 66624
+        },
+        {
+          "text": "một",
+          "startMs": 66624,
+          "endMs": 66848
+        },
+        {
+          "text": "khóa",
+          "startMs": 66848,
+          "endMs": 67072
+        },
+        {
+          "text": "bán",
+          "startMs": 67072,
+          "endMs": 67296
+        },
+        {
+          "text": "hàng.",
+          "startMs": 67296,
+          "endMs": 67520
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "text": "Tối hôm đó, mình lại mở ứng dụng. Giỏ hàng đã đầy đủ đồ để bắt đầu cuộc sống mới. Và nó lại nhắc: mua thêm một chút nữa là được miễn phí giao hàng.",
+      "startMs": 67520,
+      "endMs": 74880,
+      "durMs": 7360,
+      "requestedStartMs": 0,
+      "words": [
+        {
+          "text": "Tối",
+          "startMs": 67520,
+          "endMs": 67730
+        },
+        {
+          "text": "hôm",
+          "startMs": 67730,
+          "endMs": 67941
+        },
+        {
+          "text": "đó,",
+          "startMs": 67941,
+          "endMs": 68151
+        },
+        {
+          "text": "mình",
+          "startMs": 68151,
+          "endMs": 68361
+        },
+        {
+          "text": "lại",
+          "startMs": 68361,
+          "endMs": 68571
+        },
+        {
+          "text": "mở",
+          "startMs": 68571,
+          "endMs": 68782
+        },
+        {
+          "text": "ứng",
+          "startMs": 68782,
+          "endMs": 68992
+        },
+        {
+          "text": "dụng.",
+          "startMs": 68992,
+          "endMs": 69202
+        },
+        {
+          "text": "Giỏ",
+          "startMs": 69202,
+          "endMs": 69413
+        },
+        {
+          "text": "hàng",
+          "startMs": 69413,
+          "endMs": 69623
+        },
+        {
+          "text": "đã",
+          "startMs": 69623,
+          "endMs": 69833
+        },
+        {
+          "text": "đầy",
+          "startMs": 69833,
+          "endMs": 70043
+        },
+        {
+          "text": "đủ",
+          "startMs": 70043,
+          "endMs": 70254
+        },
+        {
+          "text": "đồ",
+          "startMs": 70254,
+          "endMs": 70464
+        },
+        {
+          "text": "để",
+          "startMs": 70464,
+          "endMs": 70674
+        },
+        {
+          "text": "bắt",
+          "startMs": 70674,
+          "endMs": 70885
+        },
+        {
+          "text": "đầu",
+          "startMs": 70885,
+          "endMs": 71095
+        },
+        {
+          "text": "cuộc",
+          "startMs": 71095,
+          "endMs": 71305
+        },
+        {
+          "text": "sống",
+          "startMs": 71305,
+          "endMs": 71515
+        },
+        {
+          "text": "mới.",
+          "startMs": 71515,
+          "endMs": 71726
+        },
+        {
+          "text": "Và",
+          "startMs": 71726,
+          "endMs": 71936
+        },
+        {
+          "text": "nó",
+          "startMs": 71936,
+          "endMs": 72146
+        },
+        {
+          "text": "lại",
+          "startMs": 72146,
+          "endMs": 72357
+        },
+        {
+          "text": "nhắc:",
+          "startMs": 72357,
+          "endMs": 72567
+        },
+        {
+          "text": "mua",
+          "startMs": 72567,
+          "endMs": 72777
+        },
+        {
+          "text": "thêm",
+          "startMs": 72777,
+          "endMs": 72987
+        },
+        {
+          "text": "một",
+          "startMs": 72987,
+          "endMs": 73198
+        },
+        {
+          "text": "chút",
+          "startMs": 73198,
+          "endMs": 73408
+        },
+        {
+          "text": "nữa",
+          "startMs": 73408,
+          "endMs": 73618
+        },
+        {
+          "text": "là",
+          "startMs": 73618,
+          "endMs": 73829
+        },
+        {
+          "text": "được",
+          "startMs": 73829,
+          "endMs": 74039
+        },
+        {
+          "text": "miễn",
+          "startMs": 74039,
+          "endMs": 74249
+        },
+        {
+          "text": "phí",
+          "startMs": 74249,
+          "endMs": 74459
+        },
+        {
+          "text": "giao",
+          "startMs": 74459,
+          "endMs": 74670
+        },
+        {
+          "text": "hàng.",
+          "startMs": 74670,
+          "endMs": 74880
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "sceneIndex": 1,
+      "startMs": 0,
+      "endMs": 30480,
+      "sceneDurationMs": 30480,
+      "cueRange": [
+        1,
+        4
+      ],
+      "text": "Mình chỉ định mua một cái đèn bàn. Nhưng ứng dụng bảo mình sắp tiết kiệm được rất nhiều tiền. Nghe đến tiết kiệm, mình lập tức ngồi thẳng lưng. Cái đèn thì đã chọn xong. Đến bước thanh toán, ứng dụng nhắc: mua thêm một chút nữa là được miễn phí giao hàng. Mình nghĩ, phí ship là khoản tiền rất không có tương lai. Thế là mình thêm một cái cốc. Nhưng thêm cốc xong, ứng dụng lại tặng mã cho đơn lớn hơn. Một người có trách nhiệm với tài chính như mình, sao có thể bỏ phí một cái mã. Mình mua thêm hộp đựng đồ. Chưa có đồ để đựng cũng không sao. Vì mình đang mua thêm đồ rồi mà. Lần đầu tiên, mình thấy kế hoạch của mình chặt chẽ như vậy."
+    },
+    {
+      "sceneIndex": 2,
+      "startMs": 30480,
+      "endMs": 60800,
+      "sceneDurationMs": 30320,
+      "cueRange": [
+        5,
+        8
+      ],
+      "text": "Ba hôm sau, chuông cửa reo liên tục. Anh giao hàng ban đầu hỏi tên mình. Đến chuyến thứ tư, anh chỉ nhìn mình, thở dài, rồi tự biết đặt thùng vào đâu. Phòng mình bắt đầu chật. May quá, đúng lúc đó mình thấy một cái kệ đang giảm giá. Mình mua kệ để xếp những món đồ đã mua để được giảm giá. Đến lúc kiểm tra số dư, mình đứng hình. Tiền đã đi đâu hết? Mình nhìn quanh phòng. À. Tiền vẫn ở đây. Chỉ là bây giờ nó có hình cái cốc, cái hộp, và một chiếc kệ. Mình quyết định sửa sai bằng cách bán bớt đồ. Lần này mình rất tỉnh táo. Không mua gì nữa. Chỉ chụp ảnh, đăng bán, rồi lấy tiền về."
+    },
+    {
+      "sceneIndex": 3,
+      "startMs": 60800,
+      "endMs": 74880,
+      "sceneDurationMs": 14080,
+      "cueRange": [
+        9,
+        10
+      ],
+      "text": "Nhưng ảnh chụp tối quá, nên cần đèn. Gửi hàng thì cần hộp. In đơn thì cần máy. Còn bán cho đúng cách, chắc phải học một khóa bán hàng. Tối hôm đó, mình lại mở ứng dụng. Giỏ hàng đã đầy đủ đồ để bắt đầu cuộc sống mới. Và nó lại nhắc: mua thêm một chút nữa là được miễn phí giao hàng."
+    }
+  ],
+  "metadata": {}
+}

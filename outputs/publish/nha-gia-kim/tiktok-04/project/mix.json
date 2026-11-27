@@ -1,0 +1,11 @@
+{
+  "style": "book",
+  "bpm": 76,
+  "duration": 143.93,
+  "music": "Original procedural composition; synthesized locally, no sampled recording",
+  "ducking": "Voice RMS on 100 ms windows with smoothed gain",
+  "master_gain": 0.966259414170293,
+  "voice_rms_db": -20.26393794685742,
+  "music_bed_rms_db": -34.60004013470438,
+  "mix_peak_db": -0.2645650584840801
+}

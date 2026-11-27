@@ -1,0 +1,26 @@
+◆  Capturing 6 frames at [31s, 34s, 59s, 62s, 95s, 99s] from project
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /home/huybq1/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+
+   Fonts: 8 loaded
+   Note: added an end-of-timeline frame at 152.49s. Short beats between your --at times may still be skipped — pass them explicitly.
+[hyperframes] snapshot: frame 1/7 at 31s
+[hyperframes] snapshot: frame 2/7 at 34s
+[hyperframes] snapshot: frame 3/7 at 59s
+[hyperframes] snapshot: frame 4/7 at 62s
+[hyperframes] snapshot: frame 5/7 at 95s
+[hyperframes] snapshot: frame 6/7 at 99s
+[hyperframes] snapshot: frame 7/7 at 152.49s
+   Revision: none (unversioned)
+   State: /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/project/.hyperframes/video-state.json
+
+◇  7 snapshots saved to /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-00-at-31s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-01-at-34s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-02-at-59s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-03-at-62s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-04-at-95s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-05-at-99s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/frame-06-at-152.49s.png
+   /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v4/stills/contact-sheet.jpg (grid view for AI review)

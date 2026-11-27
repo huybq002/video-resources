@@ -1,11 +1,23 @@
-name: Book summary — TikTok 9x16
+name: TikTok — Books & Storytelling 9x16
 
 on:
   schedule:
     - cron: '0 17 * * *' # 00:00 Vietnam; schedule uses default branch only
   workflow_dispatch:
     inputs:
+      genre:
+        description: 'Thể loại video'
+        type: choice
+        options:
+          - book-summary
+          - storytelling
+        default: book-summary
+      topic:
+        description: 'Chủ đề kể chuyện / topic ID (trống: Săn sale đến hết tiền)'
+        type: string
+        default: ''
       book:
+        # Keep legacy book/part inputs for existing manual callers.
         description: 'Tên sách / tác giả (trống: job tự chọn)'
         type: string
         default: ''
@@ -17,6 +29,13 @@ on:
         description: 'Phần muốn tạo trong chuỗi (trống: tự lập dàn ý)'
         type: string
         default: ''
+      format:
+        description: 'Định dạng (YouTube: bản sách ngang 16:9 dài 8–12 phút)'
+        type: choice
+        options:
+          - tiktok
+          - youtube
+        default: tiktok
 
 concurrency:
   group: book-summary-${{ github.ref }}
@@ -36,6 +55,9 @@ jobs:
       packages: read
       id-token: write
     env:
+      VIDEO_GENRE: ${{ inputs.genre || 'book-summary' }}
+      VIDEO_FORMAT: ${{ inputs.format || 'tiktok' }}
+      STORY_REQUEST: ${{ inputs.topic || '' }}
       BOOK_REQUEST: ${{ inputs.book || '' }}
       VIENEU_VOICE: ${{ inputs.voice || '' }}
       BOOK_PART: ${{ inputs.part || '' }}
@@ -54,19 +76,21 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: |
-            Follow .github/prompts/book-summary.md completely.
-            Produce a verified portrait book summary and review report in outputs/books/current/.
+            Follow .github/prompts/tiktok.md and the prompt for VIDEO_GENRE completely.
+            Produce a verified video in VIDEO_FORMAT and the selected genre, with a review report in outputs/books/current/.
           claude_args: --max-turns 250 --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
       - name: Verify delivered video independently
-        run: python scripts/books/video.py verify --project outputs/books/current/project
+        run: python scripts/books/video.py verify --project outputs/books/current/project --genre "$VIDEO_GENRE"
+      - name: Verify audio alternatives independently
+        run: python scripts/books/delivery.py --project outputs/books/current/project --check
       - name: Upload video, source project and review
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: book-summary-9x16-${{ github.run_id }}
+          name: video-${{ env.VIDEO_GENRE }}-${{ env.VIDEO_FORMAT }}-${{ github.run_id }}
           path: outputs/books/current/
           if-no-files-found: error
           retention-days: 30
       - name: Result
         if: success()
-        run: echo 'Video 1080x1920 + VieNeu audio and source project are in the workflow artifact. Review before posting to TikTok.' >> "$GITHUB_STEP_SUMMARY"
+        run: echo 'Artifact contains native-format output.mp4, output-mp3.mp4, output-opus.webm, voiceover.mp3, soundtrack.mp3, mix.json, delivery.json and source project. All video exports include original ducked music. Review picture and playback before posting.' >> "$GITHUB_STEP_SUMMARY"

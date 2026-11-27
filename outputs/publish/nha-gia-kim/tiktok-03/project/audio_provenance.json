@@ -1,0 +1,66 @@
+[
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 0,
+    "source_start_sample": 0,
+    "source_end_sample": 579840,
+    "output_start_sample": 0,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 1,
+    "source_start_sample": 579840,
+    "source_end_sample": 1113600,
+    "output_start_sample": 579840,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 2,
+    "source_start_sample": 1113600,
+    "source_end_sample": 1704960,
+    "output_start_sample": 1113600,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 3,
+    "source_start_sample": 1704960,
+    "source_end_sample": 2300160,
+    "output_start_sample": 1704960,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 6,
+    "source_start_sample": 3536640,
+    "source_end_sample": 4216320,
+    "output_start_sample": 2300160,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 7,
+    "source_start_sample": 4216320,
+    "source_end_sample": 4823040,
+    "output_start_sample": 2979840,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 8,
+    "source_start_sample": 4823040,
+    "source_end_sample": 5406720,
+    "output_start_sample": 3586560,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  },
+  {
+    "source": "outputs/publish/nha-gia-kim/voice-original-03",
+    "cue_index": 9,
+    "source_start_sample": 5406720,
+    "source_end_sample": 6052800,
+    "output_start_sample": 4170240,
+    "source_audio_sha256": "8281d1f8640fcb825aa1df6841468c70f59af73d3cf9876309de0fe627ea2e5b"
+  }
+]

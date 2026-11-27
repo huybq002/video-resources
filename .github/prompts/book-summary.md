@@ -1,4 +1,11 @@
 Produce ONE Vietnamese book-summary video for TikTok using HyperFrames and VieNeu.
+Format override: read VIDEO_FORMAT (default tiktok). For youtube, author native
+1920x1080, target 8–12 minutes, set video_format="youtube" in summary.json, and allow
+up to 96 narration beats. Cover the complete selected book arc with original commentary,
+chapter markers and a continuous script without TikTok episode introductions/outros.
+The portrait/duration/beat limits below apply to tiktok only; all source, voice, acting,
+review and delivery requirements apply to both formats. compose.py supports a native
+landscape layout when summary.json.video_format is youtube and a visual plan is supplied.
 This is separate from Hezb Stories: its fiction-only, stickman, landscape and three-lane
 rules do not apply. Do not edit channel.json, approval data or the night workflow.
 Do not commit, push, upload to social platforms, or create releases.
@@ -39,11 +46,21 @@ Do not commit, push, upload to social platforms, or create releases.
    src="voiceover.wav" data-start="0" data-duration="<same duration>" data-track-index="0".
    Short captions synced to cues, original diagrams, comparisons, objects, varied visual
    hierarchy and purposeful motion: not static text cards.
+   On-screen text is for the viewer: book/author attribution, series part, story headings
+   and narration captions only. Do not burn in tool/voice/AI labels, technical metadata,
+   generic slogans, beat counters or production notes. Keep AI disclosure and spoiler
+   notices in the publishing caption/platform settings, not as a persistent video footer.
    Keep essential text within x=90..880, y=220..1500 as conservative design margins;
    captions >=48px, maximum 2–3 lines. These are design choices, not platform guarantees.
    Add hyperframes.json/package.json as needed. All animations must be deterministic
    and seekable with GSAP, no wall-clock, timers, random state or playback-driven motion.
 6. Run python scripts/books/video.py render --project outputs/books/current/project.
+   This adds original quiet background music with voice-driven ducking (score.py),
+   preserves voiceover.wav and exports project/voiceover.mp3, soundtrack.mp3,
+   output-mp3.mp4, output-opus.webm and
+   delivery.json using scripts/books/delivery.py. Keep all alternatives in the artifact.
+   For an already rendered video, run delivery.py --project <project> without rendering
+   again. Verify exports with delivery.py --project <project> --check.
    Fix lint/render/director_pass failures and re-run. Inspect snapshots in project/review;
    reading generated HTML/SVG is not visual review.
    If narration >180s, revise and regenerate audio + composition. Never speed up the voice.
@@ -71,3 +88,15 @@ compose.py accepts --visual-plan. Treat these sets as examples to adapt to the b
 not one scene catalogue to reuse regardless of narration.
 When revising pictures after script/audio approval, reuse the approved voiceover.wav
 and timeline.json verbatim; do not regenerate narration unless the owner requests it.
+
+Exterior continuity: specify foreground, middle distance and skyline in the visual plan.
+Show architecture, doors/windows, routes, vegetation, weather/time and signs of daily life
+appropriate to that place. Establish spatial relationships (hilltop shop, street below,
+shop threshold, desert departure), instead of repeating an indoor backdrop for exterior
+events. Closed markets should have shuttered stalls; journeys should show terrain,
+tracks and supplies. Background detail must support the story and leave captions legible.
+Use restrained eye/head/hand reactions as well as the main action; camera zoom alone
+does not count as character acting. Inspect wide establishing views and action close views.
+The example's reusable exterior drawings are in scripts/books/exterior.py.
+Do not claim a playback issue is fixed solely because an audio stream exists: check full
+decoding and volume, and distinguish technical verification from the owner's playback test.

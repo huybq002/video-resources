@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "historyId": "1114c3d3-bf17-4266-ba86-5c16db7ce444",
+  "currentRevision": "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde",
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/28/28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087"
+    },
+    "hyperframes.json": {
+      "hash": "b4267acdaf184fa64bfc68ff5602fa0f0a3866df5fe4fd3e18968e27cf29b52b",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/b4/b4267acdaf184fa64bfc68ff5602fa0f0a3866df5fe4fd3e18968e27cf29b52b"
+    },
+    "index.html": {
+      "hash": "a0b7b005f0d9def92454ec9ec4a9a0b4d28b3ea3373a0d88cc7a8cf18b34315f",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/a0/a0b7b005f0d9def92454ec9ec4a9a0b4d28b3ea3373a0d88cc7a8cf18b34315f"
+    },
+    "script.txt": {
+      "hash": "a9b6e082b8067cc5ef528e9af595d5244bc7ce5f2362b286e1d00b11cb636f15",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/a9/a9b6e082b8067cc5ef528e9af595d5244bc7ce5f2362b286e1d00b11cb636f15"
+    },
+    "summary.json": {
+      "hash": "943ff7ca4b8e7f9c28533d650a214c88be69ccc50a89d82e3168b9b5f38ce09d",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/94/943ff7ca4b8e7f9c28533d650a214c88be69ccc50a89d82e3168b9b5f38ce09d"
+    },
+    "timeline.json": {
+      "hash": "8fa41c549ad2ba2fd451957419c320dbe5a5b0b939467d9f291e03e52fca730c",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/8f/8fa41c549ad2ba2fd451957419c320dbe5a5b0b939467d9f291e03e52fca730c"
+    },
+    "voiceover.wav": {
+      "hash": "45f8280b85cc5a5828da98855ee2eca0205ac5df97e5634921a5f86274b7feb8",
+      "content": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/45/45f8280b85cc5a5828da98855ee2eca0205ac5df97e5634921a5f86274b7feb8"
+    }
+  },
+  "revisions": {
+    "6222cae4-00d7-4599-8309-2188f5eda9b7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795790720971,
+      "endedAt": 1795790720972,
+      "files": {
+        "index.html": {
+          "before": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/f8/f8ab4251f03f7ee821bff6d095bc02bb25397ce930dbd07ea63c64e0769ba026",
+          "after": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/c6/c6c1f41d2ea23dcad00a1e5b8e4c08588b24cacccf23e80a20d8c0eb423d7559"
+        }
+      }
+    },
+    "56050a79-580c-48cb-9521-34ed9b816651": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795792116216,
+      "endedAt": 1795792116217,
+      "files": {
+        "index.html": {
+          "before": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/c6/c6c1f41d2ea23dcad00a1e5b8e4c08588b24cacccf23e80a20d8c0eb423d7559",
+          "after": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/32/320cd6c6793f5f4c4903a91908f65a0c625c4ebe872d66a35cd00016b4f3061b"
+        }
+      }
+    },
+    "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795792516545,
+      "endedAt": 1795792516547,
+      "files": {
+        "index.html": {
+          "before": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/32/320cd6c6793f5f4c4903a91908f65a0c625c4ebe872d66a35cd00016b4f3061b",
+          "after": "/home/huybq1/.cache/hyperframes/history/1114c3d3-bf17-4266-ba86-5c16db7ce444/blobs/a0/a0b7b005f0d9def92454ec9ec4a9a0b4d28b3ea3373a0d88cc7a8cf18b34315f"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde",
+      "id": "b05e0201-a9b8-4beb-b1a3-54665d485bd7"
+    },
+    "revisions": {
+      "6222cae4-00d7-4599-8309-2188f5eda9b7": [
+        {
+          "id": "f1ee4cce-830a-4871-956b-1d01b8bc0abb",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795790893166,
+          "contentHash": "9f2d25fbc198642b39d41f15f7011173aee47eb6f0681d710107879221865709",
+          "revision": "6222cae4-00d7-4599-8309-2188f5eda9b7",
+          "inputFingerprint": "b7a613ab3341e4debe161a09621b4ef3ec8e773bd3e0fc4626491ea51b19ba87",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "927307bc-548e-43fb-b37b-ea7eb2ba937b"
+        }
+      ],
+      "56050a79-580c-48cb-9521-34ed9b816651": [
+        {
+          "id": "86916705-5d85-43fc-8d77-9b985f40b16a",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795792130464,
+          "contentHash": "c2d1e620ee58ecc98d900d9754a6bc41acb32165fafaf7e4b886fbd0e6599e73",
+          "revision": "56050a79-580c-48cb-9521-34ed9b816651",
+          "inputFingerprint": "bfbafe7646167f4b51efff42c953fb3c6e45cecd9ddf01c861cc2fb299749f0a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "927307bc-548e-43fb-b37b-ea7eb2ba937b"
+        },
+        {
+          "id": "428390b9-009f-4367-b544-b876be592d04",
+          "scope": "project",
+          "metadata": {
+            "ok": false,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795792442529,
+          "contentHash": "c2d1e620ee58ecc98d900d9754a6bc41acb32165fafaf7e4b886fbd0e6599e73",
+          "revision": "56050a79-580c-48cb-9521-34ed9b816651",
+          "inputFingerprint": "bfbafe7646167f4b51efff42c953fb3c6e45cecd9ddf01c861cc2fb299749f0a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "927307bc-548e-43fb-b37b-ea7eb2ba937b"
+        }
+      ],
+      "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde": [
+        {
+          "id": "b741e2d2-891e-4110-94fc-35f5bbaf9599",
+          "scope": "project",
+          "report": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/project/.hyperframes/artifacts/checks/b741e2d2-891e-4110-94fc-35f5bbaf9599.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795792529498,
+          "contentHash": "06be7bb167dd462fdb4d1e1b6563580325c8b58fb5f218f5d474aab88da2fc66",
+          "revision": "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde",
+          "inputFingerprint": "f391038e121cb498205d777f17da6a087b25752821bd4b6379a7cd928e542695",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "id": "b05e0201-a9b8-4beb-b1a3-54665d485bd7",
+          "scope": "project",
+          "report": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/project/.hyperframes/artifacts/checks/b05e0201-a9b8-4beb-b1a3-54665d485bd7.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1795792798358,
+          "contentHash": "06be7bb167dd462fdb4d1e1b6563580325c8b58fb5f218f5d474aab88da2fc66",
+          "revision": "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde",
+          "inputFingerprint": "f391038e121cb498205d777f17da6a087b25752821bd4b6379a7cd928e542695",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "6222cae4-00d7-4599-8309-2188f5eda9b7",
+      "id": "48feb62b-0e49-4f01-8360-619f07181802-3"
+    },
+    "revisions": {
+      "6222cae4-00d7-4599-8309-2188f5eda9b7": [
+        {
+          "scope": "full",
+          "id": "48feb62b-0e49-4f01-8360-619f07181802-0",
+          "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/action-review/frame-00-at-26s.png",
+          "time": 26,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795790723071,
+          "contentHash": "16bbeb6fc67821205f42ef4038be48c84867c16c8a5f39ab7d6e75820db524cb",
+          "revision": "6222cae4-00d7-4599-8309-2188f5eda9b7",
+          "inputFingerprint": "b7a613ab3341e4debe161a09621b4ef3ec8e773bd3e0fc4626491ea51b19ba87",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "48feb62b-0e49-4f01-8360-619f07181802-1",
+          "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/action-review/frame-01-at-49s.png",
+          "time": 49,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795790723071,
+          "contentHash": "fa7024caa6c496aded8f000d23e47228316be945d01f3884ef6b55b6859af088",
+          "revision": "6222cae4-00d7-4599-8309-2188f5eda9b7",
+          "inputFingerprint": "b7a613ab3341e4debe161a09621b4ef3ec8e773bd3e0fc4626491ea51b19ba87",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "48feb62b-0e49-4f01-8360-619f07181802-2",
+          "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/action-review/frame-02-at-74s.png",
+          "time": 74,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795790723071,
+          "contentHash": "20c07e64b5f72c31a4502f3a2b71c8621ae30834f5812f112624997902f17f87",
+          "revision": "6222cae4-00d7-4599-8309-2188f5eda9b7",
+          "inputFingerprint": "b7a613ab3341e4debe161a09621b4ef3ec8e773bd3e0fc4626491ea51b19ba87",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "48feb62b-0e49-4f01-8360-619f07181802-3",
+          "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/action-review/frame-03-at-75.13s.png",
+          "time": 75.13,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1795790723071,
+          "contentHash": "754968d7de0cc8dccb7c5eedb4cc69eb0e9cd2791ba07e281a770912b0155d80",
+          "revision": "6222cae4-00d7-4599-8309-2188f5eda9b7",
+          "inputFingerprint": "b7a613ab3341e4debe161a09621b4ef3ec8e773bd3e0fc4626491ea51b19ba87",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "2c2a6858-2ef3-4e99-960f-08b457958f55-0",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/stills/frame-00-at-2s.png",
+        "time": 2,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790489763,
+        "contentHash": "9c44d7deaf6d8d7daa94f3f088f1bfdf7671b2906142c356a4751f5fa40079f3",
+        "revision": null,
+        "inputFingerprint": "5c06c83430c80e6a3b6fa639d483a58cf8db833d4f1ec807801fabc366cd6b23",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2c2a6858-2ef3-4e99-960f-08b457958f55-1",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/stills/frame-01-at-15s.png",
+        "time": 15,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790489763,
+        "contentHash": "f52868e50d4803452db28a93db73b74e544f9723e9a1649682ecf1031d81ded6",
+        "revision": null,
+        "inputFingerprint": "5c06c83430c80e6a3b6fa639d483a58cf8db833d4f1ec807801fabc366cd6b23",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2c2a6858-2ef3-4e99-960f-08b457958f55-2",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/stills/frame-02-at-40s.png",
+        "time": 40,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790489763,
+        "contentHash": "b95d36dc7d5b2db14f932a6c83abe33ce829b7c30780b3e272324dac820a02fc",
+        "revision": null,
+        "inputFingerprint": "5c06c83430c80e6a3b6fa639d483a58cf8db833d4f1ec807801fabc366cd6b23",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2c2a6858-2ef3-4e99-960f-08b457958f55-3",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/stills/frame-03-at-55s.png",
+        "time": 55,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790489764,
+        "contentHash": "a77805d155cb7fa0c065b15dba7fe1b637ddd4540f6bfe3c6c7ed869c241f603",
+        "revision": null,
+        "inputFingerprint": "5c06c83430c80e6a3b6fa639d483a58cf8db833d4f1ec807801fabc366cd6b23",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "2c2a6858-2ef3-4e99-960f-08b457958f55-4",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/stills/frame-04-at-77s.png",
+        "time": 77,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790489764,
+        "contentHash": "437e52d216276d6c7192367d8cb0493dc9738d9d2c123268376dde8d7e572fd4",
+        "revision": null,
+        "inputFingerprint": "5c06c83430c80e6a3b6fa639d483a58cf8db833d4f1ec807801fabc366cd6b23",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "927307bc-548e-43fb-b37b-ea7eb2ba937b",
+      "completedAt": 1795792979073,
+      "output": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/san-sale/project/output.mp4",
+      "status": "completed",
+      "revision": "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde"
+    },
+    "retainedRevisions": [
+      "a3ac50dc-9a7a-4426-bb0b-720eb72a1fde"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

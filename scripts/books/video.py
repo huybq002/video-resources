@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate VieNeu narration and verify native portrait HyperFrames book videos."""
+"""Generate VieNeu narration and verify portrait HyperFrames book/storytelling videos."""
 import argparse
 import json
 import re
@@ -9,24 +9,51 @@ import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(ROOT / 'tools/code2video/src'))
+from formats import output_format, FORMATS
+GENRES = json.loads((ROOT / 'tiktok/genres.json').read_text(encoding='utf-8'))
 
 
-def load_summary(path):
+def load_summary(path, expected_genre=None):
     data = json.loads(path.read_text(encoding='utf-8'))
-    for key in ('title', 'author', 'caption'):
+    genre = data.get('genre', 'book-summary')
+    if genre not in GENRES:
+        raise ValueError(f'Unknown genre: {genre}')
+    if expected_genre and genre != expected_genre:
+        raise ValueError(f'Expected genre {expected_genre}, got {genre}')
+    for key in (('title', 'author', 'caption') if genre == 'book-summary' else ('title', 'caption')):
         if not isinstance(data.get(key), str) or not data[key].strip():
             raise ValueError(f'Missing {key}')
-    if not isinstance(data.get('sources'), list) or not data['sources']:
+    sources = data.get('sources', [])
+    if not isinstance(sources, list) or (genre == 'book-summary' and not sources):
         raise ValueError('Source URLs required')
-    if any(not isinstance(s, str) or not s.startswith('https://') for s in data['sources']):
+    if any(not isinstance(s, str) or not s.startswith('https://') for s in sources):
         raise ValueError('Sources must be HTTPS URLs')
     beats = data.get('beats', [])
-    if not isinstance(beats, list) or not 4 <= len(beats) <= 16:
-        raise ValueError('Expected 4–16 beats')
+    fmt = output_format(data)
+    max_beats = fmt['max_beats'] if data.get('video_format') == 'youtube' else GENRES[genre]['max_beats']
+    if not isinstance(beats, list) or not 4 <= len(beats) <= max_beats:
+        raise ValueError(f'Expected 4–{max_beats} beats')
     for beat in beats:
         if not isinstance(beat, dict) or not isinstance(beat.get('narration'), str) or not beat['narration'].strip():
             raise ValueError('Every beat needs narration')
+    if genre == 'storytelling':
+        if data.get('fiction') is not True or data.get('category') != 'situational-comedy':
+            raise ValueError('Storytelling requires fiction=true and category=situational-comedy')
+        stages = [b.get('stage') for b in beats]
+        if stages[0] != 'hook' or 'escalation' not in stages or 'twist' not in stages or stages[-1] not in ('twist', 'closing'):
+            raise ValueError('Storytelling needs hook, escalation and a final twist/closing')
+        for beat in beats:
+            if beat.get('stage') not in ('hook', 'setup', 'escalation', 'twist', 'closing'):
+                raise ValueError('Unknown story stage')
+            shot = beat.get('shot', {})
+            if not isinstance(shot, dict) or any(not isinstance(shot.get(k), str) or not shot[k].strip() for k in ('place', 'action', 'emotion')):
+                raise ValueError('Each story beat needs shot place/action/emotion')
+            if shot.get('framing') not in ('wide', 'medium', 'close-up', 'pov', 'insert', 'title'):
+                raise ValueError('Unknown shot framing')
+            if not isinstance(shot.get('props'), list) or any(not isinstance(p, str) or not p.strip() for p in shot['props']):
+                raise ValueError('Shot props must be a list of names')
     series = data.get('series')
     if series is not None:
         if not isinstance(series, dict):
@@ -53,14 +80,15 @@ class Composition(HTMLParser):
             self.audio.append(attrs)
 
 
-def check_composition(project, duration):
+def check_composition(project, duration, video_format='tiktok'):
     parser = Composition()
     parser.feed((project / 'index.html').read_text(encoding='utf-8'))
     if not parser.roots:
         raise ValueError('No HyperFrames composition root')
     root = parser.roots[0]
-    if (root.get('data-width'), root.get('data-height')) != ('1080', '1920'):
-        raise ValueError('Author native 1080x1920; no landscape padding/cropping')
+    width, height = FORMATS[video_format]['size']
+    if (root.get('data-width'), root.get('data-height')) != (str(width), str(height)):
+        raise ValueError(f'Author native {width}x{height}; no padding/cropping from another ratio')
     if abs(float(root.get('data-duration', 0)) - duration) > 0.1:
         raise ValueError('Composition duration must match VieNeu timeline')
     if not any(a.get('src') == 'voiceover.wav' and a.get('id') for a in parser.audio):
@@ -71,7 +99,7 @@ def prepare(args):
     from code2video.srt import cues_from_lines
     from code2video.timeline import synthesize_cues
     from code2video.tts import VieNeuAdapter
-    data = load_summary(args.summary)
+    data = load_summary(args.summary, args.genre)
     args.project.mkdir(parents=True, exist_ok=True)
     # No dry-run/fallback: unavailable VieNeu must fail the job.
     tts = VieNeuAdapter(voice=args.voice, mode='v3turbo')
@@ -83,20 +111,22 @@ def prepare(args):
     print(f'VieNeu ready: {timeline.duration_ms / 1000:.2f}s. Author index.html against timeline.json next.')
 
 
-def verify(project):
+def verify(project, expected_genre=None):
     (project / 'verified.json').unlink(missing_ok=True)
     duration = json.loads((project / 'timeline.json').read_text())['durationMs'] / 1000
-    if not 30 <= duration <= 180:
-        raise ValueError('Narration must be 30–180 seconds')
-    check_composition(project, duration)
-    load_summary(project / 'summary.json')
+    data = load_summary(project / 'summary.json', expected_genre)
+    fmt = output_format(data)
+    if not 30 <= duration <= fmt['max_seconds']:
+        raise ValueError(f'Narration must be 30–{fmt["max_seconds"]} seconds')
+    check_composition(project, duration, data.get('video_format', 'tiktok'))
+    genre = data.get('genre', 'book-summary')
     video = project / 'output.mp4'
     result = subprocess.run(['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', str(video)], check=True, capture_output=True, text=True)
     info = json.loads(result.stdout)
     streams = info['streams']
     v = next(s for s in streams if s['codec_type'] == 'video')
-    if (v['width'], v['height']) != (1080, 1920) or v['codec_name'] != 'h264':
-        raise ValueError('Expected portrait 1080x1920 H.264')
+    if (v['width'], v['height']) != fmt['size'] or v['codec_name'] != 'h264':
+        raise ValueError(f'Expected native {fmt["size"]} H.264')
     if not any(s['codec_type'] == 'audio' for s in streams):
         raise ValueError('Missing VieNeu audio')
     if abs(float(info['format']['duration']) - duration) > 1:
@@ -120,7 +150,7 @@ def verify(project):
     report = json.loads(report_path.read_text())
     if report.get('problems') or not report.get('sheets'):
         raise ValueError('Director review requires clean checks and snapshots')
-    (project / 'verified.json').write_text(json.dumps({'engine': 'hyperframes', 'tts': 'VieNeu', 'width': 1080, 'height': 1920, 'duration': duration}, indent=2))
+    (project / 'verified.json').write_text(json.dumps({'engine': 'hyperframes', 'tts': 'VieNeu', 'genre': genre, 'width': fmt['size'][0], 'height': fmt['size'][1], 'duration': duration}, indent=2))
 
 
 def main():
@@ -129,19 +159,26 @@ def main():
     parser.add_argument('--summary', type=Path)
     parser.add_argument('--project', type=Path, required=True)
     parser.add_argument('--voice', help='VieNeu voice ID; omitted = model default')
+    parser.add_argument('--genre', choices=list(GENRES), help='Require this content genre during prepare/render/verify')
     args = parser.parse_args()
     if args.stage == 'prepare':
         if not args.summary:
             parser.error('prepare requires --summary')
         prepare(args)
     else:
+        data = load_summary(args.project / 'summary.json', args.genre)
         duration = json.loads((args.project / 'timeline.json').read_text())['durationMs'] / 1000
-        check_composition(args.project, duration)
+        check_composition(args.project, duration, data.get('video_format', 'tiktok'))
         if args.stage == 'render':
             from code2video.pipeline import render_hyperframes
             subprocess.run(['npx', '--yes', 'hyperframes', 'check'], cwd=args.project, check=True)
             render_hyperframes(args.project, args.project / 'output.mp4', hyperframes_command='npx --yes hyperframes', fps=30)
-        verify(args.project)
+            from score import score
+            score(args.project)
+        verify(args.project, args.genre)
+        if args.stage == 'render':
+            from delivery import delivery
+            delivery(args.project)
 
 
 if __name__ == '__main__':

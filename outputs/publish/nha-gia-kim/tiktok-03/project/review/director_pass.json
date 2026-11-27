@@ -1,0 +1,34 @@
+{
+ "video": "outputs/publish/nha-gia-kim/tiktok-03/project/output.mp4",
+ "duration_s": 100.4,
+ "loudness_5s_db": [
+  -18.1,
+  -19.2,
+  -20.0,
+  -18.3,
+  -19.6,
+  -19.8,
+  -18.4,
+  -18.4,
+  -19.9,
+  -19.2,
+  -19.0,
+  -18.9,
+  -18.1,
+  -18.7,
+  -21.2,
+  -20.4,
+  -19.6,
+  -19.0,
+  -20.4,
+  -20.1
+ ],
+ "dead_share": 0.0,
+ "frozen": [],
+ "black": [],
+ "sheets": [
+  "outputs/publish/nha-gia-kim/tiktok-03/project/review/director_sheet_1.jpg",
+  "outputs/publish/nha-gia-kim/tiktok-03/project/review/director_sheet_2.jpg"
+ ],
+ "problems": []
+}

@@ -1,0 +1,46 @@
+{
+  "identical_mp3_packet_payload": true,
+  "mp3_payload_hash": "SHA256=b832205dea50c7712d51c20e3c266b4e8b390fe59af7b7c7e4d123225ec343bb",
+  "files": {
+    "nha-gia-kim-phan-1-v4-mp3.mp4": {
+      "duration": "152.784000",
+      "bytes": 48656270,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "mp3",
+          "channels": 1,
+          "sample_rate": "48000"
+        }
+      ],
+      "mean_volume_db": -19.7,
+      "max_volume_db": -0.4
+    },
+    "nha-gia-kim-phan-1-v4-opus.webm": {
+      "duration": "152.773000",
+      "bytes": 23099607,
+      "streams": [
+        {
+          "codec_type": "video",
+          "codec_name": "vp9",
+          "width": 1080,
+          "height": 1920
+        },
+        {
+          "codec_type": "audio",
+          "codec_name": "opus",
+          "channels": 1,
+          "sample_rate": "48000"
+        }
+      ],
+      "mean_volume_db": -19.7,
+      "max_volume_db": -0.4
+    }
+  }
+}

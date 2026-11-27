@@ -1,0 +1,2274 @@
+◆  Checking project
+[hyperframes] check: the report is saved to /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/.hyperframes/artifacts/checks/0c504c8e-0d20-42ac-b041-386ead6acb29.json when the check ends, unless a warning says it could not be saved
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /home/huybq1/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[hyperframes] check: starting Chrome
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+[hyperframes] check: loading the page
+[hyperframes] check: waiting for the page to be ready
+[hyperframes] check: checking samples
+[hyperframes] check: samples 1/9
+[hyperframes] check: samples 2/9
+[hyperframes] check: samples 3/9
+[hyperframes] check: samples 4/9
+[hyperframes] check: samples 5/9
+[hyperframes] check: samples 6/9
+[hyperframes] check: samples 7/9
+[hyperframes] check: samples 8/9
+[hyperframes] check: samples 9/9
+[hyperframes] check: running the overlap pass
+[hyperframes] check: craft 1/599
+[hyperframes] check: craft 2/599
+[hyperframes] check: craft 3/599
+[hyperframes] check: craft 4/599
+[hyperframes] check: craft 5/599
+[hyperframes] check: craft 6/599
+[hyperframes] check: craft 7/599
+[hyperframes] check: craft 8/599
+[hyperframes] check: craft 9/599
+[hyperframes] check: craft 10/599
+[hyperframes] check: craft 11/599
+[hyperframes] check: craft 12/599
+[hyperframes] check: craft 13/599
+[hyperframes] check: craft 14/599
+[hyperframes] check: craft 15/599
+[hyperframes] check: craft 16/599
+[hyperframes] check: craft 17/599
+[hyperframes] check: craft 18/599
+[hyperframes] check: craft 19/599
+[hyperframes] check: craft 20/599
+[hyperframes] check: craft 21/599
+[hyperframes] check: craft 22/599
+[hyperframes] check: craft 23/599
+[hyperframes] check: craft 24/599
+[hyperframes] check: craft 25/599
+[hyperframes] check: craft 26/599
+[hyperframes] check: craft 27/599
+[hyperframes] check: craft 28/599
+[hyperframes] check: craft 29/599
+[hyperframes] check: craft 30/599
+[hyperframes] check: craft 31/599
+[hyperframes] check: craft 32/599
+[hyperframes] check: craft 33/599
+[hyperframes] check: craft 34/599
+[hyperframes] check: craft 35/599
+[hyperframes] check: craft 36/599
+[hyperframes] check: craft 37/599
+[hyperframes] check: craft 38/599
+[hyperframes] check: craft 39/599
+[hyperframes] check: craft 40/599
+[hyperframes] check: craft 41/599
+[hyperframes] check: craft 42/599
+[hyperframes] check: craft 43/599
+[hyperframes] check: craft 44/599
+[hyperframes] check: craft 45/599
+[hyperframes] check: craft 46/599
+[hyperframes] check: craft 47/599
+[hyperframes] check: craft 48/599
+[hyperframes] check: craft 49/599
+[hyperframes] check: craft 50/599
+[hyperframes] check: craft 51/599
+[hyperframes] check: craft 52/599
+[hyperframes] check: craft 53/599
+[hyperframes] check: craft 54/599
+[hyperframes] check: craft 55/599
+[hyperframes] check: craft 56/599
+[hyperframes] check: craft 57/599
+[hyperframes] check: craft 58/599
+[hyperframes] check: craft 59/599
+[hyperframes] check: craft 60/599
+[hyperframes] check: craft 61/599
+[hyperframes] check: craft 62/599
+[hyperframes] check: craft 63/599
+[hyperframes] check: craft 64/599
+[hyperframes] check: craft 65/599
+[hyperframes] check: craft 66/599
+[hyperframes] check: craft 67/599
+[hyperframes] check: craft 68/599
+[hyperframes] check: craft 69/599
+[hyperframes] check: craft 70/599
+[hyperframes] check: craft 71/599
+[hyperframes] check: craft 72/599
+[hyperframes] check: craft 73/599
+[hyperframes] check: craft 74/599
+[hyperframes] check: craft 75/599
+[hyperframes] check: craft 76/599
+[hyperframes] check: craft 77/599
+[hyperframes] check: craft 78/599
+[hyperframes] check: craft 79/599
+[hyperframes] check: craft 80/599
+[hyperframes] check: craft 81/599
+[hyperframes] check: craft 82/599
+[hyperframes] check: craft 83/599
+[hyperframes] check: craft 84/599
+[hyperframes] check: craft 85/599
+[hyperframes] check: craft 86/599
+[hyperframes] check: craft 87/599
+[hyperframes] check: craft 88/599
+[hyperframes] check: craft 89/599
+[hyperframes] check: craft 90/599
+[hyperframes] check: craft 91/599
+[hyperframes] check: craft 92/599
+[hyperframes] check: craft 93/599
+[hyperframes] check: craft 94/599
+[hyperframes] check: craft 95/599
+[hyperframes] check: craft 96/599
+[hyperframes] check: craft 97/599
+[hyperframes] check: craft 98/599
+[hyperframes] check: craft 99/599
+[hyperframes] check: craft 100/599
+[hyperframes] check: craft 101/599
+[hyperframes] check: craft 102/599
+[hyperframes] check: craft 103/599
+[hyperframes] check: craft 104/599
+[hyperframes] check: craft 105/599
+[hyperframes] check: craft 106/599
+[hyperframes] check: craft 107/599
+[hyperframes] check: craft 108/599
+[hyperframes] check: craft 109/599
+[hyperframes] check: craft 110/599
+[hyperframes] check: craft 111/599
+[hyperframes] check: craft 112/599
+[hyperframes] check: craft 113/599
+[hyperframes] check: craft 114/599
+[hyperframes] check: craft 115/599
+[hyperframes] check: craft 116/599
+[hyperframes] check: craft 117/599
+[hyperframes] check: craft 118/599
+[hyperframes] check: craft 119/599
+[hyperframes] check: craft 120/599
+[hyperframes] check: craft 121/599
+[hyperframes] check: craft 122/599
+[hyperframes] check: craft 123/599
+[hyperframes] check: craft 124/599
+[hyperframes] check: craft 125/599
+[hyperframes] check: craft 126/599
+[hyperframes] check: craft 127/599
+[hyperframes] check: craft 128/599
+[hyperframes] check: craft 129/599
+[hyperframes] check: craft 130/599
+[hyperframes] check: craft 131/599
+[hyperframes] check: craft 132/599
+[hyperframes] check: craft 133/599
+[hyperframes] check: craft 134/599
+[hyperframes] check: craft 135/599
+[hyperframes] check: craft 136/599
+[hyperframes] check: craft 137/599
+[hyperframes] check: craft 138/599
+[hyperframes] check: craft 139/599
+[hyperframes] check: craft 140/599
+[hyperframes] check: craft 141/599
+[hyperframes] check: craft 142/599
+[hyperframes] check: craft 143/599
+[hyperframes] check: craft 144/599
+[hyperframes] check: craft 145/599
+[hyperframes] check: craft 146/599
+[hyperframes] check: craft 147/599
+[hyperframes] check: craft 148/599
+[hyperframes] check: craft 149/599
+[hyperframes] check: craft 150/599
+[hyperframes] check: craft 151/599
+[hyperframes] check: craft 152/599
+[hyperframes] check: craft 153/599
+[hyperframes] check: craft 154/599
+[hyperframes] check: craft 155/599
+[hyperframes] check: craft 156/599
+[hyperframes] check: craft 157/599
+[hyperframes] check: craft 158/599
+[hyperframes] check: craft 159/599
+[hyperframes] check: craft 160/599
+[hyperframes] check: craft 161/599
+[hyperframes] check: craft 162/599
+[hyperframes] check: craft 163/599
+[hyperframes] check: craft 164/599
+[hyperframes] check: craft 165/599
+[hyperframes] check: craft 166/599
+[hyperframes] check: craft 167/599
+[hyperframes] check: craft 168/599
+[hyperframes] check: craft 169/599
+[hyperframes] check: craft 170/599
+[hyperframes] check: craft 171/599
+[hyperframes] check: craft 172/599
+[hyperframes] check: craft 173/599
+[hyperframes] check: craft 174/599
+[hyperframes] check: craft 175/599
+[hyperframes] check: craft 176/599
+[hyperframes] check: craft 177/599
+[hyperframes] check: craft 178/599
+[hyperframes] check: craft 179/599
+[hyperframes] check: craft 180/599
+[hyperframes] check: craft 181/599
+[hyperframes] check: craft 182/599
+[hyperframes] check: craft 183/599
+[hyperframes] check: craft 184/599
+[hyperframes] check: craft 185/599
+[hyperframes] check: craft 186/599
+[hyperframes] check: craft 187/599
+[hyperframes] check: craft 188/599
+[hyperframes] check: craft 189/599
+[hyperframes] check: craft 190/599
+[hyperframes] check: craft 191/599
+[hyperframes] check: craft 192/599
+[hyperframes] check: craft 193/599
+[hyperframes] check: craft 194/599
+[hyperframes] check: craft 195/599
+[hyperframes] check: craft 196/599
+[hyperframes] check: craft 197/599
+[hyperframes] check: craft 198/599
+[hyperframes] check: craft 199/599
+[hyperframes] check: craft 200/599
+[hyperframes] check: craft 201/599
+[hyperframes] check: craft 202/599
+[hyperframes] check: craft 203/599
+[hyperframes] check: craft 204/599
+[hyperframes] check: craft 205/599
+[hyperframes] check: craft 206/599
+[hyperframes] check: craft 207/599
+[hyperframes] check: craft 208/599
+[hyperframes] check: craft 209/599
+[hyperframes] check: craft 210/599
+[hyperframes] check: craft 211/599
+[hyperframes] check: craft 212/599
+[hyperframes] check: craft 213/599
+[hyperframes] check: craft 214/599
+[hyperframes] check: craft 215/599
+[hyperframes] check: craft 216/599
+[hyperframes] check: craft 217/599
+[hyperframes] check: craft 218/599
+[hyperframes] check: craft 219/599
+[hyperframes] check: craft 220/599
+[hyperframes] check: craft 221/599
+[hyperframes] check: craft 222/599
+[hyperframes] check: craft 223/599
+[hyperframes] check: craft 224/599
+[hyperframes] check: craft 225/599
+[hyperframes] check: craft 226/599
+[hyperframes] check: craft 227/599
+[hyperframes] check: craft 228/599
+[hyperframes] check: craft 229/599
+[hyperframes] check: craft 230/599
+[hyperframes] check: craft 231/599
+[hyperframes] check: craft 232/599
+[hyperframes] check: craft 233/599
+[hyperframes] check: craft 234/599
+[hyperframes] check: craft 235/599
+[hyperframes] check: craft 236/599
+[hyperframes] check: craft 237/599
+[hyperframes] check: craft 238/599
+[hyperframes] check: craft 239/599
+[hyperframes] check: craft 240/599
+[hyperframes] check: craft 241/599
+[hyperframes] check: craft 242/599
+[hyperframes] check: craft 243/599
+[hyperframes] check: craft 244/599
+[hyperframes] check: craft 245/599
+[hyperframes] check: craft 246/599
+[hyperframes] check: craft 247/599
+[hyperframes] check: craft 248/599
+[hyperframes] check: craft 249/599
+[hyperframes] check: craft 250/599
+[hyperframes] check: craft 251/599
+[hyperframes] check: craft 252/599
+[hyperframes] check: craft 253/599
+[hyperframes] check: craft 254/599
+[hyperframes] check: craft 255/599
+[hyperframes] check: craft 256/599
+[hyperframes] check: craft 257/599
+[hyperframes] check: craft 258/599
+[hyperframes] check: craft 259/599
+[hyperframes] check: craft 260/599
+[hyperframes] check: craft 261/599
+[hyperframes] check: craft 262/599
+[hyperframes] check: craft 263/599
+[hyperframes] check: craft 264/599
+[hyperframes] check: craft 265/599
+[hyperframes] check: craft 266/599
+[hyperframes] check: craft 267/599
+[hyperframes] check: craft 268/599
+[hyperframes] check: craft 269/599
+[hyperframes] check: craft 270/599
+[hyperframes] check: craft 271/599
+[hyperframes] check: craft 272/599
+[hyperframes] check: craft 273/599
+[hyperframes] check: craft 274/599
+[hyperframes] check: craft 275/599
+[hyperframes] check: craft 276/599
+[hyperframes] check: craft 277/599
+[hyperframes] check: craft 278/599
+[hyperframes] check: craft 279/599
+[hyperframes] check: craft 280/599
+[hyperframes] check: craft 281/599
+[hyperframes] check: craft 282/599
+[hyperframes] check: craft 283/599
+[hyperframes] check: craft 284/599
+[hyperframes] check: craft 285/599
+[hyperframes] check: craft 286/599
+[hyperframes] check: craft 287/599
+[hyperframes] check: craft 288/599
+[hyperframes] check: craft 289/599
+[hyperframes] check: craft 290/599
+[hyperframes] check: craft 291/599
+[hyperframes] check: craft 292/599
+[hyperframes] check: craft 293/599
+[hyperframes] check: craft 294/599
+[hyperframes] check: craft 295/599
+[hyperframes] check: craft 296/599
+[hyperframes] check: craft 297/599
+[hyperframes] check: craft 298/599
+[hyperframes] check: craft 299/599
+[hyperframes] check: craft 300/599
+[hyperframes] check: craft 301/599
+[hyperframes] check: craft 302/599
+[hyperframes] check: craft 303/599
+[hyperframes] check: craft 304/599
+[hyperframes] check: craft 305/599
+[hyperframes] check: craft 306/599
+[hyperframes] check: craft 307/599
+[hyperframes] check: craft 308/599
+[hyperframes] check: craft 309/599
+[hyperframes] check: craft 310/599
+[hyperframes] check: craft 311/599
+[hyperframes] check: craft 312/599
+[hyperframes] check: craft 313/599
+[hyperframes] check: craft 314/599
+[hyperframes] check: craft 315/599
+[hyperframes] check: craft 316/599
+[hyperframes] check: craft 317/599
+[hyperframes] check: craft 318/599
+[hyperframes] check: craft 319/599
+[hyperframes] check: craft 320/599
+[hyperframes] check: craft 321/599
+[hyperframes] check: craft 322/599
+[hyperframes] check: craft 323/599
+[hyperframes] check: craft 324/599
+[hyperframes] check: craft 325/599
+[hyperframes] check: craft 326/599
+[hyperframes] check: craft 327/599
+[hyperframes] check: craft 328/599
+[hyperframes] check: craft 329/599
+[hyperframes] check: craft 330/599
+[hyperframes] check: craft 331/599
+[hyperframes] check: craft 332/599
+[hyperframes] check: craft 333/599
+[hyperframes] check: craft 334/599
+[hyperframes] check: craft 335/599
+[hyperframes] check: craft 336/599
+[hyperframes] check: craft 337/599
+[hyperframes] check: craft 338/599
+[hyperframes] check: craft 339/599
+[hyperframes] check: craft 340/599
+[hyperframes] check: craft 341/599
+[hyperframes] check: craft 342/599
+[hyperframes] check: craft 343/599
+[hyperframes] check: craft 344/599
+[hyperframes] check: craft 345/599
+[hyperframes] check: craft 346/599
+[hyperframes] check: craft 347/599
+[hyperframes] check: craft 348/599
+[hyperframes] check: craft 349/599
+[hyperframes] check: craft 350/599
+[hyperframes] check: craft 351/599
+[hyperframes] check: craft 352/599
+[hyperframes] check: craft 353/599
+[hyperframes] check: craft 354/599
+[hyperframes] check: craft 355/599
+[hyperframes] check: craft 356/599
+[hyperframes] check: craft 357/599
+[hyperframes] check: craft 358/599
+[hyperframes] check: craft 359/599
+[hyperframes] check: craft 360/599
+[hyperframes] check: craft 361/599
+[hyperframes] check: craft 362/599
+[hyperframes] check: craft 363/599
+[hyperframes] check: craft 364/599
+[hyperframes] check: craft 365/599
+[hyperframes] check: craft 366/599
+[hyperframes] check: craft 367/599
+[hyperframes] check: craft 368/599
+[hyperframes] check: craft 369/599
+[hyperframes] check: craft 370/599
+[hyperframes] check: craft 371/599
+[hyperframes] check: craft 372/599
+[hyperframes] check: craft 373/599
+[hyperframes] check: craft 374/599
+[hyperframes] check: craft 375/599
+[hyperframes] check: craft 376/599
+[hyperframes] check: craft 377/599
+[hyperframes] check: craft 378/599
+[hyperframes] check: craft 379/599
+[hyperframes] check: craft 380/599
+[hyperframes] check: craft 381/599
+[hyperframes] check: craft 382/599
+[hyperframes] check: craft 383/599
+[hyperframes] check: craft 384/599
+[hyperframes] check: craft 385/599
+[hyperframes] check: craft 386/599
+[hyperframes] check: craft 387/599
+[hyperframes] check: craft 388/599
+[hyperframes] check: craft 389/599
+[hyperframes] check: craft 390/599
+[hyperframes] check: craft 391/599
+[hyperframes] check: craft 392/599
+[hyperframes] check: craft 393/599
+[hyperframes] check: craft 394/599
+[hyperframes] check: craft 395/599
+[hyperframes] check: craft 396/599
+[hyperframes] check: craft 397/599
+[hyperframes] check: craft 398/599
+[hyperframes] check: craft 399/599
+[hyperframes] check: craft 400/599
+[hyperframes] check: craft 401/599
+[hyperframes] check: craft 402/599
+[hyperframes] check: craft 403/599
+[hyperframes] check: craft 404/599
+[hyperframes] check: craft 405/599
+[hyperframes] check: craft 406/599
+[hyperframes] check: craft 407/599
+[hyperframes] check: craft 408/599
+[hyperframes] check: craft 409/599
+[hyperframes] check: craft 410/599
+[hyperframes] check: craft 411/599
+[hyperframes] check: craft 412/599
+[hyperframes] check: craft 413/599
+[hyperframes] check: craft 414/599
+[hyperframes] check: craft 415/599
+[hyperframes] check: craft 416/599
+[hyperframes] check: craft 417/599
+[hyperframes] check: craft 418/599
+[hyperframes] check: craft 419/599
+[hyperframes] check: craft 420/599
+[hyperframes] check: craft 421/599
+[hyperframes] check: craft 422/599
+[hyperframes] check: craft 423/599
+[hyperframes] check: craft 424/599
+[hyperframes] check: craft 425/599
+[hyperframes] check: craft 426/599
+[hyperframes] check: craft 427/599
+[hyperframes] check: craft 428/599
+[hyperframes] check: craft 429/599
+[hyperframes] check: craft 430/599
+[hyperframes] check: craft 431/599
+[hyperframes] check: craft 432/599
+[hyperframes] check: craft 433/599
+[hyperframes] check: craft 434/599
+[hyperframes] check: craft 435/599
+[hyperframes] check: craft 436/599
+[hyperframes] check: craft 437/599
+[hyperframes] check: craft 438/599
+[hyperframes] check: craft 439/599
+[hyperframes] check: craft 440/599
+[hyperframes] check: craft 441/599
+[hyperframes] check: craft 442/599
+[hyperframes] check: craft 443/599
+[hyperframes] check: craft 444/599
+[hyperframes] check: craft 445/599
+[hyperframes] check: craft 446/599
+[hyperframes] check: craft 447/599
+[hyperframes] check: craft 448/599
+[hyperframes] check: craft 449/599
+[hyperframes] check: craft 450/599
+[hyperframes] check: craft 451/599
+[hyperframes] check: craft 452/599
+[hyperframes] check: craft 453/599
+[hyperframes] check: craft 454/599
+[hyperframes] check: craft 455/599
+[hyperframes] check: craft 456/599
+[hyperframes] check: craft 457/599
+[hyperframes] check: craft 458/599
+[hyperframes] check: craft 459/599
+[hyperframes] check: craft 460/599
+[hyperframes] check: craft 461/599
+[hyperframes] check: craft 462/599
+[hyperframes] check: craft 463/599
+[hyperframes] check: craft 464/599
+[hyperframes] check: craft 465/599
+[hyperframes] check: craft 466/599
+[hyperframes] check: craft 467/599
+[hyperframes] check: craft 468/599
+[hyperframes] check: craft 469/599
+[hyperframes] check: craft 470/599
+[hyperframes] check: craft 471/599
+[hyperframes] check: craft 472/599
+[hyperframes] check: craft 473/599
+[hyperframes] check: craft 474/599
+[hyperframes] check: craft 475/599
+[hyperframes] check: craft 476/599
+[hyperframes] check: craft 477/599
+[hyperframes] check: craft 478/599
+[hyperframes] check: craft 479/599
+[hyperframes] check: craft 480/599
+[hyperframes] check: craft 481/599
+[hyperframes] check: craft 482/599
+[hyperframes] check: craft 483/599
+[hyperframes] check: craft 484/599
+[hyperframes] check: craft 485/599
+[hyperframes] check: craft 486/599
+[hyperframes] check: craft 487/599
+[hyperframes] check: craft 488/599
+[hyperframes] check: craft 489/599
+[hyperframes] check: craft 490/599
+[hyperframes] check: craft 491/599
+[hyperframes] check: craft 492/599
+[hyperframes] check: craft 493/599
+[hyperframes] check: craft 494/599
+[hyperframes] check: craft 495/599
+[hyperframes] check: craft 496/599
+[hyperframes] check: craft 497/599
+[hyperframes] check: craft 498/599
+[hyperframes] check: craft 499/599
+[hyperframes] check: craft 500/599
+[hyperframes] check: craft 501/599
+[hyperframes] check: craft 502/599
+[hyperframes] check: craft 503/599
+[hyperframes] check: craft 504/599
+[hyperframes] check: craft 505/599
+[hyperframes] check: craft 506/599
+[hyperframes] check: craft 507/599
+[hyperframes] check: craft 508/599
+[hyperframes] check: craft 509/599
+[hyperframes] check: craft 510/599
+[hyperframes] check: craft 511/599
+[hyperframes] check: craft 512/599
+[hyperframes] check: craft 513/599
+[hyperframes] check: craft 514/599
+[hyperframes] check: craft 515/599
+[hyperframes] check: craft 516/599
+[hyperframes] check: craft 517/599
+[hyperframes] check: craft 518/599
+[hyperframes] check: craft 519/599
+[hyperframes] check: craft 520/599
+[hyperframes] check: craft 521/599
+[hyperframes] check: craft 522/599
+[hyperframes] check: craft 523/599
+[hyperframes] check: craft 524/599
+[hyperframes] check: craft 525/599
+[hyperframes] check: craft 526/599
+[hyperframes] check: craft 527/599
+[hyperframes] check: craft 528/599
+[hyperframes] check: craft 529/599
+[hyperframes] check: craft 530/599
+[hyperframes] check: craft 531/599
+[hyperframes] check: craft 532/599
+[hyperframes] check: craft 533/599
+[hyperframes] check: craft 534/599
+[hyperframes] check: craft 535/599
+[hyperframes] check: craft 536/599
+[hyperframes] check: craft 537/599
+[hyperframes] check: craft 538/599
+[hyperframes] check: craft 539/599
+[hyperframes] check: craft 540/599
+[hyperframes] check: craft 541/599
+[hyperframes] check: craft 542/599
+[hyperframes] check: craft 543/599
+[hyperframes] check: craft 544/599
+[hyperframes] check: craft 545/599
+[hyperframes] check: craft 546/599
+[hyperframes] check: craft 547/599
+[hyperframes] check: craft 548/599
+[hyperframes] check: craft 549/599
+[hyperframes] check: craft 550/599
+[hyperframes] check: craft 551/599
+[hyperframes] check: craft 552/599
+[hyperframes] check: craft 553/599
+[hyperframes] check: craft 554/599
+[hyperframes] check: craft 555/599
+[hyperframes] check: craft 556/599
+[hyperframes] check: craft 557/599
+[hyperframes] check: craft 558/599
+[hyperframes] check: craft 559/599
+[hyperframes] check: craft 560/599
+[hyperframes] check: craft 561/599
+[hyperframes] check: craft 562/599
+[hyperframes] check: craft 563/599
+[hyperframes] check: craft 564/599
+[hyperframes] check: craft 565/599
+[hyperframes] check: craft 566/599
+[hyperframes] check: craft 567/599
+[hyperframes] check: craft 568/599
+[hyperframes] check: craft 569/599
+[hyperframes] check: craft 570/599
+[hyperframes] check: craft 571/599
+[hyperframes] check: craft 572/599
+[hyperframes] check: craft 573/599
+[hyperframes] check: craft 574/599
+[hyperframes] check: craft 575/599
+[hyperframes] check: craft 576/599
+[hyperframes] check: craft 577/599
+[hyperframes] check: craft 578/599
+[hyperframes] check: craft 579/599
+[hyperframes] check: craft 580/599
+[hyperframes] check: craft 581/599
+[hyperframes] check: craft 582/599
+[hyperframes] check: craft 583/599
+[hyperframes] check: craft 584/599
+[hyperframes] check: craft 585/599
+[hyperframes] check: craft 586/599
+[hyperframes] check: craft 587/599
+[hyperframes] check: craft 588/599
+[hyperframes] check: craft 589/599
+[hyperframes] check: craft 590/599
+[hyperframes] check: craft 591/599
+[hyperframes] check: craft 592/599
+[hyperframes] check: craft 593/599
+[hyperframes] check: craft 594/599
+[hyperframes] check: craft 595/599
+[hyperframes] check: craft 596/599
+[hyperframes] check: craft 597/599
+[hyperframes] check: craft 598/599
+[hyperframes] check: craft 599/599
+[hyperframes] check: overlap 1/23
+[hyperframes] check: overlap 2/23
+[hyperframes] check: overlap 3/23
+[hyperframes] check: overlap 4/23
+[hyperframes] check: overlap 5/23
+[hyperframes] check: overlap 6/23
+[hyperframes] check: overlap 7/23
+[hyperframes] check: overlap 8/23
+[hyperframes] check: overlap 9/23
+[hyperframes] check: overlap 10/23
+[hyperframes] check: overlap 11/23
+[hyperframes] check: overlap 12/23
+[hyperframes] check: overlap 13/23
+[hyperframes] check: overlap 14/23
+[hyperframes] check: overlap 15/23
+[hyperframes] check: overlap 16/23
+[hyperframes] check: overlap 17/23
+[hyperframes] check: overlap 18/23
+[hyperframes] check: overlap 19/23
+[hyperframes] check: overlap 20/23
+[hyperframes] check: overlap 21/23
+[hyperframes] check: overlap 22/23
+[hyperframes] check: overlap 23/23
+[hyperframes] check: checking samples
+[hyperframes] check: analyze 0/3
+[hyperframes] check: analyzing the samples
+[hyperframes] check: analyze 1/3
+[hyperframes] check: analyze 2/3
+
+Lint
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene1 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene1 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 11.28s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene1 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene1 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 11.719999999999999s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene2 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene2 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 20.272s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene2 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene2 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 20.759999999999998s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene3 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene3 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 29.855999999999998s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene4 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene4 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 38.848s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene5 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene5 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 48.224s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene5 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene5 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 48.68s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene6 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene6 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 57.168s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene7 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene7 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 65.584s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene7 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene7 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 66.03999999999999s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene8 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene8 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 74.86399999999999s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene9 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene9 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 84.65599999999999s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene10 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene10 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 94.176s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene10 .pour" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene10 .pour t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 94.176s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene11 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene11 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 104.736s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene12 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene12 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 115.52s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene12 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene12 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 116.03999999999999s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene13 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene13 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 125.808s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene13 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene13 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 126.30000000000001s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene14 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene14 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 135.632s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene14 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene14 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 136.12s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene15 .hero .head" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene15 .hero .head t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 145.3s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ gsap_repeated_fromto_without_baseline: 2 tl.fromTo() calls target "#scene15 .hero .left-arm" with no stable baseline. The last-authored fromTo "from" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene15 .hero .left-arm t=0s
+    Fix: Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 145.765s), so pre-first-tween seeks keep its "from" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them.
+  ⚠ timeline_track_too_dense: This HTML file has 16 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html [data-composition-id] t=0s
+    Fix: Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene0"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene0 t=0s
+    Fix: Move <section id="scene0"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene1"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene1 t=0s
+    Fix: Move <section id="scene1"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene2"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene2 t=0s
+    Fix: Move <section id="scene2"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene3"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene3 t=0s
+    Fix: Move <section id="scene3"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene4"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene4 t=0s
+    Fix: Move <section id="scene4"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene5"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene5 t=0s
+    Fix: Move <section id="scene5"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene6"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene6 t=0s
+    Fix: Move <section id="scene6"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene7"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene7 t=0s
+    Fix: Move <section id="scene7"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene8"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene8 t=0s
+    Fix: Move <section id="scene8"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene9"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene9 t=0s
+    Fix: Move <section id="scene9"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene10"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene10 t=0s
+    Fix: Move <section id="scene10"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene11"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene11 t=0s
+    Fix: Move <section id="scene11"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene12"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene12 t=0s
+    Fix: Move <section id="scene12"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene13"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene13 t=0s
+    Fix: Move <section id="scene13"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene14"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene14 t=0s
+    Fix: Move <section id="scene14"> and its contents into a sub-composition file and mount it with data-composition-src.
+  ⚠ nested_structure_needs_subcomposition: <section id="scene15"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.
+    /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/index.html #scene15 t=0s
+    Fix: Move <section id="scene15"> and its contents into a sub-composition file and mount it with data-composition-src.
+  0 error(s), 41 warning(s), 0 info(s)
+
+Runtime
+  ◇ 0 errors, 0 warnings
+
+Layout
+  ⚠ t=8.486, 25.457, 42.428, 59.399, 76.37, 93.341, 110.312, 127.283, 144.254s outside_safe_zone div.brand "MỖI CUỐN SÁCH · MỘT HÀNH TRÌNH" — <div> "MỖI CUỐN SÁCH · MỘT HÀNH TRÌNH" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=8.486, 25.457, 42.428, 59.399, 76.37, 93.341, 110.312, 127.283, 144.254s outside_safe_zone div.series "01 / 03" — <div> "01 / 03" is outside the safe area: TikTok (top edge), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=8.486s outside_safe_zone #scene0 > div:nth-of-type(1) "KHỞI ĐẦU · ANDALUCIA" — <div> "KHỞI ĐẦU · ANDALUCIA" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=8.486s outside_safe_zone #scene0 > h1:nth-of-type(1) "GIẤC MƠ DƯỚI GỐC CÂY" — <h1> "GIẤC MƠ DƯỚI GỐC CÂY" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=8.486s outside_safe_zone #cap0-4 "từng là phòng áo lễ." — <div> "từng là phòng áo lễ." is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=8.486s outside_safe_zone #scene0 > div:nth-of-type(7) "01 / 16" — <div> "01 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=8.486, 25.457, 42.428, 59.399, 76.37, 93.341, 110.312, 127.283, 144.254s outside_safe_zone div.footer "NHÀ GIẢ KIM · PAULO COELHO Tóm tắt & bình luận ·" — <div> "NHÀ GIẢ KIM · PAULO COELHO Tóm tắt & bình luận ·" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=25.457s outside_safe_zone #scene2 > div:nth-of-type(1) "MỘT LỜI HẸN · MỘT KHOẢN ĐỔI" — <div> "MỘT LỜI HẸN · MỘT KHOẢN ĐỔI" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=25.457s outside_safe_zone #scene2 > h1:nth-of-type(1) "LỜI GIẢI CHO GIẤC MƠ" — <h1> "LỜI GIẢI CHO GIẤC MƠ" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=25.457s outside_safe_zone #cap2-3 "vọng: lời giải tưởng như quá đơn giản so" — <div> "vọng: lời giải tưởng như quá đơn giản so" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=25.457s outside_safe_zone #scene2 > div:nth-of-type(7) "03 / 16" — <div> "03 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=42.428s outside_safe_zone #scene4 > div:nth-of-type(1) "ĐỪNG QUÊN TỰ QUYẾT ĐỊNH" — <div> "ĐỪNG QUÊN TỰ QUYẾT ĐỊNH" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=42.428s outside_safe_zone #scene4 > h1:nth-of-type(1) "DẤU HIỆU VÀ LỰA CHỌN" — <h1> "DẤU HIỆU VÀ LỰA CHỌN" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=42.428s outside_safe_zone #cap4-2 "hiệu và tặng hai viên đá để hỗ trợ" — <div> "hiệu và tặng hai viên đá để hỗ trợ" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=42.428s outside_safe_zone #scene4 > div:nth-of-type(7) "05 / 16" — <div> "05 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=59.399s outside_safe_zone #scene6 > div:nth-of-type(1) "TANGIER · MỘT NGƯỜI BẠN GIẢ" — <div> "TANGIER · MỘT NGƯỜI BẠN GIẢ" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=59.399s outside_safe_zone #scene6 > h1:nth-of-type(1) "MẤT SẠCH TIỀN" — <h1> "MẤT SẠCH TIỀN" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=59.399s outside_safe_zone #cap6-2 "Nha. Người ấy hứa giúp cậu đi tiếp, cầm" — <div> "Nha. Người ấy hứa giúp cậu đi tiếp, cầm" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=59.399s outside_safe_zone #scene6 > div:nth-of-type(7) "07 / 16" — <div> "07 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=76.37s outside_safe_zone #scene8 > div:nth-of-type(1) "CỬA HÀNG PHA LÊ TRÊN ĐỒI" — <div> "CỬA HÀNG PHA LÊ TRÊN ĐỒI" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=76.37s outside_safe_zone #scene8 > h1:nth-of-type(1) "ĐỔI CÔNG LẤY BỮA ĂN" — <h1> "ĐỔI CÔNG LẤY BỮA ĂN" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=76.37s outside_safe_zone #cap8-1 "đề nghị lau các món đồ để đổi lấy" — <div> "đề nghị lau các món đồ để đổi lấy" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=76.37s outside_safe_zone #scene8 > div:nth-of-type(7) "09 / 16" — <div> "09 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=93.341s outside_safe_zone #scene10 > div:nth-of-type(1) "BIẾN ĐIỂM KHÓ THÀNH CƠ HỘI" — <div> "BIẾN ĐIỂM KHÓ THÀNH CƠ HỘI" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=93.341s outside_safe_zone #scene10 > h1:nth-of-type(1) "MỘT TÁCH TRÀ TRÊN ĐỒI" — <h1> "MỘT TÁCH TRÀ TRÊN ĐỒI" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=93.341s outside_safe_zone #cap10-0 "Thấy người leo đồi khát nước, cậu nảy ra" — <div> "Thấy người leo đồi khát nước, cậu nảy ra" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=93.341s outside_safe_zone #scene10 > div:nth-of-type(7) "11 / 16" — <div> "11 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=110.312s outside_safe_zone #scene11 > div:nth-of-type(1) "MECCA · MỘT CHUYẾN ĐI CHƯA THỰC HIỆN" — <div> "MECCA · MỘT CHUYẾN ĐI CHƯA THỰC HIỆN" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=110.312s outside_safe_zone #scene11 > h1:nth-of-type(1) "GIẤC MƠ CỦA CHỦ TIỆM" — <h1> "GIẤC MƠ CỦA CHỦ TIỆM" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=110.312s outside_safe_zone #cap11-3 "này cho Santiago thấy có người sống nhờ giấc" — <div> "này cho Santiago thấy có người sống nhờ giấc" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=110.312s outside_safe_zone #scene11 > div:nth-of-type(7) "12 / 16" — <div> "12 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=127.283s outside_safe_zone #scene13 > div:nth-of-type(1) "TIỀN ĐÃ TRỞ LẠI · CẬU ĐÃ KHÁC" — <div> "TIỀN ĐÃ TRỞ LẠI · CẬU ĐÃ KHÁC" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=127.283s outside_safe_zone #scene13 > h1:nth-of-type(1) "ĐIỀU GÌ ĐÃ THAY ĐỔI?" — <h1> "ĐIỀU GÌ ĐÃ THAY ĐỔI?" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=127.283s outside_safe_zone #cap13-1 "ông lão nhắc cậu nhớ kho báu và lý" — <div> "ông lão nhắc cậu nhớ kho báu và lý" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=127.283s outside_safe_zone #scene13 > div:nth-of-type(7) "14 / 16" — <div> "14 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=144.254s outside_safe_zone #scene15 > div:nth-of-type(1) "PHẦN 2 · NHỮNG BÀI HỌC MỚI" — <div> "PHẦN 2 · NHỮNG BÀI HỌC MỚI" is outside the safe area: TikTok (left and top edges), Instagram Reels (top edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=144.254s outside_safe_zone #scene15 > h1:nth-of-type(1) "PHÍA TRƯỚC LÀ SA MẠC" — <h1> "PHÍA TRƯỚC LÀ SA MẠC" is outside the safe area: TikTok (left edge), YouTube Shorts (top edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=144.254s outside_safe_zone #cap15-0 "Cửa hàng pha lê đã giúp Santiago đứng dậy" — <div> "Cửa hàng pha lê đã giúp Santiago đứng dậy" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ⚠ t=144.254s outside_safe_zone #scene15 > div:nth-of-type(7) "16 / 16" — <div> "16 / 16" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).
+        Fix: Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.
+  ℹ t=8.486s container_overflow #scene0 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene0 > svg:nth-of-type(1) overflowed left 65.89px, right 51.4px, top 105.35px, bottom 11.94px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=25.457s container_overflow #scene2 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene2 > svg:nth-of-type(1) overflowed left 38.79px, right 56.41px, top 85.5px, bottom 9.7px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=42.428s container_overflow #scene4 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene4 > svg:nth-of-type(1) overflowed left 73.8px, right 56.55px, top 109.32px, bottom 21.04px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=59.399s container_overflow #scene6 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene6 > svg:nth-of-type(1) overflowed left 39.19px, right 20.7px, top 53.79px, bottom 6.09px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=76.37s container_overflow #scene8 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene8 > svg:nth-of-type(1) overflowed left 43.31px, right 35.02px, top 65.69px, bottom 12.64px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=93.341s container_overflow #scene10 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene10 > svg:nth-of-type(1) overflowed left 15.43px, right 316.55px, top 22px, bottom 4.24px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=110.312s container_overflow #scene11 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene11 > svg:nth-of-type(1) overflowed left 74.02px, right 88.33px, top 136.15px, bottom 26.2px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=127.283s container_overflow #scene13 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene13 > svg:nth-of-type(1) overflowed left 45.63px, right 31.95px, top 65.06px, bottom 12.51px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  ℹ t=144.254s container_overflow #scene15 > svg:nth-of-type(1) > g:nth-of-type(1) inside #scene15 > svg:nth-of-type(1) overflowed left 4.49px, right 6.14px, top 9.56px — Element extends outside a clipping layout container.
+        Fix: Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.
+  0 error(s), 39 warning(s), 9 info(s)
+
+Motion
+  ◇ 0 errors, 0 warnings
+
+Contrast
+  ◇ 40/40 text checks pass WCAG AA
+
+Craft
+  ⚠ line_unread: "Trong Nhà giả kim của Paulo Coelho, Santiago là" (9 words) is on screen 1.94 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap0-0 t=0s
+  ⚠ text_below_floor: Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 52 text elements stay under it for 0.5 s or more, the smallest "Tóm tắt & bình luận · Giọng AI VieNeu..." at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.
+    index.html div.footer > small:nth-of-type(1) t=0, 0, 0, 0, 0, 0, 0, 9.69, 9.69, 9.69, 18.359, 18.359, 18.359, 28.304, 28.304, 28.304, 36.974, 36.974, 36.974, 46.408, 46.408, 46.408, 55.588, 55.588, 55.588, 64.003, 64.003, 64.003, 72.928, 72.928, 72.928, 82.872, 82.872, 82.872, 92.307, 92.307, 92.307, 102.762, 102.762, 102.762, 113.471, 113.471, 113.471, 123.926, 123.926, 123.926, 133.871, 133.871, 133.871, 143.56, 143.56, 143.56s
+  ⚠ line_unread: "chàng chăn cừu thích đi đây đó. Một đêm," (9 words) is on screen 1.90 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap0-1 t=1.944s
+  ⚠ line_unread: "cậu ngủ cùng đàn cừu trong ngôi nhà thờ" (9 words) is on screen 1.90 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap0-2 t=3.841s
+  ⚠ line_unread: "đổ nát, nơi có cây sung mọc ở chỗ" (9 words) is on screen 1.90 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap0-3 t=5.738s
+  ⚠ line_unread: "Cậu lại mơ thấy một đứa trẻ dẫn mình" (9 words) is on screen 1.77 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap1-0 t=9.547s
+  ⚠ line_unread: "đến những kim tự tháp Ai Cập và nói" (9 words) is on screen 1.75 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap1-1 t=11.316s
+  ⚠ line_unread: "về kho báu. Nhưng trước khi biết chỗ chôn" (9 words) is on screen 1.74 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap1-2 t=13.069s
+  ⚠ line_unread: "cụ thể, cậu tỉnh giấc. Giấc mơ ấy khiến" (9 words) is on screen 1.77 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap1-3 t=14.806s
+  ⚠ line_unread: "Santiago tìm một bà lão giải mộng. Bà bảo" (9 words) is on screen 1.96 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap2-0 t=18.343s
+  ⚠ line_unread: "cậu đến Ai Cập và muốn nhận một phần" (9 words) is on screen 1.94 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap2-1 t=20.303s
+  ⚠ line_unread: "mười kho báu nếu cậu tìm thấy. Cậu thất" (9 words) is on screen 1.96 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap2-2 t=22.248s
+  ⚠ line_unread: "vọng: lời giải tưởng như quá đơn giản so" (9 words) is on screen 1.93 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap2-3 t=24.208s
+  ⚠ line_unread: "Sau đó, cậu gặp một ông lão tự xưng" (9 words) is on screen 1.77 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap3-0 t=28.113s
+  ⚠ line_unread: "là vua xứ Salem. Ông nói về Vận mệnh" (9 words) is on screen 1.75 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap3-1 t=29.882s
+  ⚠ line_unread: "cá nhân, điều mỗi người thật lòng muốn thực" (9 words) is on screen 1.80 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap3-2 t=31.635s
+  ⚠ line_unread: "hiện, và nhận ra ước muốn đang bị Santiago" (9 words) is on screen 1.77 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap3-3 t=33.436s
+  ⚠ line_unread: "Đổi lấy một phần mười đàn cừu, ông lão" (9 words) is on screen 1.90 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap4-0 t=36.974s
+  ⚠ line_unread: "chỉ cho cậu cách chú ý đến những dấu" (9 words) is on screen 1.90 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap4-1 t=38.871s
+  ⚠ line_unread: "hiệu và tặng hai viên đá để hỗ trợ" (9 words) is on screen 1.88 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap4-2 t=40.767s
+  ⚠ line_unread: "khi phân vân. Nhưng việc lựa chọn con đường" (9 words) is on screen 1.90 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap4-3 t=42.648s
+  ⚠ line_unread: "Santiago bán số cừu còn lại rồi vượt biển" (9 words) is on screen 1.83 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap5-0 t=46.408s
+  ⚠ line_unread: "sang Bắc Phi. Cậu bỏ lại công việc mình" (9 words) is on screen 1.83 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap5-1 t=48.241s
+  ⚠ line_unread: "hiểu rõ, những lối đi quen và cả mong" (9 words) is on screen 1.83 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap5-2 t=50.074s
+  ⚠ line_unread: "chờ được gặp lại cô con gái nhà buôn" (9 words) is on screen 1.80 s (±0.01 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap5-3 t=51.906s
+  ⚠ line_unread: "Ở Tangier, không biết tiếng địa phương, cậu tin" (9 words) is on screen 1.79 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap6-0 t=55.588s
+  ⚠ line_unread: "một người thanh niên nói được tiếng Tây Ban" (9 words) is on screen 1.53 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap6-1 t=57.373s
+  ⚠ line_unread: "Nha. Người ấy hứa giúp cậu đi tiếp, cầm" (9 words) is on screen 1.79 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap6-2 t=58.903s
+  ⚠ line_unread: "tiền của cậu rồi biến mất giữa khu chợ" (9 words) is on screen 1.53 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap6-3 t=60.688s
+  ⚠ line_unread: "Một mình ở xứ lạ, Santiago đau khổ và" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap7-0 t=64.003s
+  ⚠ line_unread: "muốn quay về. Rồi cậu nhớ lời ông lão:" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap7-1 t=65.788s
+  ⚠ line_unread: "mình có thể xem bản thân là người vừa" (9 words) is on screen 1.79 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap7-2 t=67.573s
+  ⚠ line_unread: "bị cướp, hoặc một người đang trên hành trình" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap7-3 t=69.358s
+  ⚠ line_unread: "Cậu đến một cửa hàng pha lê vắng khách," (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap8-0 t=72.928s
+  ⚠ line_unread: "đề nghị lau các món đồ để đổi lấy" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap8-1 t=74.968s
+  ⚠ line_unread: "bữa ăn. Khi khách mua hàng xuất hiện, người" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap8-2 t=77.007s
+  ⚠ line_unread: "chủ nhận cậu vào làm. Santiago bắt đầu tính" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap8-3 t=79.047s
+  ⚠ line_unread: "chuyện kiếm tiền mua lại đàn cừu." (7 words) is on screen 1.79 s (±0.13 s), under its 1.95 s floor: hold it about 0.5 s + 0.3 s a word (2.60 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap8-4 t=81.087s
+  ⚠ line_unread: "Cậu đề nghị đặt kệ trưng bày ngoài cửa" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap9-0 t=82.872s
+  ⚠ line_unread: "để người qua đường dễ nhìn thấy. Chủ tiệm" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap9-1 t=84.912s
+  ⚠ line_unread: "sợ đồ dễ vỡ, nhưng rồi đồng ý. Việc" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap9-2 t=86.697s
+  ⚠ line_unread: "kinh doanh khá lên, và Santiago tiếp tục tìm" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap9-3 t=88.482s
+  ⚠ line_unread: "Thấy người leo đồi khát nước, cậu nảy ra" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap10-0 t=92.307s
+  ⚠ line_unread: "ý bán trà trong cốc pha lê. Khách không" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap10-1 t=94.347s
+  ⚠ line_unread: "chỉ uống trà mà còn mua những chiếc cốc" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap10-2 t=96.387s
+  ⚠ line_unread: "đẹp. Cửa hàng phát triển, còn Santiago học được" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap10-3 t=98.427s
+  ⚠ line_unread: "Người chủ cũng có một giấc mơ: hành hương" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap11-0 t=102.762s
+  ⚠ line_unread: "đến Mecca. Nhưng ông sợ rằng thực hiện xong," (9 words) is on screen 2.29 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap11-1 t=104.802s
+  ⚠ line_unread: "mình sẽ mất điều để mong đợi. Cuộc gặp" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap11-2 t=107.096s
+  ⚠ line_unread: "này cho Santiago thấy có người sống nhờ giấc" (9 words) is on screen 2.30 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap11-3 t=109.136s
+  ⚠ line_unread: "mơ mà vẫn không dám bước tới nó." (8 words) is on screen 2.04 s (±0.13 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap11-4 t=111.431s
+  ⚠ line_unread: "Sau gần một năm làm việc, Santiago đã có" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap12-0 t=113.471s
+  ⚠ line_unread: "đủ tiền để trở về và mua một đàn" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap12-1 t=115.256s
+  ⚠ line_unread: "cừu lớn hơn trước. Cậu từng coi đó là" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap12-2 t=117.041s
+  ⚠ line_unread: "mục tiêu. Nhưng giờ đây, việc trở lại cuộc" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap12-3 t=118.826s
+  ⚠ line_unread: "sống cũ không còn khiến cậu hoàn toàn thỏa" (9 words) is on screen 1.53 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap12-4 t=120.611s
+  ⚠ line_unread: "Khi thu xếp hành lý, hai viên đá của" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap13-0 t=123.926s
+  ⚠ line_unread: "ông lão nhắc cậu nhớ kho báu và lý" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap13-1 t=125.966s
+  ⚠ line_unread: "do mình lên đường. Cậu hiểu rằng nghề chăn" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap13-2 t=128.006s
+  ⚠ line_unread: "cừu vẫn có thể quay lại, còn cơ hội" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap13-3 t=129.791s
+  ⚠ line_unread: "đi tiếp thì đang ở ngay trước mặt." (8 words) is on screen 2.04 s (±0.13 s), under its 2.17 s floor: hold it about 0.5 s + 0.3 s a word (2.90 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap13-4 t=131.831s
+  ⚠ line_unread: "Santiago quyết định tiếp tục đến Ai Cập và" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap14-0 t=133.871s
+  ⚠ line_unread: "tìm một đoàn lữ hành vượt sa mạc. Phần" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap14-1 t=135.656s
+  ⚠ line_unread: "đầu khép lại ở lựa chọn này: cậu không" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap14-2 t=137.695s
+  ⚠ line_unread: "còn chỉ nghe lời người khác, mà đã có" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap14-3 t=139.735s
+  ⚠ line_unread: "kinh nghiệm để tự chọn con đường của mình." (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap14-4 t=141.52s
+  ⚠ line_unread: "Cửa hàng pha lê đã giúp Santiago đứng dậy" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap15-0 t=143.56s
+  ⚠ line_unread: "sau thất bại, nhưng chưa đưa cậu đến kho" (9 words) is on screen 2.04 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap15-1 t=145.345s
+  ⚠ line_unread: "báu. Trong phần hai, hành trình qua sa mạc" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap15-2 t=147.385s
+  ⚠ line_unread: "sẽ đặt cậu trước những thử thách và những" (9 words) is on screen 1.78 s (±0.13 s), under its 2.40 s floor: hold it about 0.5 s + 0.3 s a word (3.20 s here) before it leaves or changes; see references/motion.md.
+    index.html #cap15-3 t=149.17s
+  ⚠ line_unread: The film's last line "người thầy mới." (3 words) is on screen 1.91 s (±0.13 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md.
+    index.html #cap15-4 t=150.955s
+  0 error(s), 71 warning(s), 0 info(s)
+
+Audio
+  ◇ 0 errors, 0 warnings
+
+Snapshots
+  ◇ disabled
+
+◇  Check passed
+Report: /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/.hyperframes/artifacts/checks/0c504c8e-0d20-42ac-b041-386ead6acb29.json
+Revision: 893ac2e9-d722-4744-a120-f22e0528258c (recorded-revision)
+
+◆  Rendering project → /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/output.mp4
+   30fps · looks (CRF 16) · 2 workers
+   GPU: browser GPU (auto-detect)
+
+
+  Lint: 0 error(s), 41 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+
+Checking browser...
+Browser: cache
+[INFO] [Render] Pipeline started {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","platform":"linux","arch":"x64","nodeVersion":"v24.22.3","fps":{"num":30,"den":1},"format":"mp4","quality":"standard","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeout":300000,"browserTimeout":120000,"pageNavigationTimeout":60000,"playerReadyTimeout":45000}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"pipeline","status":"checkpoint","elapsedMs":3,"message":"started","format":"mp4","quality":"standard","browserGpuMode":"auto","forceScreenshot":false,"protocolTimeoutMs":300000,"pageNavigationTimeoutMs":60000,"playerReadyTimeoutMs":45000,"requestedWorkers":2}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"compile","status":"start","elapsedMs":5,"needsAlpha":false}
+  █░░░░░░░░░░░░░░░░░░░░░░░░  5%  Compiling composition
+@hf-progress {"code":"compile","pct":5}
+[INFO] [Compiler] Fetched 11 font face(s) for "Inter" from Google Fonts (cached to /home/huybq1/.cache/hyperframes/fonts/inter)
+[INFO] [Compiler] Injected deterministic @font-face rules for 1 requested font families
+[INFO] Compiled composition metadata {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","entryFile":"index.html","staticDuration":152.74,"width":1080,"height":1920,"videoCount":0,"audioCount":1,"renderModeHints":{"recommendScreenshot":false,"reasons":[]}}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"compile","status":"end","elapsedMs":666,"durationMs":661,"needsAlpha":false}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"compile","status":"checkpoint","elapsedMs":667,"message":"composition metadata resolved","width":1080,"height":1920,"videoCount":0,"audioCount":1,"imageCount":0,"deviceScaleFactor":1,"forceScreenshot":false,"compositionHash":"faf8df92c3ba4513"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"browser_probe","status":"start","elapsedMs":668,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"browser_probe","status":"end","elapsedMs":770,"durationMs":102,"forceScreenshot":false,"stagePhase":"calibrating"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"browser_probe","status":"checkpoint","elapsedMs":772,"message":"duration resolved","durationSeconds":152.74,"totalFrames":4583,"compositionHash":"faf8df92c3ba4513","beginFrameStalled":false}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"video_extract","status":"start","elapsedMs":772,"videoCount":0}
+  ██░░░░░░░░░░░░░░░░░░░░░░░  10%  Extracting video frames
+@hf-progress {"code":"extract_video","pct":10}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"video_extract","status":"end","elapsedMs":773,"durationMs":1,"videoCount":0}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"video_extract","status":"checkpoint","elapsedMs":790,"message":"frames resolved","videoCount":0,"extractedVideoCount":0,"totalFramesExtracted":0,"maxFramesPerVideo":0,"avgFramesPerExtractedVideo":null,"vfrPreflightCount":null,"vfrPreflightMs":null,"cacheHits":null,"cacheMisses":null,"transientRetries":null,"minVideoFrameCoverageRatio":null,"authoredTimedClipCount":18}
+[INFO] [Render] No HDR sources detected, rendering SDR {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"hdr_detection","status":"checkpoint","elapsedMs":791,"message":"resolved","requestedHdrMode":"auto","effectiveHdr":"sdr","nativeHdrVideoCount":0,"nativeHdrImageCount":0}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"audio_process","status":"start","elapsedMs":791,"audioCount":1}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"file_server","status":"start","elapsedMs":792,"reused":false}
+  █████░░░░░░░░░░░░░░░░░░░░  20%  Processing audio tracks
+@hf-progress {"code":"process_audio","pct":20}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"file_server","status":"end","elapsedMs":797,"durationMs":4}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Checking browser GPU
+@hf-progress {"code":"start_browsers","pct":25}
+[hyperframes] browserGpuMode probe → software (WebGL unavailable)
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting frame capture
+@hf-progress {"code":"start_browsers","pct":25}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_calibration","status":"checkpoint","elapsedMs":1081,"message":"skipped","requestedWorkers":2,"totalFrames":4583,"htmlInCanvasDetected":false,"lowMemoryMode":false,"deInversionEligible":false,"deParallelRouterEligible":false}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"worker_resolution","status":"checkpoint","elapsedMs":1082,"message":"resolved","workerCount":2}
+[INFO] [Render] Parallel beginframe capture will stream to the encoder (interleaved, 2 workers) instead of the disk path. Set HF_CAPTURE_PARALLEL_STREAM=false to disable. {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"worker_resolution","status":"checkpoint","elapsedMs":1082,"message":"parallel beginframe capture routed to streaming"}
+[INFO] streaming-encode gate {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","enabled":true,"reason":"parallel_forced","configFlag":true,"durationCapEnabled":false,"outputFormat":"mp4","workerCount":2,"durationSeconds":152.74,"maxDurationSeconds":240}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_strategy","status":"checkpoint","elapsedMs":1083,"message":"resolved","workerCount":2,"forceScreenshot":false,"captureBeyondViewport":null,"useStreamingEncode":true,"useLayeredComposite":false,"usePageSideCompositing":false,"hasHdrContent":false,"hasShaderTransitions":false,"isPngSequence":false}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_streaming","status":"start","elapsedMs":1083,"stagePhase":"capturing","workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":0,"captureMode":"beginframe","captureOperation":"beginFrame"}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":0,"phase":"browser_launch","browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"unknown","canvasDrawElement":"unknown","gpuBackend":"unknown"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (0/2 ready)
+@hf-progress {"code":"start_browsers","done":0,"total":2,"pct":25}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":0,"phase":"browser_probe","browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"unknown","canvasDrawElement":"unknown","gpuBackend":"unknown"}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":0,"phase":"session_init","browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"HeadlessChrome/158.0.8127.88","canvasDrawElement":"unknown","gpuBackend":"unknown"}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":1,"phase":"browser_launch","browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"unknown","canvasDrawElement":"unknown","gpuBackend":"unknown"}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":0,"phase":"frame_capture","frameIndex":0,"browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"HeadlessChrome/158.0.8127.88","canvasDrawElement":false,"gpuBackend":"unknown"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Starting browsers (1/2 ready)
+@hf-progress {"code":"start_browsers","done":1,"total":2,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 1/4583 (2 workers)
+@hf-progress {"code":"capture","done":1,"total":4583,"pct":25}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":1,"phase":"browser_probe","browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"unknown","canvasDrawElement":"unknown","gpuBackend":"unknown"}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":1,"phase":"session_init","browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"HeadlessChrome/158.0.8127.88","canvasDrawElement":"unknown","gpuBackend":"unknown"}
+[INFO] [Render] Parallel capture worker phase {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","workerId":1,"phase":"frame_capture","frameIndex":1,"browserExecutable":"/home/huybq1/.cache/hyperframes/chrome/chrome-headless-shell/linux-158.0.8127.88/chrome-headless-shell-linux64/chrome-headless-shell","browserVersion":"HeadlessChrome/158.0.8127.88","canvasDrawElement":false,"gpuBackend":"unknown"}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 2/4583 (2 workers)
+@hf-progress {"code":"capture","done":2,"total":4583,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 13/4583 (2 workers)
+@hf-progress {"code":"capture","done":13,"total":4583,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 21/4583 (2 workers)
+@hf-progress {"code":"capture","done":21,"total":4583,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 29/4583 (2 workers)
+@hf-progress {"code":"capture","done":29,"total":4583,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  25%  Streaming frame 37/4583 (2 workers)
+@hf-progress {"code":"capture","done":37,"total":4583,"pct":25}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 44/4583 (2 workers)
+@hf-progress {"code":"capture","done":44,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 51/4583 (2 workers)
+@hf-progress {"code":"capture","done":51,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 56/4583 (2 workers)
+@hf-progress {"code":"capture","done":56,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 63/4583 (2 workers)
+@hf-progress {"code":"capture","done":63,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 70/4583 (2 workers)
+@hf-progress {"code":"capture","done":70,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 77/4583 (2 workers)
+@hf-progress {"code":"capture","done":77,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 83/4583 (2 workers)
+@hf-progress {"code":"capture","done":83,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 90/4583 (2 workers)
+@hf-progress {"code":"capture","done":90,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 97/4583 (2 workers)
+@hf-progress {"code":"capture","done":97,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 104/4583 (2 workers)
+@hf-progress {"code":"capture","done":104,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 110/4583 (2 workers)
+@hf-progress {"code":"capture","done":110,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 117/4583 (2 workers)
+@hf-progress {"code":"capture","done":117,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  26%  Streaming frame 124/4583 (2 workers)
+@hf-progress {"code":"capture","done":124,"total":4583,"pct":26}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 131/4583 (2 workers)
+@hf-progress {"code":"capture","done":131,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 138/4583 (2 workers)
+@hf-progress {"code":"capture","done":138,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 146/4583 (2 workers)
+@hf-progress {"code":"capture","done":146,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 154/4583 (2 workers)
+@hf-progress {"code":"capture","done":154,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 162/4583 (2 workers)
+@hf-progress {"code":"capture","done":162,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 169/4583 (2 workers)
+@hf-progress {"code":"capture","done":169,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 176/4583 (2 workers)
+@hf-progress {"code":"capture","done":176,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 183/4583 (2 workers)
+@hf-progress {"code":"capture","done":183,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 190/4583 (2 workers)
+@hf-progress {"code":"capture","done":190,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 196/4583 (2 workers)
+@hf-progress {"code":"capture","done":196,"total":4583,"pct":27}
+  ██████░░░░░░░░░░░░░░░░░░░  27%  Streaming frame 203/4583 (2 workers)
+@hf-progress {"code":"capture","done":203,"total":4583,"pct":27}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 210/4583 (2 workers)
+@hf-progress {"code":"capture","done":210,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 217/4583 (2 workers)
+@hf-progress {"code":"capture","done":217,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 224/4583 (2 workers)
+@hf-progress {"code":"capture","done":224,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 231/4583 (2 workers)
+@hf-progress {"code":"capture","done":231,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 238/4583 (2 workers)
+@hf-progress {"code":"capture","done":238,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 246/4583 (2 workers)
+@hf-progress {"code":"capture","done":246,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 251/4583 (2 workers)
+@hf-progress {"code":"capture","done":251,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 259/4583 (2 workers)
+@hf-progress {"code":"capture","done":259,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 267/4583 (2 workers)
+@hf-progress {"code":"capture","done":267,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 275/4583 (2 workers)
+@hf-progress {"code":"capture","done":275,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 283/4583 (2 workers)
+@hf-progress {"code":"capture","done":283,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  28%  Streaming frame 291/4583 (2 workers)
+@hf-progress {"code":"capture","done":291,"total":4583,"pct":28}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 299/4583 (2 workers)
+@hf-progress {"code":"capture","done":299,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 307/4583 (2 workers)
+@hf-progress {"code":"capture","done":307,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 314/4583 (2 workers)
+@hf-progress {"code":"capture","done":314,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 322/4583 (2 workers)
+@hf-progress {"code":"capture","done":322,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 330/4583 (2 workers)
+@hf-progress {"code":"capture","done":330,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 338/4583 (2 workers)
+@hf-progress {"code":"capture","done":338,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 345/4583 (2 workers)
+@hf-progress {"code":"capture","done":345,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 352/4583 (2 workers)
+@hf-progress {"code":"capture","done":352,"total":4583,"pct":29}
+[INFO] [audio] phases {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","prepare":312,"groups":0,"mix":126,"master":0,"encode":2624,"guard":12391}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"audio_process","status":"end","elapsedMs":16246,"durationMs":15455,"audioCount":1}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 360/4583 (2 workers)
+@hf-progress {"code":"capture","done":360,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  29%  Streaming frame 368/4583 (2 workers)
+@hf-progress {"code":"capture","done":368,"total":4583,"pct":29}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 376/4583 (2 workers)
+@hf-progress {"code":"capture","done":376,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 384/4583 (2 workers)
+@hf-progress {"code":"capture","done":384,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 391/4583 (2 workers)
+@hf-progress {"code":"capture","done":391,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 398/4583 (2 workers)
+@hf-progress {"code":"capture","done":398,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 406/4583 (2 workers)
+@hf-progress {"code":"capture","done":406,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 414/4583 (2 workers)
+@hf-progress {"code":"capture","done":414,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 421/4583 (2 workers)
+@hf-progress {"code":"capture","done":421,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 429/4583 (2 workers)
+@hf-progress {"code":"capture","done":429,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 437/4583 (2 workers)
+@hf-progress {"code":"capture","done":437,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 445/4583 (2 workers)
+@hf-progress {"code":"capture","done":445,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  30%  Streaming frame 453/4583 (2 workers)
+@hf-progress {"code":"capture","done":453,"total":4583,"pct":30}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 461/4583 (2 workers)
+@hf-progress {"code":"capture","done":461,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 468/4583 (2 workers)
+@hf-progress {"code":"capture","done":468,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 475/4583 (2 workers)
+@hf-progress {"code":"capture","done":475,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 483/4583 (2 workers)
+@hf-progress {"code":"capture","done":483,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 491/4583 (2 workers)
+@hf-progress {"code":"capture","done":491,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 499/4583 (2 workers)
+@hf-progress {"code":"capture","done":499,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 507/4583 (2 workers)
+@hf-progress {"code":"capture","done":507,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 514/4583 (2 workers)
+@hf-progress {"code":"capture","done":514,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 522/4583 (2 workers)
+@hf-progress {"code":"capture","done":522,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 530/4583 (2 workers)
+@hf-progress {"code":"capture","done":530,"total":4583,"pct":31}
+  ███████░░░░░░░░░░░░░░░░░░  31%  Streaming frame 538/4583 (2 workers)
+@hf-progress {"code":"capture","done":538,"total":4583,"pct":31}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 546/4583 (2 workers)
+@hf-progress {"code":"capture","done":546,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 554/4583 (2 workers)
+@hf-progress {"code":"capture","done":554,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 562/4583 (2 workers)
+@hf-progress {"code":"capture","done":562,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 569/4583 (2 workers)
+@hf-progress {"code":"capture","done":569,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 578/4583 (2 workers)
+@hf-progress {"code":"capture","done":578,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 586/4583 (2 workers)
+@hf-progress {"code":"capture","done":586,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 594/4583 (2 workers)
+@hf-progress {"code":"capture","done":594,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 602/4583 (2 workers)
+@hf-progress {"code":"capture","done":602,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 610/4583 (2 workers)
+@hf-progress {"code":"capture","done":610,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  32%  Streaming frame 618/4583 (2 workers)
+@hf-progress {"code":"capture","done":618,"total":4583,"pct":32}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 626/4583 (2 workers)
+@hf-progress {"code":"capture","done":626,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 634/4583 (2 workers)
+@hf-progress {"code":"capture","done":634,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 642/4583 (2 workers)
+@hf-progress {"code":"capture","done":642,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 650/4583 (2 workers)
+@hf-progress {"code":"capture","done":650,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 657/4583 (2 workers)
+@hf-progress {"code":"capture","done":657,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 664/4583 (2 workers)
+@hf-progress {"code":"capture","done":664,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 671/4583 (2 workers)
+@hf-progress {"code":"capture","done":671,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 679/4583 (2 workers)
+@hf-progress {"code":"capture","done":679,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 686/4583 (2 workers)
+@hf-progress {"code":"capture","done":686,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 693/4583 (2 workers)
+@hf-progress {"code":"capture","done":693,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 700/4583 (2 workers)
+@hf-progress {"code":"capture","done":700,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  33%  Streaming frame 708/4583 (2 workers)
+@hf-progress {"code":"capture","done":708,"total":4583,"pct":33}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 716/4583 (2 workers)
+@hf-progress {"code":"capture","done":716,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 723/4583 (2 workers)
+@hf-progress {"code":"capture","done":723,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 731/4583 (2 workers)
+@hf-progress {"code":"capture","done":731,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 739/4583 (2 workers)
+@hf-progress {"code":"capture","done":739,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 747/4583 (2 workers)
+@hf-progress {"code":"capture","done":747,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 754/4583 (2 workers)
+@hf-progress {"code":"capture","done":754,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 761/4583 (2 workers)
+@hf-progress {"code":"capture","done":761,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 769/4583 (2 workers)
+@hf-progress {"code":"capture","done":769,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 777/4583 (2 workers)
+@hf-progress {"code":"capture","done":777,"total":4583,"pct":34}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_streaming","status":"checkpoint","elapsedMs":31084,"message":"stage still running","stagePhase":"capturing","workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":782,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":1,"stageElapsedMs":30001}
+  ████████░░░░░░░░░░░░░░░░░  34%  Streaming frame 785/4583 (2 workers)
+@hf-progress {"code":"capture","done":785,"total":4583,"pct":34}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 793/4583 (2 workers)
+@hf-progress {"code":"capture","done":793,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 801/4583 (2 workers)
+@hf-progress {"code":"capture","done":801,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 809/4583 (2 workers)
+@hf-progress {"code":"capture","done":809,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 817/4583 (2 workers)
+@hf-progress {"code":"capture","done":817,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 826/4583 (2 workers)
+@hf-progress {"code":"capture","done":826,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 835/4583 (2 workers)
+@hf-progress {"code":"capture","done":835,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 844/4583 (2 workers)
+@hf-progress {"code":"capture","done":844,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 852/4583 (2 workers)
+@hf-progress {"code":"capture","done":852,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 860/4583 (2 workers)
+@hf-progress {"code":"capture","done":860,"total":4583,"pct":35}
+  ████████░░░░░░░░░░░░░░░░░  35%  Streaming frame 868/4583 (2 workers)
+@hf-progress {"code":"capture","done":868,"total":4583,"pct":35}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 876/4583 (2 workers)
+@hf-progress {"code":"capture","done":876,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 884/4583 (2 workers)
+@hf-progress {"code":"capture","done":884,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 891/4583 (2 workers)
+@hf-progress {"code":"capture","done":891,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 898/4583 (2 workers)
+@hf-progress {"code":"capture","done":898,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 906/4583 (2 workers)
+@hf-progress {"code":"capture","done":906,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 913/4583 (2 workers)
+@hf-progress {"code":"capture","done":913,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 920/4583 (2 workers)
+@hf-progress {"code":"capture","done":920,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 927/4583 (2 workers)
+@hf-progress {"code":"capture","done":927,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 934/4583 (2 workers)
+@hf-progress {"code":"capture","done":934,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 941/4583 (2 workers)
+@hf-progress {"code":"capture","done":941,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 949/4583 (2 workers)
+@hf-progress {"code":"capture","done":949,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  36%  Streaming frame 957/4583 (2 workers)
+@hf-progress {"code":"capture","done":957,"total":4583,"pct":36}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 965/4583 (2 workers)
+@hf-progress {"code":"capture","done":965,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 974/4583 (2 workers)
+@hf-progress {"code":"capture","done":974,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 982/4583 (2 workers)
+@hf-progress {"code":"capture","done":982,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 990/4583 (2 workers)
+@hf-progress {"code":"capture","done":990,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 998/4583 (2 workers)
+@hf-progress {"code":"capture","done":998,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 1006/4583 (2 workers)
+@hf-progress {"code":"capture","done":1006,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 1014/4583 (2 workers)
+@hf-progress {"code":"capture","done":1014,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 1021/4583 (2 workers)
+@hf-progress {"code":"capture","done":1021,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 1029/4583 (2 workers)
+@hf-progress {"code":"capture","done":1029,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  37%  Streaming frame 1037/4583 (2 workers)
+@hf-progress {"code":"capture","done":1037,"total":4583,"pct":37}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1045/4583 (2 workers)
+@hf-progress {"code":"capture","done":1045,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1052/4583 (2 workers)
+@hf-progress {"code":"capture","done":1052,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1060/4583 (2 workers)
+@hf-progress {"code":"capture","done":1060,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1068/4583 (2 workers)
+@hf-progress {"code":"capture","done":1068,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1075/4583 (2 workers)
+@hf-progress {"code":"capture","done":1075,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1083/4583 (2 workers)
+@hf-progress {"code":"capture","done":1083,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1091/4583 (2 workers)
+@hf-progress {"code":"capture","done":1091,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1099/4583 (2 workers)
+@hf-progress {"code":"capture","done":1099,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1107/4583 (2 workers)
+@hf-progress {"code":"capture","done":1107,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1115/4583 (2 workers)
+@hf-progress {"code":"capture","done":1115,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  38%  Streaming frame 1123/4583 (2 workers)
+@hf-progress {"code":"capture","done":1123,"total":4583,"pct":38}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1131/4583 (2 workers)
+@hf-progress {"code":"capture","done":1131,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1139/4583 (2 workers)
+@hf-progress {"code":"capture","done":1139,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1147/4583 (2 workers)
+@hf-progress {"code":"capture","done":1147,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1155/4583 (2 workers)
+@hf-progress {"code":"capture","done":1155,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1163/4583 (2 workers)
+@hf-progress {"code":"capture","done":1163,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1172/4583 (2 workers)
+@hf-progress {"code":"capture","done":1172,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1180/4583 (2 workers)
+@hf-progress {"code":"capture","done":1180,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1188/4583 (2 workers)
+@hf-progress {"code":"capture","done":1188,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1196/4583 (2 workers)
+@hf-progress {"code":"capture","done":1196,"total":4583,"pct":39}
+  █████████░░░░░░░░░░░░░░░░  39%  Streaming frame 1204/4583 (2 workers)
+@hf-progress {"code":"capture","done":1204,"total":4583,"pct":39}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1212/4583 (2 workers)
+@hf-progress {"code":"capture","done":1212,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1220/4583 (2 workers)
+@hf-progress {"code":"capture","done":1220,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1228/4583 (2 workers)
+@hf-progress {"code":"capture","done":1228,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1236/4583 (2 workers)
+@hf-progress {"code":"capture","done":1236,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1244/4583 (2 workers)
+@hf-progress {"code":"capture","done":1244,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1252/4583 (2 workers)
+@hf-progress {"code":"capture","done":1252,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1260/4583 (2 workers)
+@hf-progress {"code":"capture","done":1260,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1268/4583 (2 workers)
+@hf-progress {"code":"capture","done":1268,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1276/4583 (2 workers)
+@hf-progress {"code":"capture","done":1276,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  40%  Streaming frame 1284/4583 (2 workers)
+@hf-progress {"code":"capture","done":1284,"total":4583,"pct":40}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1292/4583 (2 workers)
+@hf-progress {"code":"capture","done":1292,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1300/4583 (2 workers)
+@hf-progress {"code":"capture","done":1300,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1308/4583 (2 workers)
+@hf-progress {"code":"capture","done":1308,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1316/4583 (2 workers)
+@hf-progress {"code":"capture","done":1316,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1324/4583 (2 workers)
+@hf-progress {"code":"capture","done":1324,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1332/4583 (2 workers)
+@hf-progress {"code":"capture","done":1332,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1341/4583 (2 workers)
+@hf-progress {"code":"capture","done":1341,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1349/4583 (2 workers)
+@hf-progress {"code":"capture","done":1349,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1356/4583 (2 workers)
+@hf-progress {"code":"capture","done":1356,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1364/4583 (2 workers)
+@hf-progress {"code":"capture","done":1364,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  41%  Streaming frame 1372/4583 (2 workers)
+@hf-progress {"code":"capture","done":1372,"total":4583,"pct":41}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1380/4583 (2 workers)
+@hf-progress {"code":"capture","done":1380,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1388/4583 (2 workers)
+@hf-progress {"code":"capture","done":1388,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1396/4583 (2 workers)
+@hf-progress {"code":"capture","done":1396,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1405/4583 (2 workers)
+@hf-progress {"code":"capture","done":1405,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1413/4583 (2 workers)
+@hf-progress {"code":"capture","done":1413,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1421/4583 (2 workers)
+@hf-progress {"code":"capture","done":1421,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1429/4583 (2 workers)
+@hf-progress {"code":"capture","done":1429,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1437/4583 (2 workers)
+@hf-progress {"code":"capture","done":1437,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1445/4583 (2 workers)
+@hf-progress {"code":"capture","done":1445,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  42%  Streaming frame 1453/4583 (2 workers)
+@hf-progress {"code":"capture","done":1453,"total":4583,"pct":42}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1461/4583 (2 workers)
+@hf-progress {"code":"capture","done":1461,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1469/4583 (2 workers)
+@hf-progress {"code":"capture","done":1469,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1477/4583 (2 workers)
+@hf-progress {"code":"capture","done":1477,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1486/4583 (2 workers)
+@hf-progress {"code":"capture","done":1486,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1494/4583 (2 workers)
+@hf-progress {"code":"capture","done":1494,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1502/4583 (2 workers)
+@hf-progress {"code":"capture","done":1502,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1510/4583 (2 workers)
+@hf-progress {"code":"capture","done":1510,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1518/4583 (2 workers)
+@hf-progress {"code":"capture","done":1518,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1527/4583 (2 workers)
+@hf-progress {"code":"capture","done":1527,"total":4583,"pct":43}
+  ██████████░░░░░░░░░░░░░░░  43%  Streaming frame 1535/4583 (2 workers)
+@hf-progress {"code":"capture","done":1535,"total":4583,"pct":43}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1544/4583 (2 workers)
+@hf-progress {"code":"capture","done":1544,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1552/4583 (2 workers)
+@hf-progress {"code":"capture","done":1552,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1560/4583 (2 workers)
+@hf-progress {"code":"capture","done":1560,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1567/4583 (2 workers)
+@hf-progress {"code":"capture","done":1567,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1574/4583 (2 workers)
+@hf-progress {"code":"capture","done":1574,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1582/4583 (2 workers)
+@hf-progress {"code":"capture","done":1582,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1590/4583 (2 workers)
+@hf-progress {"code":"capture","done":1590,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1598/4583 (2 workers)
+@hf-progress {"code":"capture","done":1598,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1607/4583 (2 workers)
+@hf-progress {"code":"capture","done":1607,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1616/4583 (2 workers)
+@hf-progress {"code":"capture","done":1616,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  44%  Streaming frame 1624/4583 (2 workers)
+@hf-progress {"code":"capture","done":1624,"total":4583,"pct":44}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1632/4583 (2 workers)
+@hf-progress {"code":"capture","done":1632,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1640/4583 (2 workers)
+@hf-progress {"code":"capture","done":1640,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1649/4583 (2 workers)
+@hf-progress {"code":"capture","done":1649,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1657/4583 (2 workers)
+@hf-progress {"code":"capture","done":1657,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1664/4583 (2 workers)
+@hf-progress {"code":"capture","done":1664,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1672/4583 (2 workers)
+@hf-progress {"code":"capture","done":1672,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1680/4583 (2 workers)
+@hf-progress {"code":"capture","done":1680,"total":4583,"pct":45}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_streaming","status":"checkpoint","elapsedMs":61085,"message":"stage still running","stagePhase":"capturing","workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":1681,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":2,"stageElapsedMs":60002}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1688/4583 (2 workers)
+@hf-progress {"code":"capture","done":1688,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1696/4583 (2 workers)
+@hf-progress {"code":"capture","done":1696,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  45%  Streaming frame 1704/4583 (2 workers)
+@hf-progress {"code":"capture","done":1704,"total":4583,"pct":45}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1712/4583 (2 workers)
+@hf-progress {"code":"capture","done":1712,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1720/4583 (2 workers)
+@hf-progress {"code":"capture","done":1720,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1728/4583 (2 workers)
+@hf-progress {"code":"capture","done":1728,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1736/4583 (2 workers)
+@hf-progress {"code":"capture","done":1736,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1744/4583 (2 workers)
+@hf-progress {"code":"capture","done":1744,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1752/4583 (2 workers)
+@hf-progress {"code":"capture","done":1752,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1760/4583 (2 workers)
+@hf-progress {"code":"capture","done":1760,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1769/4583 (2 workers)
+@hf-progress {"code":"capture","done":1769,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1777/4583 (2 workers)
+@hf-progress {"code":"capture","done":1777,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  46%  Streaming frame 1785/4583 (2 workers)
+@hf-progress {"code":"capture","done":1785,"total":4583,"pct":46}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1793/4583 (2 workers)
+@hf-progress {"code":"capture","done":1793,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1800/4583 (2 workers)
+@hf-progress {"code":"capture","done":1800,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1807/4583 (2 workers)
+@hf-progress {"code":"capture","done":1807,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1815/4583 (2 workers)
+@hf-progress {"code":"capture","done":1815,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1823/4583 (2 workers)
+@hf-progress {"code":"capture","done":1823,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1831/4583 (2 workers)
+@hf-progress {"code":"capture","done":1831,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1839/4583 (2 workers)
+@hf-progress {"code":"capture","done":1839,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1847/4583 (2 workers)
+@hf-progress {"code":"capture","done":1847,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1855/4583 (2 workers)
+@hf-progress {"code":"capture","done":1855,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1863/4583 (2 workers)
+@hf-progress {"code":"capture","done":1863,"total":4583,"pct":47}
+  ███████████░░░░░░░░░░░░░░  47%  Streaming frame 1871/4583 (2 workers)
+@hf-progress {"code":"capture","done":1871,"total":4583,"pct":47}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1879/4583 (2 workers)
+@hf-progress {"code":"capture","done":1879,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1887/4583 (2 workers)
+@hf-progress {"code":"capture","done":1887,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1895/4583 (2 workers)
+@hf-progress {"code":"capture","done":1895,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1903/4583 (2 workers)
+@hf-progress {"code":"capture","done":1903,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1911/4583 (2 workers)
+@hf-progress {"code":"capture","done":1911,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1918/4583 (2 workers)
+@hf-progress {"code":"capture","done":1918,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1926/4583 (2 workers)
+@hf-progress {"code":"capture","done":1926,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1934/4583 (2 workers)
+@hf-progress {"code":"capture","done":1934,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1942/4583 (2 workers)
+@hf-progress {"code":"capture","done":1942,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1950/4583 (2 workers)
+@hf-progress {"code":"capture","done":1950,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  48%  Streaming frame 1958/4583 (2 workers)
+@hf-progress {"code":"capture","done":1958,"total":4583,"pct":48}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 1965/4583 (2 workers)
+@hf-progress {"code":"capture","done":1965,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 1973/4583 (2 workers)
+@hf-progress {"code":"capture","done":1973,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 1981/4583 (2 workers)
+@hf-progress {"code":"capture","done":1981,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 1989/4583 (2 workers)
+@hf-progress {"code":"capture","done":1989,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 1997/4583 (2 workers)
+@hf-progress {"code":"capture","done":1997,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 2005/4583 (2 workers)
+@hf-progress {"code":"capture","done":2005,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 2013/4583 (2 workers)
+@hf-progress {"code":"capture","done":2013,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 2021/4583 (2 workers)
+@hf-progress {"code":"capture","done":2021,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 2029/4583 (2 workers)
+@hf-progress {"code":"capture","done":2029,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  49%  Streaming frame 2037/4583 (2 workers)
+@hf-progress {"code":"capture","done":2037,"total":4583,"pct":49}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2045/4583 (2 workers)
+@hf-progress {"code":"capture","done":2045,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2053/4583 (2 workers)
+@hf-progress {"code":"capture","done":2053,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2061/4583 (2 workers)
+@hf-progress {"code":"capture","done":2061,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2069/4583 (2 workers)
+@hf-progress {"code":"capture","done":2069,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2077/4583 (2 workers)
+@hf-progress {"code":"capture","done":2077,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2085/4583 (2 workers)
+@hf-progress {"code":"capture","done":2085,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2092/4583 (2 workers)
+@hf-progress {"code":"capture","done":2092,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2100/4583 (2 workers)
+@hf-progress {"code":"capture","done":2100,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2108/4583 (2 workers)
+@hf-progress {"code":"capture","done":2108,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  50%  Streaming frame 2117/4583 (2 workers)
+@hf-progress {"code":"capture","done":2117,"total":4583,"pct":50}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2125/4583 (2 workers)
+@hf-progress {"code":"capture","done":2125,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2133/4583 (2 workers)
+@hf-progress {"code":"capture","done":2133,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2141/4583 (2 workers)
+@hf-progress {"code":"capture","done":2141,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2149/4583 (2 workers)
+@hf-progress {"code":"capture","done":2149,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2157/4583 (2 workers)
+@hf-progress {"code":"capture","done":2157,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2164/4583 (2 workers)
+@hf-progress {"code":"capture","done":2164,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2172/4583 (2 workers)
+@hf-progress {"code":"capture","done":2172,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2179/4583 (2 workers)
+@hf-progress {"code":"capture","done":2179,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2188/4583 (2 workers)
+@hf-progress {"code":"capture","done":2188,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2196/4583 (2 workers)
+@hf-progress {"code":"capture","done":2196,"total":4583,"pct":51}
+  ████████████░░░░░░░░░░░░░  51%  Streaming frame 2204/4583 (2 workers)
+@hf-progress {"code":"capture","done":2204,"total":4583,"pct":51}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2212/4583 (2 workers)
+@hf-progress {"code":"capture","done":2212,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2220/4583 (2 workers)
+@hf-progress {"code":"capture","done":2220,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2228/4583 (2 workers)
+@hf-progress {"code":"capture","done":2228,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2236/4583 (2 workers)
+@hf-progress {"code":"capture","done":2236,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2244/4583 (2 workers)
+@hf-progress {"code":"capture","done":2244,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2252/4583 (2 workers)
+@hf-progress {"code":"capture","done":2252,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2260/4583 (2 workers)
+@hf-progress {"code":"capture","done":2260,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2267/4583 (2 workers)
+@hf-progress {"code":"capture","done":2267,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2275/4583 (2 workers)
+@hf-progress {"code":"capture","done":2275,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  52%  Streaming frame 2283/4583 (2 workers)
+@hf-progress {"code":"capture","done":2283,"total":4583,"pct":52}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2292/4583 (2 workers)
+@hf-progress {"code":"capture","done":2292,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2300/4583 (2 workers)
+@hf-progress {"code":"capture","done":2300,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2308/4583 (2 workers)
+@hf-progress {"code":"capture","done":2308,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2316/4583 (2 workers)
+@hf-progress {"code":"capture","done":2316,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2324/4583 (2 workers)
+@hf-progress {"code":"capture","done":2324,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2332/4583 (2 workers)
+@hf-progress {"code":"capture","done":2332,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2340/4583 (2 workers)
+@hf-progress {"code":"capture","done":2340,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2348/4583 (2 workers)
+@hf-progress {"code":"capture","done":2348,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2356/4583 (2 workers)
+@hf-progress {"code":"capture","done":2356,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2364/4583 (2 workers)
+@hf-progress {"code":"capture","done":2364,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  53%  Streaming frame 2372/4583 (2 workers)
+@hf-progress {"code":"capture","done":2372,"total":4583,"pct":53}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2380/4583 (2 workers)
+@hf-progress {"code":"capture","done":2380,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2388/4583 (2 workers)
+@hf-progress {"code":"capture","done":2388,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2397/4583 (2 workers)
+@hf-progress {"code":"capture","done":2397,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2406/4583 (2 workers)
+@hf-progress {"code":"capture","done":2406,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2415/4583 (2 workers)
+@hf-progress {"code":"capture","done":2415,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2423/4583 (2 workers)
+@hf-progress {"code":"capture","done":2423,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2432/4583 (2 workers)
+@hf-progress {"code":"capture","done":2432,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2441/4583 (2 workers)
+@hf-progress {"code":"capture","done":2441,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2450/4583 (2 workers)
+@hf-progress {"code":"capture","done":2450,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  54%  Streaming frame 2458/4583 (2 workers)
+@hf-progress {"code":"capture","done":2458,"total":4583,"pct":54}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2466/4583 (2 workers)
+@hf-progress {"code":"capture","done":2466,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2474/4583 (2 workers)
+@hf-progress {"code":"capture","done":2474,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2482/4583 (2 workers)
+@hf-progress {"code":"capture","done":2482,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2491/4583 (2 workers)
+@hf-progress {"code":"capture","done":2491,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2499/4583 (2 workers)
+@hf-progress {"code":"capture","done":2499,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2507/4583 (2 workers)
+@hf-progress {"code":"capture","done":2507,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2516/4583 (2 workers)
+@hf-progress {"code":"capture","done":2516,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2525/4583 (2 workers)
+@hf-progress {"code":"capture","done":2525,"total":4583,"pct":55}
+  █████████████░░░░░░░░░░░░  55%  Streaming frame 2534/4583 (2 workers)
+@hf-progress {"code":"capture","done":2534,"total":4583,"pct":55}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2543/4583 (2 workers)
+@hf-progress {"code":"capture","done":2543,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2551/4583 (2 workers)
+@hf-progress {"code":"capture","done":2551,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2559/4583 (2 workers)
+@hf-progress {"code":"capture","done":2559,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2567/4583 (2 workers)
+@hf-progress {"code":"capture","done":2567,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2575/4583 (2 workers)
+@hf-progress {"code":"capture","done":2575,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2581/4583 (2 workers)
+@hf-progress {"code":"capture","done":2581,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2589/4583 (2 workers)
+@hf-progress {"code":"capture","done":2589,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2597/4583 (2 workers)
+@hf-progress {"code":"capture","done":2597,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2605/4583 (2 workers)
+@hf-progress {"code":"capture","done":2605,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2614/4583 (2 workers)
+@hf-progress {"code":"capture","done":2614,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  56%  Streaming frame 2623/4583 (2 workers)
+@hf-progress {"code":"capture","done":2623,"total":4583,"pct":56}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2631/4583 (2 workers)
+@hf-progress {"code":"capture","done":2631,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2640/4583 (2 workers)
+@hf-progress {"code":"capture","done":2640,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2648/4583 (2 workers)
+@hf-progress {"code":"capture","done":2648,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2656/4583 (2 workers)
+@hf-progress {"code":"capture","done":2656,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2664/4583 (2 workers)
+@hf-progress {"code":"capture","done":2664,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2672/4583 (2 workers)
+@hf-progress {"code":"capture","done":2672,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2680/4583 (2 workers)
+@hf-progress {"code":"capture","done":2680,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2689/4583 (2 workers)
+@hf-progress {"code":"capture","done":2689,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2698/4583 (2 workers)
+@hf-progress {"code":"capture","done":2698,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  57%  Streaming frame 2706/4583 (2 workers)
+@hf-progress {"code":"capture","done":2706,"total":4583,"pct":57}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2714/4583 (2 workers)
+@hf-progress {"code":"capture","done":2714,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2722/4583 (2 workers)
+@hf-progress {"code":"capture","done":2722,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2731/4583 (2 workers)
+@hf-progress {"code":"capture","done":2731,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2740/4583 (2 workers)
+@hf-progress {"code":"capture","done":2740,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2749/4583 (2 workers)
+@hf-progress {"code":"capture","done":2749,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2758/4583 (2 workers)
+@hf-progress {"code":"capture","done":2758,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2766/4583 (2 workers)
+@hf-progress {"code":"capture","done":2766,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2774/4583 (2 workers)
+@hf-progress {"code":"capture","done":2774,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2783/4583 (2 workers)
+@hf-progress {"code":"capture","done":2783,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  58%  Streaming frame 2791/4583 (2 workers)
+@hf-progress {"code":"capture","done":2791,"total":4583,"pct":58}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2799/4583 (2 workers)
+@hf-progress {"code":"capture","done":2799,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2807/4583 (2 workers)
+@hf-progress {"code":"capture","done":2807,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2815/4583 (2 workers)
+@hf-progress {"code":"capture","done":2815,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2822/4583 (2 workers)
+@hf-progress {"code":"capture","done":2822,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2830/4583 (2 workers)
+@hf-progress {"code":"capture","done":2830,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2839/4583 (2 workers)
+@hf-progress {"code":"capture","done":2839,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2847/4583 (2 workers)
+@hf-progress {"code":"capture","done":2847,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2855/4583 (2 workers)
+@hf-progress {"code":"capture","done":2855,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2863/4583 (2 workers)
+@hf-progress {"code":"capture","done":2863,"total":4583,"pct":59}
+  ██████████████░░░░░░░░░░░  59%  Streaming frame 2871/4583 (2 workers)
+@hf-progress {"code":"capture","done":2871,"total":4583,"pct":59}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2879/4583 (2 workers)
+@hf-progress {"code":"capture","done":2879,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2887/4583 (2 workers)
+@hf-progress {"code":"capture","done":2887,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2894/4583 (2 workers)
+@hf-progress {"code":"capture","done":2894,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2902/4583 (2 workers)
+@hf-progress {"code":"capture","done":2902,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2910/4583 (2 workers)
+@hf-progress {"code":"capture","done":2910,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2919/4583 (2 workers)
+@hf-progress {"code":"capture","done":2919,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2928/4583 (2 workers)
+@hf-progress {"code":"capture","done":2928,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2936/4583 (2 workers)
+@hf-progress {"code":"capture","done":2936,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2944/4583 (2 workers)
+@hf-progress {"code":"capture","done":2944,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  60%  Streaming frame 2952/4583 (2 workers)
+@hf-progress {"code":"capture","done":2952,"total":4583,"pct":60}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 2960/4583 (2 workers)
+@hf-progress {"code":"capture","done":2960,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 2968/4583 (2 workers)
+@hf-progress {"code":"capture","done":2968,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 2976/4583 (2 workers)
+@hf-progress {"code":"capture","done":2976,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 2984/4583 (2 workers)
+@hf-progress {"code":"capture","done":2984,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 2992/4583 (2 workers)
+@hf-progress {"code":"capture","done":2992,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 3000/4583 (2 workers)
+@hf-progress {"code":"capture","done":3000,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 3008/4583 (2 workers)
+@hf-progress {"code":"capture","done":3008,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 3017/4583 (2 workers)
+@hf-progress {"code":"capture","done":3017,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 3025/4583 (2 workers)
+@hf-progress {"code":"capture","done":3025,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 3033/4583 (2 workers)
+@hf-progress {"code":"capture","done":3033,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  61%  Streaming frame 3041/4583 (2 workers)
+@hf-progress {"code":"capture","done":3041,"total":4583,"pct":61}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3048/4583 (2 workers)
+@hf-progress {"code":"capture","done":3048,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3056/4583 (2 workers)
+@hf-progress {"code":"capture","done":3056,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3064/4583 (2 workers)
+@hf-progress {"code":"capture","done":3064,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3072/4583 (2 workers)
+@hf-progress {"code":"capture","done":3072,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3080/4583 (2 workers)
+@hf-progress {"code":"capture","done":3080,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3088/4583 (2 workers)
+@hf-progress {"code":"capture","done":3088,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3095/4583 (2 workers)
+@hf-progress {"code":"capture","done":3095,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3103/4583 (2 workers)
+@hf-progress {"code":"capture","done":3103,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3111/4583 (2 workers)
+@hf-progress {"code":"capture","done":3111,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  62%  Streaming frame 3120/4583 (2 workers)
+@hf-progress {"code":"capture","done":3120,"total":4583,"pct":62}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3128/4583 (2 workers)
+@hf-progress {"code":"capture","done":3128,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3136/4583 (2 workers)
+@hf-progress {"code":"capture","done":3136,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3144/4583 (2 workers)
+@hf-progress {"code":"capture","done":3144,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3152/4583 (2 workers)
+@hf-progress {"code":"capture","done":3152,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3160/4583 (2 workers)
+@hf-progress {"code":"capture","done":3160,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3168/4583 (2 workers)
+@hf-progress {"code":"capture","done":3168,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3176/4583 (2 workers)
+@hf-progress {"code":"capture","done":3176,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3184/4583 (2 workers)
+@hf-progress {"code":"capture","done":3184,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3192/4583 (2 workers)
+@hf-progress {"code":"capture","done":3192,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3200/4583 (2 workers)
+@hf-progress {"code":"capture","done":3200,"total":4583,"pct":63}
+  ███████████████░░░░░░░░░░  63%  Streaming frame 3208/4583 (2 workers)
+@hf-progress {"code":"capture","done":3208,"total":4583,"pct":63}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3216/4583 (2 workers)
+@hf-progress {"code":"capture","done":3216,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3224/4583 (2 workers)
+@hf-progress {"code":"capture","done":3224,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3232/4583 (2 workers)
+@hf-progress {"code":"capture","done":3232,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3240/4583 (2 workers)
+@hf-progress {"code":"capture","done":3240,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3248/4583 (2 workers)
+@hf-progress {"code":"capture","done":3248,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3257/4583 (2 workers)
+@hf-progress {"code":"capture","done":3257,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3265/4583 (2 workers)
+@hf-progress {"code":"capture","done":3265,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3273/4583 (2 workers)
+@hf-progress {"code":"capture","done":3273,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3281/4583 (2 workers)
+@hf-progress {"code":"capture","done":3281,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  64%  Streaming frame 3289/4583 (2 workers)
+@hf-progress {"code":"capture","done":3289,"total":4583,"pct":64}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3298/4583 (2 workers)
+@hf-progress {"code":"capture","done":3298,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3306/4583 (2 workers)
+@hf-progress {"code":"capture","done":3306,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3314/4583 (2 workers)
+@hf-progress {"code":"capture","done":3314,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3322/4583 (2 workers)
+@hf-progress {"code":"capture","done":3322,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3330/4583 (2 workers)
+@hf-progress {"code":"capture","done":3330,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3338/4583 (2 workers)
+@hf-progress {"code":"capture","done":3338,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3346/4583 (2 workers)
+@hf-progress {"code":"capture","done":3346,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3355/4583 (2 workers)
+@hf-progress {"code":"capture","done":3355,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3363/4583 (2 workers)
+@hf-progress {"code":"capture","done":3363,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  65%  Streaming frame 3371/4583 (2 workers)
+@hf-progress {"code":"capture","done":3371,"total":4583,"pct":65}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3380/4583 (2 workers)
+@hf-progress {"code":"capture","done":3380,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3389/4583 (2 workers)
+@hf-progress {"code":"capture","done":3389,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3398/4583 (2 workers)
+@hf-progress {"code":"capture","done":3398,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3406/4583 (2 workers)
+@hf-progress {"code":"capture","done":3406,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3415/4583 (2 workers)
+@hf-progress {"code":"capture","done":3415,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3423/4583 (2 workers)
+@hf-progress {"code":"capture","done":3423,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3431/4583 (2 workers)
+@hf-progress {"code":"capture","done":3431,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3439/4583 (2 workers)
+@hf-progress {"code":"capture","done":3439,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3447/4583 (2 workers)
+@hf-progress {"code":"capture","done":3447,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  66%  Streaming frame 3455/4583 (2 workers)
+@hf-progress {"code":"capture","done":3455,"total":4583,"pct":66}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3463/4583 (2 workers)
+@hf-progress {"code":"capture","done":3463,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3472/4583 (2 workers)
+@hf-progress {"code":"capture","done":3472,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3480/4583 (2 workers)
+@hf-progress {"code":"capture","done":3480,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3488/4583 (2 workers)
+@hf-progress {"code":"capture","done":3488,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3496/4583 (2 workers)
+@hf-progress {"code":"capture","done":3496,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3504/4583 (2 workers)
+@hf-progress {"code":"capture","done":3504,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3511/4583 (2 workers)
+@hf-progress {"code":"capture","done":3511,"total":4583,"pct":67}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_streaming","status":"checkpoint","elapsedMs":121087,"message":"stage still running","stagePhase":"capturing","workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":3513,"captureMode":"beginframe","captureOperation":"beginFrame","heartbeatIndex":3,"stageElapsedMs":120004}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3519/4583 (2 workers)
+@hf-progress {"code":"capture","done":3519,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3527/4583 (2 workers)
+@hf-progress {"code":"capture","done":3527,"total":4583,"pct":67}
+  ████████████████░░░░░░░░░  67%  Streaming frame 3535/4583 (2 workers)
+@hf-progress {"code":"capture","done":3535,"total":4583,"pct":67}
+  █████████████████░░░░░░░░  68%  Streaming frame 3543/4583 (2 workers)
+@hf-progress {"code":"capture","done":3543,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3551/4583 (2 workers)
+@hf-progress {"code":"capture","done":3551,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3559/4583 (2 workers)
+@hf-progress {"code":"capture","done":3559,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3567/4583 (2 workers)
+@hf-progress {"code":"capture","done":3567,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3575/4583 (2 workers)
+@hf-progress {"code":"capture","done":3575,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3583/4583 (2 workers)
+@hf-progress {"code":"capture","done":3583,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3592/4583 (2 workers)
+@hf-progress {"code":"capture","done":3592,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3601/4583 (2 workers)
+@hf-progress {"code":"capture","done":3601,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3610/4583 (2 workers)
+@hf-progress {"code":"capture","done":3610,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  68%  Streaming frame 3618/4583 (2 workers)
+@hf-progress {"code":"capture","done":3618,"total":4583,"pct":68}
+  █████████████████░░░░░░░░  69%  Streaming frame 3627/4583 (2 workers)
+@hf-progress {"code":"capture","done":3627,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3636/4583 (2 workers)
+@hf-progress {"code":"capture","done":3636,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3644/4583 (2 workers)
+@hf-progress {"code":"capture","done":3644,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3653/4583 (2 workers)
+@hf-progress {"code":"capture","done":3653,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3662/4583 (2 workers)
+@hf-progress {"code":"capture","done":3662,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3671/4583 (2 workers)
+@hf-progress {"code":"capture","done":3671,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3680/4583 (2 workers)
+@hf-progress {"code":"capture","done":3680,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3689/4583 (2 workers)
+@hf-progress {"code":"capture","done":3689,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3697/4583 (2 workers)
+@hf-progress {"code":"capture","done":3697,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  69%  Streaming frame 3705/4583 (2 workers)
+@hf-progress {"code":"capture","done":3705,"total":4583,"pct":69}
+  █████████████████░░░░░░░░  70%  Streaming frame 3713/4583 (2 workers)
+@hf-progress {"code":"capture","done":3713,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3721/4583 (2 workers)
+@hf-progress {"code":"capture","done":3721,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3729/4583 (2 workers)
+@hf-progress {"code":"capture","done":3729,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3737/4583 (2 workers)
+@hf-progress {"code":"capture","done":3737,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3746/4583 (2 workers)
+@hf-progress {"code":"capture","done":3746,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3754/4583 (2 workers)
+@hf-progress {"code":"capture","done":3754,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3762/4583 (2 workers)
+@hf-progress {"code":"capture","done":3762,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3770/4583 (2 workers)
+@hf-progress {"code":"capture","done":3770,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3779/4583 (2 workers)
+@hf-progress {"code":"capture","done":3779,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  70%  Streaming frame 3787/4583 (2 workers)
+@hf-progress {"code":"capture","done":3787,"total":4583,"pct":70}
+  █████████████████░░░░░░░░  71%  Streaming frame 3795/4583 (2 workers)
+@hf-progress {"code":"capture","done":3795,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3803/4583 (2 workers)
+@hf-progress {"code":"capture","done":3803,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3811/4583 (2 workers)
+@hf-progress {"code":"capture","done":3811,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3818/4583 (2 workers)
+@hf-progress {"code":"capture","done":3818,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3825/4583 (2 workers)
+@hf-progress {"code":"capture","done":3825,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3833/4583 (2 workers)
+@hf-progress {"code":"capture","done":3833,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3841/4583 (2 workers)
+@hf-progress {"code":"capture","done":3841,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3850/4583 (2 workers)
+@hf-progress {"code":"capture","done":3850,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3859/4583 (2 workers)
+@hf-progress {"code":"capture","done":3859,"total":4583,"pct":71}
+  █████████████████░░░░░░░░  71%  Streaming frame 3868/4583 (2 workers)
+@hf-progress {"code":"capture","done":3868,"total":4583,"pct":71}
+  ██████████████████░░░░░░░  72%  Streaming frame 3876/4583 (2 workers)
+@hf-progress {"code":"capture","done":3876,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3884/4583 (2 workers)
+@hf-progress {"code":"capture","done":3884,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3893/4583 (2 workers)
+@hf-progress {"code":"capture","done":3893,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3902/4583 (2 workers)
+@hf-progress {"code":"capture","done":3902,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3910/4583 (2 workers)
+@hf-progress {"code":"capture","done":3910,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3918/4583 (2 workers)
+@hf-progress {"code":"capture","done":3918,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3926/4583 (2 workers)
+@hf-progress {"code":"capture","done":3926,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3935/4583 (2 workers)
+@hf-progress {"code":"capture","done":3935,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3943/4583 (2 workers)
+@hf-progress {"code":"capture","done":3943,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  72%  Streaming frame 3951/4583 (2 workers)
+@hf-progress {"code":"capture","done":3951,"total":4583,"pct":72}
+  ██████████████████░░░░░░░  73%  Streaming frame 3959/4583 (2 workers)
+@hf-progress {"code":"capture","done":3959,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 3967/4583 (2 workers)
+@hf-progress {"code":"capture","done":3967,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 3975/4583 (2 workers)
+@hf-progress {"code":"capture","done":3975,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 3983/4583 (2 workers)
+@hf-progress {"code":"capture","done":3983,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 3992/4583 (2 workers)
+@hf-progress {"code":"capture","done":3992,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 4001/4583 (2 workers)
+@hf-progress {"code":"capture","done":4001,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 4009/4583 (2 workers)
+@hf-progress {"code":"capture","done":4009,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 4017/4583 (2 workers)
+@hf-progress {"code":"capture","done":4017,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 4025/4583 (2 workers)
+@hf-progress {"code":"capture","done":4025,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 4033/4583 (2 workers)
+@hf-progress {"code":"capture","done":4033,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  73%  Streaming frame 4041/4583 (2 workers)
+@hf-progress {"code":"capture","done":4041,"total":4583,"pct":73}
+  ██████████████████░░░░░░░  74%  Streaming frame 4049/4583 (2 workers)
+@hf-progress {"code":"capture","done":4049,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4058/4583 (2 workers)
+@hf-progress {"code":"capture","done":4058,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4066/4583 (2 workers)
+@hf-progress {"code":"capture","done":4066,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4074/4583 (2 workers)
+@hf-progress {"code":"capture","done":4074,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4082/4583 (2 workers)
+@hf-progress {"code":"capture","done":4082,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4091/4583 (2 workers)
+@hf-progress {"code":"capture","done":4091,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4100/4583 (2 workers)
+@hf-progress {"code":"capture","done":4100,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4108/4583 (2 workers)
+@hf-progress {"code":"capture","done":4108,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4116/4583 (2 workers)
+@hf-progress {"code":"capture","done":4116,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  74%  Streaming frame 4124/4583 (2 workers)
+@hf-progress {"code":"capture","done":4124,"total":4583,"pct":74}
+  ██████████████████░░░░░░░  75%  Streaming frame 4132/4583 (2 workers)
+@hf-progress {"code":"capture","done":4132,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4140/4583 (2 workers)
+@hf-progress {"code":"capture","done":4140,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4148/4583 (2 workers)
+@hf-progress {"code":"capture","done":4148,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4156/4583 (2 workers)
+@hf-progress {"code":"capture","done":4156,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4164/4583 (2 workers)
+@hf-progress {"code":"capture","done":4164,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4172/4583 (2 workers)
+@hf-progress {"code":"capture","done":4172,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4180/4583 (2 workers)
+@hf-progress {"code":"capture","done":4180,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4188/4583 (2 workers)
+@hf-progress {"code":"capture","done":4188,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4196/4583 (2 workers)
+@hf-progress {"code":"capture","done":4196,"total":4583,"pct":75}
+  ██████████████████░░░░░░░  75%  Streaming frame 4204/4583 (2 workers)
+@hf-progress {"code":"capture","done":4204,"total":4583,"pct":75}
+  ███████████████████░░░░░░  76%  Streaming frame 4212/4583 (2 workers)
+@hf-progress {"code":"capture","done":4212,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4220/4583 (2 workers)
+@hf-progress {"code":"capture","done":4220,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4228/4583 (2 workers)
+@hf-progress {"code":"capture","done":4228,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4236/4583 (2 workers)
+@hf-progress {"code":"capture","done":4236,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4244/4583 (2 workers)
+@hf-progress {"code":"capture","done":4244,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4253/4583 (2 workers)
+@hf-progress {"code":"capture","done":4253,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4262/4583 (2 workers)
+@hf-progress {"code":"capture","done":4262,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4270/4583 (2 workers)
+@hf-progress {"code":"capture","done":4270,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4278/4583 (2 workers)
+@hf-progress {"code":"capture","done":4278,"total":4583,"pct":76}
+  ███████████████████░░░░░░  76%  Streaming frame 4286/4583 (2 workers)
+@hf-progress {"code":"capture","done":4286,"total":4583,"pct":76}
+  ███████████████████░░░░░░  77%  Streaming frame 4294/4583 (2 workers)
+@hf-progress {"code":"capture","done":4294,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4302/4583 (2 workers)
+@hf-progress {"code":"capture","done":4302,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4310/4583 (2 workers)
+@hf-progress {"code":"capture","done":4310,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4317/4583 (2 workers)
+@hf-progress {"code":"capture","done":4317,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4325/4583 (2 workers)
+@hf-progress {"code":"capture","done":4325,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4333/4583 (2 workers)
+@hf-progress {"code":"capture","done":4333,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4341/4583 (2 workers)
+@hf-progress {"code":"capture","done":4341,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4349/4583 (2 workers)
+@hf-progress {"code":"capture","done":4349,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4357/4583 (2 workers)
+@hf-progress {"code":"capture","done":4357,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4365/4583 (2 workers)
+@hf-progress {"code":"capture","done":4365,"total":4583,"pct":77}
+  ███████████████████░░░░░░  77%  Streaming frame 4373/4583 (2 workers)
+@hf-progress {"code":"capture","done":4373,"total":4583,"pct":77}
+  ███████████████████░░░░░░  78%  Streaming frame 4381/4583 (2 workers)
+@hf-progress {"code":"capture","done":4381,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4389/4583 (2 workers)
+@hf-progress {"code":"capture","done":4389,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4397/4583 (2 workers)
+@hf-progress {"code":"capture","done":4397,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4405/4583 (2 workers)
+@hf-progress {"code":"capture","done":4405,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4413/4583 (2 workers)
+@hf-progress {"code":"capture","done":4413,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4421/4583 (2 workers)
+@hf-progress {"code":"capture","done":4421,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4429/4583 (2 workers)
+@hf-progress {"code":"capture","done":4429,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4436/4583 (2 workers)
+@hf-progress {"code":"capture","done":4436,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4443/4583 (2 workers)
+@hf-progress {"code":"capture","done":4443,"total":4583,"pct":78}
+  ███████████████████░░░░░░  78%  Streaming frame 4451/4583 (2 workers)
+@hf-progress {"code":"capture","done":4451,"total":4583,"pct":78}
+  ███████████████████░░░░░░  79%  Streaming frame 4459/4583 (2 workers)
+@hf-progress {"code":"capture","done":4459,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4467/4583 (2 workers)
+@hf-progress {"code":"capture","done":4467,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4475/4583 (2 workers)
+@hf-progress {"code":"capture","done":4475,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4484/4583 (2 workers)
+@hf-progress {"code":"capture","done":4484,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4492/4583 (2 workers)
+@hf-progress {"code":"capture","done":4492,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4501/4583 (2 workers)
+@hf-progress {"code":"capture","done":4501,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4509/4583 (2 workers)
+@hf-progress {"code":"capture","done":4509,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4518/4583 (2 workers)
+@hf-progress {"code":"capture","done":4518,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4527/4583 (2 workers)
+@hf-progress {"code":"capture","done":4527,"total":4583,"pct":79}
+  ███████████████████░░░░░░  79%  Streaming frame 4535/4583 (2 workers)
+@hf-progress {"code":"capture","done":4535,"total":4583,"pct":79}
+  ████████████████████░░░░░  80%  Streaming frame 4543/4583 (2 workers)
+@hf-progress {"code":"capture","done":4543,"total":4583,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 4551/4583 (2 workers)
+@hf-progress {"code":"capture","done":4551,"total":4583,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 4559/4583 (2 workers)
+@hf-progress {"code":"capture","done":4559,"total":4583,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 4566/4583 (2 workers)
+@hf-progress {"code":"capture","done":4566,"total":4583,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 4575/4583 (2 workers)
+@hf-progress {"code":"capture","done":4575,"total":4583,"pct":80}
+  ████████████████████░░░░░  80%  Streaming frame 4583/4583 (2 workers)
+@hf-progress {"code":"capture","done":4583,"total":4583,"pct":80}
+  ██████████████████████░░░  90%  Encoding frame 4582/4583
+@hf-progress {"code":"encode","done":4582,"total":4583,"pct":90}
+  ██████████████████████░░░  90%  Encoding frame 4583/4583
+@hf-progress {"code":"encode","done":4583,"total":4583,"pct":90}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"capture_streaming","status":"end","elapsedMs":156052,"durationMs":154969,"stagePhase":"capturing","workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":4583,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"assemble","status":"start","elapsedMs":156052,"stagePhase":"capturing","hasAudio":true,"workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":4583,"captureMode":"beginframe","captureOperation":"encode"}
+  ██████████████████████░░░  90%  Assembling final video
+@hf-progress {"code":"assemble","done":0,"total":152.74,"pct":90}
+  ████████████████████████░  99%  Assembling final video
+@hf-progress {"code":"assemble","done":152.74,"total":152.74,"pct":99}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"assemble","status":"end","elapsedMs":158871,"durationMs":2818,"stagePhase":"capturing","hasAudio":true,"workerCount":2,"forceScreenshot":false,"totalFrames":4583,"framesCompleted":4583,"captureMode":"beginframe","captureOperation":"encode"}
+[INFO] [Render:trace] {"renderJobId":"60721c18-10fe-48db-8c47-5fbcd0971528","phase":"pipeline","status":"checkpoint","elapsedMs":158906,"message":"artifact validated","totalElapsedMs":158906}
+  █████████████████████████  100%  Render complete
+
+◇  /data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01-v5/project/output.mp4
+   50.5 MB · 2m 32.7s video · rendered in 2m 38.9s
+   beginframe capture · software gpu · compile 0.8s · extract 0.0s · audio 15.5s · probe 0.1s · setup 0.3s · capture 2m 35.0s · encode (during capture) 2m 35.0s · assemble 2.8s
+   Keep editing by chatting with Framey in the HyperFrames desktop app → https://hyperframes.studio/studio/download?os=linux&src=cli
+@hf-result {"version":1,"operation":"render","reference_background":{"kind":"solid","rgb":[16,42,55]}}
+director_pass: 153s, loudness -24.1..-17.7 dB, 0 frozen, 0 black, sheets: outputs/books/nha-gia-kim-01-v5/project/review/director_sheet_1.jpg, outputs/books/nha-gia-kim-01-v5/project/review/director_sheet_2.jpg
+
+Delivery checked: original MP4, MP3, MP4/MP3 and WebM/Opus

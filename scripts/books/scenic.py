@@ -1,5 +1,6 @@
 """Detailed SVG story sets and authored GSAP actions for portrait book films."""
 from html import escape
+from exterior import town, street_details, ruin_details, pasture, desert, shopfront
 
 
 def group(body, x=0, y=0, scale=1, cls=''):
@@ -7,24 +8,27 @@ def group(body, x=0, y=0, scale=1, cls=''):
 
 
 def person(x, floor, scale=1, role='hero', pose='stand', facing=1, cls='', mood='neutral'):
-    colors={'hero':('#c59945','#634233','#d9ad80'), 'king':('#e5dac2','#b89a69','#b98b64'), 'merchant':('#608d91','#37545d','#b68560'), 'woman':('#8e6278','#574557','#c29670'), 'thief':('#9c654d','#4e4647','#b78c65'), 'extra':('#c5b290','#67685b','#bd9777')}
+    colors={'hero':('#c59945','#634233','#d9ad80'), 'alchemist':('#566f78','#43565b','#b68560'), 'king':('#e5dac2','#b89a69','#b98b64'), 'merchant':('#608d91','#37545d','#b68560'), 'woman':('#8e6278','#574557','#c29670'), 'thief':('#9c654d','#4e4647','#b78c65'), 'extra':('#c5b290','#67685b','#bd9777')}
     coat,pants,skin=colors[role]
     body='<ellipse cx="0" cy="0" rx="47" ry="9" fill="#152e3b" opacity=".19"/>'
-    body+=f'<g class="legs" fill="none" stroke="{pants}" stroke-width="17" stroke-linecap="round"><path class="leg-far" d="M-18 -65L-21 -8"/><path class="leg-near" d="M18 -65L24 -8"/></g><path d="M-32 -5H-9M15 -5H38" stroke="#3d3e3a" stroke-width="12" stroke-linecap="round"/>'
+    body+=f'<g class="legs" fill="none" stroke="{skin}" stroke-width="17" stroke-linecap="round"><path class="leg-far" d="M-18 -65L-21 -8"/><path class="leg-near" d="M18 -65L24 -8"/></g><path d="M-32 -5H-9M15 -5H38" stroke="#3d3e3a" stroke-width="12" stroke-linecap="round"/>'
     body+=f'<path d="M-38 -144Q0 -160 38 -144L48 -58Q0 -43 -48 -58Z" fill="{coat}"/><path d="M-25 -143L-14 -61" stroke="#fff0cc" stroke-width="3" opacity=".3"/><path d="M-39 -78Q0 -63 40 -78" fill="none" stroke="#594a3c" stroke-width="9"/><path d="M-5 -146L6 -76" stroke="#86673e" stroke-width="3"/>'
-    body+=f'<path d="M-30 -138Q-58 -115 -44 -84" fill="none" stroke="{coat}" stroke-width="23" stroke-linecap="round"/><circle cx="-44" cy="-80" r="11" fill="{skin}"/>'
+    body+=f'<g class="left-arm"><path d="M-30 -138Q-58 -115 -44 -84" fill="none" stroke="{coat}" stroke-width="23" stroke-linecap="round"/><circle cx="-44" cy="-80" r="11" fill="{skin}"/></g>'
     arm = 'M30 -138L57 -111L88 -120' if pose=='offer' else ('M30 -138L47 -103L78 -106' if pose=='work' else 'M30 -138L45 -103L41 -81')
     body+=f'<g class="right-arm"><path d="{arm}" fill="none" stroke="{coat}" stroke-width="22" stroke-linecap="round"/><circle cx="{88 if pose=="offer" else 78 if pose=="work" else 41}" cy="{-120 if pose=="offer" else -106 if pose=="work" else -79}" r="11" fill="{skin}"/></g>'
-    body+=f'<path d="M-12 -165V-145H12V-165" fill="{skin}"/><ellipse cx="0" cy="-183" rx="28" ry="34" fill="{skin}"/><path d="M-27 -184Q-43 -229 -3 -226Q33 -225 29 -186L16 -202L-10 -208Z" fill="#403b37"/>'
-    body+='<path d="M8 -187L18 -184" stroke="#433e35" stroke-width="3" stroke-linecap="round"/><circle cx="12" cy="-190" r="2.8" fill="#2a3537"/><path d="M9 -172Q16 -169 20 -175" fill="none" stroke="#865e48" stroke-width="2"/>'
+    body+=f'<path d="M-12 -165V-145H12V-165" fill="{skin}"/><g class="head"><ellipse cx="0" cy="-183" rx="28" ry="34" fill="{skin}"/><path d="M-27 -184Q-43 -229 -3 -226Q33 -225 29 -186L16 -202L-10 -208Z" fill="#403b37"/>'
+    body+='<path class="eyebrow-face" d="M8 -187L18 -184" stroke="#433e35" stroke-width="3" stroke-linecap="round"/><circle class="eye" cx="12" cy="-190" r="2.8" fill="#2a3537"/><path class="mouth" d="M9 -172Q16 -169 20 -175" fill="none" stroke="#865e48" stroke-width="2"/>'
     if mood == 'sad':
         body=body.replace('M9 -172Q16 -169 20 -175','M9 -169Q16 -178 22 -170').replace('M8 -187L18 -184','M8 -189L18 -194')
-    if role in ('king','merchant'):
+    if role in ('king','merchant','alchemist'):
         body+='<path d="M-24 -180Q-28 -142 0 -140Q22 -145 24 -177L9 -167L-6 -170Z" fill="#ddd6c0"/>'
     if role=='king':
         body+='<path d="M-29 -211L-35 -242L-13 -229L0 -249L13 -229L35 -242L29 -211Z" fill="#d8b65d"/><circle cy="-220" r="4" fill="#a75d4c"/>'
     if role=='hero':
-        body+='<path d="M-31 -213Q-33 -231 -5 -233Q28 -236 34 -214Z" fill="#7b5b3c"/><path d="M-40 -211H43" stroke="#9a7749" stroke-width="9" stroke-linecap="round"/><path d="M-31 -119L-22 -83L-42 -75L-52 -108Z" fill="#76513a"/>'
+        body+='<path d="M-31 -213Q-33 -231 -5 -233Q28 -236 34 -214Z" fill="#7b5b3c"/><path d="M-40 -211H43" stroke="#9a7749" stroke-width="9" stroke-linecap="round"/>'
+    body+='</g>'
+    if role=='hero':
+        body+='<path d="M-31 -119L-22 -83L-42 -75L-52 -108Z" fill="#76513a"/>'
     if pose=='sleep':
         return group(group('<g transform="translate(75 -5) rotate(-72)">'+body+'</g>',x,floor,scale),cls=cls)
     return group(group(group(body,scale=1 if facing==1 else -1).replace('scale(-1)','scale(-1 1)'),x,floor,scale),cls=cls)
@@ -76,6 +80,9 @@ def interior():
 
 
 def scene(plan, prefix):
+    from desert_scenes import SETS, scene as desert_scene
+    if plan['set'] in SETS:
+        return desert_scene(plan,prefix)
     kind=plan['set']
     night=kind in ('ruins','dream','empty_market')
     sky=('#122e43','#496878') if night else ('#b2d2ca','#efddae')
@@ -87,7 +94,7 @@ def scene(plan, prefix):
         body+=hills(night)
     if kind=='ruins':
         body+='<path d="M0 900V350L150 210L320 345V600H430V275L530 245L590 290V880Z" fill="#786c5c"/><path d="M55 690V410L145 290L240 405V690Z" fill="#243e47"/><path d="M0 820H1080V1080H0Z" fill="#62766a"/><path d="M380 880V200M380 430L260 310M380 330L570 190" fill="none" stroke="#625a43" stroke-width="42"/><g class="leaves" fill="#496f67"><ellipse cx="355" cy="150" rx="175" ry="90"/><ellipse cx="530" cy="200" rx="150" ry="80"/><ellipse cx="230" cy="265" rx="120" ry="75"/></g><path d="M700 920L740 910L760 930L730 950ZM80 920L100 900L140 920Z" fill="#b0a17b"/>'
-        body+=person(540,950,1.15,pose='sleep',cls='hero')+sheep(730,940,1.1)+sheep(860,910,.85)+sheep(160,1010,1.1)
+        body+=ruin_details()+person(540,950,1.15,pose='sleep',cls='hero')+sheep(730,940,1.1)+sheep(860,910,.85)+sheep(160,1010,1.1)
     elif kind=='dream':
         body+='<path d="M0 770Q450 610 1080 760V1080H0Z" fill="#b89a6a"/><path d="M150 690L455 260L760 690Z" fill="#d8b77d"/><path d="M455 260L550 690H760Z" fill="#9d7f52"/><path d="M600 710L790 420L1010 710Z" fill="#c5a36c"/><path class="route" d="M490 1080Q400 900 730 760" fill="none" stroke="#f4daa3" stroke-width="8" stroke-dasharray="16 13"/>'
         body+=person(430,920,1.15,cls='hero')+person(700,865,.65,role='extra',pose='offer',cls='child')
@@ -97,7 +104,7 @@ def scene(plan, prefix):
         body+=person(260,840,1.25,role='woman',pose='offer')+person(790,1000,1.28,cls='hero')
         body+='<ellipse class="glow" cx="530" cy="820" rx="130" ry="60" fill="#ead1a1" opacity=".15"/><path d="M500 805H560V860H500Z" fill="#d9c492"/><path d="M530 815V850M515 833H545" stroke="#976b4f" stroke-width="3"/>'
     elif kind in ('king','stones','field'):
-        body+=street() if kind!='field' else '<path d="M0 760Q350 640 1080 760V1080H0Z" fill="#9da67c"/><path d="M90 1080Q370 840 850 760" fill="none" stroke="#d2c39a" stroke-width="90"/>'
+        body+=town()+street()+street_details() if kind!='field' else '<path d="M0 760Q350 640 1080 760V1080H0Z" fill="#9da67c"/><path d="M90 1080Q370 840 850 760" fill="none" stroke="#d2c39a" stroke-width="90"/>'+pasture()
         if kind=='field':
             body+=person(510,900,1.45,pose='offer',cls='hero')+sheep(210,930,1.3)+sheep(350,1020,1.1)+sheep(800,930,1.15)+sheep(900,1020,.9)
             body+='<path d="M570 720L880 880" stroke="#745b3d" stroke-width="4" fill="none"/>'
@@ -107,11 +114,12 @@ def scene(plan, prefix):
             if kind=='stones':
                 body+='<g class="stones"><ellipse cx="490" cy="757" rx="14" ry="20" fill="#f1e8d1"/><ellipse cx="529" cy="757" rx="14" ry="20" fill="#293b42" stroke="#d8d2b8" stroke-width="2"/></g>'
     elif kind in ('market','empty_market'):
-        body+=street()
+        body+=town()+street()
         for x in [15,700]:
             body+=f'<path d="M{x} 580V940M{x+310} 580V940" stroke="#6f6650" stroke-width="9"/><path d="M{x-10} 580H{x+320}L{x+275} 500H{x+30}Z" fill="#a9694d"/><path d="M{x} 580H{x+310}" stroke="#e4c38a" stroke-width="13"/><path d="M{x} 840H{x+300}V870H{x}Z" fill="#88694f"/>'
             for k in range(6):
                 body+=f'<ellipse cx="{x+35+k*43}" cy="{823-k%2*12}" rx="20" ry="12" fill="{["#b68748","#71896b","#d0a15d"][k%3]}"/>'
+        body+=street_details(closed=kind=='empty_market')
         if kind=='market':
             body+=person(170,795,.7,role='extra')+person(450,760,.55,role='extra')+person(670,780,.6,role='woman')+person(360,720,.45,role='merchant')+person(950,820,.65,role='woman')+person(525,1000,1.5,cls='hero',mood='sad')+person(780,930,1.25,role='thief',cls='thief')
             body+='<g class="purse"><path d="M780 780L769 817Q800 840 829 817L817 780Z" fill="#714932"/><path d="M783 780H814" stroke="#dfbc77" stroke-width="4"/></g>'
@@ -119,7 +127,7 @@ def scene(plan, prefix):
             body+=person(520,990,1.6,cls='hero',mood='sad')
             body+='<path class="shadow" d="M470 995L220 1080H600Z" fill="#25434d" opacity=".3"/>'
     elif kind in ('shop','display','tea','merchant','savings','decision'):
-        body+=interior()
+        body+=shopfront() if kind in ('display','tea') else interior()
         body+='<path d="M790 190L970 190L650 900H350Z" fill="#fff0b7" opacity=".08"/><g class="dust" fill="#fff3cd" opacity=".3">'+''.join(f'<circle cx="{550+(j*67)%310}" cy="{350+(j*71)%450}" r="{1+j%2}"/>' for j in range(18))+'</g>'
         body+=person(800,1000,1.3,role='merchant',pose='offer',cls='merchant')+person(400,1000,1.4,pose='work' if kind in ('shop','display','tea') else 'offer',cls='hero')
         body+='<path d="M65 900H950V930H65Z" fill="#705849"/><path d="M90 930V1080M925 930V1080" stroke="#765e4c" stroke-width="16"/>'
@@ -137,7 +145,7 @@ def scene(plan, prefix):
             body+='<path d="M400 900L420 810H560L580 900Z" fill="#87623f"/><path d="M440 820Q490 760 540 820" fill="none" stroke="#bd9a66" stroke-width="9"/><g class="stones"><ellipse cx="600" cy="877" rx="15" ry="20" fill="#ece5ce"/><ellipse cx="645" cy="877" rx="15" ry="20" fill="#263b42" stroke="#a5b5ad" stroke-width="2"/></g>'
     elif kind=='caravan':
         body+='<path d="M0 630Q250 500 550 670Q850 470 1080 650V1080H0Z" fill="#bf9e6b"/><path d="M0 820Q300 670 630 880Q900 700 1080 840V1080H0Z" fill="#d8b782"/><path d="M0 1040Q500 860 900 700" fill="none" stroke="#ab8c61" stroke-width="5" stroke-dasharray="10 15"/>'
-        body+=group(camel(270,860,.8)+camel(530,800,.7)+camel(770,750,.6),cls='caravan')+person(280,1040,1.25,cls='hero')
+        body+=desert()+group(camel(270,860,.8)+camel(530,800,.7)+camel(770,750,.6),cls='caravan')+person(280,1040,1.25,cls='hero')
         body+='<path d="M1060 200Q980 500 1070 1080" fill="none" stroke="#536c6a" stroke-width="45"/><path class="leaves" d="M1060 200Q900 90 790 230M1060 200Q930 270 850 390M1060 200Q1000 20 920 30" fill="none" stroke="#557b70" stroke-width="22"/>'
     else:
         raise ValueError(f'Unknown scenic set: {kind}')
@@ -153,8 +161,25 @@ def actions(plan, selector, start, length):
         after=dict(after,duration=seconds)
         out.append(f'tl.fromTo("{selector} {target}",{json.dumps(before)},{json.dumps(after)},{start+at});')
     # Camera reveals the place, then moves closer to the story action at the authored beat.
-    move('.world',{'scale':1,'x':0,'y':0,'svgOrigin':'540 650'}, {'scale':1.075,'x':plan.get('pan',0),'y':-18,'ease':'none'},seconds=length)
+    move('.world',{'scale':1,'x':0,'y':0,'svgOrigin':'540 820'}, {'scale':1.21 if plan['set'] in ('shop','tea','king','stones','decision','merchant') else 1.12,'x':plan.get('pan',0),'y':-18,'ease':'none'},seconds=length)
     kind=plan['set']
+    # One blink and one authored reaction; no perpetual mouth/gesture loops.
+    from desert_scenes import SETS, actions as desert_actions
+    if kind in SETS:
+        desert_actions(kind,move,length)
+        move('.companion .head',{'rotation':0,'transformOrigin':'50% 90%'},{'rotation':5,'repeat':1,'yoyo':True,'ease':'sine.inOut'},at=length*.4,seconds=.5)
+    if kind != 'ruins':
+        move('.hero .eye',{'scaleY':1,'transformOrigin':'50% 50%'},{'scaleY':.05,'duration':.09,'repeat':1,'yoyo':True,'ease':'none'},at=length*.38,seconds=.09)
+        tilt = 10 if kind in ('market','empty_market') else -7 if kind in ('dream','merchant') else 5
+        move('.hero .head',{'rotation':0,'transformOrigin':'50% 90%'},{'rotation':tilt,'ease':'power2.inOut'},at=length*.2,seconds=.65)
+        move('.hero .head',{'rotation':tilt,'transformOrigin':'50% 90%'},{'rotation':0,'ease':'power2.inOut'},at=length*.65,seconds=.7)
+    if kind in ('king','stones','merchant'):
+        listener='.merchant' if kind=='merchant' else '.king'
+        move(listener+' .head',{'rotation':0,'transformOrigin':'50% 90%'},{'rotation':6,'ease':'sine.inOut','repeat':1,'yoyo':True},at=length*.45,seconds=.35)
+    if kind in ('field','dream','fortune','savings','decision','empty_market','caravan'):
+        angle = -24 if kind in ('empty_market','decision') else 20
+        move('.hero .left-arm',{'rotation':0,'transformOrigin':'50% 0%'},{'rotation':angle,'ease':'power2.inOut'},at=length*.25,seconds=.75)
+        move('.hero .left-arm',{'rotation':angle,'transformOrigin':'50% 0%'},{'rotation':0,'ease':'power2.inOut'},at=length*.7,seconds=.7)
     if kind in ('king','stones','market','empty_market'):
         move('.flags',{'rotation':-3,'transformOrigin':'50% 0%'},{'rotation':3,'ease':'sine.inOut','yoyo':True,'repeat':3},seconds=length/4)
     if kind in ('ruins','caravan'):

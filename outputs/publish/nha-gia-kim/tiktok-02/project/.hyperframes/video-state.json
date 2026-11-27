@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "historyId": "f222a887-2965-40b3-af3e-4c9c243effc5",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/28/28033e449a31ebcc396e5be8b13b63152bf03094288fb5867034321927bce087"
+    },
+    "hyperframes.json": {
+      "hash": "d8f14b30c1ba50a3e651a4e9636522ded9abb97b965e223cf9bb5ec4616dedc6",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/d8/d8f14b30c1ba50a3e651a4e9636522ded9abb97b965e223cf9bb5ec4616dedc6"
+    },
+    "index.html": {
+      "hash": "e936484b0153b63449d5cc82f29a3dac3df405ea1747420e6ff9764029ca3e7c",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/e9/e936484b0153b63449d5cc82f29a3dac3df405ea1747420e6ff9764029ca3e7c"
+    },
+    "script.txt": {
+      "hash": "7ce4f18eb6bb4d848c08cce91a884cefc12b57cb76c4f255f8b44a72a16281e6",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/7c/7ce4f18eb6bb4d848c08cce91a884cefc12b57cb76c4f255f8b44a72a16281e6"
+    },
+    "summary.json": {
+      "hash": "3086a19386730e6fef58d8e48a4762a0d7aee03e2cd08dbf1f0d0ea2103253ad",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/30/3086a19386730e6fef58d8e48a4762a0d7aee03e2cd08dbf1f0d0ea2103253ad"
+    },
+    "timeline.json": {
+      "hash": "57dab4e3e4617d10e8f6f31c5db80b4f87b2bcb78123fbc73e009be639c03146",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/57/57dab4e3e4617d10e8f6f31c5db80b4f87b2bcb78123fbc73e009be639c03146"
+    },
+    "voiceover.wav": {
+      "hash": "aabde11ebe3a25fe6f807b8a7a14f69c780f3af0cfd820fb1f6d9a918c75d5d9",
+      "content": "/home/huybq1/.cache/hyperframes/history/f222a887-2965-40b3-af3e-4c9c243effc5/blobs/aa/aabde11ebe3a25fe6f807b8a7a14f69c780f3af0cfd820fb1f6d9a918c75d5d9"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": {
+      "revision": null,
+      "id": "3b8b0b8a-1b5a-463d-9305-f83ee2d1b058"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "id": "3b8b0b8a-1b5a-463d-9305-f83ee2d1b058",
+        "scope": "project",
+        "report": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/project/.hyperframes/artifacts/checks/3b8b0b8a-1b5a-463d-9305-f83ee2d1b058.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1795790523854,
+        "contentHash": "6de9e5f88252e92d20ed202980d49332b0f0e186c8265651943842998b72aeb8",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": null,
+      "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-5"
+    },
+    "revisions": {},
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-0",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/stills/frame-00-at-8s.png",
+        "time": 8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790324195,
+        "contentHash": "506cf1f08880f1bb04587ba27277469d27f2cc45a48b7a2d5e8d53e09695569c",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-1",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/stills/frame-01-at-25s.png",
+        "time": 25,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790324195,
+        "contentHash": "816055c8057dc1c8e66b3794bc4edc2b868908e8af7a4ed941925e3801c5d288",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-2",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/stills/frame-02-at-64s.png",
+        "time": 64,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790324195,
+        "contentHash": "b476a3d302edf70223b0804bb917507d6c7031d6ad77feab7839985afd0066a1",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-3",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/stills/frame-03-at-90s.png",
+        "time": 90,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790324195,
+        "contentHash": "69bd22b9761b4574e92d12cd8b99e0e4d9c508cd2d170398e9dadd2556d28d55",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-4",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/stills/frame-04-at-116s.png",
+        "time": 116,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790324195,
+        "contentHash": "d786e9a5a9111cbf8667df8bb26bff64504dbe9a8fb71efb58c06bfdbf783145",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "351f99a2-8774-4bb4-9411-c8dcee2b094d-5",
+        "image": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/stills/frame-05-at-133.61s.png",
+        "time": 133.61,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1795790324195,
+        "contentHash": "458f7af3f3ea677f946ebf1976c77178389e3f12d260925860f4ba39aa1f4eaa",
+        "revision": null,
+        "inputFingerprint": "e2f1293a8195e25a693e4527da7bd6496ca8325ae818dd635b250843e6baa563",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "renders": {
+    "latest": {
+      "id": "05ae001e-835a-4db0-9c3c-7890ca1760de",
+      "completedAt": 1795790769726,
+      "output": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/publish/nha-gia-kim/tiktok-02/project/output.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

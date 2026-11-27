@@ -3,7 +3,19 @@
 Read this file instead of exploring the repo. It is accurate as of 2026-11-15. If code contradicts it, trust the code and fix this file.
 
 ## Book-summary workflow (2026-11-27)
+The same workflow now offers `genre=book-summary` (default, including schedule) or
+`genre=storytelling` (Vietnamese fictional situational comedy). The router is
+`.github/prompts/tiktok.md`, registry `tiktok/genres.json`, first story script/shot plan
+`tiktok/examples/san-sale.json`; see `tiktok/README.md`. Storytelling authors full-frame
+HyperFrames character animation with its own prompt; the book composer rejects this genre.
+Both modes share VieNeu prepare/render/delivery and outputs/books/current/ artifacts.
+format=youtube supports native 1920×1080 book editions (8–12 minutes); default TikTok
+is 1080×1920. render invokes scripts/books/score.py for original music ducked under
+speech, preserving approved narration. All video alternatives carry the same mix.
+The four-part Nhà giả kim and continuous YouTube scripts live in books/examples/nha-gia-kim/.
 `.github/workflows/book-summary.yml` is an independent Vietnamese TikTok pipeline using native 1080x1920 HyperFrames and VieNeu v3turbo exclusively. See `books/README.md`. Hezb Stories fiction-only/three-lane/16:9 constraints do not apply: real book titles/authors and sourced original summaries are intentional. Results are workflow artifacts for manual review, without social upload or commits.
+`scripts/books/video.py render` also invokes `delivery.py` to export standalone MP3, MP4/MP3 and WebM/Opus alternatives with a checked delivery manifest; the workflow rechecks it independently. `scenic.py` handles character acting and `exterior.py` contains layered exterior sets for the example. Update these tools and the job prompt when improving the example; picture-only revisions must reuse approved narration.
+Book videos show book/author, series part, story headings and narration captions. Do not burn in voice/tool/AI labels, generic slogans, beat counters or production footers; keep disclosure/spoiler notices in the publishing caption.
 
 ## What this is
 Automation for a YouTube channel ("Hezb Stories", English, US/UK/AU market): animated stick-figure short films about decisions and their cost (money, psychology, invented mysteries). A nightly GitHub job researches the market, writes a story, voices it, directs and renders the picture in both 16:9 and 9:16 with the pinned kaomei/stickman-video-director runtime (one of its visual styles), and prepares a publishing pack. The owner only reviews and posts. Owner works in Vietnamese; narration language comes from `channel.json` (`lang`, now `en`).
