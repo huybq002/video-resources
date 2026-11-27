@@ -180,3 +180,16 @@ def courtyard(sky="dusk", **o):
                     {"type":"glow","lights":[[1440,685,125],[1630,660,90]],"color":"#ffd18b","depth":"mid"}],
         "particles": [{"preset":"fireflies","number":12,"area":[80,620,1760,360]}],
         "look": {"grade":"night" if sky=="night" else "warm","vignette":.25,"light":[.24,.7,.12]}, **o}
+
+
+def add_support(place, name, *, kind, x, y, w, floor=930, facing=1, **appearance):
+    """Draw furniture and register its exact surface for Film.rest (world coordinates)."""
+    if kind not in ("seat", "bed"):
+        raise ValueError("support kind must be seat or bed")
+    if name in place.get("supports", {}):
+        raise ValueError(f"duplicate support {name}")
+    anchor = dict(kind=kind, x=x, y=y, w=w, floor=floor)
+    place.setdefault("supports", {})[name] = anchor
+    place.setdefault("mid", []).append(dict(appearance, type="chair" if kind == "seat" else "daybed",
+                                            x=x, y=y, w=w, floor=floor, facing=facing))
+    return anchor

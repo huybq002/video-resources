@@ -1,6 +1,21 @@
 // Architectural and set details, drawn into existing parallax layers with paper.js.
 // Keep the acting area clear; furniture and greenery frame the story instead of covering faces.
 export const SCENERY = {
+  chair: ({P,style},e) => {
+    const {x,y,w=90,floor=930,facing=1}=e,F=facing;
+    const rect=(a,b,c,d,color)=>style(new P.Path.Rectangle([Math.min(a,a+c),b],[Math.abs(c),d]),color,2.5);
+    rect(x-F*38,y-145,F*12,145,e.frame||'#725c47');
+    rect(x-F*34,y-136,F*64,105,e.color||'#9caa91');
+    rect(x-F*34,y,F*(w+34),12,e.color||'#9caa91');
+    for(const xx of [x-F*26,x+F*(w-12)])rect(xx,y+12,F*8,floor-y-12,e.frame||'#725c47');
+  },
+  daybed: ({P,style},e) => {
+    const {x,y,w=500,floor=930}=e,left=x-w/2;
+    style(new P.Path.Rectangle([left-8,y+12],[w+16,18]),e.frame||'#80644d',3);
+    for(const xx of [left+12,left+w-24])style(new P.Path.Rectangle([xx,y+30],[12,floor-y-30]),e.frame||'#80644d',2);
+    style(new P.Path.Rectangle({point:[left,y],size:[w,20],radius:8}),e.color||'#c3b6a2',3);
+    style(new P.Path.Line([left+8,y+11],[left+w-8,y+11]),null,1).opacity=.25;
+  },
   bookcase: ({P,style},e) => {
     const {x,y,w=260,h=350}=e;
     const rect=(xx,yy,ww,hh,c,sw=2)=>style(new P.Path.Rectangle([xx,yy],[ww,hh]),c,sw);

@@ -82,3 +82,17 @@ class FramingTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class RestTimingTests(unittest.TestCase):
+    def test_rest_copies_anchor_and_requires_time_to_recline(self):
+        f=Film.__new__(Film)
+        anchor=dict(kind="bed",x=960,y=865,w=500,floor=930)
+        f.places={"room":dict(supports=dict(bed=anchor))}
+        scene=dict(id="bed",place="room",cast=dict(hero=dict(x=960,y=930)),actions=[])
+        with self.assertRaisesRegex(ValueError,"2.4 seconds"):
+            f.rest(scene,"hero","bed",1,2)
+        f.rest(scene,"hero","bed",1,5)
+        self.assertEqual(scene["actions"][0]["verb"],"lie")
+        scene["actions"][0]["support"]["x"]=800
+        self.assertEqual(anchor["x"],960)

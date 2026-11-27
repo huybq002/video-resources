@@ -15,7 +15,7 @@ Steps (each skipped when its output is newer than its inputs):
 publish_release.py picks up <out>/output.mp4 and bundles the folder (film.json, models, stills).
 """
 import argparse, json, os, pathlib, subprocess, sys, shutil, time
-from review import body_review
+from review import body_review, motion_windows
 
 HERE = pathlib.Path(__file__).resolve().parent
 
@@ -32,6 +32,7 @@ def main():
     ap.add_argument("--workers", type=int, default=int(os.environ.get("MOTION_WORKERS", "3")))
     ap.add_argument("--seconds", type=float, default=0, help="render only the first N seconds (a demo or a test)")
     ap.add_argument("--stills-only", action="store_true", help="stop after the contact sheet (look before you render)")
+    ap.add_argument("--motion-review", action="store_true", help="render continuous full-body start/stop/contact clips at 24 fps")
     ap.add_argument("--whisper-model", default=os.environ.get("MOTION_WHISPER", "small"))
     a = ap.parse_args()
     voice, out = pathlib.Path(a.voice), pathlib.Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -70,6 +71,14 @@ def main():
             run(["ffmpeg", "-y", "-loglevel", "error", "-pattern_type", "glob", "-i", str(body_dir / "out/still-*.png"),
                  "-vf", f"scale=480:-1,tile=4x{(len(body_times)+3)//4}", "-frames:v", "1", str(st / "body-sheet.png")])
         print("full-body review:", st / "body-sheet.png", flush=True)
+    if a.motion_review and body_times:
+        windows = motion_windows(film, a.seconds)
+        (body_dir / "windows.json").write_text(json.dumps(windows, indent=2), encoding="utf-8")
+        for i, window in enumerate(windows):
+            run(["node", HERE / "tools/render.mjs", body_dir, "--size", "960x540", "--fps", 24,
+                 "--workers", min(a.workers,2), "--from", window["t0"], "--to", window["t1"],
+                 "--out", body_dir / f"motion-{i:03d}.mp4"])
+        print("continuous motion review:", body_dir, flush=True)
     if a.stills_only: return
     run(["node", HERE / "tools/score.mjs", out])
     rargs = ["node", HERE / "tools/render.mjs", out, "--size", a.size, "--fps", a.fps, "--workers", a.workers]

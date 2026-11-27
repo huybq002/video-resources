@@ -52,7 +52,7 @@ export function paintActor(A, g, t, at, p, k) {
   const sleeve = hex(lk.sleeve || lk.shirt || '#4f86c6');
   const shoeC = hex(lk.shoes || '#5a3f28'), legC = skin;
   const skirt = lk.bottom === 'skirt' || !!lk.skirt;
-  const shortTop = lk.top === 'shirt' || (lk.bottom != null && !skirt && !lk.robe);
+  const shortTop = !lk.robe && (lk.top === 'shirt' || (lk.top == null && lk.bottom != null));
   const bottomC = hex(lk.bottomColor || lk.legs || '#43536b');
   const OUT = 3.4 * k, X = at.x, Y = at.y;
   const robe = !!lk.robe;
@@ -68,7 +68,7 @@ export function paintActor(A, g, t, at, p, k) {
   g.ellipse(X, Y + 3 * k, 38 * k, 7 * k).fill({ color: 0x1a1208, alpha: 0.12 });
 
   const sway = Math.sin(t * 3 + seed % 5) * 4 * k, drag = at.moving ? -F * (at.moving.verb === 'run' ? 26 : 12) * k : 0;
-  const TW = 30 * k, HW = (skirt || robe ? 36 : shortTop ? 28 : 31) * k, len = (skirt ? 56 : shortTop ? 7 : 44) * k;
+  const TW = 30 * k, HW = (robe ? 36 : shortTop ? 28 : skirt ? 36 : 31) * k, len = (shortTop ? 7 : skirt ? 56 : 44) * k;
   const Sa = add(sh, n, TW), Sb = add(sh, n, -TW);
   const wmid = mid(hip, sh, 0.42), Wa = add(wmid, n, 26 * k), Wb = add(wmid, n, -26 * k);
   const Ha = add(hip, n, HW), Hb = add(hip, n, -HW);
@@ -144,8 +144,18 @@ export function paintActor(A, g, t, at, p, k) {
   g.poly([...sh, ...add(sh, nr, TW), ...add(wmid, nr, 26 * k), ...add(hip, nr, HW), ...add(add(hip, u, -len * (robe ? 2.6 : 0.9)), nr, HW * 0.9), ...add(add(hip, u, -len * (robe ? 2.6 : 0.9)), u, 0)]).fill({ color: 0x000000, alpha: 0.08 });
   // A skirt has its own colour; the shirt keeps the character's signature colour.
   if (skirt && !robe) {
-    const waist = add(hip, u, 12 * k), ea = add(add(hip, u, -len), n, HW + 9 * k), eb = add(add(hip, u, -len), n, -HW - 9 * k);
-    g.moveTo(...add(waist, n, 28 * k)).lineTo(...ea).quadraticCurveTo(...add(mid(ea, eb), u, -9 * k), ...eb).lineTo(...add(waist, n, -28 * k)).closePath().fill(bottomC).stroke({ width: OUT, color: INK, join: 'round' });
+    const waist = add(hip, u, 12 * k), ea = add(add(hip, u, -56*k), n, HW + 9 * k), eb = add(add(hip, u, -56*k), n, -HW - 9 * k);
+    // Cloth rests on the mattress too; a flared skirt must not cut through its surface.
+    if(p.support?.kind==='bed'&&Math.abs(p.lean)>1) {
+      for(const edge of [ea,eb])edge[1]+=(Math.min(edge[1],p.support.y-2*k)-edge[1])*p.support.weight;
+    }
+    const fold=p.fold||0;
+    if(fold>0) {
+      const knee=mid(legFront[1],legBack[1]),back=add(waist,n,-F*28*k),front=add(waist,n,F*28*k);
+      const standing=[back,front,F>0?ea:eb,add(mid(ea,eb),u,-4*k),F>0?eb:ea];
+      const seated=[back,front,[knee[0]+F*20*k,knee[1]-15*k],[knee[0]+F*20*k,knee[1]+18*k],[hip[0]-F*28*k,hip[1]+18*k]];
+      g.poly(standing.map((pt,i)=>mid(pt,seated[i],fold)).flat()).fill(bottomC).stroke({width:OUT,color:INK,join:'round'});
+    } else g.moveTo(...add(waist, n, 28 * k)).lineTo(...ea).quadraticCurveTo(...add(mid(ea, eb), u, -9 * k), ...eb).lineTo(...add(waist, n, -28 * k)).closePath().fill(bottomC).stroke({ width: OUT, color: INK, join: 'round' });
   }
   // details
   if (lk.trim) { const t0 = hex(lk.trim), e = robe ? mid(legFront[2], legBack[2]) : add(hip, u, -len + 4 * k); g.moveTo(...add(e, n, HW + 6 * k)).lineTo(...add(e, n, -HW - 6 * k)).stroke({ width: 7 * k, color: t0 }); }

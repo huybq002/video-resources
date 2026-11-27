@@ -114,6 +114,19 @@ class Film:
         sc.setdefault("attention", []).append(cue)
         return cue
 
+    def rest(self, sc, who, support, t0, t1, **kw):
+        """Sit/lie on a named support; its coordinates must describe the drawn seat or mattress."""
+        anchors = self.places[sc["place"]].get("supports", {})
+        if support not in anchors or who not in sc["cast"]:
+            raise ValueError("rest needs a named support and a scene cast member")
+        anchor = anchors[support]
+        if anchor.get("kind") not in ("seat", "bed"):
+            raise ValueError("rest support kind must be seat or bed")
+        if anchor["kind"] == "bed" and t1-t0 < 2.4:
+            raise ValueError("bed rest needs at least 2.4 seconds for sitting/reclining before release")
+        return self.act(sc, who, "sit" if anchor["kind"] == "seat" else "lie", t0, t1,
+                        support=dict(anchor), **kw)
+
     def handoff(self, sc, pid, giver, receiver, t0, t1, *, point, contact=None,
                 from_hand="front", to_hand="front"):
         """Reach a shared point, switch ownership on contact, then release/retract."""

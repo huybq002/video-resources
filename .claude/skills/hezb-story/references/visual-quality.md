@@ -44,9 +44,30 @@ Never copy a character drawing or patch a pose inside one video's direct.py. Fix
   placed objects remain in the set. Check both sides of contact and the following close-up. Do not disguise a missing
   handoff with a cut. One helper handoff per prop per scene is supported; split more complex exchanges into scenes.
 
+## Walking and furniture contact
+
+- Walk/run feet use a distance-driven world-space stance/swing plan. Do not keyframe legs separately or add bob to
+  the complete actor. Block a clear path and allow enough time for it; this is a stylised 2D gait, not collision physics.
+- Draw furniture and its contact anchor together with
+  `worlds.add_support(place, "chair", kind="seat", x=700, y=873.5, w=100, floor=930, facing=1)`.
+  For a scale-1 actor the chair top is about 56.5 world units above the floor; scale this height and width with the actor.
+  Use `kind="bed"` and a mattress width that contains the complete body for a lying shot.
+- Place the actor on the same x/floor mark and face the chair correctly, then use
+  `f.rest(scene, "hero", "chair", t0, t1)` instead of an unanchored sit/lie for a physical seat/bed.
+  Walk to the anchor first; travel must finish before the rest action starts. Wait 1.2 seconds after a seat action
+  ends, or 2.4 seconds after a bed action ends, before travel resumes.
+  Preflight rejects incompatible furniture dimensions, position, and simultaneous travel/rest.
+- Supported sitting keeps soles on the floor, hip on the cushion and default hands on the lap. Skirts fold over knees;
+  explicit `top="tunic"` remains available. Supported lying aligns the body and skirt to the mattress surface.
+  A bed action now sits on the edge for .85 seconds, then reclines/lifts feet until 2.4 seconds after t0.
+  Give t1-t0 at least 2.4 seconds, plus any desired lying hold. At t1 the reverse transition begins; the actor is
+  standing again at t1+2.4. The head ends behind the hip, feet rest on the mattress, and skirts follow the knees.
+  Make the bed height reachable from the floor (about 65*scale) and keep the complete body inside its width.
+  Do not add a separate sit action over the bed action. Review the full entry, hold and exit, including hair and occlusion.
+
 ## Review before delivery
 
-1. Run `motion/make_film.py ... --stills-only`. The renderer automatically runs the common visual preflight and rebuilds
+1. Run `motion/make_film.py ... --stills-only --motion-review` when there is walk/run/rest/contact action. The renderer automatically runs the common visual preflight and rebuilds
    a stale engine bundle. Fix every preflight error; never bypass it for a different topic.
 2. Inspect **both** `stills/contact-sheet.png` and `stills/body-sheet.png`. The body sheet removes captions and uses a
    diagnostic full-body camera on the actual cast and actions, so story close-ups cannot hide bad legs. Check individual
@@ -55,7 +76,12 @@ Never copy a character drawing or patch a pose inside one video's direct.py. Fix
    full-body frame per character/setting, and each distinct walking, running, sitting, kneeling or lying pose present.
    The body sheet also samples before, on and after handoff contact. Check the grip and ownership in these individual
    frames, and verify held-prop visibility in actual story shots that hide the carrier.
-4. Render and run `scripts/verify_bundle.py video ...`; this repeats preflight on adjacent `film.json` and checks the
+4. Inspect `stills/bodies/motion-*.mp4` as continuous clips, using `windows.json` for scene/time spans. The
+   `--motion-review` flag renders start/stop, mid-gait and handoff-contact windows with the full-body camera at 24 fps.
+   Bed windows include the complete 2.4-second entry/release, with body-sheet samples in each phase.
+   Windows are deduplicated and stop at scene cuts or `--seconds`; they are silent diagnostics. Stills alone cannot
+   establish that feet stay planted or that a pose transition is smooth.
+5. Render and run `scripts/verify_bundle.py video ...`; this repeats preflight on adjacent `film.json` and checks the
    encoded video/audio. Review encoded frames and movement as well. Report what was checked, with timestamps.
 
 When changing the renderer, run `node --test motion/tests/*.test.mjs` and
@@ -64,3 +90,7 @@ When changing the renderer, run `node --test motion/tests/*.test.mjs` and
 `node motion/tools/render.mjs outputs/visual-regression --still 1.5,4.5,7.5,10.5`.
 These cover a furnished room, a night mystery, a courtyard and a deliberately minimal scene with the same cast, poses,
 hair, skirts/shorts and footwear. Add the triggering pose to the study when fixing another visual regression.
+
+For gait/furniture changes also generate `python motion/examples/motion-contact/direct.py outputs/motion-contact-review`
+and render its complete 24-second clip. Check walking (0–5 s), running (5–10 s), sitting/standing (10–15 s), and
+stand → sit → lie → sit → stand (15–24 s), both facings and scales. Never describe this silent fixture as a voiced story.

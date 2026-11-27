@@ -172,3 +172,34 @@ Long hair is drawn in two layers: shaped back hair behind shoulders and clothing
 `engine/skeleton.js` owns the shared body dimensions and joint positions. Legs keep fixed thigh/shin lengths: floor contact shifts the pelvis as a whole, instead of clamping an ankle and shortening the shin. Seated legs have a forward thigh and a downward shin; kneeling and crouching use bent joints. Upper body proportions, slimmer limbs and fitted sleeve cuffs avoid the old long-leg and detached shoulder silhouette. One-handed gestures use the visible near arm; the resting far arm hangs outside the torso silhouette. Left/right turns mirror the same geometry.
 
 `motion/examples/anatomy/film.json` is a diagnostic pose study, not a finished story: standing, walking, running, sitting, kneeling, lying, waving and despair, in both directions. Render stills at 1,3,5,7,9,11,13,15 seconds. It intentionally has no chairs or narration. Check bone-length, floor-contact and mirror invariants with `node --test motion/tests/skeleton.test.mjs`, then inspect rendered poses. Rebuild the engine bundle after changes.
+
+
+### Planted feet, furniture and continuous review
+
+Walk/run uses world-space stance feet, fixed-length leg IK and a distance/scale-aware step count. Swing feet lift
+and settle with zero endpoint velocity; travel eases into/out of motion. The final landing matches the standing pose.
+This shared rig applies to every topic. It does not plan routes around obstacles or simulate airborne running.
+
+Use `worlds.add_support(place, "seat", kind="seat", x=700, y=873.5, w=100, floor=930, facing=1)` to draw/register a
+chair, and `f.rest(scene, "hero", "seat", t0, t1)` after blocking the actor on x=700, floor=930. The seat surface is
+56.5*actor_scale above the floor; width is about 100*scale. `kind="bed"` draws/registers a daybed (w≈470*scale).
+The rig keeps seated feet on the floor, hip on the seat and hands on the lap; skirts fold over the knees. Lying body
+and skirt meet the mattress. Preflight blocks mismatched/too small furniture and overlapping travel/rest.
+Supported bed actions use the seekable `engine/bed.js` sequence: sit on the edge (.85 s), recline/lift feet
+(until t0+2.4 s), hold until t1, then reverse to standing by t1+2.4 s. Require t1-t0≥2.4 s; reserve the 2.4 s
+release before walking. A reachable mattress height is about 65*scale above the floor. The head ends behind the hip,
+both soles rest on the mattress and skirts follow knees. Look/emotion cues preserve the body pose. Preflight samples
+entry/release and blocks too-short actions or premature travel. Review clothes and furniture occlusion in every film.
+
+`make_film.py ... --stills-only --motion-review` adds silent continuous full-body clips at 24 fps in
+`stills/bodies/motion-*.mp4`, with original scene/time spans in `windows.json`. It includes start/stop, mid-gait and
+handoff contact, merges overlapping windows, and respects scene cuts / `--seconds`. Inspect these in addition to
+story/body sheets when motion or contact is present. This flag also works in a complete film run.
+
+Reproduce the 24-second silent motion/contact fixture:
+```bash
+python motion/examples/motion-contact/direct.py outputs/motion-contact-review
+node motion/tools/render.mjs outputs/motion-contact-review --size 1280x720 --fps 24 --workers 2
+```
+It shows walking (0–5 s), running (5–10 s), chair entry/exit (10–15 s), then a complete stand/sit/lie/rise/stand
+sequence (15–24 s). Continuous review windows and body snapshots include all bed phases.

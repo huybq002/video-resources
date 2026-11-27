@@ -31,6 +31,13 @@ def body_review(film, seconds=0):
             for t in (transfer["t0"], transfer["contact"]-.02, transfer["contact"], transfer["contact"]+.02, transfer["t1"]):
                 if scene["t0"] <= t < end:
                     times.add(round(t, 3))
+        # Bed actions have a 2.4-second sit/recline entry and reverse release.
+        for a in scene.get("actions", []):
+            if a.get("support", {}).get("kind") == "bed" and a["verb"] == "lie":
+                for offset in (0, .4, .85, 1.3, 1.8, 2.4):
+                    for t in (a["t0"]+offset, a["t1"]+offset):
+                        if scene["t0"] <= t < end:
+                            times.add(round(t, 3))
         # Sample every distinct character/pose, including several phases of a gait.
         seen = set()
         for a in scene.get("actions", []):
@@ -43,3 +50,33 @@ def body_review(film, seconds=0):
                 if scene["t0"] <= t < end:
                     times.add(round(t, 3))
     return review, sorted(times)
+
+
+def motion_windows(film, seconds=0):
+    """Continuous full-body review around contact/start/stop, merged only within a scene."""
+    windows = []
+    limit = min(seconds or film["duration"], film["duration"])
+    for scene in film["scenes"]:
+        intervals = []
+        for action in scene.get("actions", []):
+            if action["verb"] in ("walk", "run", "sit", "lie", "kneel"):
+                start, end = max(action["t0"],scene["t0"]), min(action["t1"],scene["t1"])
+                bed = action["verb"] == "lie" and action.get("support", {}).get("kind") == "bed"
+                intervals += [(start-.3, start+(2.7 if bed else 1.1)),
+                              (end-.6, end+(2.7 if bed else 1.2))]
+                if action["verb"] in ("walk", "run"):
+                    mid = (start+end)/2
+                    intervals.append((mid-.75,mid+.75))
+        for transfer in scene.get("transfers", []):
+            intervals.append((transfer["contact"]-.8, transfer["contact"]+.8))
+        merged = []
+        for start, end in sorted(intervals):
+            start, end = max(start, scene["t0"]), min(end, scene["t1"], limit)
+            if end <= start:
+                continue
+            if merged and start <= merged[-1][1]:
+                merged[-1][1] = max(end, merged[-1][1])
+            else:
+                merged.append([start, end])
+        windows += [dict(scene=scene["id"], t0=round(start,3), t1=round(end,3)) for start,end in merged]
+    return windows

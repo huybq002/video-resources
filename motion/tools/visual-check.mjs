@@ -2,8 +2,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { BED_TRANSITION, BED_SEAT } from '../engine/bed.js';
 import { Actor, VERB_NAMES } from '../engine/rig.js';
-import { DIM, skeleton, legSupport } from '../engine/skeleton.js';
+import { DIM, FOOT, skeleton, legSupport } from '../engine/skeleton.js';
 import { stageFrame, holderAt } from '../engine/staging.js';
 
 const finite=Number.isFinite;
@@ -82,6 +83,22 @@ export function checkFilm(film) {
         fail(label,'invalid scale, floor mark or facing');continue;
       }
       const actions=(scene.actions||[]).filter(a=>a.who===id);
+      let supportsValid=true;
+      for(const a of actions.filter(a=>a.support)) {
+        const r=a.support;
+        if(!['seat','bed'].includes(r.kind)||![r.x,r.y,r.floor,r.w].every(finite)||r.w<=0||r.floor<=r.y||
+          a.verb!==(r.kind==='seat'?'sit':'lie')) {
+          fail(label,'invalid support: need kind, x, y, width w, floor and matching sit/lie verb');supportsValid=false;
+        }
+        if(r.kind==='bed'&&a.t1-a.t0<BED_TRANSITION) {
+          fail(label,`bed action needs at least ${BED_TRANSITION} seconds before release`);supportsValid=false;
+        }
+        const release=r.kind==='bed'?BED_TRANSITION:1.2;
+        if(actions.some(b=>['walk','run'].includes(b.verb)&&b.t0<a.t1+release&&b.t1>a.t0-.05)) {
+          fail(label,'travel overlaps supported rest; stop before sitting/lying');supportsValid=false;
+        }
+      }
+      if(!supportsValid)continue;
       const actor=new Actor(`${id}@${scene.id}`,look,actions,[]);
       const times=new Set([scene.t0,Math.max(scene.t0,scene.t1-0.001)]);
       for(let t=scene.t0;t<scene.t1;t+=0.25) times.add(t);
@@ -89,13 +106,47 @@ export function checkFilm(film) {
         const t=a.t0+(a.t1-a.t0)*u;
         if(t>=scene.t0&&t<scene.t1)times.add(t);
       }
+      for(const a of actions.filter(a=>a.support?.kind==='bed'))
+        for(const offset of [0,.1,BED_SEAT,1.2,1.8,BED_TRANSITION])
+          for(const t of [a.t0+offset,a.t1+offset])if(t>=scene.t0&&t<scene.t1)times.add(t);
       for(const t of times) {
-        const at=actor.place(t,c.x,c.y??900), p=actor.pose(t,at), s=skeleton(at,p,scale);
+        const at=actor.place(t,c.x,c.y??900), p=actor.pose(t,at,scale), s=skeleton(at,p,scale);
         const limbs=[[s.legFront,DIM.thigh,DIM.shin],[s.legBack,DIM.thigh,DIM.shin],
           [s.armFront,DIM.upper,DIM.fore],[s.armBack,DIM.upper,DIM.fore]];
         const bad=limbs.some(([l,a,b])=>!l.flat().every(finite)||Math.abs(distance(l[0],l[1])-a*scale)>1e-6||Math.abs(distance(l[1],l[2])-b*scale)>1e-6);
         const contact=Math.max(legSupport(s.legFront,scale),legSupport(s.legBack,scale));
-        if(bad||!finite(contact)||Math.abs(contact-at.y)>1e-6) {
+        let contactBad=false;
+        if(p.support?.weight>0) {
+          const r=p.support;
+          if(Math.abs(at.x-r.x)>25*scale||Math.abs(at.y-r.floor)>1e-6)contactBad=true;
+          if(r.kind==='seat') {
+            contactBad ||= Math.abs(contact-r.floor)>1e-6;
+            if(r.weight>.999)contactBad ||= Math.abs(s.hip[1]+18*scale-r.y)>.01 ||
+              [s.legBack,s.legFront].some(l=>Math.abs(l[2][1]+FOOT.sole*scale-r.floor)>.01) || r.w<85*scale;
+          } else {
+            const q=r.recline||0;
+            if(q===0)contactBad ||= Math.abs(contact-r.floor)>1e-5;
+            if(r.weight>.999) {
+              contactBad ||= Math.abs(s.hip[1]+(18+12*q)*scale-r.y)>.01;
+              for(const [side,limb] of [[1,s.legFront],[-1,s.legBack]]) {
+                const step=68+side*5;
+                const target=[r.x+at.facing*(step+(120+side*4-step)*q)*scale,
+                  (r.floor-FOOT.sole*scale)*(1-q)+(r.y-FOOT.sole*scale)*q-Math.sin(Math.PI*q)**2*20*scale];
+                contactBad ||= distance(limb[2],target)>.01;
+              }
+            }
+            const body=[...s.legBack,...s.legFront,s.hip,s.sh,s.hc];
+            const left=Math.min(...body.map(v=>v[0]),s.hc[0]-DIM.head*scale)-10*scale;
+            const right=Math.max(...body.map(v=>v[0]),s.hc[0]+DIM.head*scale)+10*scale;
+            contactBad ||= left<r.x-r.w/2 || right>r.x+r.w/2;
+            if(q>.999)contactBad ||= Math.abs(Math.max(s.sh[1]+30*scale,s.hip[1]+28*scale,s.hc[1]+DIM.head*scale,contact)-r.y)>.1;
+          }
+        } else if(s.contacts) {
+          for(const [name,limb] of [['front',s.legFront],['back',s.legBack]])
+            contactBad ||= distance(limb[2],s.contacts[name].ankle)>.01;
+          if(at.journey.from[1]===at.journey.to[1])contactBad ||= Math.abs(contact-at.y)>1e-6;
+        } else contactBad=Math.abs(contact-at.y)>1e-6;
+        if(bad||!finite(contact)||contactBad) {
           fail(label,`invalid bones or floor contact at ${t.toFixed(2)}s`);break;
         }
       }
