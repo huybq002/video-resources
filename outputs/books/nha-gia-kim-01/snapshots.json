@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "outputDir": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills",
+  "frames": [
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/frame-00-at-0s.png",
+      "time": 0
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/frame-01-at-9.956s.png",
+      "time": 9.956
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/frame-02-at-19.912s.png",
+      "time": 19.912
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/frame-03-at-29.868s.png",
+      "time": 29.868
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/frame-04-at-39.824s.png",
+      "time": 39.824
+    },
+    {
+      "path": "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/frame-05-at-49.53s.png",
+      "time": 49.53
+    }
+  ],
+  "contactSheets": [
+    "/data/Project_HCM/Personal/video-studio/video-resources/outputs/books/nha-gia-kim-01/stills/contact-sheet.jpg"
+  ],
+  "_meta": {
+    "version": "0.9.102",
+    "latestVersion": "0.9.102",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-27T01:46:42.823Z"
+  }
+}

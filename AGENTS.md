@@ -2,6 +2,9 @@
 
 Read this file instead of exploring the repo. It is accurate as of 2026-11-15. If code contradicts it, trust the code and fix this file.
 
+## Book-summary workflow (2026-11-27)
+`.github/workflows/book-summary.yml` is an independent Vietnamese TikTok pipeline using native 1080x1920 HyperFrames and VieNeu v3turbo exclusively. See `books/README.md`. Hezb Stories fiction-only/three-lane/16:9 constraints do not apply: real book titles/authors and sourced original summaries are intentional. Results are workflow artifacts for manual review, without social upload or commits.
+
 ## What this is
 Automation for a YouTube channel ("Hezb Stories", English, US/UK/AU market): animated stick-figure short films about decisions and their cost (money, psychology, invented mysteries). A nightly GitHub job researches the market, writes a story, voices it, directs and renders the picture in both 16:9 and 9:16 with the pinned kaomei/stickman-video-director runtime (one of its visual styles), and prepares a publishing pack. The owner only reviews and posts. Owner works in Vietnamese; narration language comes from `channel.json` (`lang`, now `en`).
 

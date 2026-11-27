@@ -1,0 +1,10 @@
+{
+  "id": "nha-gia-kim",
+  "title": "Nhà giả kim",
+  "author": "Paulo Coelho",
+  "parts": [
+    {"part": 1, "title": "Giấc mơ và bước chân đầu tiên", "scope": "Đàn cừu, chuyến đi, bị lừa, cửa hàng pha lê; kết ở quyết định đi tiếp", "summary": "part-01.json"},
+    {"part": 2, "title": "Những bài học từ sa mạc", "scope": "Đoàn lữ hành, ốc đảo, tình yêu và học cách quan sát; không kể lại phần một", "status": "planned"},
+    {"part": 3, "title": "Kho báu và ý nghĩa hành trình", "scope": "Đích đến, cú đảo cuối truyện và bình luận về điều Santiago học được; cảnh báo spoiler rõ ràng", "status": "planned"}
+  ]
+}

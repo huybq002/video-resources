@@ -1,0 +1,72 @@
+name: Book summary — TikTok 9x16
+
+on:
+  schedule:
+    - cron: '0 17 * * *' # 00:00 Vietnam; schedule uses default branch only
+  workflow_dispatch:
+    inputs:
+      book:
+        description: 'Tên sách / tác giả (trống: job tự chọn)'
+        type: string
+        default: ''
+      voice:
+        description: 'VieNeu voice ID (trống: mặc định model)'
+        type: string
+        default: ''
+      part:
+        description: 'Phần muốn tạo trong chuỗi (trống: tự lập dàn ý)'
+        type: string
+        default: ''
+
+concurrency:
+  group: book-summary-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  book:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    permissions:
+      contents: read
+      packages: read
+      id-token: write
+    env:
+      BOOK_REQUEST: ${{ inputs.book || '' }}
+      VIENEU_VOICE: ${{ inputs.voice || '' }}
+      BOOK_PART: ${{ inputs.part || '' }}
+      PYTHONPATH: ${{ github.workspace }}/tools/code2video/src
+      STUDIO_DATA_DIR: /tmp/book-studio
+      BASH_MAX_TIMEOUT_MS: '18000000'
+      BASH_DEFAULT_TIMEOUT_MS: '18000000'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare output
+        run: mkdir -p outputs/books/current
+      - name: Research, narrate and direct
+        uses: anthropics/claude-code-action@v1
+        timeout-minutes: 320
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Follow .github/prompts/book-summary.md completely.
+            Produce a verified portrait book summary and review report in outputs/books/current/.
+          claude_args: --max-turns 250 --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+      - name: Verify delivered video independently
+        run: python scripts/books/video.py verify --project outputs/books/current/project
+      - name: Upload video, source project and review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: book-summary-9x16-${{ github.run_id }}
+          path: outputs/books/current/
+          if-no-files-found: error
+          retention-days: 30
+      - name: Result
+        if: success()
+        run: echo 'Video 1080x1920 + VieNeu audio and source project are in the workflow artifact. Review before posting to TikTok.' >> "$GITHUB_STEP_SUMMARY"
