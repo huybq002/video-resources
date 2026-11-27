@@ -57,3 +57,9 @@ Every render now adds original background music via scripts/books/score.py. Come
 108 BPM; the music ducks under narration. All video alternatives share the mix.
 The example uses short editorial keyphrases held for comfortable reading; the publishing
 pack also includes estimated full-narration SRT. These are not forced word alignments.
+
+The second authored example is examples/ban-than-ngay-mai.json: an original office
+comedy about hiring one's future self, with future_cartoon.py sets, portals, identifiable
+copies and a loop ending. compose.py dispatches it separately from san-sale.
+Voice selection now follows the script's tone and installed catalogue; explicit owner
+choices win. Read references/vieneu-voices.md for engine distinctions and overrides.

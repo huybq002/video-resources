@@ -100,3 +100,10 @@ does not count as character acting. Inspect wide establishing views and action c
 The example's reusable exterior drawings are in scripts/books/exterior.py.
 Do not claim a playback issue is fixed solely because an audio stream exists: check full
 decoding and volume, and distinguish technical verification from the owner's playback test.
+
+Voice direction: read tiktok/references/vieneu-voices.md. Choose a voice_profile to match
+the actual script (comic/reflective/dramatic/explanatory/gentle/neutral), rather than
+assigning one fixed voice to every book or story. prepare automatically selects from
+the installed v3turbo catalogue and records voice.json. An explicit VIENEU_VOICE/--voice
+or summary.voice always takes priority. Never invent local aliases for Cloud v4 IDs.
+Do not alter an approved voice during picture or music revisions.

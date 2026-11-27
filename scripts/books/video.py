@@ -101,8 +101,17 @@ def prepare(args):
     from code2video.tts import VieNeuAdapter
     data = load_summary(args.summary, args.genre)
     args.project.mkdir(parents=True, exist_ok=True)
+    for stale in ('verified.json','delivery.json'):
+        (args.project / stale).unlink(missing_ok=True)
     # No dry-run/fallback: unavailable VieNeu must fail the job.
-    tts = VieNeuAdapter(voice=args.voice, mode='v3turbo')
+    from voices import recommend
+    selection = recommend(data, args.voice)
+    voice = selection['voice']
+    tts = VieNeuAdapter(voice=voice, mode='v3turbo')
+    # Fail before synthesizing a whole edition if the requested voice is unavailable.
+    tts.engine.get_preset_voice(voice)
+    selection['sample_rate'] = tts.sample_rate
+    (args.project / 'voice.json').write_text(json.dumps(selection,ensure_ascii=False,indent=2),encoding='utf-8')
     text = '\n'.join(b['narration'].strip().replace('\n', ' ') for b in data['beats'])
     (args.project / 'script.txt').write_text(text, encoding='utf-8')
     timeline = synthesize_cues(cues_from_lines(text), tts, args.project / 'voiceover.wav', language='vi')

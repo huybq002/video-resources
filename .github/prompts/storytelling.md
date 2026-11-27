@@ -69,3 +69,10 @@ Render and review
 - Picture-only revisions preserve approved voiceover.wav and timeline.json verbatim.
   No commits, pushes, releases or social uploads. If blocked, leave an honest report;
   a missing verified project/delivery manifest must fail the workflow.
+
+Voice direction: read tiktok/references/vieneu-voices.md. Choose a voice_profile to match
+the actual script (comic/reflective/dramatic/explanatory/gentle/neutral), rather than
+assigning one fixed voice to every book or story. prepare automatically selects from
+the installed v3turbo catalogue and records voice.json. An explicit VIENEU_VOICE/--voice
+or summary.voice always takes priority. Never invent local aliases for Cloud v4 IDs.
+Do not alter an approved voice during picture or music revisions.

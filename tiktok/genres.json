@@ -10,11 +10,36 @@
     "max_beats": 32,
     "default_topic": "san-sale",
     "topics": [
-      {"id":"san-sale","title":"Săn sale đến hết tiền","hook":"Tôi chỉ định mua một món. Nhưng ứng dụng bảo tôi sắp tiết kiệm được rất nhiều tiền."},
-      {"id":"tro-ly-ai","title":"Tôi trở thành trợ lý của AI","hook":"Tôi thuê AI làm trợ lý. Ba ngày sau, tôi trở thành trợ lý của nó."},
-      {"id":"nang-suat","title":"Mua đồ để trở nên năng suất","hook":"Tôi đã sắm đủ mọi thứ để làm việc hiệu quả. Chỉ còn thiếu việc bắt đầu."},
-      {"id":"dong-nghiep","title":"Người không biết từ chối ở công ty","hook":"Tôi chỉ nói để em giúp một lần. Giờ tôi đang làm công việc của cả phòng."},
-      {"id":"luong-dau-tien","title":"Lương đầu tiên và giấc mơ tự lập","hook":"Ngày nhận lương, tôi tưởng mình đã trưởng thành. Đến tối, tôi gọi về xin mẹ ít tiền."}
+      {
+        "id": "san-sale",
+        "title": "Săn sale đến hết tiền",
+        "hook": "Tôi chỉ định mua một món. Nhưng ứng dụng bảo tôi sắp tiết kiệm được rất nhiều tiền."
+      },
+      {
+        "id": "tro-ly-ai",
+        "title": "Tôi trở thành trợ lý của AI",
+        "hook": "Tôi thuê AI làm trợ lý. Ba ngày sau, tôi trở thành trợ lý của nó."
+      },
+      {
+        "id": "nang-suat",
+        "title": "Mua đồ để trở nên năng suất",
+        "hook": "Tôi đã sắm đủ mọi thứ để làm việc hiệu quả. Chỉ còn thiếu việc bắt đầu."
+      },
+      {
+        "id": "dong-nghiep",
+        "title": "Người không biết từ chối ở công ty",
+        "hook": "Tôi chỉ nói để em giúp một lần. Giờ tôi đang làm công việc của cả phòng."
+      },
+      {
+        "id": "luong-dau-tien",
+        "title": "Lương đầu tiên và giấc mơ tự lập",
+        "hook": "Ngày nhận lương, tôi tưởng mình đã trưởng thành. Đến tối, tôi gọi về xin mẹ ít tiền."
+      },
+      {
+        "id": "ban-than-ngay-mai",
+        "title": "Tôi thuê chính mình của ngày mai",
+        "hook": "Tôi thuê bản thân của ngày mai làm việc hôm nay. Nhưng cậu ấy lại thuê người của ngày kia."
+      }
     ]
   }
 }

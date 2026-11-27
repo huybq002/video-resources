@@ -9,7 +9,7 @@ Native 1080×1920 TikTok or 1920×1080 YouTube (format=youtube, target 8–12 mi
 Workflow: **TikTok — Books & Storytelling 9x16** (.github/workflows/book-summary.yml).
 Select `genre=book-summary` (the default). For original situational-comedy cartoons,
 select `storytelling` and see tiktok/README.md. The two modes have separate directing prompts.
-Manual inputs: book title/author, optional VieNeu voice ID and optional series part number.
+Manual inputs: book title/author, optional VieNeu voice ID override and optional series part number.
 Empty book = agent selects. Large books may become multiple self-contained videos:
 the agent saves a series outline and renders one requested part per run (default part 1).
 Later parts remain planned until actually rendered; there is no automatic series queue yet.
@@ -40,6 +40,8 @@ Write summary.json following .github/prompts/book-summary.md. Then:
     python scripts/books/video.py verify --project outputs/books/local/project
 
 prepare uses VieNeuAdapter directly, with no alternate TTS or silent dry-run.
+Without an explicit voice, voices.py selects from the installed catalogue using the
+script tone; voice.json records the choice and reason. See tiktok/references/vieneu-voices.md.
 render checks native composition size/audio/timing, runs HyperFrames check/render,
 then synthesizes an original ducked score with score.py, probes the actual video and
 runs the existing director_pass. The approved voiceover.wav is preserved.
@@ -112,3 +114,14 @@ uses assemble_editions.py to preserve measured cue audio, then compose.py with e
 visual plan; new voice patches are generated through VieNeu first. package_release.py
 --root outputs/publish collects six checked exports, codec alternatives, estimated SRT,
 posting text, YouTube chapters and original thumbnail into video-pack.zip for manual review.
+
+## Additional authored editions
+
+books/examples/hoang-tu-be/ contains a sourced original Vietnamese retelling/commentary,
+four TikTok scripts, a continuous YouTube script and 36 original prince_scenes.py sets.
+This is a summary/interpretation, not an unabridged audiobook. Generate the continuous
+VieNeu track once, then split_series.py reuses exact measured cue samples for the
+explicit episode scripts; it refuses mismatched text, uncovered cues and parts >180s.
+Compose each edition with its visual plan, then render as usual. publishing.py --spec
+<release.json> packages arbitrary verified projects into a video-only ZIP and a separate
+publishing ZIP with captions, estimated SRT, chapters, thumbnail and codec alternatives.

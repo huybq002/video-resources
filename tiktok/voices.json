@@ -1,0 +1,111 @@
+{
+  "engine": "VieNeu",
+  "mode": "v3turbo",
+  "note": "Editorial tone recommendations use text cues and verified catalogue descriptions. They do not claim acoustic analysis. Current Hoàng tử bé and time-loop story retain explicit owner choices.",
+  "policy": "Explicit CLI/summary voice wins; otherwise select a content profile within the installed v3turbo catalogue. Never map Cloud IDs to unrelated local voices.",
+  "profiles": {
+    "comic": {
+      "candidates": [
+        "Adam bựa",
+        "Adam"
+      ],
+      "styles": [
+        "tu_nhien"
+      ],
+      "keywords": [
+        "hài tình huống",
+        "tấu hài",
+        "trớ trêu"
+      ]
+    },
+    "reflective": {
+      "candidates": [
+        "Thiện Minh",
+        "Thanh Bình",
+        "Ngọc Linh",
+        "Hải Đăng"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": [
+        "tình bạn",
+        "yêu thương",
+        "cô đơn",
+        "kỷ niệm",
+        "chia tay",
+        "trưởng thành",
+        "bông hoa"
+      ]
+    },
+    "dramatic": {
+      "candidates": [
+        "Thiện Minh",
+        "Thiền Tâm Đức",
+        "Đức Trí"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": [
+        "bí ẩn",
+        "mất tích",
+        "dấu vết",
+        "nghi phạm",
+        "điều tra",
+        "bí mật"
+      ]
+    },
+    "explanatory": {
+      "candidates": [
+        "Hải Đăng",
+        "Thùy Dung",
+        "Mai Anh",
+        "Minh Đức"
+      ],
+      "styles": [
+        "tu_nhien",
+        "tin_tuc"
+      ],
+      "keywords": [
+        "nghiên cứu",
+        "phương pháp",
+        "thói quen",
+        "giải thích",
+        "kỹ năng",
+        "thí nghiệm"
+      ]
+    },
+    "gentle": {
+      "candidates": [
+        "Ngọc Linh",
+        "Mỹ Duyên",
+        "Quỳnh Anh"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": [
+        "ru ngủ",
+        "dịu dàng",
+        "thư giãn",
+        "thiếu nhi",
+        "trước giờ ngủ"
+      ]
+    },
+    "neutral": {
+      "candidates": [
+        "Hải Đăng",
+        "Trúc Ly",
+        "Adam"
+      ],
+      "styles": [
+        "tu_nhien"
+      ],
+      "keywords": []
+    }
+  }
+}

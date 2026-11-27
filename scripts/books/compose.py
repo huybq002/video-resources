@@ -106,6 +106,8 @@ window.__timelines={book:tl};</script></div></body></html>'''
     document = document.replace('BOOK_CREDIT', html.escape(data['title'].upper() + ' · ' + data['author'].upper()))
     document = document.replace('SERIES_LABEL', f'<div class="series">{part:02d} / {total:02d}</div>' if total > 1 else '')
     document = document.replace('DURATION', str(duration)).replace('SCENES', '\n'.join(scenes)).replace('ANIMATIONS','\n'.join(animations))
+    for stale in ('verified.json','delivery.json'):
+        (project / stale).unlink(missing_ok=True)
     (project / 'index.html').write_text(document,encoding='utf-8')
     (project / 'hyperframes.json').write_text(json.dumps({'$schema':'https://hyperframes.heygen.com/schema/hyperframes.json','paths':{'assets':'assets','compositions':'compositions'}}))
     print(f'Composed {len(cues)} illustrated beats, {duration:.2f}s')

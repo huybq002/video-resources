@@ -1,2 +1,0 @@
-5ebac9e4f88cfb5ddcd7aa00c4eb95202ae4b5da6ed18837cf7a73d78599c2cf  books/examples/nha-gia-kim/part-01.json
-56fd069faf72b61dd52b6f78ab75da996980fbaf74406d0348aceaa2a0c3500b  outputs/books/nha-gia-kim-01-v2/project/voiceover.wav

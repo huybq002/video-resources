@@ -80,6 +80,9 @@ def interior():
 
 
 def scene(plan, prefix):
+    if plan['set'].startswith('prince_'):
+        from prince_scenes import scene as prince_scene
+        return prince_scene(plan,prefix)
     from desert_scenes import SETS, scene as desert_scene
     if plan['set'] in SETS:
         return desert_scene(plan,prefix)
@@ -161,9 +164,14 @@ def actions(plan, selector, start, length):
         after=dict(after,duration=seconds)
         out.append(f'tl.fromTo("{selector} {target}",{json.dumps(before)},{json.dumps(after)},{start+at});')
     # Camera reveals the place, then moves closer to the story action at the authored beat.
-    move('.world',{'scale':1,'x':0,'y':0,'svgOrigin':'540 820'}, {'scale':1.21 if plan['set'] in ('shop','tea','king','stones','decision','merchant') else 1.12,'x':plan.get('pan',0),'y':-18,'ease':'none'},seconds=length)
+    zoom = 1.32 if plan['set'].startswith('prince_') and plan.get('framing')=='close' else 1.21 if plan['set'] in ('shop','tea','king','stones','decision','merchant') else 1.12
+    move('.world',{'scale':1,'x':0,'y':0,'svgOrigin':'540 820'}, {'scale':zoom,'x':plan.get('pan',0),'y':-18,'ease':'none'},seconds=length)
     kind=plan['set']
     # One blink and one authored reaction; no perpetual mouth/gesture loops.
+    if kind.startswith('prince_'):
+        from prince_scenes import actions as prince_actions
+        prince_actions(plan,move,length)
+        return out
     from desert_scenes import SETS, actions as desert_actions
     if kind in SETS:
         desert_actions(kind,move,length)

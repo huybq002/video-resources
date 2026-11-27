@@ -102,6 +102,11 @@ def drawing(index,shot):
 
 def compose(summary,project):
     data=load_summary(summary,'storytelling');timing=json.loads((project/'timeline.json').read_text())
+    for stale in ('verified.json','delivery.json'):
+        (project/stale).unlink(missing_ok=True)
+    if data.get('topic_id')=='ban-than-ngay-mai':
+        from future_cartoon import compose as compose_future
+        return compose_future(data,project,character,room)
     if data.get('topic_id')!='san-sale': raise ValueError('This authored cartoon is the san-sale example; adapt drawings for a new story')
     cues=timing['cues'];duration=timing['durationMs']/1000
     if len(cues)!=len(data['beats']): raise ValueError('Narration cue coverage mismatch')

@@ -1,0 +1,49 @@
+{
+  "beats": [
+    {
+      "set": "prince_king",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_vain",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_drinker",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_business",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_lamp",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_geographer",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_earth",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_snake",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_echo",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    }
+  ]
+}

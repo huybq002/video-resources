@@ -22,7 +22,7 @@ on:
         type: string
         default: ''
       voice:
-        description: 'VieNeu voice ID (trống: mặc định model)'
+        description: 'VieNeu local voice ID (trống: tự chọn theo nội dung)'
         type: string
         default: ''
       part:

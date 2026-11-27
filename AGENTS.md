@@ -13,6 +13,10 @@ format=youtube supports native 1920×1080 book editions (8–12 minutes); defaul
 is 1080×1920. render invokes scripts/books/score.py for original music ducked under
 speech, preserving approved narration. All video alternatives carry the same mix.
 The four-part Nhà giả kim and continuous YouTube scripts live in books/examples/nha-gia-kim/.
+Hoàng tử bé adds a second four-part/continuous edition in books/examples/hoang-tu-be/,
+with prince_scenes.py and split_series.py. voices.py selects local voices by script tone
+when no explicit voice is supplied, and writes voice.json; see tiktok/references/vieneu-voices.md.
+Cloud v4 catalogue names are distinct from the local v3turbo engine used by this job.
 `.github/workflows/book-summary.yml` is an independent Vietnamese TikTok pipeline using native 1080x1920 HyperFrames and VieNeu v3turbo exclusively. See `books/README.md`. Hezb Stories fiction-only/three-lane/16:9 constraints do not apply: real book titles/authors and sourced original summaries are intentional. Results are workflow artifacts for manual review, without social upload or commits.
 `scripts/books/video.py render` also invokes `delivery.py` to export standalone MP3, MP4/MP3 and WebM/Opus alternatives with a checked delivery manifest; the workflow rechecks it independently. `scenic.py` handles character acting and `exterior.py` contains layered exterior sets for the example. Update these tools and the job prompt when improving the example; picture-only revisions must reuse approved narration.
 Book videos show book/author, series part, story headings and narration captions. Do not burn in voice/tool/AI labels, generic slogans, beat counters or production footers; keep disclosure/spoiler notices in the publishing caption.
