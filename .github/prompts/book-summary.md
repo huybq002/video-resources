@@ -50,8 +50,12 @@ Do not commit, push, upload to social platforms, or create releases.
    and narration captions only. Do not burn in tool/voice/AI labels, technical metadata,
    generic slogans, beat counters or production notes. Keep AI disclosure and spoiler
    notices in the publishing caption/platform settings, not as a persistent video footer.
-   Keep essential text within x=90..880, y=220..1500 as conservative design margins;
-   captions >=48px, maximum 2–3 lines. These are design choices, not platform guarantees.
+   Anchor narration captions at the BOTTOM using scripts/books/caption_layout.py:
+   portrait bottom=220px,left=110px,width=760px; landscape bottom=70px in its own panel.
+   Keep readable contrast, >=48px for newly authored captions and at most two lines.
+   Only captions opt out of the central social-safe band; essential in-story text
+   retains normal checks. Do not move subtitles into the middle. Approved files stay
+   intact until re-authored; picture/caption revisions reuse the approved narration.
    Add hyperframes.json/package.json as needed. All animations must be deterministic
    and seekable with GSAP, no wall-clock, timers, random state or playback-driven motion.
 6. Run python scripts/books/video.py render --project outputs/books/current/project.
@@ -107,3 +111,24 @@ assigning one fixed voice to every book or story. prepare automatically selects 
 the installed v3turbo catalogue and records voice.json. An explicit VIENEU_VOICE/--voice
 or summary.voice always takes priority. Never invent local aliases for Cloud v4 IDs.
 Do not alter an approved voice during picture or music revisions.
+
+Retention direction (2026-11-28): read tiktok/references/audience-retention.md.
+Keep sourced accuracy and the approved book visual style. An opening contradiction
+must come from this actual part, not an invented shock. For new editions add
+summary.retention={version:1,tail_ms:2000}; author project/edit-plan.json from the
+actual rendered cuts (startMs,endMs,role,asset,subject,action). Roles:
+hook/action/reaction/b-roll/payoff/ending. Give the first visual hook <=3 seconds;
+ordinary shots <=7 seconds; an emotional hold <=11 seconds needs hold_reason.
+These are project defaults, not claims about platform requirements. Do not satisfy
+B-roll by repeating a drawing under a different label, crop or zoom. Use actual
+story props, setting details and character reactions within long narration cues.
+In scripts/books/compose.py a visual-plan beat can have shots:[{set,framing,action,
+subject,role,weight,...}]. Each shot draws its own scenic scene/actions; weights
+allocate the measured cue, independently of narration. For an opted-in edition all
+beats need authored shots covering the whole timeline; inspect the resulting cuts.
+Do not regenerate an approved book's audio to change its picture. Existing editions
+remain intact until explicitly re-authored. After posting, test the opening and
+pacing against audience analytics; do not claim an unmeasured retention gain.
+For an opted-in edit-plan edition, use scripts/books/review_edits.py --project <project>
+to extract actual cut midpoints and ending frames, then view them. Its hash record
+identifies the reviewed video; extracting images is not itself visual approval.

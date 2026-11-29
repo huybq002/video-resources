@@ -104,6 +104,9 @@ def compose(summary,project):
     data=load_summary(summary,'storytelling');timing=json.loads((project/'timeline.json').read_text())
     for stale in ('verified.json','delivery.json'):
         (project/stale).unlink(missing_ok=True)
+    if data.get('topic_id')=='ngay-mai-cai-gia':
+        from emotional_cartoon import compose as compose_emotional
+        return compose_emotional(data,project,character,room)
     if data.get('topic_id')=='ban-than-ngay-mai':
         from future_cartoon import compose as compose_future
         return compose_future(data,project,character,room)
@@ -149,6 +152,8 @@ def compose(summary,project):
     anim.append(f'tl.set("#s{len(cues)-1}",{{opacity:1}},{duration-.02});')
     doc=doc.replace('left:95px;top:1430px;width:780px','left:125px;top:1140px;width:640px').replace('font-size:49px','font-size:48px')
     doc=doc.replace('DURATION',str(duration)).replace('SCENES',''.join(scenes)).replace('ANIMATIONS','\n'.join(anim))
+    from caption_layout import bottom_captions
+    doc=bottom_captions(doc)
     (project/'index.html').write_text(doc,encoding='utf-8')
     (project/'hyperframes.json').write_text(json.dumps({'paths':{'assets':'assets','compositions':'compositions'}}))
     print(f'Authored {len(cues)} cartoon scenes, {duration:.2f}s')

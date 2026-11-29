@@ -43,3 +43,11 @@ Giọng của chủ sở hữu đã chốt phải được giữ nguyên khi s�
 Bộ Hoàng tử bé hiện tại giữ lựa chọn cuối của chủ sở hữu: Hải Đăng như bản Nhà giả kim;
 truyện Tôi thuê chính mình của ngày mai dùng Adam bựa. Chế độ tự chọn dùng cho những
 nội dung sau khi không có lựa chọn giọng rõ ràng.
+
+Cập nhật 2026-11-28: SDK local v3turbo ghi rõ style là deprecated và bị bỏ qua;
+phong cách đến từ giọng tham chiếu, không có điều khiển emotion từng câu như các
+hướng dẫn Cloud khác. Tool lưu voice_direction, dùng câu/dấu câu và khoảng nghỉ
+PCM pause_after_ms (0–1500) giữa beat để tạo nhịp; cue/word/scene được dịch thời gian
+cùng nhau, không kéo giãn speech. Đây không phải bảo đảm giọng đã diễn đúng cảm xúc.
+Bản thử kịch tính ngay-mai-cai-gia dùng profile dramatic, chọn Thiện Minh từ metadata
+local “Nam · Bắc · Phong cách kể chuyện”; không thay giọng bản hài Adam bựa đã duyệt.

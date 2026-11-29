@@ -1,0 +1,191 @@
+name: Daily — Books & Trends VI+EN (8 videos)
+
+on:
+  schedule:
+    - cron: '0 17 * * *' # 00:00 Asia/Ho_Chi_Minh
+  workflow_dispatch:
+    inputs:
+      book:
+        description: 'Tên sách / tác giả (trống: nghiên cứu và tự chọn)'
+        type: string
+        default: ''
+      topic:
+        description: 'Yêu cầu trending trong tâm lý hành vi hoặc giải thích hiện tượng'
+        type: string
+        default: ''
+
+concurrency:
+  group: daily-bilingual-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  packages: read
+  id-token: write
+
+env:
+  PYTHONPATH: ${{ github.workspace }}/tools/code2video/src
+  STUDIO_DATA_DIR: /tmp/daily-studio
+  BASH_MAX_TIMEOUT_MS: '18000000'
+  BASH_DEFAULT_TIMEOUT_MS: '18000000'
+
+jobs:
+  market:
+    runs-on: ubuntu-latest
+    timeout-minutes: 65
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    env:
+      BOOK_REQUEST: ${{ inputs.book || '' }}
+      TREND_REQUEST: ${{ inputs.topic || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check pinned youtube-agent skills
+        run: python3 scripts/books/market.py check-skills
+      - name: Research market before creating production tasks
+        uses: anthropics/claude-code-action@v1
+        timeout-minutes: 55
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: Follow .github/prompts/daily-research.md completely. Use the pinned youtube-agent skills; save outputs/daily/research/market.json and research.md. Do not create plan.json or render videos.
+          claude_args: --max-turns 120 --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+      - name: Independently validate evidence and rank channel-relative outliers
+        run: python3 scripts/books/market.py rank
+      - name: Preserve research, rankings and task resource briefs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-market-${{ github.run_id }}
+          path: outputs/daily/research/
+          if-no-files-found: error
+          retention-days: 30
+
+  plan:
+    needs: market
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    env:
+      BOOK_REQUEST: ${{ inputs.book || '' }}
+      TREND_REQUEST: ${{ inputs.topic || '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-market-${{ github.run_id }}
+          path: outputs/daily/research
+      - name: Write four scripts from researched task briefs
+        uses: anthropics/claude-code-action@v1
+        timeout-minutes: 50
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: Follow .github/prompts/daily-plan.md completely. Write outputs/daily/plan.json; do not render.
+          claude_args: --max-turns 100 --allowedTools "Bash,Read,Write,Edit,Glob,Grep,WebSearch,WebFetch"
+      - name: Bind plan to verified research before staging tasks
+        run: python3 scripts/books/market.py verify-plan
+      - name: Validate scripts and stage all eight editions
+        run: python3 scripts/books/batch.py validate-plan
+      - name: Preserve research and scripts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-plan-${{ github.run_id }}
+          path: outputs/daily/
+          if-no-files-found: error
+          retention-days: 30
+
+  render:
+    needs: plan
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        lane: [book, trending]
+        language: [vi, en]
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    env:
+      BATCH_LANE: ${{ matrix.lane }}
+      VIDEO_LANGUAGE: ${{ matrix.language }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-plan-${{ github.run_id }}
+          path: outputs/daily
+      - name: Narrate and direct two native aspect editions
+        uses: anthropics/claude-code-action@v1
+        timeout-minutes: 310
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: Follow .github/prompts/daily-render.md completely. Deliver both ratios for BATCH_LANE and VIDEO_LANGUAGE, using the staged script unchanged.
+          claude_args: --max-turns 250 --allowedTools "Bash,Read,Write,Edit,Glob,Grep"
+      - name: Independently verify both videos and audio alternatives
+        run: python3 scripts/books/batch.py verify --lane "$BATCH_LANE" --language "$VIDEO_LANGUAGE"
+      - name: Preserve videos and review even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-video-${{ matrix.lane }}-${{ matrix.language }}-${{ github.run_id }}
+          path: outputs/daily/${{ matrix.lane }}/${{ matrix.language }}/
+          if-no-files-found: error
+          retention-days: 30
+
+  complete:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-plan-${{ github.run_id }}
+          path: outputs/daily
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-video-book-vi-${{ github.run_id }}
+          path: outputs/daily/book/vi
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-video-book-en-${{ github.run_id }}
+          path: outputs/daily/book/en
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-video-trending-vi-${{ github.run_id }}
+          path: outputs/daily/trending/vi
+      - uses: actions/download-artifact@v4
+        with:
+          name: daily-video-trending-en-${{ github.run_id }}
+          path: outputs/daily/trending/en
+      - name: Recheck research identity and complete eight-video batch
+        run: |
+          python3 scripts/books/market.py verify-plan
+          python3 scripts/books/batch.py verify
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-batch-verified-${{ github.run_id }}
+          path: outputs/daily/batch-verified.json
+          if-no-files-found: error
+          retention-days: 30
+      - name: Result
+        run: echo 'Verified 8 videos = (1 book + 1 trending topic) × (VI + EN) × (9x16 + 16x9). Download the four daily-video artifacts and daily-plan research. Manual review and posting only.' >> "$GITHUB_STEP_SUMMARY"

@@ -4,7 +4,7 @@ Read this file instead of exploring the repo. It is accurate as of 2026-11-15. I
 
 ## Book-summary workflow (2026-11-27)
 The same workflow now offers `genre=book-summary` (default, including schedule) or
-`genre=storytelling` (Vietnamese fictional situational comedy). The router is
+`genre=storytelling` (Vietnamese fiction: situational comedy or speculative drama). The router is
 `.github/prompts/tiktok.md`, registry `tiktok/genres.json`, first story script/shot plan
 `tiktok/examples/san-sale.json`; see `tiktok/README.md`. Storytelling authors full-frame
 HyperFrames character animation with its own prompt; the book composer rejects this genre.
@@ -86,3 +86,62 @@ Fixed 2026-11-09: a seat facing away from the camera (back-wall desk, audience r
 
 ## Recent history (git log is the source of truth)
 Scene logic (actions bring objects) → film devices (look, spot, angle, POV, graph, clock) → extras → hero stands out → spoken-voice lint, short-film craft lint, `_cinematic_pass`, lying-pose fix → autofill (picture follows words), 4 new room styles + surface clutter, lint gate in verify_bundle/run_pipeline (uncommitted as of 2026-11-09).
+
+## Books/story retention update (2026-11-28)
+Independent book/story pipeline now supports storytelling categories situational-comedy
+and speculative-drama. See tiktok/references/audience-retention.md (primary sources and
+limits). Newly authored editions opt into summary.retention.version=1; prepare inserts
+per-beat pause_after_ms and a measured ending hold, updating cue/word/scene times without
+speed changes. render/verify gate contiguous actual edit-plan.json coverage, hook,
+cutaways, excessive shot length/repetition and a resolved story closing. Legacy approved
+outputs are not regenerated. scripts/books/compose.py supports visual-plan beats with
+multiple weighted scenic shots; storytelling/emotional_cartoon.py is a separate authored
+future-self family drama. Its profile chooses local Thiện Minh; old Adam bựa comedy stays
+intact. Local v3turbo ignores style/emotion parameters; delivery direction is punctuation,
+voice reference and explicit PCM pauses, not promised per-line emotional acting.
+
+## Bottom captions / YouTube references (2026-11-29, owner correction)
+Narration captions must be at the bottom, not in the middle. caption_layout.py is
+shared by all book/story composers: portrait bottom=220px, landscape bottom=70px.
+Only narration captions opt out of HyperFrames' conservative central social-safe
+band; in-story text keeps ordinary layout validation. This supersedes the earlier
+central-caption suggestion. Picture/caption revisions preserve approved narration.
+YouTube primary examples, timestamp observations, sampling limits and directing
+lessons: tiktok/references/youtube-storytelling-2026-11-29.md. The emotional cartoon
+adds authored warn/alarm/weary/regret/listen poses, wrist-attached phone at the ear,
+intentional gestures and staggered blinking; these are examples, not an automatic
+copy of reference styles. Retention improvement still requires real posting analytics.
+
+## Daily bilingual batch (owner decision 2026-11-29)
+
+`.github/workflows/daily-bilingual.yml` replaces scheduled book-summary/night production
+with one 00:00 Vietnam run: ONE book/arc + ONE trending topic, each vi/en × native
+9:16/16:9 = eight videos. Older book-summary.yml/night-job.yml are manual-only.
+Research `.github/prompts/daily-plan.md` writes shared plan/four localized scripts;
+four workers follow daily-render.md, each producing two aspect editions with identical
+measured narration. vi uses local VieNeu v3turbo, en uses existing online Edge TTS.
+Trending pillars ONLY behavioral-psychology through original fictional storytelling and
+phenomena-explained (new sourced `explainer` genre). Prefer alternating pillars; actual
+recent demand evidence controls selection. No unverified trend claims or fake metrics.
+`scripts/books/batch.py` validates plan/scripts, stages eight editions, reuses narration,
+and independently verifies video/delivery and plan identity for all eight outputs.
+Batch landscape shares the short script (30–180s); legacy manual book YouTube may
+remain 8–12 minutes. Outputs `outputs/daily/`, artifacts only, manual review/posting,
+no auto commits/releases. No cross-day queue/dedup yet. Default-branch merge is needed
+for schedule activation; configuration is not evidence of a rendered batch.
+
+### Pre-task YouTube market research (2026-11-29)
+
+Daily workflow now gates plan on a separate market job. It explicitly reads pinned
+project-local youtube-agent-skill modules yt-viral/yt-script/yt-package/yt-seo from
+Jakeschincariol (MIT; .claude/skills/youtube-agent.lock.json records SHA and file hashes).
+`market.py rank` validates fresh vi/en evidence, >=2 channels × >=4 comparable videos,
+>=2 book / >=3 trending candidates, sourced claims and original/licensed asset briefs;
+it runs actual upstream swipe.py and writes outliers + research/tasks/{book,trending}.
+Planner binds selected IDs/pillar and research_sha256, runs hook/title tools, and hands
+resource briefs to render. `market.py verify-plan` blocks selection/hash drift before
+staging and at final verification. Outputs outputs/daily/research/, artifact daily-market-*.
+No fabricated metrics or competitor footage reuse; thin public access fails honestly.
+Repo .claude/youtube/voice.md is an editorial profile, not inferred channel analytics.
+Owner-authorized autonomous preparation overrides upstream interactive approval prompts;
+manual posting remains required. No yt-plan weekly quota or global profile mutation.

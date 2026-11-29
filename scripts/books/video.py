@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate VieNeu narration and verify portrait HyperFrames book/storytelling videos."""
+"""Generate Vietnamese/English narration and verify native HyperFrames videos."""
 import argparse
 import json
 import re
@@ -26,11 +26,20 @@ def load_summary(path, expected_genre=None):
         if not isinstance(data.get(key), str) or not data[key].strip():
             raise ValueError(f'Missing {key}')
     sources = data.get('sources', [])
-    if not isinstance(sources, list) or (genre == 'book-summary' and not sources):
+    if not isinstance(sources, list) or (genre in ('book-summary', 'explainer') and not sources):
         raise ValueError('Source URLs required')
     if any(not isinstance(s, str) or not s.startswith('https://') for s in sources):
         raise ValueError('Sources must be HTTPS URLs')
+    if data.get('language', 'vi') not in ('vi', 'en'):
+        raise ValueError('language must be vi or en')
     beats = data.get('beats', [])
+    retention=data.get('retention')
+    if retention is not None:
+        if not isinstance(retention,dict) or retention.get('version')!=1:
+            raise ValueError('retention requires version=1')
+        tail=retention.get('tail_ms',2000)
+        if type(tail) is not int or not 1200<=tail<=4000:
+            raise ValueError('Ending hold must be 1200–4000 ms')
     fmt = output_format(data)
     max_beats = fmt['max_beats'] if data.get('video_format') == 'youtube' else GENRES[genre]['max_beats']
     if not isinstance(beats, list) or not 4 <= len(beats) <= max_beats:
@@ -38,9 +47,12 @@ def load_summary(path, expected_genre=None):
     for beat in beats:
         if not isinstance(beat, dict) or not isinstance(beat.get('narration'), str) or not beat['narration'].strip():
             raise ValueError('Every beat needs narration')
+        pause=beat.get('pause_after_ms',0)
+        if type(pause) is not int or not 0<=pause<=1500:
+            raise ValueError('pause_after_ms must be 0–1500')
     if genre == 'storytelling':
-        if data.get('fiction') is not True or data.get('category') != 'situational-comedy':
-            raise ValueError('Storytelling requires fiction=true and category=situational-comedy')
+        if data.get('fiction') is not True or data.get('category') not in ('situational-comedy', 'speculative-drama'):
+            raise ValueError('Storytelling requires fiction=true and a supported category')
         stages = [b.get('stage') for b in beats]
         if stages[0] != 'hook' or 'escalation' not in stages or 'twist' not in stages or stages[-1] not in ('twist', 'closing'):
             raise ValueError('Storytelling needs hook, escalation and a final twist/closing')
@@ -95,35 +107,63 @@ def check_composition(project, duration, video_format='tiktok'):
         raise ValueError('Include VieNeu voiceover.wav audio with an id')
 
 
+def narration_adapter(data, explicit_voice=None):
+    """Keep Vietnamese local; English uses the existing online Edge adapter."""
+    from code2video.tts import VieNeuAdapter, EdgeTTSAdapter, default_edge_voice
+    language = data.get('language', 'vi')
+    if language == 'vi':
+        from voices import recommend
+        selection = recommend(data, explicit_voice)
+        tts = VieNeuAdapter(voice=selection['voice'], mode='v3turbo')
+        tts.engine.get_preset_voice(selection['voice'])
+    elif language == 'en':
+        voice = explicit_voice or data.get('voice') or default_edge_voice('en')
+        if not voice.startswith('en-'):
+            raise ValueError('English narration requires an en-* Edge voice')
+        tts = EdgeTTSAdapter(voice=voice, language='en')
+        selection = {'engine': 'edge-tts', 'voice': voice, 'language': 'en',
+                     'selection': 'explicit' if explicit_voice or data.get('voice') else 'language-default',
+                     'reason': 'English narration uses the existing Edge TTS adapter.',
+                     'fallback_policy': 'Existing adapter may retry a classic English voice; voice records the requested voice.'}
+    else:
+        raise ValueError('language must be vi or en')
+    selection['language'] = language
+    return tts, selection
+
+
 def prepare(args):
     from code2video.srt import cues_from_lines
     from code2video.timeline import synthesize_cues
-    from code2video.tts import VieNeuAdapter
     data = load_summary(args.summary, args.genre)
     args.project.mkdir(parents=True, exist_ok=True)
     for stale in ('verified.json','delivery.json'):
         (args.project / stale).unlink(missing_ok=True)
-    # No dry-run/fallback: unavailable VieNeu must fail the job.
-    from voices import recommend
-    selection = recommend(data, args.voice)
-    voice = selection['voice']
-    tts = VieNeuAdapter(voice=voice, mode='v3turbo')
-    # Fail before synthesizing a whole edition if the requested voice is unavailable.
-    tts.engine.get_preset_voice(voice)
+    language = data.get('language', 'vi')
+    tts, selection = narration_adapter(data, args.voice)
+    if data.get('retention'):
+        selection['direction'] = data['retention'].get('voice_direction', '')
+        selection['delivery_controls'] = 'Authored wording/punctuation and measured PCM pauses; no promised per-line emotional acting.'
     selection['sample_rate'] = tts.sample_rate
     (args.project / 'voice.json').write_text(json.dumps(selection,ensure_ascii=False,indent=2),encoding='utf-8')
     text = '\n'.join(b['narration'].strip().replace('\n', ' ') for b in data['beats'])
     (args.project / 'script.txt').write_text(text, encoding='utf-8')
-    timeline = synthesize_cues(cues_from_lines(text), tts, args.project / 'voiceover.wav', language='vi')
-    (args.project / 'timeline.json').write_text(json.dumps(timeline.to_dict(), ensure_ascii=False, indent=2), encoding='utf-8')
+    timeline = synthesize_cues(cues_from_lines(text), tts, args.project / 'voiceover.wav', language=language)
+    measured = timeline.to_dict()
+    if data.get('retention'):
+        from retention import finish_narration
+        measured = finish_narration(args.project, measured, data['retention'].get('tail_ms', 2000),
+                                    [b.get('pause_after_ms',0) for b in data['beats']])
+    (args.project / 'timeline.json').write_text(json.dumps(measured, ensure_ascii=False, indent=2), encoding='utf-8')
     (args.project / 'summary.json').write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding='utf-8')
-    print(f'VieNeu ready: {timeline.duration_ms / 1000:.2f}s. Author index.html against timeline.json next.')
+    print(f'{selection["engine"]} ready: {measured["durationMs"] / 1000:.2f}s. Author index.html against timeline.json next.')
 
 
 def verify(project, expected_genre=None):
     (project / 'verified.json').unlink(missing_ok=True)
     duration = json.loads((project / 'timeline.json').read_text())['durationMs'] / 1000
     data = load_summary(project / 'summary.json', expected_genre)
+    from retention import check_project
+    check_project(project)
     fmt = output_format(data)
     if not 30 <= duration <= fmt['max_seconds']:
         raise ValueError(f'Narration must be 30–{fmt["max_seconds"]} seconds')
@@ -159,7 +199,7 @@ def verify(project, expected_genre=None):
     report = json.loads(report_path.read_text())
     if report.get('problems') or not report.get('sheets'):
         raise ValueError('Director review requires clean checks and snapshots')
-    (project / 'verified.json').write_text(json.dumps({'engine': 'hyperframes', 'tts': 'VieNeu', 'genre': genre, 'width': fmt['size'][0], 'height': fmt['size'][1], 'duration': duration}, indent=2))
+    (project / 'verified.json').write_text(json.dumps({'engine': 'hyperframes', 'tts': 'VieNeu' if data.get('language', 'vi') == 'vi' else 'edge-tts', 'language': data.get('language', 'vi'), 'genre': genre, 'width': fmt['size'][0], 'height': fmt['size'][1], 'duration': duration}, indent=2))
 
 
 def main():
@@ -167,7 +207,7 @@ def main():
     parser.add_argument('stage', choices=['prepare', 'render', 'verify'])
     parser.add_argument('--summary', type=Path)
     parser.add_argument('--project', type=Path, required=True)
-    parser.add_argument('--voice', help='VieNeu voice ID; omitted = model default')
+    parser.add_argument('--voice', help='Voice ID for the selected language; omitted = choose a default')
     parser.add_argument('--genre', choices=list(GENRES), help='Require this content genre during prepare/render/verify')
     args = parser.parse_args()
     if args.stage == 'prepare':
@@ -179,6 +219,8 @@ def main():
         duration = json.loads((args.project / 'timeline.json').read_text())['durationMs'] / 1000
         check_composition(args.project, duration, data.get('video_format', 'tiktok'))
         if args.stage == 'render':
+            from retention import check_project
+            check_project(args.project)
             from code2video.pipeline import render_hyperframes
             subprocess.run(['npx', '--yes', 'hyperframes', 'check'], cwd=args.project, check=True)
             render_hyperframes(args.project, args.project / 'output.mp4', hyperframes_command='npx --yes hyperframes', fps=30)

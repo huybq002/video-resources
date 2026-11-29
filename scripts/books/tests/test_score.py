@@ -32,3 +32,14 @@ class ScoreTests(unittest.TestCase):
             self.assertEqual(mix.shape,(len(speech),2));self.assertEqual(rate,sr)
             self.assertLess(np.max(np.abs(mix)),.98)
             self.assertLess(report['music_bed_rms_db'],report['voice_rms_db']-8)
+
+    def test_dramatic_score_leaves_room_for_confession(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d);sr=8000
+            speech=(.2*np.sin(np.arange(sr*20)*2*np.pi*180/sr)).astype(np.float32)
+            sf.write(p/'voiceover.wav',speech,sr)
+            (p/'summary.json').write_text(json.dumps({'genre':'storytelling','score_style':'drama','score_direction':{'quiet_beat':5,'warm_from_beat':8}}))
+            (p/'timeline.json').write_text(json.dumps({'cues':[{'startMs':i*2000,'endMs':(i+1)*2000} for i in range(10)]}))
+            score(p);music,_=sf.read(p/'score.wav');report=json.loads((p/'mix.json').read_text())
+            quiet=np.sqrt(np.mean(music[10*sr:12*sr]**2));before=np.sqrt(np.mean(music[8*sr:10*sr]**2))
+            self.assertLess(quiet,before*.4);self.assertEqual(report['style'],'drama')

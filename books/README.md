@@ -1,4 +1,71 @@
-# TikTok book summaries
+# Book summaries and daily bilingual videos
+
+## Daily batch (owner request 2026-11-29)
+
+Workflow: **Daily — Books & Trends VI+EN (8 videos)** in
+`.github/workflows/daily-bilingual.yml`, scheduled at 00:00 Vietnam time (GitHub may delay).
+Each run selects ONE book/arc and ONE trending subject and delivers eight native videos:
+
+| Content | Vietnamese | English |
+|---|---|---|
+| Book | 1080×1920 + 1920×1080 | 1080×1920 + 1920×1080 |
+| Trending | 1080×1920 + 1920×1080 | 1080×1920 + 1920×1080 |
+
+Trending is limited to **behavioral psychology told through original fiction** and
+**sourced explanations of phenomena**. Prefer alternating pillars by Vietnam date,
+choosing the other if demand evidence is stronger. Research at least three candidates;
+the selected subject requires two distinct dated evidence URLs with signals observed
+within 30 days. Structural checks cannot establish that a trend claim is true; review
+`research.md`. No verified interest means a failed selection, never fabricated metrics.
+
+Before planning, a separate **market** job applies the project-local
+[youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) modules
+`yt-viral`, `yt-script`, `yt-package` and `yt-seo` (MIT, pinned commit recorded in
+`.claude/skills/youtube-agent.lock.json`; upstream files are kept unchanged).
+It compares >=2 books and >=3 trending candidates, collects vi/en public video evidence
+from >=2 channel cohorts with >=4 videos each, and runs actual `yt-viral/swipe.py`.
+Outliers are multiples over each sampled channel median, not subscriber counts or
+proof of causation. A thin/blocked sample fails before scripts/tasks are staged.
+`market.py` validates fresh research, sources, selected trend recency and original/cleared
+asset instructions, then exports `research/tasks/{book,trending}.json`. Each brief has
+vi/en queries, supported claims, visual ideas and props/sets/diagrams to create.
+These are planned resources, not claims that finished assets already exist.
+
+Flow: **market → plan → render (4 workers) → complete**. The planner must preserve
+selected content IDs and bind to the validated research SHA-256; the final job rechecks
+the binding. `research/market.json`, `outliers.json`, `research.md`, task/resource briefs
+and lock receipt are downloadable in `daily-market-*` and preserved with the plan.
+Plan uses the repo editorial profile `.claude/youtube/voice.md`, runs actual hook/title
+tools and preserves their panels in `hooks/` and localized `publishing-plan.json`.
+Heuristics are English-centric; they do not prove retention or override natural Vietnamese.
+The skills' interactive approval questions are superseded by the owner's authorization
+for automated artifact preparation; actual posting remains manual. No external credentials
+are needed for public research; no runner image rebuild is needed for these stdlib tools.
+No market research or rendered result is implied by installing/configuring the skills.
+
+A planning job writes one shared plan and four localized scripts; four render workers
+(content × language) each create two aspect editions. Vietnamese uses VieNeu v3turbo;
+English uses the existing online Edge TTS adapter (network required). Within a language,
+both aspect editions reuse identical measured narration. Pictures and captions are
+staged independently for native portrait/landscape, without stretching/padding video.
+Book target 90–150s, trending 60–120s, all batch editions 30–180s. Landscape in this batch
+is the SAME short story; the legacy standalone 8–12 minute book edition is still manual.
+
+Inputs `book`/`topic` optionally guide selection. Outputs are `outputs/daily/` with
+`plan.json`, `research.md` and `<book|trending>/<vi|en>/<tiktok|youtube>/project`.
+Download four `daily-video-*` artifacts, the research artifact and verified batch manifest
+from the same run (30-day retention). Each worker independently verifies both video/audio
+exports; final aggregation rechecks all eight against the exact selected scripts and
+checks identical narration between aspect editions. Partial output is preserved on
+failure; a partial batch is not successful. Manual review/posting only, no commits/releases.
+
+The former book-summary and Hezb night workflows are now **manual only**, preventing
+extra scheduled videos. Their historical instructions below apply only to manual runs.
+The new schedule becomes active only after the owner commits/pushes/merges the workflow
+onto the repository's default branch. There is no persistent cross-day book/part queue
+or deduplication history yet. No render is implied by configuring the workflow.
+
+## Legacy standalone workflow
 
 Independent HyperFrames job, Vietnamese narration exclusively through VieNeu v3turbo.
 One original 90–150 second summary per run (verification allows 30–180s).
@@ -16,8 +83,8 @@ Later parts remain planned until actually rendered; there is no automatic series
 
 Example: books/examples/nha-gia-kim/series.json contains four authored parts covering
 the entire narrative arc. youtube.json is the continuous landscape edition.
-Daily schedule: 00:00 Asia/Ho_Chi_Minh, subject to GitHub delays; scheduled workflows
-only activate on the default branch. A branch version must be pushed and selected for
+The standalone workflow is now manual-only; the daily schedule belongs to the bilingual batch.
+Scheduled workflows only activate on the default branch. A branch version must be pushed and selected for
 a manual run after GitHub recognises the workflow.
 Requires the existing runner image (VieNeu model, Node, Chrome, ffmpeg),
 CLAUDE_CODE_OAUTH_TOKEN and package access through GITHUB_TOKEN.
@@ -125,3 +192,26 @@ explicit episode scripts; it refuses mismatched text, uncovered cues and parts >
 Compose each edition with its visual plan, then render as usual. publishing.py --spec
 <release.json> packages arbitrary verified projects into a video-only ZIP and a separate
 publishing ZIP with captions, estimated SRT, chapters, thumbnail and codec alternatives.
+
+### Retention and authored cutaways (2026-11-28)
+
+See [research and measurement notes](../tiktok/references/audience-retention.md).
+New editions can opt in with `retention: {version: 1, tail_ms: 2000}` in summary.json.
+Keep approved narration for picture revisions. A visual-plan beat may contain
+`shots`, each with a scenic `set`, `framing`, concrete `action`, `subject`, `role`
+(hook/action/reaction/b-roll/payoff/ending) and positive `weight`. The composer
+renders distinct illustrations/actions inside the same measured narration cue,
+writes `edit-plan.json`, and checks full coverage, opening, purposeful cutaways and
+pacing through retention.py. All beats must have shots for an opted-in edition.
+An optional `hold_reason` allows a deliberate emotional shot up to 11 seconds;
+ordinary shots default to at most 7 seconds. Metadata does not replace viewing cuts.
+Legacy approved videos stay unchanged; the new book direction has no measured
+retention results yet. See tiktok/references/audience-retention.md for the review plan.
+After rendering an edit-plan edition, `python scripts/books/review_edits.py --project
+<project>` extracts every cut midpoint and three ending frames, with source hashes.
+View those images; the script does not itself approve the pictures or listen to speech.
+
+Owner caption preference (2026-11-29): narration subtitles stay at the **bottom**.
+caption_layout.py applies the shared portrait/landscape bottom anchor in all new
+compositions. Picture/caption revisions preserve approved narration. The caption-only
+safe-band exception does not exempt in-story text or other layout validation.

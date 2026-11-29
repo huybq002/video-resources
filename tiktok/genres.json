@@ -5,7 +5,7 @@
     "max_beats": 16
   },
   "storytelling": {
-    "label": "Kể chuyện hài tình huống",
+    "label": "Kể chuyện hư cấu: hài hoặc kịch tính",
     "prompt": ".github/prompts/storytelling.md",
     "max_beats": 32,
     "default_topic": "san-sale",
@@ -39,7 +39,21 @@
         "id": "ban-than-ngay-mai",
         "title": "Tôi thuê chính mình của ngày mai",
         "hook": "Tôi thuê bản thân của ngày mai làm việc hôm nay. Nhưng cậu ấy lại thuê người của ngày kia."
+      },
+      {
+        "id": "ngay-mai-cai-gia",
+        "title": "Tôi trả bốn tiếng rảnh bằng ký ức về mẹ",
+        "hook": "Bản thân sau hai mươi năm cảnh báo tôi đừng nhận một ca làm. Vì phí dịch vụ là ký ức về mẹ."
       }
+    ],
+    "categories": [
+      "situational-comedy",
+      "speculative-drama"
     ]
+  },
+  "explainer": {
+    "label": "Giải thích hiện tượng có nguồn",
+    "prompt": ".github/prompts/daily-render.md",
+    "max_beats": 32
   }
 }

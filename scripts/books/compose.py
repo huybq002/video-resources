@@ -57,7 +57,7 @@ def compose(summary_path, project, visual_plan=None):
     assets = project / 'assets'
     assets.mkdir(exist_ok=True)
     urllib.request.urlretrieve('https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js', assets / 'gsap.min.js')
-    scenes, animations = [], []
+    scenes, animations, edit_shots = [], [], []
     for i, (beat, cue) in enumerate(zip(data['beats'], cues)):
         start = cue['startMs'] / 1000
         end = cues[i+1]['startMs'] / 1000 if i+1 < len(cues) else duration
@@ -65,11 +65,30 @@ def compose(summary_path, project, visual_plan=None):
         words = cue['text'].split()
         chunks = [' '.join(words[j:j+9]) for j in range(0,len(words),9)]
         captions = ''.join(f'<div class="caption" id="cap{i}-{j}">{html.escape(chunk)}</div>' for j,chunk in enumerate(chunks))
-        art = scene(plans[i], f'scenic-{i}') if plans else illustration(beat.get('visual', 'compass'))
+        subshots=plans[i].get('shots') if plans else None
+        if subshots:
+            # Keep the approved book frame/narration; cut the illustration independently.
+            if any(not isinstance(s.get('weight'),(int,float)) or s['weight']<=0 for s in subshots):
+                raise ValueError('Every authored book shot needs a positive weight')
+            total_weight=sum(s['weight'] for s in subshots);cursor=cue['startMs'];elapsed=0;parts=[]
+            end_ms=round(end*1000)
+            for j,shot in enumerate(subshots):
+                elapsed+=shot['weight'];stop=round(cue['startMs']+(end_ms-cue['startMs'])*elapsed/total_weight)
+                sid=f'bookshot-{i}-{j}';a=cursor/1000;span=(stop-cursor)/1000
+                parts.append(f'<g id="{sid}" opacity="0">{scene(shot,sid)}</g>')
+                animations.extend([f'tl.set("#{sid}",{{opacity:1}},{a});',f'tl.set("#{sid}",{{opacity:0}},{stop/1000});'])
+                animations.extend(actions(shot,f'#{sid}',a,span))
+                edit_shots.append(dict(startMs=cursor,endMs=stop,role=shot.get('role'),
+                                       asset=shot['set'],subject=shot.get('subject'),action=shot.get('action'),
+                                       **({'hold_reason':shot['hold_reason']} if shot.get('hold_reason') else {})))
+                cursor=stop
+            art=''.join(parts)
+        else:
+            art = scene(plans[i], f'scenic-{i}') if plans else illustration(beat.get('visual', 'compass'))
         artbox = '0 0 1080 1080' if plans else '0 0 1000 900'
         scenes.append(f'<section id="scene{i}" class="scene clip" data-start="{start}" data-duration="{length}"><div class="eyebrow">{html.escape(beat.get("label", ""))}</div><h1>{html.escape(beat.get("heading", data["title"]))}</h1><svg class="art" viewBox="{artbox}" aria-label="Minh họa gốc cho ý chính">{art}</svg>{captions}</section>')
         animations.extend([f'tl.set("#scene{i}",{{opacity:1}},{start});', f'tl.fromTo("#scene{i} .art",{{y:18,scale:.96}},{{y:-12,scale:1.025,duration:{length},ease:"none"}},{start});', f'tl.fromTo("#scene{i} h1",{{y:28,opacity:0}},{{y:0,opacity:1,duration:.55,ease:"power2.out"}},{start});'])
-        if plans:
+        if plans and not subshots:
             animations.extend(actions(plans[i], f'#scene{i}', start, length))
         if i+1 < len(cues):
             animations.append(f'tl.set("#scene{i}",{{opacity:0}},{end});')
@@ -108,8 +127,14 @@ window.__timelines={book:tl};</script></div></body></html>'''
     document = document.replace('DURATION', str(duration)).replace('SCENES', '\n'.join(scenes)).replace('ANIMATIONS','\n'.join(animations))
     for stale in ('verified.json','delivery.json'):
         (project / stale).unlink(missing_ok=True)
+    from caption_layout import bottom_captions
+    document=bottom_captions(document,data.get('video_format','tiktok'))
     (project / 'index.html').write_text(document,encoding='utf-8')
     (project / 'hyperframes.json').write_text(json.dumps({'$schema':'https://hyperframes.heygen.com/schema/hyperframes.json','paths':{'assets':'assets','compositions':'compositions'}}))
+    if data.get('retention'):
+        from retention import check_project
+        (project/'edit-plan.json').write_text(json.dumps({'timing':'Estimated cuts inside measured narration cues','shots':edit_shots},ensure_ascii=False,indent=2)+'\n')
+        print(check_project(project))
     print(f'Composed {len(cues)} illustrated beats, {duration:.2f}s')
 
 

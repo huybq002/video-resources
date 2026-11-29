@@ -19,12 +19,20 @@ def fade_at(indices,length,sr):
 
 def score(project,style=None):
     summary=json.loads((project/'summary.json').read_text())
-    style=style or ('comedy' if summary.get('genre')=='storytelling' else 'book')
+    style=style or summary.get('score_style') or ('comedy' if summary.get('genre')=='storytelling' else 'book')
+    if style not in ('book','comedy','drama'):raise ValueError('Unknown score style')
     voice,sr=sf.read(project/'voiceover.wav',dtype='float32')
     if voice.ndim!=1: raise ValueError('Expected mono approved narration')
     length=len(voice);duration=length/sr;music=np.zeros((length,2),dtype=np.float32)
-    bpm=108 if style=='comedy' else 76;beat=60/bpm
+    bpm=108 if style=='comedy' else 66 if style=='drama' else 76;beat=60/bpm
     chords=[[48,55,60,64],[45,52,57,60],[41,48,53,57],[43,50,55,59]] if style=='comedy' else [[50,57,62,65],[46,53,58,62],[53,60,65,69],[48,55,60,64]]
+    cues=json.loads((project/'timeline.json').read_text())['cues'] if style=='drama' else None
+    direction=summary.get('score_direction',{})
+    quiet_index=direction.get('quiet_beat');warm_index=direction.get('warm_from_beat')
+    for index in (quiet_index,warm_index):
+        if index is not None and (type(index) is not int or cues is None or not 0<=index<len(cues)):
+            raise ValueError('Score direction needs a valid zero-based beat index in a drama')
+    confession=cues[quiet_index] if quiet_index is not None else None
     def note(midi,start,seconds,gain,pan=0,pluck=True):
         a=round(start*sr);n=min(round(seconds*sr),length-a)
         if n<=0:return
@@ -37,6 +45,12 @@ def score(project,style=None):
     bars=int(duration/(beat*4))+1
     for bar in range(bars):
         chord=chords[bar%4];start=bar*beat*4
+        # Dramatic arc: tense sparse minor harmony, near-silence at the confession,
+        # then a warmer final return. Cue times follow the actual narration.
+        if style=='drama':
+            if confession and confession['startMs']/1000 <= start < confession['endMs']/1000:continue
+            if warm_index is not None and start >= cues[warm_index]['startMs']/1000:
+                chord=[[48,55,60,64],[53,60,65,69]][bar%2]
         for k,midi in enumerate(chord):
             note(midi,start+k*.035,beat*4+.4,.035,pan=(k-1.5)/2,pluck=False)
         note(chord[0]-12,start,beat*1.8,.10)
@@ -45,6 +59,10 @@ def score(project,style=None):
             note(chord[[0,2,1,3,2,1,3,2][k]]+12,start+k*spacing,beat*1.5,.095 if style=='comedy' else .07,pan=(-1 if k%2 else 1)*.7)
     rms=float(np.sqrt(np.mean(music**2)))
     music*=.035/max(rms,1e-8)
+    if confession:
+        a=confession['startMs']/1000;b=confession['endMs']/1000
+        points=[max(0,a-.25),a,b,b+.5]
+        music*=np.interp(np.arange(length)/sr,points,[1,.12,.12,1]).astype(np.float32)[:,None]
     # Smooth voice-driven ducking on 100 ms blocks; no external music or paid service.
     hop=max(1,int(sr*.1));centres=[];gains=[];gain=.55
     for a in range(0,length,hop):
@@ -77,4 +95,4 @@ def score(project,style=None):
 
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--project',type=Path,required=True);p.add_argument('--style',choices=['book','comedy']);a=p.parse_args();score(a.project,a.style)
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--project',type=Path,required=True);p.add_argument('--style',choices=['book','comedy','drama']);a=p.parse_args();score(a.project,a.style)

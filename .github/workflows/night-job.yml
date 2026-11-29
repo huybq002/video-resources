@@ -1,6 +1,7 @@
 name: Night job
 
-# Works 00:00-06:00 Asia/Ho_Chi_Minh (UTC+7) = 17:00-23:00 UTC, once per night.
+# Legacy manual workflow; daily-bilingual.yml owns the daily schedule.
+# Historical timing: worked 00:00-06:00 Asia/Ho_Chi_Minh (UTC+7) = 17:00-23:00 UTC, once per night.
 # GitHub starts scheduled runs late: measured 3h16m to 4h56m on this repo (2026-11-06/07), so the crons fire EARLY;
 # whichever starts first between 14:30 and 17:00 UTC waits inside the job until 00:00 ICT, then works.
 # A run that fires before 14:30 UTC (too early to wait inside the 6 h job limit) stands down and leaves the night to a later cron.
@@ -12,16 +13,6 @@ name: Night job
 # window takes the night. A cron that fires on time before 14:30 UTC stands down in ~2 min (see "Wait" step); the
 # "Already handled tonight?" guard keeps only one run working. If every cron is late, start it by hand (Run workflow).
 on:
-  schedule:
-    - cron: "17 9 * * *"
-    - cron: "17 10 * * *"
-    - cron: "17 11 * * *"
-    - cron: "17 12 * * *"
-    - cron: "17 13 * * *"
-    - cron: "17 14 * * *"
-    - cron: "17 15 * * *"
-    - cron: "17 16 * * *"
-    - cron: "17 17 * * *"
   workflow_dispatch:
 
 concurrency:
