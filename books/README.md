@@ -1,3 +1,36 @@
+# Latest trending direction — owner update 2026-11-29
+
+Trending now follows a long 16:9 master (working target 8–12 minutes) plus multiple
+native portrait parts, not two copies of one short script. Read
+[481-frame Rover study](../tiktok/references/rover-explains-study-2026-11-29.md) and
+[production direction](../tiktok/references/trending-visual-direction.md).
+Book editions keep their existing dual-short-format behavior. A batch with N portrait
+parts per trending language has 4 book videos + 2 trending masters + 2N portrait parts;
+if localized part counts differ, the manifest records the actual total.
+
+Set `edition_mode="longform-with-shorts"` on each trending edition in plan.json. The
+master summary uses video_format=youtube. `shorts` contains zero-based, half-open
+`start_beat`/`end_beat` ranges and complete portrait `summary` objects. Ranges cover
+the full master once, in order, with identical narration text; each part has a local
+hook and resolved closing, plus native captions/scene direction. `batch.py validate-plan`
+stages youtube/ and shorts/part-NN/. Prepare master audio once, then run:
+
+    python3 scripts/books/batch.py split-narration --lane trending --language vi
+
+Repeat for en with its independently measured master. Each portrait part is 30–180s
+with an added silent ending hold; never speed up speech. `verify` checks every listed
+project and compares excerpt PCM with master cues/provenance. Author each frame ratio
+separately; do not crop a finished landscape movie into portrait. No new video has
+been rendered solely by adding this configuration.
+
+**Repository state at this update:** `.github/workflows/daily-bilingual.yml` is absent
+from the current checkout, although the earlier documentation below describes it.
+This research change updates production prompts/helpers; it does not restore a deleted
+workflow or activate a GitHub schedule. Those historical workflow references do not
+prove a scheduled job currently exists.
+
+---
+
 # Book summaries and daily bilingual videos
 
 ## Daily batch (owner request 2026-11-29)

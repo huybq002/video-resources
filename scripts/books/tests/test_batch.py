@@ -113,5 +113,78 @@ class BatchTests(unittest.TestCase):
             batch.check(self.root, self.path, 'book', 'vi')
 
 
+    def series(self):
+        edition = self.plan['editions'][-1]
+        edition['edition_mode'] = 'longform-with-shorts'
+        master = edition['summary']
+        master['video_format'] = 'youtube'
+        master['visual_style'] = 'layered-cutout-explainer-v1'
+        master['beats'] = [{'narration': f'Original sentence {i}.'} for i in range(8)]
+        edition['shorts'] = []
+        for a, b in [(0, 4), (4, 8)]:
+            summary = copy.deepcopy(master)
+            summary['video_format'] = 'tiktok'
+            summary['beats'] = summary['beats'][a:b]
+            edition['shorts'].append({'start_beat': a, 'end_beat': b, 'summary': summary})
+        self.save()
+        return edition
+
+    def test_stages_long_master_and_multiple_short_parts(self):
+        self.series()
+        batch.stage(self.path, self.root, 'trending', 'en')
+        self.assertTrue((self.root / 'trending/en/youtube/summary.json').exists())
+        self.assertEqual(len(list(self.root.glob('trending/en/shorts/*/summary.json'))), 2)
+        self.assertFalse((self.root / 'trending/en/tiktok/summary.json').exists())
+
+    def test_series_cannot_drop_directing_requirements(self):
+        edition=self.series()
+        edition['summary'].pop('visual_style')
+        self.save()
+        with self.assertRaisesRegex(ValueError,'visual_style'):
+            batch.load_plan(self.path)
+        edition['summary']['visual_style']='layered-cutout-explainer-v1'
+        edition['shorts'][0]['summary'].pop('visual_style')
+        self.save()
+        with self.assertRaisesRegex(ValueError,'visual_style'):
+            batch.load_plan(self.path)
+
+    def test_series_rejects_gap_and_rewritten_narration(self):
+        edition = self.series()
+        edition['shorts'][1]['start_beat'] = 5
+        self.save()
+        with self.assertRaisesRegex(ValueError, 'contiguous'):
+            batch.load_plan(self.path)
+        edition['shorts'][1]['start_beat'] = 4
+        edition['shorts'][1]['summary']['beats'][0]['narration'] = 'Rewritten excerpt'
+        self.save()
+        with self.assertRaisesRegex(ValueError, 'exact master excerpt'):
+            batch.load_plan(self.path)
+
+    def test_split_reuses_measured_pcm_and_detects_changed_audio(self):
+        import numpy as np
+        import soundfile as sf
+        edition = self.series()
+        batch.stage(self.path, self.root, 'trending', 'en')
+        master = self.root / 'trending/en/youtube/project'
+        master.mkdir()
+        batch.write_json(master / 'summary.json', edition['summary'])
+        batch.write_json(master / 'voice.json', {'engine': 'edge-tts', 'language': 'en'})
+        sr = 1000
+        audio = (np.sin(np.arange(64000) * .3) * 12000).astype('int16')
+        sf.write(master / 'voiceover.wav', audio, sr, subtype='PCM_16')
+        cues = [{'index': i+1, 'text': b['narration'], 'startMs': i*8000,
+                 'endMs': (i+1)*8000, 'words': []} for i,b in enumerate(edition['summary']['beats'])]
+        batch.write_json(master / 'timeline.json', {'language': 'en', 'durationMs': 64000, 'cues': cues})
+        batch.split_narration(self.path, self.root, 'trending', 'en')
+        project = self.root / 'trending/en/shorts/part-01/project'
+        self.assertEqual(json.loads((project/'timeline.json').read_text())['language'], 'en')
+        batch.check_excerpt(master, project, edition['shorts'][0])
+        modified, rate = sf.read(project / 'voiceover.wav', dtype='int16')
+        modified[100] += 1
+        sf.write(project / 'voiceover.wav', modified, rate, subtype='PCM_16')
+        with self.assertRaisesRegex(ValueError, 'exact PCM'):
+            batch.check_excerpt(master, project, edition['shorts'][0])
+
+
 if __name__ == '__main__':
     unittest.main()

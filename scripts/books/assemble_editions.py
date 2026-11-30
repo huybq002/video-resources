@@ -45,7 +45,7 @@ def assemble(pieces,summary,destination):
         cursor+=len(clip)
     sf.write(destination/'voiceover.wav',np.concatenate(clips),rate,subtype='PCM_16')
     dump(destination/'timeline.json',{'audio':'voiceover.wav','durationMs':round(cursor*1000/rate),
-         'sampleRate':rate,'language':'vi','cues':cues,'scenes':[]})
+         'sampleRate':rate,'language':summary.get('language', 'vi'),'cues':cues,'scenes':[]})
     dump(destination/'summary.json',summary);dump(destination/'audio_provenance.json',provenance)
     (destination/'script.txt').write_text('\n'.join(b['narration'] for b in summary['beats']),encoding='utf-8')
     print(destination,round(cursor/rate,2),'seconds',len(cues),'measured narration cues')

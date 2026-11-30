@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""Extract acting phases and transition samples from the ACTUAL rendered video.
+
+Extraction is evidence to inspect, not visual approval or a claim of human listening.
+"""
+import argparse
+import json
+from pathlib import Path
+import subprocess
+from PIL import Image, ImageDraw
+from direction import digest, verify_project
+
+
+def review(project, source=None):
+    project=Path(project);verify_project(project)
+    source=Path(source) if source else project/'output.mp4'
+    plan=json.loads((project/'edit-plan.json').read_text())
+    out=project/'review/direction';out.mkdir(parents=True,exist_ok=True)
+    samples=[]
+    for shot in plan['shots']:
+        phases=shot['acting'].get('phases',[]) if shot['framing'] not in ('insert','diagram') else []
+        phases=phases or [{'at':.1,'stage':'object-before'},{'at':.8,'stage':'object-after'}]
+        for j,phase in enumerate(phases):
+            end=phases[j+1]['at'] if j+1<len(phases) else 1
+            fraction=(phase['at']+end)/2
+            samples.append({'seconds':(shot['startMs']+(shot['endMs']-shot['startMs'])*fraction)/1000,
+                            'label':shot['id']+' '+phase['stage']})
+    for t in plan.get('transitions',[]):
+        for f in (.05,.5,.95):
+            samples.append({'seconds':(t['startMs']+(t['endMs']-t['startMs'])*f)/1000,'label':t['type']+' '+str(f)})
+    sheets=[];tiles=[];tile_w=384;tile_h=None
+    def flush():
+        if not tiles:return
+        sheet=Image.new('RGB',(tile_w*3,tile_h*((len(tiles)+2)//3)),'#203040')
+        for i,tile in enumerate(tiles):sheet.paste(tile,((i%3)*tile_w,(i//3)*tile_h))
+        name=f'sheet-{len(sheets)+1:03d}.jpg';sheet.save(out/name);sheets.append(name);tiles.clear()
+    for i,sample in enumerate(samples):
+        file=f'frame-{i+1:04d}.jpg'
+        subprocess.run(['ffmpeg','-v','error','-y','-ss',str(sample['seconds']),'-i',str(source),
+                        '-frames:v','1','-vf',f'scale={tile_w}:-2',str(out/file)],check=True)
+        im=Image.open(out/file).convert('RGB');tile_h=im.height+36
+        tile=Image.new('RGB',(tile_w,tile_h),'#203040');tile.paste(im,(0,36))
+        ImageDraw.Draw(tile).text((5,10),f'{sample["seconds"]:.2f}s {sample["label"]}',fill='white')
+        tiles.append(tile);sample.update(file=file,sha256=digest(out/file))
+        if len(tiles)==18:flush()
+    flush()
+    (out/'frames.json').write_text(json.dumps({'status':'extracted-not-visually-approved',
+      'video_sha256':digest(source),'direction_sha256':digest(project/'direction-check.json'),
+      'samples':samples,'sheets':sheets,'sheet_sha256':{name:digest(out/name) for name in sheets},
+      'limitations':'View images and verify story/facts; frame extraction does not prove good acting or scientific accuracy.'},ensure_ascii=False,indent=2)+'\n')
+    print(f'Actual directing samples: {len(samples)} frames, {len(sheets)} sheets at {out}')
+
+
+def verify_review(project):
+    project=Path(project);out=project/'review/direction'
+    report=json.loads((out/'frames.json').read_text())
+    if report.get('video_sha256')!=digest(project/'output.mp4') or report.get('direction_sha256')!=digest(project/'direction-check.json'):
+        raise ValueError('Direction review is stale; extract frames from the current video')
+    if not report.get('samples') or not report.get('sheets'):raise ValueError('Missing actual direction snapshots')
+    for name in report['sheets']:
+        path=(out/name).resolve()
+        if not path.is_relative_to(out.resolve()) or not path.is_file() or digest(path)!=report.get('sheet_sha256',{}).get(name):
+            raise ValueError('Missing or changed direction contact sheet')
+    for item in report['samples']:
+        path=(out/item['file']).resolve()
+        if not path.is_relative_to(out.resolve()) or not path.is_file() or digest(path)!=item['sha256']:
+            raise ValueError('Missing or changed direction snapshot')
+    return report
+
+
+if __name__=='__main__':
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--project',type=Path,required=True)
+    p.add_argument('--source',type=Path,help='Optional explicit silent-preview source; never production approval')
+    a=p.parse_args();review(a.project,a.source)

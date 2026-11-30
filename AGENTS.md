@@ -145,3 +145,66 @@ No fabricated metrics or competitor footage reuse; thin public access fails hone
 Repo .claude/youtube/voice.md is an editorial profile, not inferred channel analytics.
 Owner-authorized autonomous preparation overrides upstream interactive approval prompts;
 manual posting remains required. No yt-plan weekly quota or global profile mutation.
+
+### Rover reference and trending long master (owner correction 2026-11-29)
+
+Owner wants Rover Explains-style visual/storytelling grammar for trending, with long
+16:9 videos and multiple small native 9:16 parts. Study: 481 sampled frames, 17 sheets
+from two public videos; read tiktok/references/rover-explains-study-2026-11-29.md and
+trending-visual-direction.md. No verified knowledge of Rover's tools/AI/voice pipeline.
+Use original full-bodied expressive 2D cutout designs, detailed layered settings,
+palette/light states, purposeful framing/cuts and causal explanations; third-person
+narration allowed. Do not copy Marvel characters/scripts/assets. Two topic pillars stay.
+Trending plan edition_mode=longform-with-shorts: youtube master target 8–12min, shorts
+with contiguous half-open beat ranges + full local summaries covering all narration.
+Books retain dual-short editions. Count is variable, not always eight videos.
+batch.py stage/split-narration/verify handles staged short projects, exact PCM excerpts,
+retimed cues and silent end holds; assemble_editions now preserves summary.language.
+No new end-to-end video/retention claim from reference research. Latest checkout has
+NO .github/workflows/daily-bilingual.yml; earlier schedule documentation is historical.
+Do not claim schedule activation or restore the deleted workflow without task scope.
+
+
+### Original trending cutout compiler (2026-11-30)
+
+`scripts/trending/compose.py` now consumes an authored per-edition weighted shot plan
+against prepared summary/timeline/voiceover. It draws native 16:9/9:16 original compact
+cutout characters, seven expressions, five poses with attached phone, room/lab/street
+sets, three palette/light states, wide/medium/close/reverse/insert/diagram cuts, verbatim
+bottom captions and deterministic GSAP. It preserves audio, emits actual edit-plan and
+asset-hashed visual-bible, and runs retention gates. Read scripts/trending/README.md.
+Custom native SVG assets with provenance are required for concepts the library cannot
+show; presets are not a universal visual explanation. Current rig has front/three-quarter/
+back, hard cuts and simple gestures; no profile/walk/seated rig, dissolves or phoneme sync.
+Daily planner/render prompts call this compiler; local part plans use local beat indices.
+`preview.py` is silent illustration only. Browser smoke tests use explicitly synthetic
+fixtures, not production narration or completed videos. No workflow restored or schedule
+activation claimed. Existing book composers remain independent.
+
+
+### Seven directing criteria are mandatory (2026-11-30)
+
+New trending summaries carry visual_style=layered-cutout-explainer-v1. Their per-edition
+shot plans require direction.version=1; see scripts/trending/criteria.md. direction.py
+preflights script/claim mapping, original set continuity/layers, semantic palettes,
+source/direction/intensity of lighting, motivated camera/axis, acting phases and gaze,
+and transition reasons. compose.py now renders three pose/expression/gaze phases with
+persistent held props, six poses including phone-to-ear, actual directional light,
+custom set colors, motivated camera travel/push, and cut/dissolve/wipe transitions.
+Soft blends preserve outgoing picture and cue timing. Metadata is not semantic approval.
+The previous five-pose/hard-cut-only limitations above are superseded; profile/walk/
+seated rigs, skeletal interpolation and phoneme sync remain unavailable.
+Compiled direction-check.json hashes source/audio/timing/HTML/assets; video.py render
+and verify block missing/stale receipts for marked productions. review_edits.py also
+extracts actual phase/transition images via review_direction.py, and final batch verify
+requires these images to match the video/receipt. Workers must view them and assess
+facts/story/acting; extraction alone is not approval. Complete original short fictional
+vi/en example: scripts/trending/examples/call-back/. demo.py explicitly creates silent
+synthetic browser fixtures only, never production speech or trend evidence. No workflow
+restored. Preserve approved book narration/pictures unless separately requested.
+
+Longform batch validation also requires the visual_style marker on every master/part
+and factual/behavioral-mechanism sources. Dropping the marker cannot bypass the new
+render checks. The synthetic fictional demo is intentionally outside daily market
+selection and has no scientific claims. Current short demo previews are 34s at 8fps
+without audio; neither they nor the fixture WAVs are production narration.

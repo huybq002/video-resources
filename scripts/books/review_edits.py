@@ -34,6 +34,11 @@ def review(project):
             'note':'Frames extracted; a person/agent must view them. Extraction is not visual approval or human listening.'}
     (out/'frames.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print('Review actual rendered cuts:',out/'all-cuts.jpg')
+    if (project/'direction-check.json').exists():
+        import sys
+        sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'trending'))
+        from review_direction import review as review_direction
+        review_direction(project)
 
 
 if __name__=='__main__':

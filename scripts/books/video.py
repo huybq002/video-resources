@@ -162,6 +162,7 @@ def verify(project, expected_genre=None):
     (project / 'verified.json').unlink(missing_ok=True)
     duration = json.loads((project / 'timeline.json').read_text())['durationMs'] / 1000
     data = load_summary(project / 'summary.json', expected_genre)
+    check_trending_direction(project, data)
     from retention import check_project
     check_project(project)
     fmt = output_format(data)
@@ -202,6 +203,13 @@ def verify(project, expected_genre=None):
     (project / 'verified.json').write_text(json.dumps({'engine': 'hyperframes', 'tts': 'VieNeu' if data.get('language', 'vi') == 'vi' else 'edge-tts', 'language': data.get('language', 'vi'), 'genre': genre, 'width': fmt['size'][0], 'height': fmt['size'][1], 'duration': duration}, indent=2))
 
 
+def check_trending_direction(project, data):
+    if data.get('visual_style') == 'layered-cutout-explainer-v1' or (project / 'direction-check.json').exists():
+        sys.path.insert(0, str(ROOT / 'scripts/trending'))
+        from direction import verify_project
+        verify_project(project)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage', choices=['prepare', 'render', 'verify'])
@@ -219,6 +227,7 @@ def main():
         duration = json.loads((args.project / 'timeline.json').read_text())['durationMs'] / 1000
         check_composition(args.project, duration, data.get('video_format', 'tiktok'))
         if args.stage == 'render':
+            check_trending_direction(args.project, data)
             from retention import check_project
             check_project(args.project)
             from code2video.pipeline import render_hyperframes

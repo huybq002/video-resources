@@ -1,0 +1,45 @@
+# Seven required criteria for new trending productions
+
+The owner requires all seven axes in the actual directing plan. The compiler blocks
+missing fields and unsupported effects; render/final batch checks bind the resulting
+HTML, speech, timing and assets and reject stale review frames. These are completeness
+and integrity checks. A person/agent still has to view the result and assess meaning.
+Keep original character/set designs; the reference channel's assets are not resources.
+
+| Axis | Author before render | Check in actual images/story |
+|---|---|---|
+| Acting | An intention and eye line per shot; actor shots contain anticipation, contact and reaction at increasing fractions, with pose/emotion/gaze. Held props stay on the same hand socket. Object shots state their visible action. | Action reads without narration; hand touches the intended prop; reaction has a cause; listener reacts. No three identical states labeled as acting. |
+| Setting | Named original location, story purpose, at least three described layers and fixed continuity anchors. Create native resources for new locations/models. | Figures stand on the floor; scale and routes make sense; props/windows remain consistent. Library rooms must fit this actual story. |
+| Lighting | Source (window/lamp/moon/ambient), side, color, intensity and narrative reason. Compiler draws a directional glow separately from the set palette. | Face/hands separate from background. Source direction is plausible. A lighting change is intentional; a color wash is not a claim of physically simulated light. |
+| Color | Named palette states with wall/floor/sky/trim values and semantic meanings. Story states can share a palette; never change color merely to hit a quota. | Character identity and diagram variable colors stay stable. Warm/cool progression supports the situation, with sufficient value contrast. |
+| Camera | Motivated framing, view and screen axis. Optional native placement and restrained travel/push have their own reason. Author both aspect ratios. | Establish place, show action, show reaction/causal object. Check eyes/hand placement and axis continuity. A crop alone is not a new action. |
+| Transition | Every cut has a reason. Supported: hard cut, 150–600ms dissolve, 150–600ms left-to-right wipe. Soft transitions need a preceding shot and may occupy at most one third of adjacent shots. | Actual overlap/mask is visible without a black flash, double subtitles or lost information. Prefer cuts for new information; use dissolve for a justified state/time change and wipe for a motivated handoff. No decorative effect quota. |
+| Script | Opening question, contradiction, mechanism, payoff, limits; one purpose/visual-evidence record per local beat; earlier-beat causal links; sourced claim IDs bound to approved summary.sources. | Narration actually fulfills the opening promise. Psychology distinguishes fictional events from sourced mechanisms. Phenomena shows the causal model and its limits. No source mapping or field label is proof of scientific truth. Each short resolves its own question. |
+
+Schema: `examples/shot-plan.json` (synthetic test fixture). Complete original fictional
+example: `examples/call-back/summary-{vi,en}.json` and `plan-{vi,en}.json`. This is an
+example of directing, not a claim about demand or a scientific psychology explainer.
+
+`direction.version=1` lives in the shot plan. `direction.script.beats` uses LOCAL beat
+indices, including in split shorts. `direction.claims` lists id/text/source (URLs must
+be in the approved localized summary). `direction.sets` maps shot set IDs to kind,
+identity, continuity and layers. `direction.palettes` maps shot palette IDs to hex
+colors and meaning. Every shot then has `lighting`, `camera`, `acting`, `palette`,
+`transition` and `transition_reason`; non-cut transitions add `transition_ms`.
+
+Actor phases: `{stage,at,pose,emotion,gaze,description}`; stage order is anticipation,
+contact,reaction; first at=0, last <=0.85. Gaze supports forward/right/left/down. New
+poses are rest/point/think/phone/open/call. `held_prop=phone` preserves the same prop
+through all phases; changing pose does not create/destroy it. Custom actor drawings
+need a real `svg_asset` for every phase with provenance; metadata alone is rejected.
+
+The implemented acting changes authored pose drawings at the phase times and adds
+small settling gestures/blinks. It is not skeletal interpolation, natural locomotion
+or phoneme animation. Profile/seated/walk rigs and object-match transitions require
+additional authored work; do not promise them in production plans.
+
+Preflight `direction.py --summary ... --plan ...` before speech. Compile with compose.py
+against measured narration, render using video.py, and run review_edits.py. That last
+step now extracts actual phase and transition samples into review/direction/. View
+all sheets, fix defects, rerender and re-extract before writing review.md. Final batch
+verification checks those snapshots still match this video and directing receipt.
