@@ -33,6 +33,16 @@ def compile_shots(summary, timing, plan):
     cues = timing['cues']
     if not cues or cues[0]['startMs'] != 0 or len(cues) != len(summary['beats']):
         raise ValueError('Measured cue coverage mismatch')
+    duration=timing.get('durationMs')
+    if type(duration) is not int or duration<=0:
+        raise ValueError('Measured timeline needs a positive integer duration')
+    previous_end=0
+    for cue in cues:
+        start,end=cue.get('startMs'),cue.get('endMs')
+        if (type(start) is not int or type(end) is not int
+                or not previous_end<=start<end<=duration):
+            raise ValueError('Measured cues must be ordered, nonoverlapping and inside the timeline')
+        previous_end=end
     beats = plan.get('editions', {}).get(fmt)
     if not isinstance(beats, list) or len(beats) != len(cues):
         raise ValueError('Author a separate native shot list for every beat in this format')

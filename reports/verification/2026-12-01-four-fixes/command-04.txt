@@ -1,0 +1,7 @@
+$ /usr/bin/python3 -m py_compile scripts/trending/compose.py scripts/trending/direction.py scripts/trending/review_direction.py
+
+STDOUT:
+
+STDERR:
+
+EXIT_CODE=0

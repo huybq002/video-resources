@@ -29,6 +29,12 @@ def color(value):
 
 
 def validate_direction(summary, plan, fmt, emotions, poses):
+    editions=plan.get('editions',{})
+    shots_by_beat=editions.get(fmt) if isinstance(editions,dict) else None
+    if (not isinstance(shots_by_beat,list) or len(shots_by_beat)!=len(summary['beats'])
+            or not shots_by_beat or any(not isinstance(beat,list) or not beat
+            or any(not isinstance(shot,dict) for shot in beat) for beat in shots_by_beat)):
+        raise ValueError('Direction requires a nonempty native shot list for every local beat')
     d=plan.get('direction',{})
     if not isinstance(d,dict) or d.get('version')!=1:
         raise ValueError('Seven-axis direction.version=1 required')
@@ -65,7 +71,9 @@ def validate_direction(summary, plan, fmt, emotions, poses):
     for name,palette in d.get('palettes',{}).items():
         text(palette,'meaning')
         for key in ('wall','floor','sky','trim'):color(palette.get(key))
-    for shot in (s for beat in plan.get('editions',{}).get(fmt,[]) for s in beat):
+    for shot in (s for beat in shots_by_beat for s in beat):
+        if shot.get('framing') not in ('wide','medium','close-up','reverse','insert','diagram'):
+            raise ValueError('Unsupported framing in direction preflight')
         if shot.get('set') not in d.get('sets',{}) or shot.get('palette') not in d.get('palettes',{}):
             raise ValueError('Shot must reference authored set and palette states')
         if d['sets'][shot['set']]['kind']=='custom' and not shot.get('svg_asset'):
@@ -123,7 +131,11 @@ def validate_direction(summary, plan, fmt, emotions, poses):
 
 
 def digest(path):
-    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+    result=hashlib.sha256()
+    with Path(path).open('rb') as source:
+        for chunk in iter(lambda:source.read(1024*1024),b''):
+            result.update(chunk)
+    return result.hexdigest()
 
 
 def record(project, criteria, paths):

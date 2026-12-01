@@ -208,3 +208,14 @@ and factual/behavioral-mechanism sources. Dropping the marker cannot bypass the 
 render checks. The synthetic fictional demo is intentionally outside daily market
 selection and has no scientific claims. Current short demo previews are 34s at 8fps
 without audio; neither they nor the fixture WAVs are production narration.
+
+### Trending validation review (2026-12-01)
+
+Preflight now rejects missing/empty native shot lists and unsupported framing.
+compile_shots validates integer, ordered, nonoverlapping measured cue bounds against
+positive timeline duration while preserving pauses. Review extraction/verification
+share expected_samples; final verification requires every planned phase/transition
+label/time and distinct frame files, alongside existing image/source hashes. This
+proves completeness, not semantic or visual approval. direction.digest streams 1 MiB
+chunks instead of reading an entire video. See reports/2026-12-01-trending-review.md;
+no new picture/voice render or audience-retention result from this source review.

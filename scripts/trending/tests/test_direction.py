@@ -66,20 +66,47 @@ class DirectionTests(unittest.TestCase):
 
     def test_final_review_rejects_stale_video(self):
         from direction import digest
-        from review_direction import verify_review
+        from review_direction import verify_review, expected_samples
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);out=root/'review/direction';out.mkdir(parents=True)
             (root/'output.mp4').write_bytes(b'explicit test video fixture')
             (root/'direction-check.json').write_text('{}')
             (out/'frame.jpg').write_bytes(b'test frame')
             (out/'sheet.jpg').write_bytes(b'test contact sheet')
+            (out/'frame2.jpg').write_bytes(b'second test frame')
+            plan={'shots':[{'id':'object','framing':'insert','acting':{},'startMs':0,'endMs':1000}]}
+            (root/'edit-plan.json').write_text(json.dumps(plan))
+            samples=expected_samples(plan)
+            for sample,file in zip(samples,('frame.jpg','frame2.jpg')):
+                sample.update(file=file,sha256=digest(out/file))
             receipt={'video_sha256':digest(root/'output.mp4'),'direction_sha256':digest(root/'direction-check.json'),
-                'samples':[{'file':'frame.jpg','sha256':digest(out/'frame.jpg')}],
+                'samples':samples,
                 'sheets':['sheet.jpg'],'sheet_sha256':{'sheet.jpg':digest(out/'sheet.jpg')}}
             (out/'frames.json').write_text(json.dumps(receipt))
             verify_review(root)
+            receipt['samples']=samples[:1]
+            (out/'frames.json').write_text(json.dumps(receipt))
+            with self.assertRaisesRegex(ValueError,'every planned'):verify_review(root)
+            receipt['samples']=samples
+            (out/'frames.json').write_text(json.dumps(receipt))
             (root/'output.mp4').write_bytes(b'changed video')
             with self.assertRaisesRegex(ValueError,'stale'):verify_review(root)
+
+    def test_preflight_rejects_missing_or_empty_native_shots(self):
+        from direction import validate_direction
+        from visuals import EMOTIONS,POSES
+        for invalid in (None, [], [[],[],[],[]], [[None]]*4):
+            with self.subTest(invalid=invalid):
+                summary,_,plan=fixture();plan['editions']['youtube']=invalid
+                with self.assertRaisesRegex(ValueError,'native shot list'):
+                    validate_direction(summary,plan,'youtube',EMOTIONS,POSES)
+
+    def test_invalid_speech_timing_fails_before_picture_compilation(self):
+        for start,end in ((5000,12000),(6000,27000),(6000,6000),(6000.5,12000)):
+            with self.subTest(start=start,end=end):
+                s,t,p=fixture();t['cues'][1].update(startMs=start,endMs=end)
+                with self.assertRaisesRegex(ValueError,'Measured cues'):
+                    compose.compile_shots(s,t,p)
 
 
 if __name__=='__main__':unittest.main()

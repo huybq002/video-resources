@@ -11,11 +11,7 @@ from PIL import Image, ImageDraw
 from direction import digest, verify_project
 
 
-def review(project, source=None):
-    project=Path(project);verify_project(project)
-    source=Path(source) if source else project/'output.mp4'
-    plan=json.loads((project/'edit-plan.json').read_text())
-    out=project/'review/direction';out.mkdir(parents=True,exist_ok=True)
+def expected_samples(plan):
     samples=[]
     for shot in plan['shots']:
         phases=shot['acting'].get('phases',[]) if shot['framing'] not in ('insert','diagram') else []
@@ -28,6 +24,15 @@ def review(project, source=None):
     for t in plan.get('transitions',[]):
         for f in (.05,.5,.95):
             samples.append({'seconds':(t['startMs']+(t['endMs']-t['startMs'])*f)/1000,'label':t['type']+' '+str(f)})
+    return samples
+
+
+def review(project, source=None):
+    project=Path(project);verify_project(project)
+    source=Path(source) if source else project/'output.mp4'
+    plan=json.loads((project/'edit-plan.json').read_text())
+    out=project/'review/direction';out.mkdir(parents=True,exist_ok=True)
+    samples=expected_samples(plan)
     sheets=[];tiles=[];tile_w=384;tile_h=None
     def flush():
         if not tiles:return
@@ -57,6 +62,14 @@ def verify_review(project):
     if report.get('video_sha256')!=digest(project/'output.mp4') or report.get('direction_sha256')!=digest(project/'direction-check.json'):
         raise ValueError('Direction review is stale; extract frames from the current video')
     if not report.get('samples') or not report.get('sheets'):raise ValueError('Missing actual direction snapshots')
+    expected=expected_samples(json.loads((project/'edit-plan.json').read_text()))
+    actual=report['samples']
+    if (len(actual)!=len(expected) or any(a.get('label')!=e['label']
+            or type(a.get('seconds')) not in (int,float) or a['seconds']!=e['seconds']
+            for a,e in zip(actual,expected))):
+        raise ValueError('Direction snapshots must cover every planned acting phase and transition')
+    if len({(out/s['file']).resolve() for s in actual})!=len(actual):
+        raise ValueError('Direction snapshots must use distinct frame files')
     for name in report['sheets']:
         path=(out/name).resolve()
         if not path.is_relative_to(out.resolve()) or not path.is_file() or digest(path)!=report.get('sheet_sha256',{}).get(name):
