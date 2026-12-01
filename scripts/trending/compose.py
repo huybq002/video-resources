@@ -105,6 +105,13 @@ def draw(shot, w, h, cast):
         x=w*.38;scale=.95 if portrait else 1.05;floor=h*.76 if portrait else h*.88
     camera=shot.get('camera',{})
     x=camera.get('x',x/w)*w;floor=camera.get('floor',floor/h)*h;scale=camera.get('scale',scale)
+    if shot.get('performance'):
+        from performance import drawing
+        mirror=-1 if shot['performance']['facing']=='left' else 1
+        actor=shot['performance'].get('actor')
+        if actor and actor not in cast.get('characters',{}):raise ValueError('Performance actor missing from cast.characters')
+        design=cast['characters'][actor] if actor else cast.get('hero_design')
+        return body+f'<g transform="translate({x} {floor}) scale({scale*mirror} {scale})">'+drawing(shot['performance'],cast['hero_color'],design)+'</g>'
     body+=character(x,floor,scale,cast['hero_color'],shot['emotion'],shot['pose'],
                     camera.get('view','three-quarter' if frame in ('medium','reverse') else 'front'),shot.get('held_prop'),shot.get('gaze','forward'))
     return body
@@ -165,6 +172,8 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         sid=f's{i}';a=shot['startMs']/1000;b=shot['endMs']/1000;length=b-a
         phases=shot['acting'].get('phases') if shot['framing'] not in ('insert','diagram') else None
         phases=phases or [{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
+        if shot.get('performance') or shot.get('ensemble'):
+            phases=[{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
         performances=[];phase_svgs=[]
         for j,phase in enumerate(phases):
             pid=f'{sid}-p{j}';pose_shot={**shot,'pose':phase['pose'],'emotion':phase['emotion'],'gaze':phase.get('gaze','forward')}
@@ -183,7 +192,16 @@ def compose(summary_path, project, plan_path, gsap_path=None):
             t=a+length*phase['at'];end=a+length*phases[j+1]['at'] if j+1<len(phases) else b
             anim.append(f'tl.set("#{pid}",{{opacity:1}},{t});')
             if j:anim.append(f'tl.set("#{sid}-p{j-1}",{{opacity:0}},{t});')
-            if not shot.get('svg_asset') and shot['framing'] not in ('insert','diagram'):
+            if shot.get('ensemble'):
+                from ensemble import compile_ensemble
+                anim.extend(compile_ensemble(shot['ensemble'],svg,f'#{pid}',a,length))
+            elif shot.get('performance'):
+                from performance import compile_animation
+                for target in ('rig-head','rig-torso','rig-arm-left','rig-arm-right','rig-hand-left','rig-hand-right','rig-eye','rig-pupil','rig-brow','rig-mouth','rig-leg-left','rig-leg-right'):
+                    if not any(target in c.split() for c in re.findall(r'class=[\"\']([^\"\']*)[\"\']',svg)):
+                        raise ValueError('Performance SVG missing required articulated target '+target)
+                anim.extend(compile_animation(shot['performance'],f'#{pid}',a,length))
+            elif not shot.get('svg_asset') and shot['framing'] not in ('insert','diagram'):
                 segment=end-t
                 # Pose, face and held prop change together; the prop remains on its hand socket.
                 anim.append(f'tl.fromTo("#{pid} .head",{{rotation:-2,transformOrigin:"50% 80%"}},{{rotation:0,duration:{min(.3,segment*.2)},ease:"sine.out"}},{t});')
@@ -240,7 +258,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
     (project/'index.html').write_text(doc)
     (project/'shot-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n')
     (project/'editorial-audit.json').write_text(json.dumps(audit(edit),ensure_ascii=False,indent=2)+'\n')
-    for name,value in [('edit-plan.json',edit),('visual-bible.json',{'style_id':STYLE,'cast':cast,'sets':plan['direction']['sets'],'palettes':plan['direction']['palettes'],'script':plan['direction']['script'],'original_asset_manifest':manifest,'limitations':'Front/three-quarter/back poses and phase changes, not skeletal interpolation or phoneme alignment. Custom performances require original phase SVG assets.'}),('hyperframes.json',{'paths':{'assets':'assets','compositions':'compositions'}})]:
+    for name,value in [('edit-plan.json',edit),('visual-bible.json',{'style_id':STYLE,'cast':cast,'sets':plan['direction']['sets'],'palettes':plan['direction']['palettes'],'script':plan['direction']['script'],'original_asset_manifest':manifest,'limitations':'Legacy actors use staged poses. Opt-in performance uses authored profile IK sampled at 30 Hz; no walk cycles, automatic story acting or phoneme alignment. Custom SVG performances remain independent.'}),('hyperframes.json',{'paths':{'assets':'assets','compositions':'compositions'}})]:
         (project/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     record(project,edit['direction'],['summary.json','timeline.json','voiceover.wav','index.html','shot-plan.json','edit-plan.json','visual-bible.json','assets/gsap.min.js']+[item['file'] for item in manifest])
     return edit

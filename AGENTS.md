@@ -239,3 +239,36 @@ label/time and distinct frame files, alongside existing image/source hashes. Thi
 proves completeness, not semantic or visual approval. direction.digest streams 1 MiB
 chunks instead of reading an entire video. See reports/2026-12-01-trending-review.md;
 no new picture/voice render or audience-retention result from this source review.
+
+### Reusable character performance (2026-12-01)
+
+Trending shots may opt into `performance.version=1` with `camera.view=profile`.
+Read scripts/trending/character-direction.md. performance.py provides continuous
+authored standing/seated profile poses facing either side, fixed-length two-link
+arms/legs, grounded feet, gaze/face keys, visible supports and pinned wrist contacts,
+plus phone/card/ball held in one hand. Three cast hair silhouettes/colors are optional.
+This supersedes the blanket profile/seated limitation only for this opt-in rig;
+legacy staged/custom figures are not automatically upgraded. Walking, view turns,
+finger articulation and phoneme sync remain unavailable. Author intentions/actions
+per story; never reuse complete fixture performances as a topic template.
+review_direction includes authored keys/contact holds in encoded frame coverage;
+editorial audit flags repeated physical keys even when editorial names change.
+performance_demo.py and review_performance.cjs produce explicitly silent cross-topic
+fixtures, browser contact/bone/seek checks and native 12fps exports, not narration.
+episodes/character_revision.py integrates the rig with preserved vi/en narration and
+bespoke scenery. Book composers and schedules are unchanged. See the character report
+for actual rendered editions, review findings and limitations; mechanics are not
+artistic approval or proof of retention.
+
+### New-topic character direction trial (2026-12-01)
+
+Owner commissioned breakup psychology, “will fate bring us back?”. Authored vi/en
+scripts and live publisher-deposited abstract evidence: trending/examples/after-breakup
+under scripts/; no claim of current market demand. `ensemble.py` adds independently
+scoped simultaneous profile actors with original cast designs; performance supports
+cup/letter, bob hair, a short shared surface and fixed elbow-bend direction.
+`verify_ensemble.py` compares actual browser wrists to each actor's own intent keys
+and checks bone/contact constraints and deterministic seek. This is not acting
+approval. `episodes/after_breakup.py` is bespoke, not a universal topic template.
+Final encoded review and remaining limitations belong in the dated director report;
+no schedule/workflow changes. Prior approved narration remains separate.

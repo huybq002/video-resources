@@ -1,0 +1,284 @@
+{
+  "genre": "explainer",
+  "fiction": true,
+  "content_id": "after-breakup-fate",
+  "language": "en",
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice_profile": "reflective",
+  "title": "Will Fate Bring Us Back After a Breakup?",
+  "caption": "Original fictional story with sourced research. Associations do not predict an individual relationship. Original animation made with AI assistance.",
+  "sources": [
+    "https://doi.org/10.1177/0146167209352250",
+    "https://doi.org/10.1111/fare.12336"
+  ],
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Missing someone is not a promise of reunion; both choose whether to try again.",
+    "resolution": "Nhi returns the scarf; both choose a bounded opportunity to reconnect without promising an ending.",
+    "voice_direction": "Reflective, conversational narrator. No promised per-line emotional acting."
+  },
+  "beats": [
+    {
+      "narration": "Will fate bring us back?",
+      "pause_after_ms": 180,
+      "stage": "hook",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Three months after the breakup, Nhi returns to their old cafe. The opposite chair is empty.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An's scarf is still in her bag. Such a small thing, and somehow so difficult to return.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "scarf",
+        "action": "scarf reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "She remembers them making room for each other under a shelter, out of the rain.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "shelter",
+        "action": "shelter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Then she remembers An waiting outside her door, while she stayed silent on the other side.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "hallway",
+        "action": "hallway reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi misses An. She also misses the person she used to be when they were together.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "identity",
+        "action": "identity reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Research on breakups has documented changes in people's sense of who they are, alongside emotional distress.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "research",
+        "action": "research reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "But that does not establish that two particular people are destined to get back together.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "separate",
+        "action": "separate reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "In this story, Nhi starts seeing an old friend again. The chair beside her is no longer always empty.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "friends",
+        "action": "friends reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "One evening she writes to An: I would like to talk about what happened. Would you like to meet?",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "letter",
+        "action": "letter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An agrees to one meeting. Nhi does not turn that agreement into a promise to restart the relationship.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "reply",
+        "action": "reply reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "She takes the scarf to the cafe. This time, she is prepared to hear an answer she might not want.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "scarf",
+        "action": "scarf reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Missing each other is a feeling. Getting back together is a decision that takes both people.",
+      "pause_after_ms": 180,
+      "stage": "closing",
+      "shot": {
+        "place": "choice",
+        "action": "choice reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "A reunion, or a repeat?",
+      "pause_after_ms": 180,
+      "stage": "hook",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "At their meeting after the breakup, Nhi and An sit down. Between them lies the scarf she has not yet returned.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi says: I used to go silent and expect you to understand. I do not want to call that fate anymore.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "nhi",
+        "action": "nhi reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An does not rush to take her hand. He puts his cup down: If the old problem comes back, what will we do differently?",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "an",
+        "action": "an reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "They revisit what separated them: one withdrew, the other kept pressing for answers, and both ended up shutting each other out.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "hallway",
+        "action": "hallway reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Another study found an association between repeated breakups and reunions and greater psychological distress.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "research",
+        "action": "research reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "That is an association in the data, not a prediction that every renewed relationship will fail.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "limits",
+        "action": "limits reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi asks for a moment to think, then returns to the conversation. An waits for her to finish instead of answering for her.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "listen",
+        "action": "listen reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Over the following weeks, they keep meeting. Neither treats one gentle afternoon as an eraser for their unresolved problems.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi returns the scarf. She no longer needs to keep an object in order to keep another person close.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "return",
+        "action": "return reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "They do not promise an ending. They choose to get to know each other again, while leaving each other free to say no.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "together",
+        "action": "together reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "If they call that fate, then fate has opened an opportunity to meet again.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "shelter",
+        "action": "shelter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Whether they stay together depends on both of their choices, and on how they treat each other from here.",
+      "pause_after_ms": 180,
+      "stage": "closing",
+      "shot": {
+        "place": "ending",
+        "action": "ending reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    }
+  ]
+}

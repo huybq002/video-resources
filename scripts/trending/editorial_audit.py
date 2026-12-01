@@ -6,6 +6,14 @@ import json
 from pathlib import Path
 
 
+def performance_pattern(spec):
+    # Editorial prose/actor/resource names must not conceal identical physical action.
+    return json.dumps({'stance':spec['stance'],'facing':spec['facing'],
+      'keys':[{k:v for k,v in key.items() if k!='intent'} for key in spec['keys']],
+      'contacts':[{k:v for k,v in c.items() if k not in ('reason','support')} for c in spec.get('contacts',[])],
+      'arm_bend':spec.get('arm_bend'),'prop':spec.get('prop'),'feet':spec.get('feet'),'blinks':spec.get('blinks',[])},sort_keys=True)
+
+
 def audit(plan):
     shots=plan.get('shots',[]);n=len(shots)
     if not n:raise ValueError('Need actual compiled edit-plan shots')
@@ -22,8 +30,15 @@ def audit(plan):
     if presets and presets.most_common(1)[0][1]>3:findings.append('A repeated preset performance appears more than three times.')
     if max(families.values())/n>.5:findings.append('One visual family dominates; demonstrate why each return earns its place.')
     missing=[s['id'] for s in shots if not s.get('new_information')]
+    performances=Counter(performance_pattern(spec) for s in shots
+        for spec in ([s['performance']] if s.get('performance') else
+                     [actor['performance'] for actor in s.get('ensemble',[])]))
+    if performances and performances.most_common(1)[0][1]>3:
+        findings.append('The same authored performance repeats more than three times; inspect whether the intention and visible response actually change.')
     return {'status':'requires-viewer-director-review','shot_count':n,'sets':dict(sets),'visual_families':dict(families),
             'dominant_declared_pose_count':declared.most_common(1)[0][1] if declared else 0,
+            'articulated_actor_count':sum(performances.values()),
+            'articulated_shot_count':sum(bool(s.get('performance') or s.get('ensemble')) for s in shots),
             'findings':findings,'missing_new_information':missing,
             'questions':['What does this shot let a viewer see that the previous one did not?',
                          'Does the silent action show cause, choice and consequence?',

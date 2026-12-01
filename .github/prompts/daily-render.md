@@ -66,7 +66,12 @@ steps 1–2. For short-series parts also include part titles/sequence in publish
    additional topic-specific visuals/acting as needed; the rig supports
    front/three-quarter/back views, staged acting/gaze, motivated camera movement,
    cut/dissolve/wipe transitions and authored directional light. It does not provide
-   walking/seated rigs, profile drawings, skeletal interpolation or phoneme sync. Do not
+   walking, automatic view turns or phoneme sync. For continuous profile standing/seated
+   acting, read scripts/trending/character-direction.md and author an explicit
+   performance.version=1 sequence. Choose actions from the character's intention and
+   new information, not a shared gesture loop. Keep feet supported and hands in contact;
+   review the encoded key/contact samples in chronological order. Legacy staged poses
+   do not gain these abilities automatically. Do not
    replace a scientific model with a generic phone or three-box diagram. For shorts,
    explicitly slice/re-author shot lists to the part's local beats; never use master
    indices against a part timeline. Missing/inappropriate resources must fail review.
@@ -108,6 +113,10 @@ steps 1–2. For short-series parts also include part titles/sequence in publish
    checks, sources, measured duration and limitations. Do not claim listening unless done.
    Save publish.json with localized title, description/caption, hashtags, source credits,
    AI disclosure, book spoiler notice if needed. Manual posting only.
+   In shared actor shots, use independent ensemble scopes; listeners react at their
+   own times. Check the elbow silhouette, visible support height, weather/door
+   occlusion and prop location against the script. Run verify_ensemble.py for native
+   ensemble shots before export; this is geometry evidence, not artistic approval.
    Also inspect chronological encoded action sequences. Write defects and fixes for
    each revision, rerender/re-extract after changes, and disclose unresolved quality
    limits. No artistic approval from technical pass, sample count or invented score.

@@ -11,7 +11,8 @@ from PIL import Image, ImageDraw
 from direction import digest, verify_project
 
 
-def expected_samples(plan):
+def expected_samples(plan, version=2):
+    if version not in (1,2):raise ValueError('Unsupported direction sampling version')
     samples=[]
     for shot in plan['shots']:
         phases=shot['acting'].get('phases',[]) if shot['framing'] not in ('insert','diagram') else []
@@ -25,9 +26,25 @@ def expected_samples(plan):
         for m in shot.get('motion',[]):
             if not any(abs(f-m['end'])<.015 for f,_ in points):
                 points.append((m['end'],'contact '+m['target']))
+        performance=shot.get('performance',{})
+        for key in performance.get('keys',[]):
+            fraction=min(key['at'],.995)
+            points.append((fraction,'performance '+key['intent']))
+        for contact in performance.get('contacts',[]):
+            points.append(((contact['start']+contact['end'])/2,'pinned '+contact['hand']))
+        for actor in shot.get('ensemble',[]):
+            for key in actor['performance']['keys']:
+                points.append((min(key['at'],.995),'actor '+actor['id']+' '+key['intent']))
+            for contact in actor['performance'].get('contacts',[]):
+                points.append(((contact['start']+contact['end'])/2,'actor '+actor['id']+' pinned '+contact['hand']))
         for fraction,label in sorted(points):
-            samples.append({'seconds':(shot['startMs']+(shot['endMs']-shot['startMs'])*fraction)/1000,
-                            'label':shot['id']+' '+label})
+            milliseconds=shot['startMs']+(shot['endMs']-shot['startMs'])*fraction
+            if version>=2:
+                # A 30fps decode seeks to a frame at/after the requested time.
+                # Leave >one frame before the cut, including motion.end=1.
+                margin=min(40,(shot['endMs']-shot['startMs'])/2)
+                milliseconds=min(milliseconds,shot['endMs']-margin)
+            samples.append({'seconds':milliseconds/1000,'label':shot['id']+' '+label})
     for t in plan.get('transitions',[]):
         for f in (.05,.5,.95):
             samples.append({'seconds':(t['startMs']+(t['endMs']-t['startMs'])*f)/1000,'label':t['type']+' '+str(f)})
@@ -57,7 +74,7 @@ def review(project, source=None):
         if len(tiles)==18:flush()
     flush()
     (out/'frames.json').write_text(json.dumps({'status':'extracted-not-visually-approved',
-      'video_sha256':digest(source),'direction_sha256':digest(project/'direction-check.json'),
+      'sampling_version':2,'video_sha256':digest(source),'direction_sha256':digest(project/'direction-check.json'),
       'samples':samples,'sheets':sheets,'sheet_sha256':{name:digest(out/name) for name in sheets},
       'limitations':'View images and verify story/facts; frame extraction does not prove good acting or scientific accuracy.'},ensure_ascii=False,indent=2)+'\n')
     print(f'Actual directing samples: {len(samples)} frames, {len(sheets)} sheets at {out}')
@@ -69,7 +86,7 @@ def verify_review(project):
     if report.get('video_sha256')!=digest(project/'output.mp4') or report.get('direction_sha256')!=digest(project/'direction-check.json'):
         raise ValueError('Direction review is stale; extract frames from the current video')
     if not report.get('samples') or not report.get('sheets'):raise ValueError('Missing actual direction snapshots')
-    expected=expected_samples(json.loads((project/'edit-plan.json').read_text()))
+    expected=expected_samples(json.loads((project/'edit-plan.json').read_text()),report.get('sampling_version',1))
     actual=report['samples']
     if (len(actual)!=len(expected) or any(a.get('label')!=e['label']
             or type(a.get('seconds')) not in (int,float) or a['seconds']!=e['seconds']

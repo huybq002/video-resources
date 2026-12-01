@@ -54,8 +54,11 @@ those of the approved summary. Its cast colors must remain distinct.
   scale and motivated restrained movement. No automatic camera drift.
 - Named palette states control actual set colors. Lighting has a source, side, color,
   intensity and reason; a real directional SVG glow is drawn independently of palette.
-- Profile/walking/seated rigs, skeletal interpolation and phoneme lip-sync are not
-  implemented. Staged pose drawings and small settling gestures are not locomotion.
+- Optional `performance.version=1` provides continuous articulated profile acting,
+  standing/seated support, fixed-length limbs, authored gaze/face changes and pinned
+  hand contacts. Read [character-direction.md](character-direction.md) before authoring.
+  It is a separate opt-in rig, not an automatic upgrade of legacy pose drawings.
+  Walking, turning between views and phoneme lip-sync remain unavailable.
 - `svg_asset`: optional relative path to an original/licensed native full-frame SVG,
   accompanied by `provenance`. It replaces the preset drawing for that cut. It must
   stay inside the plan directory and have the exact native viewBox; supply separate
@@ -133,3 +136,10 @@ short; batch.py rejects dropping it or omitting factual/behavioral-mechanism sou
 Existing approved legacy projects are not regenerated. Custom SVG colors/view/acting
 must be reviewed against the direction; preset palette application is automatic only
 for the code-drawn sets. Directional light is also applied to custom phase resources.
+
+Commissioned cross-topic example: `episodes/after_breakup.py` and
+`examples/after-breakup/` (original fiction; owner-selected, no trend claim).
+`ensemble.py` independently scopes up to four authored actors inside native SVG;
+`verify_ensemble.py` checks actual browser wrists against each actor's own keys.
+The original conversation, scarf and locations are not a new default scene template.
+See `character-direction.md` for support surfaces, elbow bending and review limits.

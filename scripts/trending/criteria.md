@@ -6,6 +6,12 @@ HTML, speech, timing and assets and reject stale review frames. These are comple
 and integrity checks. A person/agent still has to view the result and assess meaning.
 Keep original character/set designs; the reference channel's assets are not resources.
 
+For actor mechanics and continuous profile standing/seated acting, read
+character-direction.md. Author intent-specific performance keys, grounded feet and
+visible support contacts. Review the encoded key/contact frames, including motion
+between them. Reusing a rig is useful; recycling its complete action across unrelated
+stories is still grounds for rejection. Legacy staged drawings remain separate.
+
 | Axis | Author before render | Check in actual images/story |
 |---|---|---|
 | Acting | An intention and eye line per shot; actor shots contain anticipation, contact and reaction at increasing fractions, with pose/emotion/gaze. Held props stay on the same hand socket. Object shots state their visible action. | Action reads without narration; hand touches the intended prop; reaction has a cause; listener reacts. No three identical states labeled as acting. |
@@ -70,3 +76,10 @@ transforms and a reason (see motion.py). Animate the actual interacting object, 
 the target present in every phase. This supplies authored object motion, not an
 automatic seated/walking rig. `captions.phrase_layout=true` enables measured two-line,
 verbatim caption wrapping with estimated within-cue timing; inspect reading speed.
+
+For simultaneous characters, use independently scoped `ensemble` actors and
+different listener timing. Inspect elbow folding, shared table height, door-side
+blocking, weather occlusion and prop continuity. A dry shelter must actually hide
+rain over its occupants. No early payoff prop on a table if the script still puts
+it in a bag. `verify_ensemble.py` compares each wrist to its own authored actor;
+encoded action/transition frames remain mandatory after every picture revision.

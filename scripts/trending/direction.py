@@ -85,8 +85,23 @@ def validate_direction(summary, plan, fmt, emotions, poses):
             raise ValueError('Lighting needs supported source and direction')
         color(light.get('color'));number(light.get('intensity'),0,.65,'Light intensity');text(light,'reason')
         camera=shot.get('camera',{})
-        if camera.get('view') not in ('front','three-quarter','back'):
+        if camera.get('view') not in ('front','three-quarter','back','profile'):
             raise ValueError('Camera needs supported character view')
+        if 'ensemble' in shot:
+            from ensemble import validate_ensemble
+            validate_ensemble(shot['ensemble'],plan.get('cast',{}))
+            if shot.get('performance') or not shot.get('svg_asset') or camera['view']!='profile' or shot['framing'] in ('insert','diagram','reverse'):
+                raise ValueError('Ensemble requires a native custom profile actor shot, without a second performance')
+        elif shot.get('performance'):
+            from performance import validate as validate_performance
+            validate_performance(shot['performance'])
+            actor=shot['performance'].get('actor')
+            if actor and actor not in plan.get('cast',{}).get('characters',{}):
+                raise ValueError('Performance actor must resolve in cast.characters')
+            if camera['view']!='profile' or shot['framing'] in ('insert','diagram','reverse'):
+                raise ValueError('Performance requires a profile actor shot without insert/diagram/reverse')
+        elif camera['view']=='profile':
+            raise ValueError('Profile camera requires an authored performance')
         if camera.get('axis') not in ('left','right','neutral'):raise ValueError('Camera axis required')
         text(camera,'reason')
         for key,lo,hi in [('x',.1,.9),('floor',.5,2.1),('scale',.4,4.5)]:
