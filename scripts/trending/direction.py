@@ -72,6 +72,8 @@ def validate_direction(summary, plan, fmt, emotions, poses):
         text(palette,'meaning')
         for key in ('wall','floor','sky','trim'):color(palette.get(key))
     for shot in (s for beat in shots_by_beat for s in beat):
+        from motion import validate as validate_motion
+        validate_motion(shot.get('motion',[]))
         if shot.get('framing') not in ('wide','medium','close-up','reverse','insert','diagram'):
             raise ValueError('Unsupported framing in direction preflight')
         if shot.get('set') not in d.get('sets',{}) or shot.get('palette') not in d.get('palettes',{}):

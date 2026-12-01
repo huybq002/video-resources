@@ -74,10 +74,11 @@ class DirectionTests(unittest.TestCase):
             (out/'frame.jpg').write_bytes(b'test frame')
             (out/'sheet.jpg').write_bytes(b'test contact sheet')
             (out/'frame2.jpg').write_bytes(b'second test frame')
+            (out/'frame3.jpg').write_bytes(b'third test frame')
             plan={'shots':[{'id':'object','framing':'insert','acting':{},'startMs':0,'endMs':1000}]}
             (root/'edit-plan.json').write_text(json.dumps(plan))
             samples=expected_samples(plan)
-            for sample,file in zip(samples,('frame.jpg','frame2.jpg')):
+            for sample,file in zip(samples,('frame.jpg','frame2.jpg','frame3.jpg')):
                 sample.update(file=file,sha256=digest(out/file))
             receipt={'video_sha256':digest(root/'output.mp4'),'direction_sha256':digest(root/'direction-check.json'),
                 'samples':samples,

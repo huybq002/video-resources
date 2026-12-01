@@ -59,7 +59,10 @@ those of the approved summary. Its cast colors must remain distinct.
 - `svg_asset`: optional relative path to an original/licensed native full-frame SVG,
   accompanied by `provenance`. It replaces the preset drawing for that cut. It must
   stay inside the plan directory and have the exact native viewBox; supply separate
-  assets for each ratio. The compiler does not automatically animate its elements.
+  assets for each ratio. Optional authored `motion` animates named SVG classes;
+  start/end are fractions, from/to support finite x/y/rotation/scale/opacity, with
+  narrative reasons and target-presence validation in every phase. There is no
+  automatic inferred performance. See motion.py and criteria.md.
   Use these assets for actual experiments, models, objects and new story locations;
   no unrelated stock replacement. Validate claim accuracy against the research ledger.
 
@@ -82,6 +85,28 @@ frames; the final batch rejects missing/stale directing review images. Extractio
 not equal visual approval. Inspect every final cut, action start/contact/reaction, both aspect ratios, bottom
 captions and source correctness. Structural tests alone do not establish acting
 quality, semantic closure, human listening, or audience retention.
+
+Every composition now emits editorial-audit.json with repetition risks, excluding
+asset IDs as a proxy for novelty. It deliberately never grants artistic approval.
+Follow criteria.md's viewer/director revision loop and watch encoded action sequences.
+`episodes/notification_attention.py` is a bespoke original picture revision preserving
+existing measured narration. Its page/phone actions are specific to that explanation,
+not a generic template or a reusable profile/seated animation rig. Use
+`captions.phrase_layout=true` for pixel-measured, two-line verbatim bottom captions;
+within-cue timings remain estimated and reading speed still needs review.
+
+For that episode only, with its prior real production bundle available:
+
+```bash
+python3 scripts/trending/episodes/notification_attention.py \
+  --source outputs/behavior-checking --out outputs/behavior-checking-revision \
+  --gsap /path/to/gsap.min.js
+```
+
+The source must contain measured vi/en narration, timelines and summaries for both
+ratios plus the sourced direction ledger. This command composes pictures; it does
+not synthesize audio or render a finished MP4. Run render and encoded review for
+every resulting project. Absent prior production audio must fail, never create silence.
 
 
 ## Complete fictional example and silent visual fixture

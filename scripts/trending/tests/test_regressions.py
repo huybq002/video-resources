@@ -33,7 +33,7 @@ class FourFixRegressions(unittest.TestCase):
           'transitions':[{'type':'dissolve','startMs':3000,'endMs':3400}]}
         # Hand-calculated oracle, independent of the extractor's schedule generator.
         expected=[(.45,'actor anticipation'),(1.5,'actor contact'),(2.55,'actor reaction'),
-                  (3.9,'object object-before'),(4.8,'object object-after'),
+                  (3.1,'object object-before'),(4.0,'object object-middle'),(4.9,'object object-after'),
                   (3.02,'dissolve 0.05'),(3.2,'dissolve 0.5'),(3.38,'dissolve 0.95')]
         generated=expected_samples(plan)
         self.assertEqual([x['label'] for x in generated],[label for _,label in expected])

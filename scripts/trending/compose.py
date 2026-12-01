@@ -19,6 +19,8 @@ from caption_layout import bottom_captions
 from retention import validate_plan
 from visuals import character, setting, insert, EMOTIONS, POSES, PALETTES
 from direction import validate_direction, record
+from motion import compile_motion
+from editorial_audit import audit
 
 STYLE = 'layered-cutout-explainer-v1'
 FRAMINGS = ('wide', 'medium', 'close-up', 'reverse', 'insert', 'diagram')
@@ -163,7 +165,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         sid=f's{i}';a=shot['startMs']/1000;b=shot['endMs']/1000;length=b-a
         phases=shot['acting'].get('phases') if shot['framing'] not in ('insert','diagram') else None
         phases=phases or [{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
-        performances=[]
+        performances=[];phase_svgs=[]
         for j,phase in enumerate(phases):
             pid=f'{sid}-p{j}';pose_shot={**shot,'pose':phase['pose'],'emotion':phase['emotion'],'gaze':phase.get('gaze','forward')}
             if shot.get('svg_asset'):
@@ -174,6 +176,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
             else:
                 svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">{draw(pose_shot,w,h,cast)}{light_overlay(shot,w,h,pid)}</svg>'
             asset=f'shot-{i+1:03d}-phase-{j+1}.svg';(assets/asset).write_text(svg)
+            phase_svgs.append(svg)
             manifest.append({'file':'assets/'+asset,'sha256':hashlib.sha256(svg.encode()).hexdigest(),
                              'provenance':shot.get('provenance','Original Python/SVG drawing: scripts/trending/visuals.py')})
             performances.append(f'<div class="performance" id="{pid}"><div class="camera">{svg}</div></div>')
@@ -188,6 +191,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
                     anim.append(f'tl.fromTo("#{pid} .eyes",{{scaleY:1,transformOrigin:"50% 50%"}},{{scaleY:.05,duration:.1,repeat:1,yoyo:true}},{t+segment*.55});')
                 if phase['pose']!='rest':
                     anim.append(f'tl.fromTo("#{pid} .arm-right",{{rotation:6,transformOrigin:"0% 0%"}},{{rotation:0,duration:{min(.25,segment*.2)},ease:"sine.out"}},{t});')
+        anim.extend(compile_motion(shot.get('motion',[]),sid,a,length,phase_svgs))
         scenes.append(f'<section class="scene" id="{sid}" aria-label="{html.escape(shot["action"],quote=True)}">{"".join(performances)}</section>')
         incoming=shot.get('transition','cut');duration_ms=shot.get('transition_ms',0) if incoming!='cut' else 0
         if incoming=='dissolve':
@@ -205,13 +209,19 @@ def compose(summary_path, project, plan_path, gsap_path=None):
             for n in range(3):
                 anim.append(f'tl.fromTo("#{sid} .n{n}",{{opacity:.25}},{{opacity:1,duration:{min(.35,length*.12)}}},{a+length*(.12+n*.20)});')
     # Global verbatim chunks span shot changes; no manually invented summary captions.
-    for i,cue in enumerate(timing['cues']):
+    for i,cue in enumerate(timing['cues'] if not plan.get('captions',{}).get('phrase_layout') else []):
         chunks=caption_chunks(summary['beats'][i]['narration'])
         for j,text in enumerate(chunks):
             ident=f'c{i}-{j}';start=(cue['startMs']+(cue['endMs']-cue['startMs'])*j/len(chunks))/1000
             end=(cue['startMs']+(cue['endMs']-cue['startMs'])*(j+1)/len(chunks))/1000
             scenes.append(f'<div class="caption" id="{ident}">{html.escape(text)}</div>')
             anim.extend([f'tl.set("#{ident}",{{opacity:1}},{start});',f'tl.set("#{ident}",{{opacity:0}},{end});'])
+    if plan.get('captions',{}).get('phrase_layout'):
+        from captions import layout
+        for i,cue in enumerate(layout(summary,timing,1324 if fmt=='youtube' else 724)):
+            ident=f'phrase-{i}'
+            scenes.append(f'<div class="caption" id="{ident}">'+ '<br>'.join(html.escape(line) for line in cue['lines'])+'</div>')
+            anim.extend([f'tl.set("#{ident}",{{opacity:1}},{cue["startMs"]/1000});',f'tl.set("#{ident}",{{opacity:0}},{cue["endMs"]/1000});'])
     duration=timing['durationMs']/1000
     # Keep closing picture through the full silent ending hold (including final frame).
     anim.append(f'tl.set("#s{len(edit["shots"])-1}",{{opacity:1}},{duration});')
@@ -221,8 +231,15 @@ def compose(summary_path, project, plan_path, gsap_path=None):
 <div id="root" data-composition-id="trending" data-start="0" data-width="{w}" data-height="{h}" data-duration="{duration}">{''.join(scenes)}<audio id="voice" src="voiceover.wav" data-start="0" data-duration="{duration}" data-track-index="0"></audio></div>
 <script>const tl=gsap.timeline({{paused:true}});{''.join(anim)}window.__timelines={{trending:tl}};</script></body></html>'''
     for stale in ('verified.json','delivery.json','retention-review.json'):(project/stale).unlink(missing_ok=True)
-    (project/'index.html').write_text(bottom_captions(doc,fmt))
+    doc=bottom_captions(doc,fmt)
+    if plan.get('captions',{}).get('phrase_layout'):
+        # Short phrases do not need a full-width box. Explicit measured line breaks
+        # still cap narration at two lines, with the owner's bottom placement.
+        override=f'<style>.caption{{left:50%;width:max-content;max-width:{width}px;transform:translateX(-50%);border-radius:7px;background:#172e34dc}}</style>'
+        doc=doc.replace('</head>',override+'</head>',1)
+    (project/'index.html').write_text(doc)
     (project/'shot-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n')
+    (project/'editorial-audit.json').write_text(json.dumps(audit(edit),ensure_ascii=False,indent=2)+'\n')
     for name,value in [('edit-plan.json',edit),('visual-bible.json',{'style_id':STYLE,'cast':cast,'sets':plan['direction']['sets'],'palettes':plan['direction']['palettes'],'script':plan['direction']['script'],'original_asset_manifest':manifest,'limitations':'Front/three-quarter/back poses and phase changes, not skeletal interpolation or phoneme alignment. Custom performances require original phase SVG assets.'}),('hyperframes.json',{'paths':{'assets':'assets','compositions':'compositions'}})]:
         (project/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     record(project,edit['direction'],['summary.json','timeline.json','voiceover.wav','index.html','shot-plan.json','edit-plan.json','visual-bible.json','assets/gsap.min.js']+[item['file'] for item in manifest])

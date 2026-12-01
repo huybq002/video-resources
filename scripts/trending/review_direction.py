@@ -15,12 +15,19 @@ def expected_samples(plan):
     samples=[]
     for shot in plan['shots']:
         phases=shot['acting'].get('phases',[]) if shot['framing'] not in ('insert','diagram') else []
-        phases=phases or [{'at':.1,'stage':'object-before'},{'at':.8,'stage':'object-after'}]
-        for j,phase in enumerate(phases):
-            end=phases[j+1]['at'] if j+1<len(phases) else 1
-            fraction=(phase['at']+end)/2
+        if phases:
+            points=[((phase['at']+(phases[j+1]['at'] if j+1<len(phases) else 1))/2,phase['stage'])
+                    for j,phase in enumerate(phases)]
+        else:
+            # Sample an actual before state, not the midpoint of the old .1–.8
+            # interval (which was already 45% through the action).
+            points=[(.05,'object-before'),(.5,'object-middle'),(.95,'object-after')]
+        for m in shot.get('motion',[]):
+            if not any(abs(f-m['end'])<.015 for f,_ in points):
+                points.append((m['end'],'contact '+m['target']))
+        for fraction,label in sorted(points):
             samples.append({'seconds':(shot['startMs']+(shot['endMs']-shot['startMs'])*fraction)/1000,
-                            'label':shot['id']+' '+phase['stage']})
+                            'label':shot['id']+' '+label})
     for t in plan.get('transitions',[]):
         for f in (.05,.5,.95):
             samples.append({'seconds':(t['startMs']+(t['endMs']-t['startMs'])*f)/1000,'label':t['type']+' '+str(f)})

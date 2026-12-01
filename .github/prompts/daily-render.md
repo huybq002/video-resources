@@ -70,6 +70,12 @@ steps 1–2. For short-series parts also include part titles/sequence in publish
    replace a scientific model with a generic phone or three-box diagram. For shorts,
    explicitly slice/re-author shot lists to the part's local beats; never use master
    indices against a part timeline. Missing/inappropriate resources must fail review.
+   Author new_information and an honest visual_family per shot. Read the viewer/director
+   rejection loop in criteria.md. Review editorial-audit.json, compare recent outputs,
+   and reject recycled room/pose/diagram performances even if renamed assets pass lint.
+   The notification_attention episode illustrates bespoke actions; do not turn its
+   phone/page scenes into the next universal template. For custom assets, authored
+   motion can animate actual named SVG objects (motion.py); do not fake action with zoom.
    BOOKS: AUTHOR each project/index.html plus local assets. Portrait native 1080x1920;
    landscape native 1920x1080. Re-stage framing, positions, diagrams and typography for
    each ratio; no stretching, padding or cropping a completed portrait video. Keep all
@@ -102,6 +108,9 @@ steps 1–2. For short-series parts also include part titles/sequence in publish
    checks, sources, measured duration and limitations. Do not claim listening unless done.
    Save publish.json with localized title, description/caption, hashtags, source credits,
    AI disclosure, book spoiler notice if needed. Manual posting only.
+   Also inspect chronological encoded action sequences. Write defects and fixes for
+   each revision, rerender/re-extract after changes, and disclose unresolved quality
+   limits. No artistic approval from technical pass, sample count or invented score.
 6. Run python3 scripts/books/batch.py verify --lane "$BATCH_LANE" --language "$VIDEO_LANGUAGE".
    Both native videos and delivery exports must pass. On failure leave honest progress
    and available artifacts; no missing video may be described as finished.

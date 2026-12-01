@@ -209,6 +209,26 @@ render checks. The synthetic fictional demo is intentionally outside daily marke
 selection and has no scientific claims. Current short demo previews are 34s at 8fps
 without audio; neither they nor the fixture WAVs are production narration.
 
+## Owner rejected generic trending scenes (2026-12-01)
+
+The first notification-attention production passed technical checks but repeated one
+room and rest/think/open. It is rejected; see reports/2026-12-01-director-rejection.md.
+criteria.md/daily-render.md now require an explicit viewer/director revision loop,
+recent-output comparison and chronological encoded action review. compose emits a
+non-approving editorial-audit.json; counts/IDs never establish novelty. Authored custom
+SVG motion is supported by motion.py and reviewed at object start/middle/end/contact.
+episodes/notification_attention.py is a bespoke revision preserving the real vi/en
+narration, not a universal topic template or a new automatic profile/seated rig.
+Optional phrase_layout captions are measured two-line wrapping, still estimated timing.
+Do not claim listening, perfect artistic quality or retention from these checks.
+Native picture revision now exists locally in outputs/behavior-checking-v5/ (four
+vi/en × 16:9/9:16 files, original narration preserved). All four decoded and passed
+delivery/direction integrity with zero detected frozen/black intervals or layout
+warnings; 605 chronological direction frames were inspected. Caption reading-speed
+warnings remain 35/51/0/1 (vi wide/portrait, en wide/portrait). See
+reports/2026-12-01-notification-revision.md for hashes, failed iterations and limits.
+This is no claim of continuous playback/listening, perfect acting or audience results.
+
 ### Trending validation review (2026-12-01)
 
 Preflight now rejects missing/empty native shot lists and unsupported framing.

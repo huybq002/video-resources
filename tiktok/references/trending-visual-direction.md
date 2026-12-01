@@ -113,3 +113,11 @@ phone contact, authored directional glow and palette states, motivated camera mo
 and cut/dissolve/wipe transitions. The older hard-cut-only/five-pose notes above are
 historical. Actual phase/transition extraction is part of review_edits and final batch
 integrity checks; semantic/factual and performance review remain mandatory.
+
+Owner rejection 2026-12-01: the first notification explainer passed technical checks
+but repeated one room and rest/think/open throughout. Read
+reports/2026-12-01-director-rejection.md and scripts/trending/criteria.md's revision
+loop. Different labels, asset IDs and crop sizes are not different dramatic actions.
+Author the topic's physical/conceptual operations, inspect chronological encoded
+sequences and record defects/fixes. The episode-specific profile reader and object
+motion are authored additions, not evidence that a universal seated/walking rig exists.

@@ -43,3 +43,30 @@ against measured narration, render using video.py, and run review_edits.py. That
 step now extracts actual phase and transition samples into review/direction/. View
 all sheets, fix defects, rerender and re-extract before writing review.md. Final batch
 verification checks those snapshots still match this video and directing receipt.
+
+## Viewer/director rejection loop (owner correction, 2026-12-01)
+
+Technical success is not editorial acceptance. Before animation, describe what each
+shot reveals in `new_information`; name its `visual_family` honestly. Do not rename
+the same room/diagram/pose sequence to manufacture variety. Inspect repeated actions
+across the current film AND recent released/rejected films. Shared character design
+is continuity; using the same performance for unrelated topics is not.
+
+The compiler writes editorial-audit.json. Its status is always
+requires-viewer-director-review, even with no findings. Counts cannot judge meaning.
+Watch chronological action sequences from the encoded output, not just attractive
+midpoints: can a silent viewer follow intention, contact and consequence? Does a
+returning image show a changed state/payoff? Would the scene fit any other topic if
+its labels changed? Reject generic substitutions and author the missing action.
+
+Record concrete defects, revisions and remaining limitations per round in review.md;
+rerender and replace stale snapshots after picture changes. Include every cut, actor
+phase, object start/middle/end and authored contact point in the review. Do not add
+camera drift merely to evade freeze detection. Stop claiming an artistic pass from
+lint, different asset hashes, snapshot counts or a self-issued numerical score.
+
+Custom SVGs may use `motion` with a class target, normalized start/end, bounded from/to
+transforms and a reason (see motion.py). Animate the actual interacting object, with
+the target present in every phase. This supplies authored object motion, not an
+automatic seated/walking rig. `captions.phrase_layout=true` enables measured two-line,
+verbatim caption wrapping with estimated within-cue timing; inspect reading speed.
