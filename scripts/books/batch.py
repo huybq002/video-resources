@@ -4,6 +4,7 @@ import argparse
 from datetime import datetime, timedelta
 import hashlib
 import json
+import math
 from pathlib import Path
 import shutil
 import sys
@@ -197,9 +198,13 @@ def check(root, plan_path, lane=None, language=None):
                 if actual != expected:
                     raise ValueError(f'{project}: rendered script differs from selected batch plan')
                 timeline = json.loads((project / 'timeline.json').read_text())
-                low, high = (480000, 720000) if is_series(edition) and fmt == 'youtube' else (30000, 180000)
-                if timeline.get('language') != lang or not low <= timeline['durationMs'] <= high:
-                    raise ValueError(f'Batch narration must match language and last {low/1000}–{high/1000} seconds')
+                content_length_master = is_series(edition) and fmt == 'youtube'
+                duration = timeline['durationMs']
+                if (timeline.get('language') != lang or not isinstance(duration, (int, float))
+                        or isinstance(duration, bool) or not math.isfinite(duration)
+                        or duration < 30000 or (not content_length_master and duration > 180000)):
+                    bounds = 'at least 30 seconds (content-led master)' if content_length_master else '30–180 seconds'
+                    raise ValueError(f'Batch narration must match language and last {bounds}')
                 voice = json.loads((project / 'voice.json').read_text())
                 if voice.get('engine') != ('VieNeu' if lang == 'vi' else 'edge-tts'):
                     raise ValueError('Batch voice engine does not match language')

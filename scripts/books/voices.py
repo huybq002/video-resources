@@ -47,9 +47,13 @@ def recommend(data,explicit=None,catalog=None):
     if any(v.get('engine','v3turbo')!='v3turbo' for v in catalog):
         raise ValueError('Local synthesis requires a v3turbo catalogue; Cloud v4 IDs cannot be used here')
     policy=json.loads((ROOT/'tiktok/voices.json').read_text(encoding='utf-8'))
+    blocked={normalise(n) for item in policy.get('blacklist',[]) for n in [item['voice'],*item.get('aliases',[])]}
+    def allowed(v):
+        return not any(normalise(n) in blocked for n in [v['id'],*v.get('aliases',[])])
     requested=explicit or data.get('voice')
     if requested:
         chosen=resolve(requested,catalog)
+        if not allowed(chosen):raise ValueError(f'Voice {chosen["id"]!r} is blacklisted by owner policy; choose another voice.')
         return {'engine':'VieNeu','mode':'v3turbo','voice':chosen['id'],
                 'selection':'explicit-cli' if explicit else 'explicit-summary','requested_voice':requested,
                 'reason':'Owner/authored voice choice takes priority over content matching.',
@@ -71,7 +75,7 @@ def recommend(data,explicit=None,catalog=None):
             reason='Script themes matched an editorial voice profile; tone is an inference from the text.'
         else:profile='neutral';reason='No strong tone cues; prefer a natural, clear narration voice.'
     preferences=data.get('voice_preferences',{})
-    candidates=list(catalog)
+    candidates=[v for v in catalog if allowed(v)]
     for key in ('gender','region'):
         wanted=preferences.get(key)
         if wanted:

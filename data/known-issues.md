@@ -23,3 +23,28 @@ and saying so is what stops the same night failing again next week.
 | 2026-11-28 | Book/story local review | Story felt unfinished and repetitive despite an intact last narration cue | Previous future-self script reopened its loop without a resolved choice; picture used one 10–15 s scene per narration cue and only 0.5 s after the final clip | Added separate authored cut lists, retention structural gates, measured pauses/post-roll and a new resolved future-self family drama; book composer supports multiple scenic shots per cue | Timeline/coverage, long/repeated-shot and ending-hold tests; full cut/ending images reviewed. Structural metadata does not prove semantic closure or audience retention; post-publication analytics and owner listening remain necessary |
 | 2026-11-28 | Story local review | Captions and phone text could be covered by TikTok UI | Authored caption y=1400 exceeded HyperFrames social-safe bands; long in-story lines reached the right overlay area | New emotional composer places captions at x=125..775,y=1080 with two-line clearance, moves faces clear of text, and reflows phone text; removed a low-contrast redundant photo label | Actual HyperFrames layout/contrast/craft check and rendered cut-sheet review; safe areas are versioned runtime guidance, not a guarantee for every app UI |
 | 2026-11-29 | Story caption review | Owner rejected subtitles in the middle of the frame | Previous layout prioritized the renderer's central social-safe band over the desired subtitle placement | Shared caption_layout.py now bottom-anchors captions across book/story composers; the caption-only safe-band exception records the owner's explicit preference | Actual bottom-position snapshots and render; in-story text remains checked normally. Bottom inset is an editorial default, not a guarantee for every platform UI |
+
+- 2026-12-01 breakup direction: an object motion ending at fraction 1 made encoded
+  review seek at EOF / into the next cut. Fixed by sampling v2 with a 40ms pre-cut
+  margin (bounded to half a short shot); added regression and reran extraction.
+  Historical review receipts without a sampling_version retain v1 verification.
+  Simultaneous profile actors now have independent SVG scopes; short fast actions
+  bake at least 120 intervals to keep bone error within the existing tolerance.
+  Story-specific artistic limits are in the breakup director review, not inferred
+  from these technical checks.
+
+- 2026-12-01 voice/style revision: the owner rejected Thiện Minh (SDK alias Anh Khôi).
+  tiktok/voices.json blacklist is enforced in recommendation, normalized explicit
+  names/aliases and direct TTS before model load and synthesis. Ngọc Linh is a real
+  replacement candidate, not an acoustically approved voice. Existing audio is kept.
+- 2026-12-01 rapid performance: actual browser bone error 0.19161 exceeded 0.15.
+  Increased bake sampling to >=240 intervals /60Hz, then fixed a resulting >16MiB
+  HTML rejection by deduplicating unchanged tween attributes and rounding surplus
+  decimal precision. Geometry thresholds remain unchanged; rerun browser/seek checks.
+- 2026-12-01 breakup encoded review: v4/v5/v6 frames exposed cups replacing an empty
+  chair, an unrelated name card instead of a reflection, scarf levitation/restarted
+  actions, and a hand touching a scarf while narration said neither touched it.
+  Bespoke drawings/actions were revised; v7 uses continuous justified <=11s holds
+  instead of identical detail cuts and an explicit receiving state for a longer
+  scarf return. This is an editorial correction, not a generic semantic validator.
+  Actual chronological MP4 review is still required; lint and motion counts missed it.

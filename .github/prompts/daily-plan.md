@@ -54,9 +54,11 @@ in the publishing caption. Do not promise unrendered later parts.
 
 BOOKS: keep existing dual-aspect 90–150s scripts, 4–16 beats, technical 30–180s.
 TRENDING (owner update): read tiktok/references/trending-visual-direction.md and
-rover-explains-study-2026-11-29.md in that directory. Write one 8–12 minute landscape
-master per language (video_format=youtube, up to 96 beats), designed as connected,
+rover-explains-study-2026-11-29.md in that directory. Write one landscape master per
+language (video_format=youtube, up to 96 beats), designed as connected,
 self-contained chapter arcs. Set edition_mode="longform-with-shorts" at EDITION level.
+Choose duration from the material: enough context, emotional development, explanation
+and resolution without padding to a fixed 8–12 minute target. Explain the choice.
 Each trending edition also needs shorts=[{start_beat,end_beat,summary},...], zero-based
 half-open contiguous ranges covering every master beat exactly once. Each short summary
 has video_format=tiktok and exactly the narration from its range, localized title,
@@ -114,3 +116,17 @@ Optional per-beat pause_after_ms=0..1500; do not pad empty beats.
 No voice override is necessary: Vietnamese uses local VieNeu v3turbo; English uses
 existing Edge TTS. Do not put a Vietnamese voice ID into an English script.
 Run python3 scripts/books/market.py verify-plan, then python3 scripts/books/batch.py validate-plan; fix errors. No rendering in this job.
+
+Trending owner preference: one third-person storyteller throughout, one narrator voice
+per language. Character dialogue is paraphrased as narrated thought/action; characters
+illustrate rather than narrate. Author concrete visual evidence for each spoken beat.
+Simple recognizable man/woman identities suffice; costume complexity is not the goal.
+Respect the Vietnamese voice blacklist in tiktok/voices.json, including aliases.
+For psychology storytelling, apply the writer/screenwriter/director passes in
+scripts/trending/criteria.md before handing off. Give the protagonist a concrete
+desire, an unspoken difficulty, an emotional cost and a changed observable choice.
+Use specific original details; a clinical label or generic reassurance is not an
+emotional arc. Every beat must change knowledge, action or stakes. Research can
+explain a mechanism, but must not predict an individual's fate or stop the story
+merely to display a citation. Record reference observations separately from verified
+demand evidence and from scientific claims. Keep one third-person storyteller.

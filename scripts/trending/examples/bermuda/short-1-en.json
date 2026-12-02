@@ -1,0 +1,89 @@
+{
+  "genre": "explainer",
+  "content_id": "bermuda-physics-evidence-2026-12-02",
+  "language": "en",
+  "title": "Bermuda: Remove the Triangle. Examine the Ocean.",
+  "caption": "Evidence-led maritime explainer. Original schematic maps, routes, experiments and incidents are illustrations, not AIS tracks or reconstructions of a disappearance. AI narration.",
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/bermudatri.html",
+    "https://www.ncei.noaa.gov/products/magnetic-declination",
+    "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html",
+    "https://oceanservice.noaa.gov/facts/roguewaves.html",
+    "https://doi.org/10.1119/1.1582187",
+    "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate maritime mechanisms, exposure and incident-specific evidence.",
+    "resolution": "The viewer distinguishes known hazards, conditional experiments and unproven explanations without assuming supernatural or universal natural causes.",
+    "voice_direction": "One restrained curious documentary storyteller. Measured punctuation and PCM pauses; no promised emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "Does this line make the ocean more dangerous?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "People often join Florida, Bermuda, and Puerto Rico into a triangle on a map. But this is not a sea region with official boundaries. Its famous outline is not a wall in the water.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Ships and aircraft travel through and around these waters. More journeys mean more opportunities for incidents. Counting disappearance stories alone cannot tell us how dangerous a route is.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Imagine two routes with the same risk per journey. The busier one can still have more accidents. This illustrates why exposure matters; it is not a set of Bermuda accident statistics.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "According to NOAA, there is no evidence that mysterious disappearances happen more frequently here than in other large, heavily traveled ocean areas. That does not make these waters perfectly safe.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "To understand the real hazards, remove the triangle for a moment. A vessel still faces thunderstorms, waves, currents, and human limitations. Those pressures can arrive together.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Tropical storms and hurricanes pass through this region. Stronger winds can transform the sea and reduce visibility. Before modern forecasting, mariners had less information about what was approaching.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "The sea also has terrain beneath its surface. Caribbean islands and areas of shallow water create navigation hazards. An apparently empty horizon does not mean the water below is clear.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "The Gulf Stream is a powerful current carrying warm water from the Gulf of Mexico into the Atlantic. Picture moving water, rather than a funnel pulling every vessel down.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "A ship travels within that moving water. Its course through the water can differ from its track over the ground. In this model, a sideways current shifts the resulting path.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Currents also carry floating objects away. Drifting debris can complicate a search after an incident. That does not establish that the Gulf Stream erased every trace of every disappearance.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "What about the compass? True north points toward the geographic North Pole. A compass responds to the magnetic field at its location. The angle between those directions is called magnetic declination.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "That angle varies with place and time and must be accounted for. Zero declination simply means the two directions align. It does not make the needle spin, and it is not a power unique to Bermuda.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "So where are the known hazards? In weather, underwater terrain, currents, and navigation among them. We can investigate those factors without treating a line on a map as a curse.",
+      "pause_after_ms": 220
+    }
+  ],
+  "series": {
+    "id": "bermuda-physics",
+    "title": "Bermuda · Real maritime hazards",
+    "part": 1,
+    "total": 2
+  }
+}

@@ -272,3 +272,93 @@ and checks bone/contact constraints and deterministic seek. This is not acting
 approval. `episodes/after_breakup.py` is bespoke, not a universal topic template.
 Final encoded review and remaining limitations belong in the dated director report;
 no schedule/workflow changes. Prior approved narration remains separate.
+
+
+### Breakup episode and reusable ensemble review (2026-12-01)
+
+Original commissioned psychology fiction lives in scripts/trending/examples/after-breakup/
+and episodes/after_breakup.py; it is not market-selected trending evidence. Separate vi/en
+masters and two native portrait parts per language follow measured narration. Read the
+dated breakup director report for completed render checks and artistic limits. The
+reusable ensemble.py scopes each actor independently; performance.py supports authored
+elbow bend, held cups/letters and visible surface contacts. Short actions bake at least
+120 intervals without relaxing geometry tolerances. verify_ensemble.py checks each
+browser wrist against its own actor and reverse-seek pixels, using existing motion
+Playwright dependencies. Encoded direction review v2 samples 40 ms before cut/EOF;
+old v1 receipts retain their original verifier. Renaming actors/intents cannot hide
+repeated physical performances in editorial audit. No auto artistic approval, walking,
+finger articulation, view turns or phoneme sync. Keep in-story portrait text clear of
+right-side controls; caption-only bottom placement remains the owner's preference.
+
+
+### Owner voice rejection and costume revision (2026-12-01)
+
+Thiện Minh / Anh Khôi is blacklisted in tiktok/voices.json for future book/trending
+local narration, overriding explicit-first selection including normalized aliases.
+Historical approved audio is retained. Breakup revision uses Ngọc Linh as an unapproved
+listening candidate, not a guaranteed acoustic match. performance costume options
+cardigan/collared-shirt retain a single animated torso and independent skinned hands;
+gender is authored cast identity metadata, not inferred from appearance. New rapid
+VI timing exposed bone error at 120 intervals; baking now uses >=240 intervals /60Hz
+without relaxing the 0.15 browser tolerance. Read the dated style/voice report for
+actual rendered results and remaining limits. No schedule or posting changes.
+
+### Single storyteller / emotional revision loop (2026-12-01)
+
+Owner wants one third-person narrator per language and simple distinguishable adult
+woman/man illustrations, with pictures matching each narrated sentence. No multi-voice
+character exchanges. Current canonical breakup scripts have 26 beats and exact-PCM
+portrait halves; duration follows content. The empty chair, unreturned scarf, closed
+door/pause and returned scarf form an authored emotional arc, not a topic template.
+YouTube research: tiktok/references/psychology-youtube-study-2026-12-01.md records
+actual public-page swipe comparisons and 72 inspected frames from three references;
+rounded lifetime views do not prove current trends, and no competitor audio/transcript
+was reviewed. criteria.md and daily prompts now require writer/screenwriter/director
+passes with concrete rejection/fix evidence, not three self-awarded scores.
+Intermediate v4/v5/v6 exports were rejected after encoded review. See the style/voice
+revision report for final production paths, checks, reviewed samples and limitations.
+No listening or automatic artistic approval, schedule restoration, commit or posting.
+
+Adjacent custom SVG byte identity is now reported by editorial-audit, including
+renamed files. It is a review warning: motion/state can differ, while different
+bytes still do not prove novelty. Continuous emotional/object holds need a reason
+and remain bounded to 11s by retention checks; do not reset the action just to cut.
+
+Latest owner duration preference supersedes the historical 8–12 minute target:
+the trending master follows complete content, without padding to eight minutes.
+batch.py checks finite measured duration >=30s for a series master; individual
+portrait parts and book dual-short editions retain 30–180s checks. The native-picture,
+claim, exact-PCM excerpt and direction-review requirements remain mandatory.
+
+
+### Commissioned Voynich documentary (2026-12-02)
+
+`scripts/trending/examples/voynich/` and `episodes/voynich.py` author a sourced
+scientific-mystery documentary with real public-domain manuscript scans and original
+explanatory diagrams, one narrator per language (VI Ngọc Linh, EN Emma). Six native
+editions exist locally under outputs/voynich: two content-led masters and four
+exact-PCM portrait excerpts. Final independent verify.py reruns production verification,
+full audio/video decoding, direction-frame hashes and delivery checks; 923 encoded
+direction samples were viewed. Read reports/2026-12-02-voynich-director-review.md
+for rejected iterations, remaining reading-speed warnings and limits. Sample review
+is not continuous listening or acoustic/artistic approval. captions.py rebalances
+wrapped sentence tails without changing words or deliberate short-sentence boundaries;
+three regression tests passed. No market-demand, schedule, commit or posting claim.
+
+
+### Commissioned Bermuda explainer and piano revision (2026-12-02)
+
+`scripts/trending/examples/bermuda/` and `episodes/bermuda.py` create six local native
+scientific-maritime editions under outputs/bermuda, one narrator per language, with
+exact-PCM portrait halves. Sources distinguish magnetic declination from malfunction,
+conditional methane experiments from case evidence, and rogue waves from a universal
+Bermuda cause. Original schematic maps/models are not measurements or reconstructions.
+The owner requested piano: episodes/bermuda_piano.py replaces the default score with
+an original cue-directed acoustic-piano arrangement using Alexander Holm's Salamander
+Grand Piano (CC BY 3.0; cached source hashes/credits). Apply AFTER picture renders,
+then regenerate delivery/review; ordinary video.py render restores its default score.
+Final independent verification passed all six, full decoding, source/audio/picture
+hashes and exact excerpts; 730 encoded direction samples were viewed. ZIP entry CRC
+and SHA256 passed. Read reports/2026-12-02-bermuda-director-review.md for actual rejected
+iterations and remaining reading-speed warnings (VI 64/57/54, EN 0/0/0). No continuous
+listening, acoustic/artistic approval, current-trend evidence, schedule or posting claim.

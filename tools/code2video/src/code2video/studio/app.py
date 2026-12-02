@@ -33,14 +33,14 @@ RUNS_ROOT = Path("build/ui-runs").resolve()
 
 VOICE_PRESETS = {
     "v3turbo": [
-        "Adam bựa", "Trúc Ly", "Thiện Minh", "Mai Anh", "Hải Đăng", "Thùy Dung",
+        "Adam bựa", "Trúc Ly", "Mai Anh", "Hải Đăng", "Thùy Dung",
         "Thiền Tâm Đức", "Ngọc Huyền", "Quang Sơn", "Ngọc Trân", "Minh Đức", "Phạm Tuyên",
         "Xuân Vĩnh", "Thanh Bình", "Ngọc Linh", "Đoan Trang", "Quỳnh Anh", "Quốc Tuấn",
         "Adam", "Thái Sơn", "Thục Đoan", "Minh Triết", "Mỹ Duyên", "Đức Trí", "Kim Thanh",
     ],
     "v3nano": [
         "Adam", "Ái Hân", "Mỹ Duyên", "Đức Trí", "Hữu Quân", "Xuân Tiên",
-        "Mai Anh", "Trúc Ly", "Anh Khôi", "Minh Quân", "Mạnh Dũng",
+        "Mai Anh", "Trúc Ly", "Minh Quân", "Mạnh Dũng",
     ],
 }
 

@@ -20,7 +20,7 @@ VIENEU_VOICES: dict[str, dict[str, list[str]]] = {
     },
     "v3nano": {
         "female": ["Mai Anh", "Ái Hân", "Mỹ Duyên", "Trúc Ly"],
-        "male": ["Adam", "Đức Trí", "Hữu Quân", "Anh Khôi", "Minh Quân", "Mạnh Dũng"],
+        "male": ["Adam", "Đức Trí", "Hữu Quân", "Minh Quân", "Mạnh Dũng"],
     },
 }
 

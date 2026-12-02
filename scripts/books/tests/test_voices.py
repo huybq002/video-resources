@@ -15,7 +15,7 @@ CATALOG=[{'id':'Hải Đăng','description':'Nam · Bắc · Phong cách tự nh
 class VoiceSelectionTests(unittest.TestCase):
     def test_reflective_book_and_comedy_choose_different_available_voices(self):
         book={'title':'Một tình bạn','beats':[{'narration':'Yêu thương và chia tay.'}]}
-        self.assertEqual(recommend(book,catalog=CATALOG)['voice'],'Thiện Minh')
+        self.assertEqual(recommend(book,catalog=CATALOG)['voice'],'Ngọc Linh')
         comedy={'genre':'storytelling','category':'situational-comedy','beats':[]}
         self.assertEqual(recommend(comedy,catalog=CATALOG)['voice'],'Adam bựa')
 
@@ -42,3 +42,19 @@ class VoiceSelectionTests(unittest.TestCase):
     def test_cloud_catalog_cannot_be_used_for_local_synthesis(self):
         with self.assertRaisesRegex(ValueError,'Cloud v4 IDs'):
             recommend({},catalog=[{'id':'Nhật Phong','engine':'v4'}])
+
+    def test_blacklist_blocks_explicit_normalized_names_and_aliases(self):
+        catalog=[dict(CATALOG[2],aliases=['Anh Khôi'])]
+        for requested in ('Thiện Minh','Thien Minh','Anh Khôi','Anh Khoi'):
+            with self.subTest(requested=requested):
+                with self.assertRaisesRegex(ValueError,'blacklisted'):
+                    recommend({},explicit=requested,catalog=catalog)
+        with self.assertRaisesRegex(ValueError,'No installed voice'):
+            recommend({'voice_profile':'reflective'},catalog=catalog)
+
+    def test_direct_tts_adapter_blocks_before_sdk_load(self):
+        sys.path.insert(0,str(Path(__file__).resolve().parents[3]/'tools/code2video/src'))
+        from code2video.tts import VieNeuAdapter
+        for name in ('Thien Minh','Anh Khôi','Anh Khoi'):
+            with self.assertRaisesRegex(ValueError,'blacklisted'):
+                VieNeuAdapter(voice=name)

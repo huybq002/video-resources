@@ -1,0 +1,120 @@
+{
+  "genre": "explainer",
+  "content_id": "voynich-evidence-2026-12-02",
+  "language": "en",
+  "title": "Voynich: The Ink Survives. The Meaning Eludes Us.",
+  "caption": "Evidence-led documentary using Yale sources. Testing diagrams are original explanatory illustrations, not reported decipherment results. Manuscript scans: public domain. AI-generated narration. No confirmed decipherment claimed.",
+  "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM",
+    "https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate physical evidence from semantic decipherment and explain what a testable reading needs.",
+    "resolution": "Physical evidence is knowable; no accepted decipherment is claimed. The viewer understands how to evaluate proposed readings.",
+    "voice_direction": "Single restrained curious documentary narrator; punctuation and measured pauses only, no promise of emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "The writing survives. Why can we still not read it?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "This is a real manuscript page: brown handwriting, a green stem, a few flowers. Every stroke is visible. Yet seeing the marks does not mean understanding the person who made them.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "This book is commonly called the Voynich manuscript. Yale’s Beinecke Library preserves it as M S four hundred and eight. Its author and the meaning of its text remain unidentified.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "To investigate, separate two questions. What is the book made of, and from what period? And what do the marks on its pages mean? Each question needs a different kind of evidence.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "According to Yale, scientific testing places its materials consistently with manuscripts produced in the fifteenth century. That gives us a clue about the age of the physical object.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "But the age of parchment does not automatically date the writing. Nor does it identify the writer, language, or message. A measurement can narrow a mystery without solving the whole mystery.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "A materials report from two thousand and nine describes vellum pages and brownish-black writing. Researchers can examine a mark as a material even when they cannot understand it as a word.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "The illustrations offer another route. There are plants, circular designs with astronomical features, and containers resembling pharmaceutical jars. Yale groups the manuscript into six sections based on its pictures.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Yet recognizing a plant drawing does not translate its label. Nor does it prove that the neighboring text is a remedy. An illustration suggests where to look; the writing needs its own evidence.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "That is the book’s peculiar pull. A flower, a handwritten label, another line: everything seems to invite understanding. But each familiar detail leads to a question we cannot yet answer.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Possible explanations include an unidentified language, an abbreviated writing system, or encoded text. These are hypotheses to test. Naming a possibility does not establish it as the answer.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "So what do we know? We have an object, its materials, and pages we can examine. We do not have an accepted reading. Dating a book and understanding it are still separate achievements.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "How could we distinguish a real solution from a persuasive story? For Voynich, that question may matter more than a claim that someone has translated a handful of words.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Start with rules. If a symbol receives a particular reading, the proposed method must explain when that rule applies and when it changes. It cannot change merely to produce the desired sentence.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "We can observe handwriting and repeated forms. But a repeating pattern does not supply a word’s meaning. Recognizing two similar marks is different from knowing what either one refers to.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Imagine a test: develop a reading from some pages, then apply the same rules to a page withheld from that process. This illustrates a testing principle, not a successful decipherment of the manuscript.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "If each new page needs a fresh collection of exceptions, the proposal weakens. If the rules keep producing coherent results, they deserve closer examination. One elegant sentence is only a beginning.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Other researchers should be able to apply the method too. They need to inspect the steps connecting ink marks to sounds, words, and meaning. Confidence alone cannot supply that chain of evidence.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Computers can help organize data and search for patterns. But a fluent machine-generated paragraph does not prove that the manuscript says those things. The proposed reading must still face those tests.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Another hypothesis is that these marks do not encode a meaningful message. That possibility needs evidence too. Failing to read a text is not enough to establish that it has no meaning.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Even the name can mislead. Yale records the manuscript’s appearance on the rare-book market in nineteen twelve through bookseller Wilfrid Voynich. Bearing his name does not establish that he wrote it.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "In the Yale description checked for this video, the script and its meaning remain undeciphered. A new claim therefore needs examination before we repeat it as a confirmed discovery.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "The absence of a translation does not erase every research achievement. Materials, ownership history, and page structure remain open to investigation. Each reliable finding sharpens the boundary of what we do not know.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Voynich draws us in for more than a possible code. It brings us close to a distant writer: the ink remains before us, while we are still trying to hear what that person wanted to say.",
+      "pause_after_ms": 220
+    }
+  ]
+}

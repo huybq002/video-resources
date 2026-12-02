@@ -21,7 +21,7 @@
   },
   "beats": [
     {
-      "narration": "Will fate bring us back?",
+      "narration": "If it is fate, will they come back?",
       "pause_after_ms": 180,
       "stage": "hook",
       "shot": {
@@ -31,7 +31,7 @@
       }
     },
     {
-      "narration": "Three months after the breakup, Nhi returns to their old cafe. The opposite chair is empty.",
+      "narration": "Three months after the breakup, Nhi returns to their old cafe. She chooses the same table. This time, the chair across from her is empty.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -41,7 +41,7 @@
       }
     },
     {
-      "narration": "An's scarf is still in her bag. Such a small thing, and somehow so difficult to return.",
+      "narration": "An's scarf is still in her bag. She washed it long ago. Every time she means to return it, she puts it away again.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -51,7 +51,7 @@
       }
     },
     {
-      "narration": "She remembers them making room for each other under a shelter, out of the rain.",
+      "narration": "The scarf brings back an afternoon sheltering from the rain. Back then, sharing that cramped roof was enough to make her feel she had somewhere to belong.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -61,7 +61,7 @@
       }
     },
     {
-      "narration": "Then she remembers An waiting outside her door, while she stayed silent on the other side.",
+      "narration": "But another memory has a closed door. An waits outside; Nhi stays silent inside. She wants him to understand without asking. The more he asks, the further she retreats.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -71,7 +71,7 @@
       }
     },
     {
-      "narration": "Nhi misses An. She also misses the person she used to be when they were together.",
+      "narration": "After the breakup, Nhi misses more than An. She misses who she used to be beside him. Sometimes her own reflection feels unfamiliar.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -81,7 +81,7 @@
       }
     },
     {
-      "narration": "Research on breakups has documented changes in people's sense of who they are, alongside emotional distress.",
+      "narration": "Research on breakups has documented changes in people's sense of self alongside distress. But that finding cannot tell Nhi what her own story means.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -91,7 +91,7 @@
       }
     },
     {
-      "narration": "But that does not establish that two particular people are destined to get back together.",
+      "narration": "Her longing can be real without proving they are meant to reunite. Nhi does not yet know whether they will return to each other. Those are different things.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -101,7 +101,7 @@
       }
     },
     {
-      "narration": "In this story, Nhi starts seeing an old friend again. The chair beside her is no longer always empty.",
+      "narration": "She starts seeing an old friend again. Someone sits beside her. Life still hurts, but it begins to hold more than the absence of one person.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -111,7 +111,7 @@
       }
     },
     {
-      "narration": "One evening she writes to An: I would like to talk about what happened. Would you like to meet?",
+      "narration": "One evening, she asks whether An would like to meet. It is an invitation to talk. For once, she leaves room for an answer she does not want.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -121,7 +121,7 @@
       }
     },
     {
-      "narration": "An agrees to one meeting. Nhi does not turn that agreement into a promise to restart the relationship.",
+      "narration": "He agrees. Nhi reads the reply and puts it down. One meeting has been accepted. Neither of them has promised a new beginning.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -131,7 +131,7 @@
       }
     },
     {
-      "narration": "She takes the scarf to the cafe. This time, she is prepared to hear an answer she might not want.",
+      "narration": "She brings the scarf to the cafe. This time, she wants to hear what he actually says, even if it hurts, rather than listen only for the answer she hopes for.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -141,7 +141,7 @@
       }
     },
     {
-      "narration": "Missing each other is a feeling. Getting back together is a decision that takes both people.",
+      "narration": "She still misses him. But longing belongs to one person. A reunion needs two choices pointing in the same direction. Nhi cannot make An's choice for him.",
       "pause_after_ms": 180,
       "stage": "closing",
       "shot": {
@@ -150,5 +150,7 @@
         "emotion": "reflective"
       }
     }
-  ]
+  ],
+  "narration_mode": "single-third-person-storyteller",
+  "editorial_revision": "narrator-emotional-arc-v4"
 }

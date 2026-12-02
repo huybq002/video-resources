@@ -1,0 +1,78 @@
+{
+  "genre": "explainer",
+  "content_id": "voynich-evidence-2026-12-02",
+  "language": "en",
+  "title": "Why Can We Not Read Voynich?",
+  "caption": "Evidence-led documentary using Yale sources. Testing diagrams are original explanatory illustrations, not reported decipherment results. Manuscript scans: public domain. AI-generated narration. No confirmed decipherment claimed.",
+  "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM",
+    "https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate physical evidence from semantic decipherment and explain what a testable reading needs.",
+    "resolution": "Physical evidence is knowable; no accepted decipherment is claimed. The viewer understands how to evaluate proposed readings.",
+    "voice_direction": "Single restrained curious documentary narrator; punctuation and measured pauses only, no promise of emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "The writing survives. Why can we still not read it?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "This is a real manuscript page: brown handwriting, a green stem, a few flowers. Every stroke is visible. Yet seeing the marks does not mean understanding the person who made them.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "This book is commonly called the Voynich manuscript. Yale’s Beinecke Library preserves it as M S four hundred and eight. Its author and the meaning of its text remain unidentified.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "To investigate, separate two questions. What is the book made of, and from what period? And what do the marks on its pages mean? Each question needs a different kind of evidence.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "According to Yale, scientific testing places its materials consistently with manuscripts produced in the fifteenth century. That gives us a clue about the age of the physical object.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "But the age of parchment does not automatically date the writing. Nor does it identify the writer, language, or message. A measurement can narrow a mystery without solving the whole mystery.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "A materials report from two thousand and nine describes vellum pages and brownish-black writing. Researchers can examine a mark as a material even when they cannot understand it as a word.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "The illustrations offer another route. There are plants, circular designs with astronomical features, and containers resembling pharmaceutical jars. Yale groups the manuscript into six sections based on its pictures.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Yet recognizing a plant drawing does not translate its label. Nor does it prove that the neighboring text is a remedy. An illustration suggests where to look; the writing needs its own evidence.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "That is the book’s peculiar pull. A flower, a handwritten label, another line: everything seems to invite understanding. But each familiar detail leads to a question we cannot yet answer.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Possible explanations include an unidentified language, an abbreviated writing system, or encoded text. These are hypotheses to test. Naming a possibility does not establish it as the answer.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "So what do we know? We have an object, its materials, and pages we can examine. We do not have an accepted reading. Dating a book and understanding it are still separate achievements.",
+      "pause_after_ms": 220
+    }
+  ],
+  "series": {
+    "id": "voynich-evidence",
+    "title": "The Voynich Manuscript",
+    "part": 1,
+    "total": 2
+  }
+}

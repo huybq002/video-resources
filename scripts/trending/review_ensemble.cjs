@@ -1,7 +1,14 @@
 #!/usr/bin/env node
 /* Actual browser audit of independently scoped actors. Does not export production video. */
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
-const {chromium}=require(process.env.PLAYWRIGHT_MODULE||'playwright');
+function browserModule(){
+ if(process.env.PLAYWRIGHT_MODULE)return require(process.env.PLAYWRIGHT_MODULE);
+ for(const candidate of [path.resolve(__dirname,'../../motion/node_modules/playwright-core'),'/opt/hezb-motion/node_modules/playwright-core','playwright-core','playwright']){
+  try{return require(candidate);}catch(e){if(e.code!=='MODULE_NOT_FOUND')throw e;}
+ }
+ throw Error('Install the existing motion/package-lock.json dependencies, or set PLAYWRIGHT_MODULE to a verified Playwright installation. No implicit package download.');
+}
+const {chromium}=browserModule();
 const nums=s=>(s.match(/-?\d+(?:\.\d+)?/g)||[]).map(Number);
 (async()=>{const root=path.resolve(process.argv[2]);const plan=JSON.parse(fs.readFileSync(path.join(root,'edit-plan.json')));const summary=JSON.parse(fs.readFileSync(path.join(root,'summary.json')));const portrait=summary.video_format==='tiktok';const out=path.join(root,'review/browser');fs.mkdirSync(out,{recursive:true});
 const browser=await chromium.launch({executablePath:process.env.PUPPETEER_EXECUTABLE_PATH||'/opt/google/chrome/chrome',headless:true,args:['--no-sandbox','--allow-file-access-from-files']});

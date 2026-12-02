@@ -1,0 +1,89 @@
+{
+  "genre": "explainer",
+  "content_id": "bermuda-physics-evidence-2026-12-02",
+  "language": "en",
+  "title": "Bermuda: Remove the Triangle. Examine the Ocean.",
+  "caption": "Evidence-led maritime explainer. Original schematic maps, routes, experiments and incidents are illustrations, not AIS tracks or reconstructions of a disappearance. AI narration.",
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/bermudatri.html",
+    "https://www.ncei.noaa.gov/products/magnetic-declination",
+    "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html",
+    "https://oceanservice.noaa.gov/facts/roguewaves.html",
+    "https://doi.org/10.1119/1.1582187",
+    "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate maritime mechanisms, exposure and incident-specific evidence.",
+    "resolution": "The viewer distinguishes known hazards, conditional experiments and unproven explanations without assuming supernatural or universal natural causes.",
+    "voice_direction": "One restrained curious documentary storyteller. Measured punctuation and PCM pauses; no promised emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "Could a gas bubble sink a ship?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "To answer, start beneath the hull. A vessel displaces water, producing an upward buoyant force. A floating object is in equilibrium when that support balances its downward weight.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Large quantities of gas beneath a vessel can change its motion and support. A simple force model helps explain the idea, but does not capture all the flow around a large rising bubble.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "A physics study published in two thousand three used experiments and simulations to investigate a floating body above a large gas bubble. Sinking occurred under particular conditions. Its motivation concerned hazards in the North Sea.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "That is not evidence of a Bermuda sinking. A methane explanation would still need gas at the right location and time, on the necessary scale. A mechanism being possible does not establish that it caused an incident.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Rogue waves are a different case: the phenomenon is real. NOAA describes waves more than twice the height of surrounding waves, arriving unexpectedly like a wall of water.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "One mechanism is waves reinforcing one another. In this illustration, two crests arriving together produce a higher water level. At sea, many interacting wave components make the situation more complicated.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "A current opposing incoming waves can also concentrate energy and favor larger waves. This is an interaction between flowing water and traveling waves, rather than a hole suddenly opening in the ocean.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Rogue waves are not unique to Bermuda. Knowing they exist does not assign one to a particular missing ship. That requires suitable observations or evidence, not simply a frightening image.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Maritime incidents can also involve chains of failures. Bad weather may coincide with navigation errors, equipment trouble, or a vessel reaching its limits. Several modest pressures together can become a serious emergency.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "An investigation therefore reconstructs the voyage: its last position, timing, weather, and the condition of the vessel. Each piece helps test an explanation. A gap in the record remains a gap.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "An incompletely explained accident does not establish a supernatural force. Equally, missing evidence does not justify certainty that methane or a rogue wave caused it. Both conclusions outrun the data.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Now erase the triangle. The wind still blows, the water still moves, and the compass still needs interpreting. The ocean does not change its physics because we give a region a frightening name.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bermuda becomes less mysterious when we ask a better question: what happened, and what evidence supports that explanation? The sea still deserves our respect, even without a curse.",
+      "pause_after_ms": 220
+    }
+  ],
+  "series": {
+    "id": "bermuda-physics",
+    "title": "Bermuda · Methane and rogue waves",
+    "part": 2,
+    "total": 2
+  }
+}

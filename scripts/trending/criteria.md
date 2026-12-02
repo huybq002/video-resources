@@ -60,6 +60,9 @@ is continuity; using the same performance for unrelated topics is not.
 
 The compiler writes editorial-audit.json. Its status is always
 requires-viewer-director-review, even with no findings. Counts cannot judge meaning.
+It compares adjacent custom SVG bytes, so renaming identical drawings still flags
+them. Different motion can justify a return; inspect whether it adds information or
+restarts an action. Different hashes do not establish different meaning.
 Watch chronological action sequences from the encoded output, not just attractive
 midpoints: can a silent viewer follow intention, contact and consequence? Does a
 returning image show a changed state/payoff? Would the scene fit any other topic if
@@ -83,3 +86,42 @@ blocking, weather occlusion and prop continuity. A dry shelter must actually hid
 rain over its occupants. No early payoff prop on a table if the script still puts
 it in a bag. `verify_ensemble.py` compares each wrist to its own authored actor;
 encoded action/transition frames remain mandatory after every picture revision.
+
+## Owner narration and illustration direction (2026-12-01)
+
+Trending story editions use one third-person storyteller throughout, with one voice
+per language. On-screen people are illustrative actors, not alternating narrators.
+Paraphrase their admissions/questions in the storyteller's voice instead of writing
+spoken character exchanges. Do not infer vocal acting from written emotion tags.
+Keep characters simple and distinguishable as the authored man/woman identities;
+extra costume detail is not a quality goal. Prioritize gaze, pauses and reactions.
+
+For each spoken beat, author the visible subject/action/detail that lets a viewer
+understand that particular sentence: a remembered shelter, a shut door, an object
+kept then returned, a hand leaving a cup, someone allowing a pause. A general seated
+gesture or a chapter card does not establish this connection. Reuse a meaningful
+motif only when its state changes or the narration makes a deliberate callback.
+Review the encoded image against the actual sentence; a mapping field is not approval.
+
+## Writer, screenwriter and director review
+
+Use these as three editorial passes, not three independent people or votes. Before
+speech, the writer checks for a specific desire, something the person cannot yet
+admit, a concrete emotional cost and an ending earned by an observable choice.
+Replace generic reassurance and diagnoses with authored details. Psychology explains
+part of a person's experience; a study must not interrupt the story merely to sound
+authoritative or predict an individual relationship.
+
+The screenwriter checks cause and consequence: each beat changes what someone knows,
+does or risks. An object can recur when its meaning/state changes. Remove repeated
+explanations, duplicate emotional conclusions and dialogue assigned to different
+narrators. Each portrait part still needs its own question and bounded payoff.
+
+The director checks actual encoded chronological frames against the spoken words,
+including action start, contact and consequence. A long beat must not restart the
+same gesture or repeat an identical insert merely to satisfy a shot-length limit.
+Hands, cups, reflections and remembered objects must have a visible cause/support.
+Record what was rejected, what changed and which new encoded evidence was inspected.
+Re-render affected editions and invalidate stale reviews. Do not stop because three
+self-assigned scores say “excellent”; report remaining defects and the actual scope
+of visual/audio review. Audience emotion and retention require viewer evidence.

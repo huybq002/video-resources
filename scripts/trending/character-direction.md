@@ -30,7 +30,8 @@ role stereotypes. Preserve screen direction and dominant hand across cuts.
 
 `performance.py` implements authored standing/seated profile drawings facing either
 side. It interpolates intention keys and solves two-link arms and legs, baked into
-seekable SVG attribute animation at 30 Hz. Both feet stay anchored; optional contact
+seekable SVG attribute animation at >=30 Hz, with at least 120 intervals per cut
+so short close-up reactions keep the same geometry tolerance. Both feet stay anchored; optional contact
 intervals pin a wrist to an actually drawn support. There is no automatic walking,
 turn-around, front-view rig, finger articulation, phoneme sync or inferred acting.
 Legacy preset figures and original custom SVGs remain separate supported paths.
@@ -119,3 +120,10 @@ PLAYWRIGHT_MODULE=/path/to/playwright python scripts/trending/verify_ensemble.py
 This compares actual browser wrists against each actor's OWN authored performance,
 checks bones/contact and reverse-seek pixel identity, then takes before/after stills.
 It does not render production video or replace encoded direction-frame inspection.
+
+
+Costume options: cast.characters[].outfit = cardigan or collared-shirt add full
+sleeves, neckline/placket and garment detail nested inside the sole animated torso.
+Legacy sleeveless remains the default. Keep skin/hair/outfit stable through dialogue;
+cast gender is authored identity metadata, never inferred from hairstyle or used as a
+mechanical body/gesture preset. Costume changes need actual motion-frame review.

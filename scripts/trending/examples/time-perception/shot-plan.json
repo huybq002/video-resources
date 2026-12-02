@@ -1,0 +1,1796 @@
+{
+  "style_id": "layered-cutout-explainer-v1",
+  "content_id": "time-perception-2026-12-02",
+  "language": "vi",
+  "cast": {
+    "hero_color": "#c48147",
+    "listener_color": "#6b879b"
+  },
+  "editions": {
+    "tiktok": [
+      [
+        {
+          "id": "time-0-0",
+          "role": "hook",
+          "subject": "Một năm dài gấp bốn?",
+          "action": "Pose the fourfold proportion question",
+          "motivation": "Một năm dài gấp bốn?",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 0.25,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Một năm dài gấp bốn?",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Một năm với đứa trẻ năm tuổi dài gấp bốn lần với người hai mươi tuổi?"
+          },
+          "svg_asset": "resources/hook.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [],
+          "visual_family": "life-proportion",
+          "new_information": "Question to be answered by the comparison",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        },
+        {
+          "id": "time-0-1",
+          "role": "b-roll",
+          "subject": "Một năm dài gấp bốn?",
+          "action": "Một năm với đứa trẻ năm tuổi dài gấp bốn lần với người hai mươi tuổi?",
+          "motivation": "Một năm dài gấp bốn?",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 0.75,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Một năm dài gấp bốn?",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Một năm với đứa trẻ năm tuổi dài gấp bốn lần với người hai mươi tuổi?"
+          },
+          "svg_asset": "resources/beat-00.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".bar5",
+              "from": {
+                "scaleX": 1
+              },
+              "to": {
+                "scaleX": 0.2
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".bar20",
+              "from": {
+                "scaleX": 0.2
+              },
+              "to": {
+                "scaleX": 0.05
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.176,
+              "end": 0.316,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.332,
+              "end": 0.47200000000000003,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.488,
+              "end": 0.628,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.644,
+              "end": 0.784,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-7",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.8,
+              "end": 0.9400000000000001,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "life-proportion",
+          "new_information": "Một năm dài gấp bốn?",
+          "hold_reason": "Keep the completed mathematical model visible while its meaning is explained."
+        }
+      ],
+      [
+        {
+          "id": "time-1-0",
+          "role": "b-roll",
+          "subject": "Tỷ lệ ≠ cảm giác",
+          "action": "Đúng nếu nói về tỷ lệ cuộc đời đã sống. Còn cảm giác thời gian thì không đơn giản như vậy.",
+          "motivation": "Tỷ lệ ≠ cảm giác",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Tỷ lệ ≠ cảm giác",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Đúng nếu nói về tỷ lệ cuộc đời đã sống. Còn cảm giác thời gian thì không đơn giản như vậy."
+          },
+          "svg_asset": "resources/beat-01.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".distinction",
+              "from": {
+                "opacity": 0,
+                "y": 70
+              },
+              "to": {
+                "opacity": 1,
+                "y": 0
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.215,
+              "end": 0.355,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.41000000000000003,
+              "end": 0.55,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.605,
+              "end": 0.745,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.8,
+              "end": 0.9400000000000001,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "life-proportion",
+          "new_information": "Tỷ lệ ≠ cảm giác",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-2-0",
+          "role": "b-roll",
+          "subject": "20% và 5%",
+          "action": "Ở tuổi năm, một năm bằng hai mươi phần trăm cuộc đời. Ở tuổi hai mươi, chỉ còn năm phần trăm.",
+          "motivation": "20% và 5%",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "20% và 5%",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Ở tuổi năm, một năm bằng hai mươi phần trăm cuộc đời. Ở tuổi hai mươi, chỉ còn năm phần trăm."
+          },
+          "svg_asset": "resources/beat-02.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".bar5",
+              "from": {
+                "scaleX": 1
+              },
+              "to": {
+                "scaleX": 0.2
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".bar20",
+              "from": {
+                "scaleX": 0.2
+              },
+              "to": {
+                "scaleX": 0.05
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.176,
+              "end": 0.316,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.332,
+              "end": 0.47200000000000003,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.488,
+              "end": 0.628,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.644,
+              "end": 0.784,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-7",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.8,
+              "end": 0.9400000000000001,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "life-proportion",
+          "new_information": "20% và 5%",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-3-0",
+          "role": "b-roll",
+          "subject": "Tuổi tăng • tỷ lệ giảm",
+          "action": "Đến tuổi năm mươi, tỷ lệ ấy còn hai phần trăm. Thanh thời gian nhỏ dần, dù một năm vẫn dài như cũ.",
+          "motivation": "Tuổi tăng • tỷ lệ giảm",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Tuổi tăng • tỷ lệ giảm",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Đến tuổi năm mươi, tỷ lệ ấy còn hai phần trăm. Thanh thời gian nhỏ dần, dù một năm vẫn dài như cũ."
+          },
+          "svg_asset": "resources/beat-03.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".bar5",
+              "from": {
+                "scaleX": 1
+              },
+              "to": {
+                "scaleX": 0.2
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".bar20",
+              "from": {
+                "scaleX": 0.2
+              },
+              "to": {
+                "scaleX": 0.05
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".bar50",
+              "from": {
+                "scaleX": 0.05
+              },
+              "to": {
+                "scaleX": 0.02
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.176,
+              "end": 0.316,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.332,
+              "end": 0.47200000000000003,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.488,
+              "end": 0.628,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.644,
+              "end": 0.784,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-7",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.8,
+              "end": 0.9400000000000001,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "life-proportion",
+          "new_information": "Tuổi tăng • tỷ lệ giảm",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-4-0",
+          "role": "b-roll",
+          "subject": "Một mô hình, có giới hạn",
+          "action": "Nhưng đây chỉ là phép so sánh. Nó không chứng minh trẻ cảm thấy một năm dài gấp bốn lần người lớn.",
+          "motivation": "Một mô hình, có giới hạn",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Một mô hình, có giới hạn",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Nhưng đây chỉ là phép so sánh. Nó không chứng minh trẻ cảm thấy một năm dài gấp bốn lần người lớn."
+          },
+          "svg_asset": "resources/beat-04.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".cross",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.3,
+              "end": 0.65,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.28,
+              "end": 0.42000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.54,
+              "end": 0.68,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.7999999999999999,
+              "end": 0.94,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "life-proportion",
+          "new_information": "Một mô hình, có giới hạn",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-5-0",
+          "role": "b-roll",
+          "subject": "Khi nhìn lại",
+          "action": "Một cách giải thích khác nằm ở ký ức. Khi nhìn lại, những ngày lặp lại có thể trở nên khó phân biệt.",
+          "motivation": "Khi nhìn lại",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Khi nhìn lại",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Một cách giải thích khác nằm ở ký ức. Khi nhìn lại, những ngày lặp lại có thể trở nên khó phân biệt."
+          },
+          "svg_asset": "resources/beat-05.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".card0",
+              "from": {
+                "x": 0,
+                "opacity": 1
+              },
+              "to": {
+                "x": 270,
+                "opacity": 0.38
+              },
+              "start": 0.15,
+              "end": 0.85,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card1",
+              "from": {
+                "x": 0,
+                "opacity": 1
+              },
+              "to": {
+                "x": 135,
+                "opacity": 0.38
+              },
+              "start": 0.15,
+              "end": 0.85,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card2",
+              "from": {
+                "x": 0,
+                "opacity": 1
+              },
+              "to": {
+                "x": 0,
+                "opacity": 0.38
+              },
+              "start": 0.15,
+              "end": 0.85,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card3",
+              "from": {
+                "x": 0,
+                "opacity": 1
+              },
+              "to": {
+                "x": -135,
+                "opacity": 0.38
+              },
+              "start": 0.15,
+              "end": 0.85,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card4",
+              "from": {
+                "x": 0,
+                "opacity": 1
+              },
+              "to": {
+                "x": -270,
+                "opacity": 0.38
+              },
+              "start": 0.15,
+              "end": 0.85,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.15,
+              "end": 0.29000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.28,
+              "end": 0.42000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.41,
+              "end": 0.55,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.54,
+              "end": 0.68,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-7",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.67,
+              "end": 0.81,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-8",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.7999999999999999,
+              "end": 0.94,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "memory-cards",
+          "new_information": "Khi nhìn lại",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-6-0",
+          "role": "b-roll",
+          "subject": "Những ngày giống nhau",
+          "action": "Thức dậy, đi làm, về nhà. Khi nhiều ngày giống nhau, ta có thể nhớ ít dấu mốc riêng biệt hơn.",
+          "motivation": "Những ngày giống nhau",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Những ngày giống nhau",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Thức dậy, đi làm, về nhà. Khi nhiều ngày giống nhau, ta có thể nhớ ít dấu mốc riêng biệt hơn."
+          },
+          "svg_asset": "resources/beat-06.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".card0",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.08,
+              "end": 0.25,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card1",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.2,
+              "end": 0.37,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.32,
+              "end": 0.49,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.44,
+              "end": 0.61,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.5599999999999999,
+              "end": 0.73,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.15,
+              "end": 0.29000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.28,
+              "end": 0.42000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.41,
+              "end": 0.55,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.54,
+              "end": 0.68,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-7",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.67,
+              "end": 0.81,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-8",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.7999999999999999,
+              "end": 0.94,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "memory-cards",
+          "new_information": "Những ngày giống nhau",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-7-0",
+          "role": "b-roll",
+          "subject": "Những dấu mốc mới",
+          "action": "Ngược lại, một chuyến đi hay lần đầu học điều mới có thể cho ta nhiều dấu mốc để nhớ lại.",
+          "motivation": "Những dấu mốc mới",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Những dấu mốc mới",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Ngược lại, một chuyến đi hay lần đầu học điều mới có thể cho ta nhiều dấu mốc để nhớ lại."
+          },
+          "svg_asset": "resources/beat-07.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".card0",
+              "from": {
+                "y": 80,
+                "opacity": 0
+              },
+              "to": {
+                "y": 0,
+                "opacity": 1
+              },
+              "start": 0.08,
+              "end": 0.25,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card1",
+              "from": {
+                "y": 80,
+                "opacity": 0
+              },
+              "to": {
+                "y": 0,
+                "opacity": 1
+              },
+              "start": 0.2,
+              "end": 0.37,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card2",
+              "from": {
+                "y": 80,
+                "opacity": 0
+              },
+              "to": {
+                "y": 0,
+                "opacity": 1
+              },
+              "start": 0.32,
+              "end": 0.49,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card3",
+              "from": {
+                "y": 80,
+                "opacity": 0
+              },
+              "to": {
+                "y": 0,
+                "opacity": 1
+              },
+              "start": 0.44,
+              "end": 0.61,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".card4",
+              "from": {
+                "y": 80,
+                "opacity": 0
+              },
+              "to": {
+                "y": 0,
+                "opacity": 1
+              },
+              "start": 0.5599999999999999,
+              "end": 0.73,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.15,
+              "end": 0.29000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.28,
+              "end": 0.42000000000000004,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-5",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.41,
+              "end": 0.55,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-6",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.54,
+              "end": 0.68,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-7",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.67,
+              "end": 0.81,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-8",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.7999999999999999,
+              "end": 0.94,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "memory-cards",
+          "new_information": "Những dấu mốc mới",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-8-0",
+          "role": "b-roll",
+          "subject": "Đang sống / nhìn lại",
+          "action": "Cũng cần phân biệt lúc đang sống và lúc nhìn lại. Một buổi chờ đợi có thể rất lâu, dù chẳng có mấy chuyện để kể.",
+          "motivation": "Đang sống / nhìn lại",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Đang sống / nhìn lại",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Cũng cần phân biệt lúc đang sống và lúc nhìn lại. Một buổi chờ đợi có thể rất lâu, dù chẳng có mấy chuyện để kể."
+          },
+          "svg_asset": "resources/beat-08.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".hand",
+              "from": {
+                "rotation": 0
+              },
+              "to": {
+                "rotation": 300
+              },
+              "start": 0,
+              "end": 1,
+              "reason": "Constant clock speed, independent of age",
+              "origin": "50% 100%",
+              "ease": "none"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.41000000000000003,
+              "end": 0.55,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.8,
+              "end": 0.9400000000000001,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "clock",
+          "new_information": "Đang sống / nhìn lại",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ],
+      [
+        {
+          "id": "time-9-0",
+          "role": "ending",
+          "subject": "Đồng hồ vẫn chạy đều",
+          "action": "Vậy tuổi tác không phải chiếc nút tua nhanh duy nhất. Chiếc đồng hồ vẫn chạy đều; cách ta trải nghiệm và nhớ lại mới khác nhau.",
+          "motivation": "Đồng hồ vẫn chạy đều",
+          "set": "model",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "rest",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "paper",
+          "held_prop": "none",
+          "transition": "cut",
+          "transition_reason": "Compare model construction with its resulting state",
+          "lighting": {
+            "source": "ambient",
+            "side": "left",
+            "color": "#fff0c7",
+            "intensity": 0.02,
+            "reason": "Even diagram legibility"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Native portrait model with readable arithmetic"
+          },
+          "acting": {
+            "intent": "Đồng hồ vẫn chạy đều",
+            "eyeline": "Not applicable: object model",
+            "continuity": "Stable scale, consistent quantity colors",
+            "object_action": "Vậy tuổi tác không phải chiếc nút tua nhanh duy nhất. Chiếc đồng hồ vẫn chạy đều; cách ta trải nghiệm và nhớ lại mới khác nhau."
+          },
+          "svg_asset": "resources/beat-09.svg",
+          "provenance": "Original authored vector model by author.py; memory cards are conceptual, not measured data.",
+          "motion": [
+            {
+              "target": ".hand",
+              "from": {
+                "rotation": 0
+              },
+              "to": {
+                "rotation": 300
+              },
+              "start": 0,
+              "end": 1,
+              "reason": "Constant clock speed, independent of age",
+              "origin": "50% 100%",
+              "ease": "none"
+            },
+            {
+              "target": ".answer",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.04,
+              "end": 0.6,
+              "reason": "Show the actual changing quantity or memory state",
+              "origin": "0% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-2",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.02,
+              "end": 0.16,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-3",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.41000000000000003,
+              "end": 0.55,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            },
+            {
+              "target": ".label-4",
+              "from": {
+                "opacity": 0
+              },
+              "to": {
+                "opacity": 1
+              },
+              "start": 0.8,
+              "end": 0.9400000000000001,
+              "reason": "Reveal the next explanatory label as the narrated explanation progresses",
+              "origin": "50% 50%",
+              "ease": "sine.inOut"
+            }
+          ],
+          "visual_family": "clock",
+          "new_information": "Đồng hồ vẫn chạy đều",
+          "hold_reason": "Continuous model demonstration and its explanation, without restarting the animation."
+        }
+      ]
+    ]
+  },
+  "direction": {
+    "version": 1,
+    "script": {
+      "opening_question": "Does a year feel four times longer at five?",
+      "contradiction": "Arithmetic is precise but is not a perceptual measurement.",
+      "mechanism": "Proportion of lived life; retrospective differentiation of memories.",
+      "payoff": "Clock time is unchanged; experience and recollection differ.",
+      "limits": "No universal fourfold sensation; memory examples conceptual, no trend or clinical claims.",
+      "beats": [
+        {
+          "purpose": "Một năm với đứa trẻ năm tuổi dài gấp bốn lần với người hai mươi tuổi?",
+          "visual_evidence": "Một năm dài gấp bốn?",
+          "cause_from": [],
+          "claim_ids": [
+            "age"
+          ]
+        },
+        {
+          "purpose": "Đúng nếu nói về tỷ lệ cuộc đời đã sống. Còn cảm giác thời gian thì không đơn giản như vậy.",
+          "visual_evidence": "Tỷ lệ ≠ cảm giác",
+          "cause_from": [
+            0
+          ],
+          "claim_ids": [
+            "age"
+          ]
+        },
+        {
+          "purpose": "Ở tuổi năm, một năm bằng hai mươi phần trăm cuộc đời. Ở tuổi hai mươi, chỉ còn năm phần trăm.",
+          "visual_evidence": "20% và 5%",
+          "cause_from": [
+            1
+          ],
+          "claim_ids": [
+            "age"
+          ]
+        },
+        {
+          "purpose": "Đến tuổi năm mươi, tỷ lệ ấy còn hai phần trăm. Thanh thời gian nhỏ dần, dù một năm vẫn dài như cũ.",
+          "visual_evidence": "Tuổi tăng • tỷ lệ giảm",
+          "cause_from": [
+            2
+          ],
+          "claim_ids": [
+            "age"
+          ]
+        },
+        {
+          "purpose": "Nhưng đây chỉ là phép so sánh. Nó không chứng minh trẻ cảm thấy một năm dài gấp bốn lần người lớn.",
+          "visual_evidence": "Một mô hình, có giới hạn",
+          "cause_from": [
+            3
+          ],
+          "claim_ids": [
+            "age"
+          ]
+        },
+        {
+          "purpose": "Một cách giải thích khác nằm ở ký ức. Khi nhìn lại, những ngày lặp lại có thể trở nên khó phân biệt.",
+          "visual_evidence": "Khi nhìn lại",
+          "cause_from": [
+            4
+          ],
+          "claim_ids": [
+            "memory"
+          ]
+        },
+        {
+          "purpose": "Thức dậy, đi làm, về nhà. Khi nhiều ngày giống nhau, ta có thể nhớ ít dấu mốc riêng biệt hơn.",
+          "visual_evidence": "Những ngày giống nhau",
+          "cause_from": [
+            5
+          ],
+          "claim_ids": [
+            "memory"
+          ]
+        },
+        {
+          "purpose": "Ngược lại, một chuyến đi hay lần đầu học điều mới có thể cho ta nhiều dấu mốc để nhớ lại.",
+          "visual_evidence": "Những dấu mốc mới",
+          "cause_from": [
+            6
+          ],
+          "claim_ids": [
+            "memory"
+          ]
+        },
+        {
+          "purpose": "Cũng cần phân biệt lúc đang sống và lúc nhìn lại. Một buổi chờ đợi có thể rất lâu, dù chẳng có mấy chuyện để kể.",
+          "visual_evidence": "Đang sống / nhìn lại",
+          "cause_from": [
+            7
+          ],
+          "claim_ids": [
+            "memory"
+          ]
+        },
+        {
+          "purpose": "Vậy tuổi tác không phải chiếc nút tua nhanh duy nhất. Chiếc đồng hồ vẫn chạy đều; cách ta trải nghiệm và nhớ lại mới khác nhau.",
+          "visual_evidence": "Đồng hồ vẫn chạy đều",
+          "cause_from": [
+            8
+          ],
+          "claim_ids": [
+            "memory"
+          ]
+        }
+      ]
+    },
+    "claims": [
+      {
+        "id": "age",
+        "text": "Age effects are small to moderate, not a fourfold perceptual law.",
+        "source": "https://doi.org/10.2466/pr0.97.3.921-935"
+      },
+      {
+        "id": "memory",
+        "text": "Routine and temporal judgment depend on prospective versus retrospective context.",
+        "source": "https://doi.org/10.1037/0096-3445.132.4.543"
+      }
+    ],
+    "sets": {
+      "model": {
+        "kind": "custom",
+        "identity": "Original paper editorial model of proportions and recollection",
+        "continuity": "Teal age 5, rust age 20, ochre age 50; life denominator fixed at 100% per bar.",
+        "layers": [
+          "Paper field and contour",
+          "Quantitative bars or conceptual memory cards",
+          "Labels and constant clock"
+        ]
+      }
+    },
+    "palettes": {
+      "paper": {
+        "wall": "#f8f0df",
+        "floor": "#ded8c8",
+        "sky": "#dbe8dc",
+        "trim": "#208b88",
+        "meaning": "Clear distinction between proportional quantity and remembered events"
+      }
+    }
+  },
+  "captions": {
+    "phrase_layout": true
+  }
+}

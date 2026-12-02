@@ -2,7 +2,7 @@
   "engine": "VieNeu",
   "mode": "v3turbo",
   "note": "Editorial tone recommendations use text cues and verified catalogue descriptions. They do not claim acoustic analysis. Current Hoàng tử bé and time-loop story retain explicit owner choices.",
-  "policy": "Explicit CLI/summary voice wins; otherwise select a content profile within the installed v3turbo catalogue. Never map Cloud IDs to unrelated local voices.",
+  "policy": "Blacklist applies before automatic and explicit selection, including aliases. Explicit choices otherwise take precedence.",
   "profiles": {
     "comic": {
       "candidates": [
@@ -107,5 +107,15 @@
       ],
       "keywords": []
     }
-  }
+  },
+  "blacklist": [
+    {
+      "voice": "Thiện Minh",
+      "engine": "v3turbo",
+      "aliases": [
+        "Anh Khôi"
+      ],
+      "reason": "Owner rejected the Vietnamese breakup narration as unpleasant on 2026-12-01. Block future automatic and explicit selection; do not rewrite historical audio."
+    }
+  ]
 }

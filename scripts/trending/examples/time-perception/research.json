@@ -1,0 +1,523 @@
+[
+  {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          24
+        ]
+      ],
+      "date-time": "2026-11-24T19:28:33Z",
+      "timestamp": 1795548513907,
+      "version": "4.11.0"
+    },
+    "reference-count": 27,
+    "publisher": "SAGE Publications",
+    "issue": "3",
+    "license": [
+      {
+        "start": {
+          "date-parts": [
+            [
+              2005,
+              12,
+              1
+            ]
+          ],
+          "date-time": "2005-12-01T00:00:00Z",
+          "timestamp": 1133395200000
+        },
+        "content-version": "tdm",
+        "delay-in-days": 0,
+        "URL": "https://journals.sagepub.com/page/policies/text-and-data-mining-license"
+      }
+    ],
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Psychol Rep"
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2005,
+          12
+        ]
+      ]
+    },
+    "abstract": "<jats:p>Despite the widespread belief that the subjective speed of the passage of time increases with age, empirical results are controversial. In this study, a combination of questionnaires was employed to assess subjective time perception by 499 subjects, ages 14 to 94 years. Pearson correlations and nonlinear regression analyses on a variety of questionnaires and the age of the participants show that the momentary perception of the passage of time and the retrospective judgment of past periods of time are a function of chronological age; however, small-to-moderate effects accounted for at most 10% of the variance. Results generally support the widespread perception that the passage of time speeds up with age. These results are discussed in the context of models of prospective and retrospective time judgment, but interpretations have to be treated with caution given methodological limitations.</jats:p>",
+    "DOI": "10.2466/pr0.97.3.921-935",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2010,
+          9,
+          20
+        ]
+      ],
+      "date-time": "2010-09-20T06:42:43Z",
+      "timestamp": 1284964963000
+    },
+    "page": "921-935",
+    "source": "Crossref",
+    "is-referenced-by-count": 134,
+    "title": [
+      "Age Effects in Perception of Time"
+    ],
+    "prefix": "10.1177",
+    "volume": "97",
+    "author": [
+      {
+        "given": "Marc",
+        "family": "Wittmann",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Ludwig-Maximilian University Munich"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Sandra",
+        "family": "Lehnhoff",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "Ludwig-Maximilian University Munich"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "179",
+    "published-online": {
+      "date-parts": [
+        [
+          2005,
+          12,
+          1
+        ]
+      ]
+    },
+    "reference": [
+      {
+        "key": "bibr1-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/BF01324632"
+      },
+      {
+        "key": "bibr2-pr0.97.3.921-935",
+        "first-page": "1",
+        "volume-title": "Cognitive models of psychological time",
+        "author": "Block R. A.",
+        "year": "1990"
+      },
+      {
+        "key": "bibr3-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/0882-7974.13.4.584"
+      },
+      {
+        "key": "bibr4-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1097/00002820-198006000-00003"
+      },
+      {
+        "key": "bibr5-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1146/annurev.ps.35.020184.000245"
+      },
+      {
+        "key": "bibr6-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1037/11059-000"
+      },
+      {
+        "key": "bibr7-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2466/pms.1990.70.1.334"
+      },
+      {
+        "key": "bibr8-pr0.97.3.921-935",
+        "first-page": "80",
+        "volume": "3",
+        "author": "Kastenbaum R.",
+        "year": "1982",
+        "journal-title": "Annual Review of Gerontology and Geriatrics"
+      },
+      {
+        "key": "bibr9-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1177/105477389300200407"
+      },
+      {
+        "key": "bibr10-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2466/pr0.1999.84.3c.1059"
+      },
+      {
+        "key": "bibr11-pr0.97.3.921-935",
+        "volume-title": "On the experience of time",
+        "author": "Ornstein R. E.",
+        "year": "1969"
+      },
+      {
+        "key": "bibr12-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1076/anec.9.3.201.9609"
+      },
+      {
+        "key": "bibr13-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1007/978-3-642-46354-9_23"
+      },
+      {
+        "key": "bibr14-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2190/57D4-NUJQ-G4K1-NBC7"
+      },
+      {
+        "key": "bibr15-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1111/j.1600-0447.1985.tb02602.x"
+      },
+      {
+        "key": "bibr16-pr0.97.3.921-935",
+        "first-page": "60",
+        "volume": "23",
+        "author": "Sacks O.",
+        "year": "2004",
+        "journal-title": "The New Yorker"
+      },
+      {
+        "key": "bibr17-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1097/00006199-198605000-00016"
+      },
+      {
+        "key": "bibr18-pr0.97.3.921-935",
+        "first-page": "321",
+        "volume-title": "Die Berliner Altersstudie",
+        "author": "Staudinger U.",
+        "year": "1999"
+      },
+      {
+        "key": "bibr19-pr0.97.3.921-935",
+        "first-page": "58",
+        "volume": "22",
+        "author": "Thomae H.",
+        "year": "1989",
+        "journal-title": "Zeitschrift für Gerontologie"
+      },
+      {
+        "key": "bibr20-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1109/TSMCA.2002.807046"
+      },
+      {
+        "key": "bibr21-pr0.97.3.921-935",
+        "first-page": "335",
+        "volume": "11",
+        "author": "Tismer K-G.",
+        "year": "1979",
+        "journal-title": "Zeitschrift für Entwicklungspsychologie und Pädagogische Psychologie"
+      },
+      {
+        "key": "bibr22-pr0.97.3.921-935",
+        "first-page": "137",
+        "volume": "20",
+        "author": "Tuckman J.",
+        "year": "1965",
+        "journal-title": "Geriatrics"
+      },
+      {
+        "key": "bibr23-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1093/geronj/16.1.71"
+      },
+      {
+        "key": "bibr24-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.2466/pr0.1991.69.1.323"
+      },
+      {
+        "key": "bibr25-pr0.97.3.921-935",
+        "doi-asserted-by": "crossref",
+        "first-page": "303",
+        "DOI": "10.55782/ane-2004-1515",
+        "volume": "64",
+        "author": "Wearden J. H.",
+        "year": "2004",
+        "journal-title": "Acta Neurobiologiae Experimentalis"
+      },
+      {
+        "key": "bibr26-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.3109/07420529908998709"
+      },
+      {
+        "key": "bibr27-pr0.97.3.921-935",
+        "doi-asserted-by": "publisher",
+        "DOI": "10.1016/S0166-4115(96)80057-4"
+      }
+    ],
+    "container-title": [
+      "Psychological Reports"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.2466/pr0.97.3.921-935",
+        "content-type": "application/pdf",
+        "content-version": "vor",
+        "intended-application": "text-mining"
+      },
+      {
+        "URL": "https://journals.sagepub.com/doi/pdf/10.2466/pr0.97.3.921-935",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          5,
+          1
+        ]
+      ],
+      "date-time": "2026-05-01T04:40:32Z",
+      "timestamp": 1777610432000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://journals.sagepub.com/doi/10.2466/pr0.97.3.921-935"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2005,
+          12
+        ]
+      ]
+    },
+    "references-count": 27,
+    "journal-issue": {
+      "issue": "3",
+      "published-print": {
+        "date-parts": [
+          [
+            2005,
+            12
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "10.2466/pr0.97.3.921-935"
+    ],
+    "URL": "https://doi.org/10.2466/pr0.97.3.921-935",
+    "relation": {},
+    "ISSN": [
+      "0033-2941",
+      "1558-691X"
+    ],
+    "issn-type": [
+      {
+        "value": "0033-2941",
+        "type": "print"
+      },
+      {
+        "value": "1558-691X",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2005,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          3
+        ]
+      ],
+      "date-time": "2026-11-03T10:55:17Z",
+      "timestamp": 1793703317290,
+      "version": "4.5.1"
+    },
+    "reference-count": 0,
+    "publisher": "American Psychological Association (APA)",
+    "issue": "4",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Journal of Experimental Psychology: General"
+    ],
+    "DOI": "10.1037/0096-3445.132.4.543",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2003,
+          11,
+          25
+        ]
+      ],
+      "date-time": "2003-11-25T20:33:36Z",
+      "timestamp": 1069792416000
+    },
+    "page": "543-550",
+    "source": "Crossref",
+    "is-referenced-by-count": 59,
+    "title": [
+      "Routine and the Perception of Time."
+    ],
+    "prefix": "10.1037",
+    "volume": "132",
+    "author": [
+      {
+        "given": "Dinah",
+        "family": "Avni-Babad",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Ilana",
+        "family": "Ritov",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "15",
+    "published-online": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "container-title": [
+      "Journal of Experimental Psychology: General"
+    ],
+    "original-title": [],
+    "language": "en",
+    "link": [
+      {
+        "URL": "http://psycnet.apa.org/journals/xge/132/4/543.pdf",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          6
+        ]
+      ],
+      "date-time": "2024-02-06T20:29:35Z",
+      "timestamp": 1707251375000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://doi.apa.org/doi/10.1037/0096-3445.132.4.543"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+      "issue": "4",
+      "published-online": {
+        "date-parts": [
+          [
+            2003
+          ]
+        ]
+      }
+    },
+    "alternative-id": [
+      "2003-09669-005",
+      "14640847"
+    ],
+    "URL": "https://doi.org/10.1037/0096-3445.132.4.543",
+    "relation": {},
+    "ISSN": [
+      "1939-2222",
+      "0096-3445"
+    ],
+    "issn-type": [
+      {
+        "value": "1939-2222",
+        "type": "electronic"
+      },
+      {
+        "value": "0096-3445",
+        "type": "print"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2003
+        ]
+      ]
+    }
+  }
+]

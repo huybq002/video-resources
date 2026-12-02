@@ -51,3 +51,10 @@ PCM pause_after_ms (0–1500) giữa beat để tạo nhịp; cue/word/scene đ�
 cùng nhau, không kéo giãn speech. Đây không phải bảo đảm giọng đã diễn đúng cảm xúc.
 Bản thử kịch tính ngay-mai-cai-gia dùng profile dramatic, chọn Thiện Minh từ metadata
 local “Nam · Bắc · Phong cách kể chuyện”; không thay giọng bản hài Adam bựa đã duyệt.
+
+
+Owner correction 2026-12-01: Thiện Minh (alias Anh Khôi) is blacklisted for future
+selection, including explicit CLI/summary names and normalized aliases. Blacklist
+in tiktok/voices.json overrides the older explicit-first rule. Historical audio is
+not rewritten. The breakup revision requests Ngọc Linh as an auditioned replacement;
+catalogue gender/style does not prove timbre, warmth or suitability by listening.

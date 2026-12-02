@@ -136,6 +136,23 @@ class BatchTests(unittest.TestCase):
         self.assertEqual(len(list(self.root.glob('trending/en/shorts/*/summary.json'))), 2)
         self.assertFalse((self.root / 'trending/en/tiktok/summary.json').exists())
 
+    def test_master_duration_follows_content_without_eight_minute_padding(self):
+        edition = self.series()
+        batch.stage(self.path, self.root, 'trending', 'en')
+        project = self.root / 'trending/en/youtube/project'
+        project.mkdir()
+        batch.write_json(project / 'summary.json', edition['summary'])
+        batch.write_json(project / 'voice.json', {'engine': 'edge-tts'})
+        for duration in (207500, 900000):
+            batch.write_json(project / 'timeline.json', {'language': 'en', 'durationMs': duration})
+            with patch.object(batch, 'verify', side_effect=RuntimeError('reached picture verification')):
+                with self.assertRaisesRegex(RuntimeError, 'reached picture verification'):
+                    batch.check(self.root, self.path, 'trending', 'en')
+        for duration in (0, 29999, float('inf'), float('nan'), True):
+            batch.write_json(project / 'timeline.json', {'language': 'en', 'durationMs': duration})
+            with self.assertRaisesRegex(ValueError, 'Batch narration'):
+                batch.check(self.root, self.path, 'trending', 'en')
+
     def test_series_cannot_drop_directing_requirements(self):
         edition=self.series()
         edition['summary'].pop('visual_style')

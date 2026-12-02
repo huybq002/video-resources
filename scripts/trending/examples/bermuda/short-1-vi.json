@@ -1,0 +1,89 @@
+{
+  "genre": "explainer",
+  "content_id": "bermuda-physics-evidence-2026-12-02",
+  "language": "vi",
+  "title": "Bermuda: bỏ đường tam giác, nhìn vào đại dương",
+  "caption": "Giải thích khoa học dựa trên NOAA, NCEI và nghiên cứu vật lý. Mọi bản đồ, tuyến tàu, thí nghiệm và tai nạn minh họa là mô hình nguyên gốc, không phải dữ liệu hành trình hay tái dựng một vụ mất tích. Giọng kể AI.",
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/bermudatri.html",
+    "https://www.ncei.noaa.gov/products/magnetic-declination",
+    "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html",
+    "https://oceanservice.noaa.gov/facts/roguewaves.html",
+    "https://doi.org/10.1119/1.1582187",
+    "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Ngọc Linh",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate maritime mechanisms, exposure and incident-specific evidence.",
+    "resolution": "The viewer distinguishes known hazards, conditional experiments and unproven explanations without assuming supernatural or universal natural causes.",
+    "voice_direction": "One restrained curious documentary storyteller. Measured punctuation and PCM pauses; no promised emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "Đường kẻ này có làm biển nguy hiểm hơn?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Trên bản đồ, người ta thường nối Florida, Bermuda và Puerto Rico thành một tam giác. Nhưng đây không phải vùng biển có ranh giới chính thức. Đường kẻ nổi tiếng ấy không phải một bức tường ngoài khơi.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bên trong và quanh vùng biển này, tàu thuyền cùng máy bay vẫn qua lại. Một nơi có nhiều chuyến đi cũng có nhiều cơ hội xảy ra sự cố. Chỉ đếm chuyện mất tích chưa cho biết mức nguy hiểm.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Hãy hình dung hai tuyến biển có cùng rủi ro cho mỗi chuyến. Tuyến có nhiều chuyến hơn vẫn có thể có nhiều tai nạn hơn. Đây là ví dụ về cách so sánh, không phải số liệu tai nạn Bermuda.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Theo cơ quan đại dương Mỹ, chưa có bằng chứng rằng những vụ mất tích bí ẩn ở đây thường xuyên hơn tại các vùng biển lớn, đông tàu khác. Điều đó không có nghĩa đại dương này an toàn tuyệt đối.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Muốn hiểu nguy hiểm thật, hãy bỏ đường tam giác đi một lúc. Một con tàu vẫn phải đối mặt với mây giông, sóng, dòng chảy và giới hạn của người điều khiển. Những yếu tố ấy có thể cùng xuất hiện.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bão nhiệt đới và cuồng phong đi qua khu vực này. Khi gió mạnh lên, mặt biển và tầm nhìn có thể đổi khác. Trước thời dự báo hiện đại, người đi biển còn ít thông tin để nhận ra điều đang tới.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Dưới mặt nước cũng có địa hình. Nhiều đảo và vùng nước nông ở Caribe tạo ra nguy cơ hàng hải. Mặt biển nhìn trống không có nghĩa phía dưới không có vật cản.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Gulf Stream là một dòng hải lưu mạnh, đưa nước ấm từ vịnh Mexico ra Đại Tây Dương. Hãy xem nó như một khối nước đang chuyển động, chứ không phải chiếc phễu hút mọi thứ xuống đáy.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Con tàu chạy trong khối nước đó. Hướng tàu đi so với nước và hướng nó thực sự dịch chuyển trên mặt đất có thể khác nhau. Trong mô hình này, dòng chảy làm đường đi bị lệch sang bên.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Dòng chảy cũng mang theo vật nổi. Một dấu vết trôi khỏi nơi gặp nạn khiến việc tìm kiếm phức tạp hơn. Nhưng không thể từ đó kết luận hải lưu đã xóa sạch bằng chứng của mọi vụ việc.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Còn chiếc la bàn? Bắc thật là hướng về cực Bắc địa lý. Kim la bàn phản ứng với từ trường tại vị trí của nó. Hai hướng này có thể tạo thành một góc, gọi là độ lệch từ.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Góc ấy thay đổi theo nơi chốn và thời gian, nên cần được tính khi đọc hướng. Nơi độ lệch bằng không chỉ là nơi hai hướng trùng nhau. Nó không làm kim quay loạn, và không phải quyền năng riêng của Bermuda.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Vậy phần nguy hiểm đã biết nằm ở đâu? Trong thời tiết, địa hình, dòng chảy và cách định hướng giữa chúng. Ta có thể nghiên cứu những yếu tố đó mà không cần biến đường kẻ trên bản đồ thành một lời nguyền.",
+      "pause_after_ms": 220
+    }
+  ],
+  "series": {
+    "id": "bermuda-physics",
+    "title": "Bermuda · Nguy hiểm thực tế",
+    "part": 1,
+    "total": 2
+  }
+}

@@ -257,7 +257,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         doc=doc.replace('</head>',override+'</head>',1)
     (project/'index.html').write_text(doc)
     (project/'shot-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n')
-    (project/'editorial-audit.json').write_text(json.dumps(audit(edit),ensure_ascii=False,indent=2)+'\n')
+    (project/'editorial-audit.json').write_text(json.dumps(audit(edit,project),ensure_ascii=False,indent=2)+'\n')
     for name,value in [('edit-plan.json',edit),('visual-bible.json',{'style_id':STYLE,'cast':cast,'sets':plan['direction']['sets'],'palettes':plan['direction']['palettes'],'script':plan['direction']['script'],'original_asset_manifest':manifest,'limitations':'Legacy actors use staged poses. Opt-in performance uses authored profile IK sampled at 30 Hz; no walk cycles, automatic story acting or phoneme alignment. Custom SVG performances remain independent.'}),('hyperframes.json',{'paths':{'assets':'assets','compositions':'compositions'}})]:
         (project/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     record(project,edit['direction'],['summary.json','timeline.json','voiceover.wav','index.html','shot-plan.json','edit-plan.json','visual-bible.json','assets/gsap.min.js']+[item['file'] for item in manifest])
