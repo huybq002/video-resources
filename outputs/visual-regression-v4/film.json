@@ -1,0 +1,790 @@
+{
+ "style": "B2",
+ "fps": 24,
+ "size": [
+  1920,
+  1080
+ ],
+ "duration": 12,
+ "cast": {
+  "hero": {
+   "shirt": "#d65b48",
+   "bottom": "shorts",
+   "bottomColor": "#334a70",
+   "hair": "#4a3024"
+  },
+  "partner": {
+   "shirt": "#508d86",
+   "bottom": "skirt",
+   "bottomColor": "#6a4b88",
+   "hairStyle": "long",
+   "hair": "#382e27",
+   "sandals": true
+  }
+ },
+ "places": {
+  "money": {
+   "sky": {
+    "top": "#a7d8f0",
+    "bottom": "#eef3e6",
+    "sun": [
+     1600,
+     160,
+     60
+    ]
+   },
+   "marks": {
+    "left": {
+     "x": 810,
+     "y": 920,
+     "s": 0.9,
+     "facing": 1
+    },
+    "right": {
+     "x": 1160,
+     "y": 920,
+     "s": 1.0,
+     "facing": -1
+    },
+    "center": {
+     "x": 980,
+     "y": 920,
+     "s": 1.0
+    }
+   },
+   "surfaces": {
+    "desk": {
+     "x": 1445,
+     "y": 718,
+     "w": 340
+    }
+   },
+   "far": [
+    {
+     "type": "room",
+     "wall": "#e8ddca",
+     "floor": "#b58b64",
+     "y": 730
+    },
+    {
+     "type": "window",
+     "x": 380,
+     "y": 190,
+     "w": 290,
+     "h": 290,
+     "glass": "#b8dce0"
+    },
+    {
+     "type": "picture",
+     "x": 815,
+     "y": 390,
+     "w": 150,
+     "h": 105
+    },
+    {
+     "type": "bookcase",
+     "x": 1300,
+     "y": 706,
+     "w": 330,
+     "h": 420
+    },
+    {
+     "type": "wall_clock",
+     "x": 1020,
+     "y": 280,
+     "r": 46
+    },
+    {
+     "type": "sunbeam",
+     "x": 390,
+     "y": 455,
+     "w": 230,
+     "h": 480,
+     "alpha": 0.14
+    }
+   ],
+   "mid": [
+    {
+     "type": "rug",
+     "x": 600,
+     "y": 1000,
+     "w": 740,
+     "h": 190,
+     "color": "#688c84"
+    },
+    {
+     "type": "desk",
+     "x": 1430,
+     "y": 740,
+     "w": 380,
+     "h": 120
+    },
+    {
+     "type": "desk_items",
+     "x": 1600,
+     "y": 698
+    },
+    {
+     "type": "plant",
+     "x": 390,
+     "y": 830,
+     "s": 1.0
+    }
+   ],
+   "near": [],
+   "ambient": [
+    {
+     "type": "curtain",
+     "x": 365,
+     "y": 172,
+     "w": 58,
+     "h": 305,
+     "color": "#af9f87",
+     "depth": "mid"
+    },
+    {
+     "type": "curtain",
+     "x": 640,
+     "y": 172,
+     "w": 56,
+     "h": 305,
+     "color": "#af9f87",
+     "phase": 1.4,
+     "depth": "mid"
+    },
+    {
+     "type": "glow",
+     "lights": [
+      [
+       1730,
+       638,
+       110
+      ]
+     ],
+     "color": "#ffe4a0",
+     "depth": "mid"
+    }
+   ],
+   "particles": [
+    {
+     "preset": "dust",
+     "number": 24,
+     "area": [
+      420,
+      400,
+      700,
+      450
+     ]
+    }
+   ],
+   "look": {
+    "grade": "warm",
+    "vignette": 0.22,
+    "light": [
+     0.27,
+     0.32,
+     0.1
+    ]
+   }
+  },
+  "mystery": {
+   "sky": {
+    "top": "#16224a",
+    "bottom": "#3a3f6b",
+    "stars": true,
+    "moon": [
+     1500,
+     170,
+     46
+    ]
+   },
+   "far": [
+    {
+     "type": "hills",
+     "y": 660,
+     "amp": 90,
+     "color": "#2e3a5a"
+    },
+    {
+     "type": "hills",
+     "y": 740,
+     "amp": 50,
+     "color": "#38456a"
+    }
+   ],
+   "mid": [
+    {
+     "type": "ground",
+     "y": 820,
+     "color": "#4a4a5e"
+    },
+    {
+     "type": "house",
+     "x": 1220,
+     "y": 830,
+     "w": 420,
+     "h": 260,
+     "wall": "#8a8278",
+     "roof": "#5a3a3a",
+     "window": "#ffd77a",
+     "door": "#ffcf6a"
+    },
+    {
+     "type": "gate",
+     "x": 300,
+     "y": 880,
+     "w": 320
+    },
+    {
+     "type": "fence",
+     "x0": 640,
+     "x1": 1180,
+     "y": 870
+    }
+   ],
+   "near": [
+    {
+     "type": "grass",
+     "y": 950,
+     "density": 0.35
+    }
+   ],
+   "ambient": [
+    {
+     "type": "glow",
+     "lights": [
+      [
+       1360,
+       680,
+       260
+      ],
+      [
+       1580,
+       690,
+       160
+      ]
+     ],
+     "color": "#ffcf6a",
+     "depth": "mid"
+    }
+   ],
+   "particles": [
+    {
+     "preset": "fireflies",
+     "number": 40
+    }
+   ],
+   "look": {
+    "grade": "night",
+    "vignette": 0.55,
+    "light": [
+     0.75,
+     0.62,
+     0.16
+    ]
+   }
+  },
+  "relationships": {
+   "sky": {
+    "top": "#637088",
+    "bottom": "#e8bd93",
+    "sun": [
+     430,
+     630,
+     68
+    ],
+    "sunColor": "#f8d79e"
+   },
+   "far": [
+    {
+     "type": "hills",
+     "y": 670,
+     "amp": 55,
+     "color": "#8a9a89"
+    },
+    {
+     "type": "townhouse",
+     "x": 1370,
+     "y": 850,
+     "w": 460,
+     "h": 460,
+     "wall": "#c7b294",
+     "roof": "#7a635b",
+     "door": "#667564",
+     "glass": "#e7c78c"
+    }
+   ],
+   "mid": [
+    {
+     "type": "paving",
+     "y": 830,
+     "color": "#bcb5a4"
+    },
+    {
+     "type": "courtyard_wall",
+     "x": 0,
+     "y": 850,
+     "w": 540,
+     "h": 195
+    },
+    {
+     "type": "courtyard_wall",
+     "x": 1330,
+     "y": 850,
+     "w": 590,
+     "h": 195
+    },
+    {
+     "type": "gate",
+     "x": 1350,
+     "y": 880,
+     "w": 250
+    },
+    {
+     "type": "gardenbed",
+     "x": 60,
+     "y": 900,
+     "w": 430,
+     "h": 105,
+     "flower": "#d8b5a0"
+    },
+    {
+     "type": "gardenbed",
+     "x": 1480,
+     "y": 905,
+     "w": 410,
+     "h": 110,
+     "flower": "#cbb991"
+    }
+   ],
+   "near": [
+    {
+     "type": "grass",
+     "y": 1030,
+     "density": 0.1,
+     "color": "#8d9b70",
+     "dark": "#6c7e58"
+    }
+   ],
+   "ambient": [
+    {
+     "type": "clouds",
+     "n": 2,
+     "color": "#d8c5b6",
+     "y": 85
+    },
+    {
+     "type": "birds",
+     "n": 2,
+     "every": 12,
+     "y": 180
+    },
+    {
+     "type": "foliage",
+     "x": 625,
+     "y": 850,
+     "s": 0.92,
+     "color": "#748a64",
+     "depth": "mid"
+    },
+    {
+     "type": "foliage",
+     "x": 1320,
+     "y": 850,
+     "s": 0.85,
+     "color": "#6d8461",
+     "seed": 92,
+     "depth": "mid"
+    },
+    {
+     "type": "glow",
+     "lights": [
+      [
+       1440,
+       685,
+       125
+      ],
+      [
+       1630,
+       660,
+       90
+      ]
+     ],
+     "color": "#ffd18b",
+     "depth": "mid"
+    }
+   ],
+   "particles": [
+    {
+     "preset": "fireflies",
+     "number": 12,
+     "area": [
+      80,
+      620,
+      1760,
+      360
+     ]
+    }
+   ],
+   "look": {
+    "grade": "warm",
+    "vignette": 0.25,
+    "light": [
+     0.24,
+     0.7,
+     0.12
+    ]
+   }
+  },
+  "psychology": {
+   "sky": {
+    "top": "#e8e6dd",
+    "bottom": "#f5f1e6"
+   },
+   "far": [
+    {
+     "type": "ground",
+     "y": 900,
+     "color": "#ded9cd"
+    }
+   ],
+   "visual_mode": "minimal",
+   "visual_reason": "An abstract decision with two people alone on a stage"
+  }
+ },
+ "scenes": [
+  {
+   "id": "money",
+   "place": "money",
+   "t0": 0,
+   "t1": 3,
+   "cast": {
+    "hero": {
+     "x": 750,
+     "y": 930,
+     "s": 0.9,
+     "facing": 1
+    },
+    "partner": {
+     "x": 1190,
+     "y": 930,
+     "s": 1.05,
+     "facing": -1
+    }
+   },
+   "actions": [
+    {
+     "who": "hero",
+     "verb": "point",
+     "t0": 0.1,
+     "t1": 2.9
+    },
+    {
+     "who": "partner",
+     "verb": "look",
+     "t0": 0.1,
+     "t1": 2.9
+    }
+   ],
+   "props": [],
+   "spills": [],
+   "hangers": [],
+   "ambient": [],
+   "particles": []
+  },
+  {
+   "id": "mystery",
+   "place": "mystery",
+   "t0": 3,
+   "t1": 6,
+   "cast": {
+    "hero": {
+     "x": 750,
+     "y": 930,
+     "s": 0.9,
+     "facing": 1
+    },
+    "partner": {
+     "x": 1190,
+     "y": 930,
+     "s": 1.05,
+     "facing": -1
+    }
+   },
+   "actions": [
+    {
+     "who": "hero",
+     "verb": "walk",
+     "t0": 3.1,
+     "t1": 5.9,
+     "to": [
+      870,
+      930
+     ]
+    },
+    {
+     "who": "partner",
+     "verb": "run",
+     "t0": 3.1,
+     "t1": 5.9,
+     "to": [
+      1070,
+      930
+     ]
+    }
+   ],
+   "props": [],
+   "spills": [],
+   "hangers": [],
+   "ambient": [],
+   "particles": []
+  },
+  {
+   "id": "relationships",
+   "place": "relationships",
+   "t0": 6,
+   "t1": 9,
+   "cast": {
+    "hero": {
+     "x": 870,
+     "y": 930,
+     "s": 0.9,
+     "facing": 1
+    },
+    "partner": {
+     "x": 1080,
+     "y": 930,
+     "s": 1.05,
+     "facing": -1
+    }
+   },
+   "actions": [
+    {
+     "who": "hero",
+     "verb": "give",
+     "t0": 6.1,
+     "t1": 8.9
+    },
+    {
+     "who": "partner",
+     "verb": "take",
+     "t0": 6.1,
+     "t1": 8.9
+    }
+   ],
+   "props": [
+    {
+     "id": "bag",
+     "prop": "bag",
+     "x": 975,
+     "y": 800,
+     "s": 0.48,
+     "held": [
+      {
+       "who": "hero",
+       "t0": 6,
+       "t1": 7.5
+      },
+      {
+       "who": "partner",
+       "t0": 7.5,
+       "t1": 9
+      }
+     ]
+    }
+   ],
+   "spills": [],
+   "hangers": [],
+   "ambient": [],
+   "particles": [],
+   "transfers": [
+    {
+     "prop": "bag",
+     "from": "hero",
+     "to": "partner",
+     "t0": 6.2,
+     "contact": 7.5,
+     "t1": 8.7,
+     "point": [
+      975,
+      710
+     ]
+    }
+   ],
+   "attention": [
+    {
+     "who": "hero",
+     "target": "bag",
+     "t0": 6.1,
+     "t1": 8.8
+    },
+    {
+     "who": "partner",
+     "target": "bag",
+     "t0": 6.1,
+     "t1": 8.8
+    }
+   ]
+  },
+  {
+   "id": "psychology",
+   "place": "psychology",
+   "t0": 9,
+   "t1": 12,
+   "cast": {
+    "hero": {
+     "x": 750,
+     "y": 930,
+     "s": 0.9,
+     "facing": 1
+    },
+    "partner": {
+     "x": 1190,
+     "y": 930,
+     "s": 1.05,
+     "facing": -1
+    }
+   },
+   "actions": [
+    {
+     "who": "hero",
+     "verb": "wave",
+     "t0": 9.1,
+     "t1": 11.9
+    },
+    {
+     "who": "partner",
+     "verb": "crossArms",
+     "t0": 9.1,
+     "t1": 11.9
+    }
+   ],
+   "props": [],
+   "spills": [],
+   "hangers": [],
+   "ambient": [],
+   "particles": []
+  }
+ ],
+ "shots": [
+  {
+   "scene": "money",
+   "t0": 0,
+   "t1": 3,
+   "kind": "two",
+   "cam": {
+    "z": [
+     1.8,
+     1.8
+    ],
+    "c": [
+     [
+      980,
+      745
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "mystery",
+   "t0": 3,
+   "t1": 6,
+   "kind": "two",
+   "cam": {
+    "z": [
+     1.8,
+     1.8
+    ],
+    "c": [
+     [
+      980,
+      745
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "relationships",
+   "t0": 6,
+   "t1": 7.9,
+   "kind": "two",
+   "cam": {
+    "z": [
+     1.8,
+     1.8
+    ],
+    "c": [
+     [
+      980,
+      745
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "relationships",
+   "t0": 7.9,
+   "t1": 8.5,
+   "kind": "close",
+   "hide": [
+    "partner"
+   ],
+   "cam": {
+    "z": [
+     3,
+     3
+    ],
+    "c": [
+     [
+      870,
+      700
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "relationships",
+   "t0": 8.5,
+   "t1": 9,
+   "kind": "two",
+   "cam": {
+    "z": [
+     1.8,
+     1.8
+    ],
+    "c": [
+     [
+      980,
+      745
+     ]
+    ]
+   }
+  },
+  {
+   "scene": "psychology",
+   "t0": 9,
+   "t1": 12,
+   "kind": "two",
+   "cam": {
+    "z": [
+     1.8,
+     1.8
+    ],
+    "c": [
+     [
+      980,
+      745
+     ]
+    ]
+   }
+  }
+ ],
+ "captions": [],
+ "cards": [],
+ "words": [],
+ "events": [],
+ "models": {},
+ "theme": {
+  "size": 44
+ }
+}
