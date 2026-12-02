@@ -1,0 +1,169 @@
+{
+ "id": "the-hum-en",
+ "title": "The Hum: The Sound Only Some People Hear",
+ "lang": "en",
+ "style": "B3",
+ "idea": "Explainer on the mysterious low hum: two main suspects, machines and the ear, and why it is still unsolved.",
+ "topic": "mystery",
+ "keyword": "the hum mystery explained",
+ "format": "character",
+ "duration_min": 1.2,
+ "mood": "mystery",
+ "narrator": {
+  "name": "Narrator",
+  "gender": "female"
+ },
+ "cast": [
+  {
+   "id": "dana",
+   "name": "Dana",
+   "gender": "female",
+   "look": "woman in a yellow cardigan, short curly hair, tired eyes"
+  },
+  {
+   "id": "omar",
+   "name": "Omar",
+   "gender": "male",
+   "look": "her neighbour, blue shirt, short dark hair, always holding a mug"
+  },
+  {
+   "id": "lin",
+   "name": "Doctor Lin",
+   "gender": "female",
+   "look": "ear doctor, white coat, long dark hair, a small penlight"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The sound",
+   "place": "A quiet kitchen at midnight, a humming fridge and a dark window",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Some people hear a hum that no one else can.",
+     "emote": "think"
+    },
+    {
+     "who": "dana",
+     "t": "Do you hear that? Low. Never stops.",
+     "emote": "worry"
+    },
+    {
+     "who": "omar",
+     "t": "I hear nothing, Dana. Maybe the fridge.",
+     "emote": "doubt"
+    },
+    {
+     "who": "narrator",
+     "t": "Reports of a steady low hum go back decades, in towns around the world.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Suspect one: machines",
+   "place": "A town street at night, one streetlamp and a distant factory",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "omar",
+     "t": "Could it be that factory?",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "That's the first suspect. Machines and pipes make deep sound that carries for miles.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "But it's worst at night, and almost gone by noon.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Low sound slips through walls too, so closing a window doesn't always help.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "At night traffic fades, so a faint low rumble stands out.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Suspect two: the ear",
+   "place": "A small clinic room with a hearing chart on the wall",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The second suspect is the listener.",
+     "emote": "think"
+    },
+    {
+     "who": "lin",
+     "t": "Sometimes the ear or brain makes a faint tone itself. Tinnitus is one example.",
+     "emote": "calm"
+    },
+    {
+     "who": "lin",
+     "t": "First we test the hearing. Then we look for sources outside.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "So it's all in my head?",
+     "emote": "sad"
+    },
+    {
+     "who": "lin",
+     "t": "Not imagined. Real to you. Just not always outside.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Researchers have never found one cause for every hum case.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Still open",
+   "place": "The same quiet kitchen at midnight, the dark window behind them",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "So the honest answer: several sources, and a few cases still open.",
+     "emote": "calm"
+    },
+    {
+     "who": "omar",
+     "t": "Tonight, let's listen together.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "Okay. Quietly.",
+     "emote": "relief"
+    },
+    {
+     "who": "narrator",
+     "t": "Have you ever heard a sound that nobody else could?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "id": "art-of-war-en",
+ "title": "The Art of War in 75 Seconds",
+ "lang": "en",
+ "style": "B2",
+ "idea": "Five-idea summary of Sun Tzu's Art of War, acted by a young commander and her old adviser.",
+ "topic": "book summary",
+ "keyword": "art of war summary",
+ "format": "explainer",
+ "duration_min": 1.25,
+ "mood": "tense",
+ "narrator": {
+  "name": "Narrator",
+  "gender": "male"
+ },
+ "cast": [
+  {
+   "id": "mara",
+   "name": "Mara",
+   "gender": "female",
+   "look": "young commander, red tunic, hair in a bun, a rolled map under one arm"
+  },
+  {
+   "id": "tavo",
+   "name": "Tavo",
+   "gender": "male",
+   "look": "old adviser, bald, grey beard, green robe, a walking stick"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The best win",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The Art of War is twenty-five centuries old.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "And its best advice is how to avoid the fight.",
+     "emote": "surprise"
+    },
+    {
+     "who": "mara",
+     "t": "Tavo, their camp is twice our size. We attack at dawn?",
+     "emote": "worry"
+    },
+    {
+     "who": "tavo",
+     "t": "Chapter three. The best win is the one without a battle.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Sun Tzu wrote that true skill is breaking the enemy's will without fighting.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Know both sides",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "tavo",
+     "t": "First, know yourself. Then know them.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "We have good archers. Few horses. Tired legs.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Know your strengths and your weak points, then learn theirs. That's how you stop guessing.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Their scouts say they are short on grain.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "So we don't charge. We wait.",
+     "emote": "relief"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Be like water",
+   "place": "A river bank at dawn, tall reeds and a narrow stone ford",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Next idea: be like water.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Water leaves the high ground and runs to the low. It takes the shape of the land.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Don't repeat one plan. Fit each moment, and the enemy can't predict you.",
+     "emote": "think"
+    },
+    {
+     "who": "mara",
+     "t": "Then we cross at the ford, not the bridge.",
+     "emote": "excited"
+    },
+    {
+     "who": "tavo",
+     "t": "Good. They will be watching the bridge.",
+     "emote": "proud"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Won before the fight",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The enemy marched home without a single arrow loosed.",
+     "emote": "relief"
+    },
+    {
+     "who": "mara",
+     "t": "We won, and no one fell.",
+     "emote": "joy"
+    },
+    {
+     "who": "tavo",
+     "t": "The plan won first. The field only agreed.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Which of your own battles could you win by not fighting?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

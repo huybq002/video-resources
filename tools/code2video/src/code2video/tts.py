@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import shutil
 import subprocess
 import tempfile
@@ -156,7 +157,7 @@ class EdgeTTSAdapter:
                 tried.append(voice)
                 for attempt in range(4):
                     try:
-                        asyncio.run(edge_tts.Communicate(text, voice, **pro).save(str(mp3)))
+                        asyncio.run(edge_tts.Communicate(text, voice, **pro, **({'proxy': os.environ['HTTPS_PROXY']} if os.environ.get('HTTPS_PROXY') else {})).save(str(mp3)))
                         break
                     except Exception:
                         if attempt == 1 and pro: pro = {}                 # a rejected prosody value: read it plainly

@@ -1,0 +1,163 @@
+{
+ "id": "art-of-war-vi",
+ "title": "Binh Pháp Tôn Tử trong 75 giây",
+ "lang": "vi",
+ "style": "B2",
+ "idea": "Tóm tắt Binh Pháp Tôn Tử qua một nữ chỉ huy trẻ và cố vấn già.",
+ "topic": "tóm tắt sách",
+ "keyword": "binh phap ton tu tom tat",
+ "format": "explainer",
+ "duration_min": 1.25,
+ "mood": "tense",
+ "narrator": {
+  "name": "Người kể",
+  "gender": "male"
+ },
+ "cast": [
+  {
+   "id": "mara",
+   "name": "Mara",
+   "gender": "female",
+   "look": "young commander, red tunic, hair in a bun, a rolled map under one arm"
+  },
+  {
+   "id": "tavo",
+   "name": "Tavo",
+   "gender": "male",
+   "look": "old adviser, bald, grey beard, green robe, a walking stick"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Chiến thắng tốt nhất",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Binh Pháp Tôn Tử đã hai mươi lăm thế kỷ tuổi.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Mà lời khuyên hay nhất của nó lại là cách tránh một trận đánh.",
+     "emote": "surprise"
+    },
+    {
+     "who": "mara",
+     "t": "Tavo, trại địch đông gấp đôi mình. Sáng mai ta đánh chứ?",
+     "emote": "worry"
+    },
+    {
+     "who": "tavo",
+     "t": "Chương ba. Thắng giỏi nhất là thắng mà không phải đánh.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Tôn Tử viết rằng tài thật sự là bẻ gãy ý chí kẻ thù mà không cần giao chiến.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Biết người biết ta",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "tavo",
+     "t": "Trước hết, biết mình. Rồi mới biết người.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Ta có cung thủ giỏi. Ít ngựa. Quân thì mệt.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Biết điểm mạnh, điểm yếu của mình, rồi tìm hiểu của đối phương. Thế là hết phải đoán mò.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Trinh sát báo là bên kia sắp hết lương.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Vậy ta không xông lên. Ta chờ.",
+     "emote": "relief"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Mềm như nước",
+   "place": "A river bank at dawn, tall reeds and a narrow stone ford",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Ý tiếp theo: hãy như nước.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Nước rời chỗ cao, chảy về chỗ thấp. Địa hình thế nào, nước theo hình thế ấy.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Đừng lặp lại một kế. Hợp với từng lúc, thì kẻ địch không đoán được mình.",
+     "emote": "think"
+    },
+    {
+     "who": "mara",
+     "t": "Vậy ta qua bãi cạn, không qua cầu.",
+     "emote": "excited"
+    },
+    {
+     "who": "tavo",
+     "t": "Tốt. Bên kia sẽ dán mắt vào cây cầu.",
+     "emote": "proud"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Thắng trước khi đánh",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Quân địch kéo về mà không một mũi tên nào được bắn.",
+     "emote": "relief"
+    },
+    {
+     "who": "mara",
+     "t": "Ta thắng rồi, mà không ai ngã xuống.",
+     "emote": "joy"
+    },
+    {
+     "who": "tavo",
+     "t": "Kế sách thắng trước. Chiến trường chỉ gật đầu thôi.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Trận nào của bạn có thể thắng mà không cần đánh?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

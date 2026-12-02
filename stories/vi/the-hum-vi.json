@@ -1,0 +1,169 @@
+{
+ "id": "the-hum-vi",
+ "title": "Tiếng ù bí ẩn: âm thanh chỉ vài người nghe thấy",
+ "lang": "vi",
+ "style": "B3",
+ "idea": "Giải thích tiếng ù trầm bí ẩn: hai nghi phạm chính, máy móc và đôi tai, và vì sao vẫn chưa có lời giải.",
+ "topic": "bí ẩn",
+ "keyword": "tieng u bi an giai thich",
+ "format": "character",
+ "duration_min": 1.2,
+ "mood": "mystery",
+ "narrator": {
+  "name": "Người kể",
+  "gender": "female"
+ },
+ "cast": [
+  {
+   "id": "dana",
+   "name": "Dana",
+   "gender": "female",
+   "look": "woman in a yellow cardigan, short curly hair, tired eyes"
+  },
+  {
+   "id": "omar",
+   "name": "Omar",
+   "gender": "male",
+   "look": "her neighbour, blue shirt, short dark hair, always holding a mug"
+  },
+  {
+   "id": "lin",
+   "name": "Doctor Lin",
+   "gender": "female",
+   "look": "ear doctor, white coat, long dark hair, a small penlight"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Âm thanh lạ",
+   "place": "A quiet kitchen at midnight, a humming fridge and a dark window",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Có người nghe thấy một tiếng ù mà không ai khác nghe được.",
+     "emote": "think"
+    },
+    {
+     "who": "dana",
+     "t": "Anh nghe không? Trầm trầm. Không ngừng.",
+     "emote": "worry"
+    },
+    {
+     "who": "omar",
+     "t": "Anh có nghe gì đâu, Dana. Chắc cái tủ lạnh.",
+     "emote": "doubt"
+    },
+    {
+     "who": "narrator",
+     "t": "Những báo cáo về một tiếng ù trầm đều đều có từ hàng chục năm nay, ở nhiều thị trấn trên thế giới.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Nghi phạm một: máy móc",
+   "place": "A town street at night, one streetlamp and a distant factory",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "omar",
+     "t": "Hay là tại cái nhà máy kia?",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Đó là nghi phạm đầu tiên. Máy móc và đường ống tạo ra âm trầm, truyền đi hàng cây số.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "Nhưng tiếng ù to nhất ban đêm, đến trưa gần như hết.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Âm trầm còn xuyên qua cả tường, nên đóng cửa sổ cũng chưa chắc đã hết.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ban đêm xe cộ thưa dần, nên một tiếng rì trầm yếu ớt cũng nổi lên.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Nghi phạm hai: đôi tai",
+   "place": "A small clinic room with a hearing chart on the wall",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Nghi phạm thứ hai chính là người nghe.",
+     "emote": "think"
+    },
+    {
+     "who": "lin",
+     "t": "Đôi khi tai hoặc não tự tạo ra một âm yếu. Ù tai là một ví dụ.",
+     "emote": "calm"
+    },
+    {
+     "who": "lin",
+     "t": "Trước hết ta kiểm tra thính lực. Sau đó mới tìm nguồn bên ngoài.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "Vậy là do tôi tưởng tượng hả?",
+     "emote": "sad"
+    },
+    {
+     "who": "lin",
+     "t": "Không phải tưởng tượng. Thật với chị. Chỉ là không phải lúc nào cũng có ở bên ngoài.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Các nhà nghiên cứu chưa tìm ra một nguyên nhân chung cho mọi trường hợp.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Vẫn còn bỏ ngỏ",
+   "place": "The same quiet kitchen at midnight, the dark window behind them",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Vậy câu trả lời trung thực là: nhiều nguồn, và vài trường hợp vẫn chưa có lời giải.",
+     "emote": "calm"
+    },
+    {
+     "who": "omar",
+     "t": "Tối nay mình cùng lắng nghe nhé.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "Ừ. Khẽ thôi.",
+     "emote": "relief"
+    },
+    {
+     "who": "narrator",
+     "t": "Bạn đã bao giờ nghe một âm thanh mà không ai khác nghe được chưa?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}
