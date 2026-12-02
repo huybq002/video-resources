@@ -14,6 +14,25 @@ Read this file instead of exploring the repo. The overview below dates from 2026
 
 The remaining sections describe the older pipeline where they differ from these corrections.
 
+## Book-summary workflow (2026-11-27)
+The same workflow now offers `genre=book-summary` (default, including schedule) or
+`genre=storytelling` (Vietnamese fiction: situational comedy or speculative drama). The router is
+`.github/prompts/tiktok.md`, registry `tiktok/genres.json`, first story script/shot plan
+`tiktok/examples/san-sale.json`; see `tiktok/README.md`. Storytelling authors full-frame
+HyperFrames character animation with its own prompt; the book composer rejects this genre.
+Both modes share VieNeu prepare/render/delivery and outputs/books/current/ artifacts.
+format=youtube supports native 1920×1080 book editions (8–12 minutes); default TikTok
+is 1080×1920. render invokes scripts/books/score.py for original music ducked under
+speech, preserving approved narration. All video alternatives carry the same mix.
+The four-part Nhà giả kim and continuous YouTube scripts live in books/examples/nha-gia-kim/.
+Hoàng tử bé adds a second four-part/continuous edition in books/examples/hoang-tu-be/,
+with prince_scenes.py and split_series.py. voices.py selects local voices by script tone
+when no explicit voice is supplied, and writes voice.json; see tiktok/references/vieneu-voices.md.
+Cloud v4 catalogue names are distinct from the local v3turbo engine used by this job.
+`.github/workflows/book-summary.yml` is an independent Vietnamese TikTok pipeline using native 1080x1920 HyperFrames and VieNeu v3turbo exclusively. See `books/README.md`. Hezb Stories fiction-only/three-lane/16:9 constraints do not apply: real book titles/authors and sourced original summaries are intentional. Results are workflow artifacts for manual review, without social upload or commits.
+`scripts/books/video.py render` also invokes `delivery.py` to export standalone MP3, MP4/MP3 and WebM/Opus alternatives with a checked delivery manifest; the workflow rechecks it independently. `scenic.py` handles character acting and `exterior.py` contains layered exterior sets for the example. Update these tools and the job prompt when improving the example; picture-only revisions must reuse approved narration.
+Book videos show book/author, series part, story headings and narration captions. Do not burn in voice/tool/AI labels, generic slogans, beat counters or production footers; keep disclosure/spoiler notices in the publishing caption.
+
 ## What this is
 Automation for a YouTube channel ("Hezb Stories", English, US/UK/AU market): animated stick-figure short films about decisions and their cost (money, psychology, invented mysteries). A nightly GitHub job researches the market, writes a story, voices it, directs and renders the picture in both 16:9 and 9:16 with the pinned kaomei/stickman-video-director runtime (one of its visual styles), and prepares a publishing pack. The owner only reviews and posts. Owner works in Vietnamese; narration language comes from `channel.json` (`lang`, now `en`).
 
@@ -79,3 +98,189 @@ Fixed 2026-11-09: a seat facing away from the camera (back-wall desk, audience r
 
 ## Recent history (git log is the source of truth)
 Scene logic (actions bring objects) → film devices (look, spot, angle, POV, graph, clock) → extras → hero stands out → spoken-voice lint, short-film craft lint, `_cinematic_pass`, lying-pose fix → autofill (picture follows words), 4 new room styles + surface clutter, lint gate in verify_bundle/run_pipeline (uncommitted as of 2026-11-09).
+
+## Books/story retention update (2026-11-28)
+Independent book/story pipeline now supports storytelling categories situational-comedy
+and speculative-drama. See tiktok/references/audience-retention.md (primary sources and
+limits). Newly authored editions opt into summary.retention.version=1; prepare inserts
+per-beat pause_after_ms and a measured ending hold, updating cue/word/scene times without
+speed changes. render/verify gate contiguous actual edit-plan.json coverage, hook,
+cutaways, excessive shot length/repetition and a resolved story closing. Legacy approved
+outputs are not regenerated. scripts/books/compose.py supports visual-plan beats with
+multiple weighted scenic shots; storytelling/emotional_cartoon.py is a separate authored
+future-self family drama. Its profile chooses local Thiện Minh; old Adam bựa comedy stays
+intact. Local v3turbo ignores style/emotion parameters; delivery direction is punctuation,
+voice reference and explicit PCM pauses, not promised per-line emotional acting.
+
+## Bottom captions / YouTube references (2026-11-29, owner correction)
+Narration captions must be at the bottom, not in the middle. caption_layout.py is
+shared by all book/story composers: portrait bottom=220px, landscape bottom=70px.
+Only narration captions opt out of HyperFrames' conservative central social-safe
+band; in-story text keeps ordinary layout validation. This supersedes the earlier
+central-caption suggestion. Picture/caption revisions preserve approved narration.
+YouTube primary examples, timestamp observations, sampling limits and directing
+lessons: tiktok/references/youtube-storytelling-2026-11-29.md. The emotional cartoon
+adds authored warn/alarm/weary/regret/listen poses, wrist-attached phone at the ear,
+intentional gestures and staggered blinking; these are examples, not an automatic
+copy of reference styles. Retention improvement still requires real posting analytics.
+
+## Daily bilingual batch (owner decision 2026-11-29)
+
+`.github/workflows/daily-bilingual.yml` replaces scheduled book-summary/night production
+with one 00:00 Vietnam run: ONE book/arc + ONE trending topic, each vi/en × native
+9:16/16:9 = eight videos. Older book-summary.yml/night-job.yml are manual-only.
+Research `.github/prompts/daily-plan.md` writes shared plan/four localized scripts;
+four workers follow daily-render.md, each producing two aspect editions with identical
+measured narration. vi uses local VieNeu v3turbo, en uses existing online Edge TTS.
+Trending pillars ONLY behavioral-psychology through original fictional storytelling and
+phenomena-explained (new sourced `explainer` genre). Prefer alternating pillars; actual
+recent demand evidence controls selection. No unverified trend claims or fake metrics.
+`scripts/books/batch.py` validates plan/scripts, stages eight editions, reuses narration,
+and independently verifies video/delivery and plan identity for all eight outputs.
+Batch landscape shares the short script (30–180s); legacy manual book YouTube may
+remain 8–12 minutes. Outputs `outputs/daily/`, artifacts only, manual review/posting,
+no auto commits/releases. No cross-day queue/dedup yet. Default-branch merge is needed
+for schedule activation; configuration is not evidence of a rendered batch.
+
+### Pre-task YouTube market research (2026-11-29)
+
+Daily workflow now gates plan on a separate market job. It explicitly reads pinned
+project-local youtube-agent-skill modules yt-viral/yt-script/yt-package/yt-seo from
+Jakeschincariol (MIT; .claude/skills/youtube-agent.lock.json records SHA and file hashes).
+`market.py rank` validates fresh vi/en evidence, >=2 channels × >=4 comparable videos,
+>=2 book / >=3 trending candidates, sourced claims and original/licensed asset briefs;
+it runs actual upstream swipe.py and writes outliers + research/tasks/{book,trending}.
+Planner binds selected IDs/pillar and research_sha256, runs hook/title tools, and hands
+resource briefs to render. `market.py verify-plan` blocks selection/hash drift before
+staging and at final verification. Outputs outputs/daily/research/, artifact daily-market-*.
+No fabricated metrics or competitor footage reuse; thin public access fails honestly.
+Repo .claude/youtube/voice.md is an editorial profile, not inferred channel analytics.
+Owner-authorized autonomous preparation overrides upstream interactive approval prompts;
+manual posting remains required. No yt-plan weekly quota or global profile mutation.
+
+### Rover reference and trending long master (owner correction 2026-11-29)
+
+Owner wants Rover Explains-style visual/storytelling grammar for trending, with long
+16:9 videos and multiple small native 9:16 parts. Study: 481 sampled frames, 17 sheets
+from two public videos; read tiktok/references/rover-explains-study-2026-11-29.md and
+trending-visual-direction.md. No verified knowledge of Rover's tools/AI/voice pipeline.
+Use original full-bodied expressive 2D cutout designs, detailed layered settings,
+palette/light states, purposeful framing/cuts and causal explanations; third-person
+narration allowed. Do not copy Marvel characters/scripts/assets. Two topic pillars stay.
+Trending plan edition_mode=longform-with-shorts: youtube master target 8–12min, shorts
+with contiguous half-open beat ranges + full local summaries covering all narration.
+Books retain dual-short editions. Count is variable, not always eight videos.
+batch.py stage/split-narration/verify handles staged short projects, exact PCM excerpts,
+retimed cues and silent end holds; assemble_editions now preserves summary.language.
+No new end-to-end video/retention claim from reference research. Latest checkout has
+NO .github/workflows/daily-bilingual.yml; earlier schedule documentation is historical.
+Do not claim schedule activation or restore the deleted workflow without task scope.
+
+
+### Original trending cutout compiler (2026-11-30)
+
+`scripts/trending/compose.py` now consumes an authored per-edition weighted shot plan
+against prepared summary/timeline/voiceover. It draws native 16:9/9:16 original compact
+cutout characters, seven expressions, five poses with attached phone, room/lab/street
+sets, three palette/light states, wide/medium/close/reverse/insert/diagram cuts, verbatim
+bottom captions and deterministic GSAP. It preserves audio, emits actual edit-plan and
+asset-hashed visual-bible, and runs retention gates. Read scripts/trending/README.md.
+Custom native SVG assets with provenance are required for concepts the library cannot
+show; presets are not a universal visual explanation. Current rig has front/three-quarter/
+back, hard cuts and simple gestures; no profile/walk/seated rig, dissolves or phoneme sync.
+Daily planner/render prompts call this compiler; local part plans use local beat indices.
+`preview.py` is silent illustration only. Browser smoke tests use explicitly synthetic
+fixtures, not production narration or completed videos. No workflow restored or schedule
+activation claimed. Existing book composers remain independent.
+
+
+### Seven directing criteria are mandatory (2026-11-30)
+
+New trending summaries carry visual_style=layered-cutout-explainer-v1. Their per-edition
+shot plans require direction.version=1; see scripts/trending/criteria.md. direction.py
+preflights script/claim mapping, original set continuity/layers, semantic palettes,
+source/direction/intensity of lighting, motivated camera/axis, acting phases and gaze,
+and transition reasons. compose.py now renders three pose/expression/gaze phases with
+persistent held props, six poses including phone-to-ear, actual directional light,
+custom set colors, motivated camera travel/push, and cut/dissolve/wipe transitions.
+Soft blends preserve outgoing picture and cue timing. Metadata is not semantic approval.
+The previous five-pose/hard-cut-only limitations above are superseded; profile/walk/
+seated rigs, skeletal interpolation and phoneme sync remain unavailable.
+Compiled direction-check.json hashes source/audio/timing/HTML/assets; video.py render
+and verify block missing/stale receipts for marked productions. review_edits.py also
+extracts actual phase/transition images via review_direction.py, and final batch verify
+requires these images to match the video/receipt. Workers must view them and assess
+facts/story/acting; extraction alone is not approval. Complete original short fictional
+vi/en example: scripts/trending/examples/call-back/. demo.py explicitly creates silent
+synthetic browser fixtures only, never production speech or trend evidence. No workflow
+restored. Preserve approved book narration/pictures unless separately requested.
+
+Longform batch validation also requires the visual_style marker on every master/part
+and factual/behavioral-mechanism sources. Dropping the marker cannot bypass the new
+render checks. The synthetic fictional demo is intentionally outside daily market
+selection and has no scientific claims. Current short demo previews are 34s at 8fps
+without audio; neither they nor the fixture WAVs are production narration.
+
+## Owner rejected generic trending scenes (2026-12-01)
+
+The first notification-attention production passed technical checks but repeated one
+room and rest/think/open. It is rejected; see reports/2026-12-01-director-rejection.md.
+criteria.md/daily-render.md now require an explicit viewer/director revision loop,
+recent-output comparison and chronological encoded action review. compose emits a
+non-approving editorial-audit.json; counts/IDs never establish novelty. Authored custom
+SVG motion is supported by motion.py and reviewed at object start/middle/end/contact.
+episodes/notification_attention.py is a bespoke revision preserving the real vi/en
+narration, not a universal topic template or a new automatic profile/seated rig.
+Optional phrase_layout captions are measured two-line wrapping, still estimated timing.
+Do not claim listening, perfect artistic quality or retention from these checks.
+Native picture revision now exists locally in outputs/behavior-checking-v5/ (four
+vi/en × 16:9/9:16 files, original narration preserved). All four decoded and passed
+delivery/direction integrity with zero detected frozen/black intervals or layout
+warnings; 605 chronological direction frames were inspected. Caption reading-speed
+warnings remain 35/51/0/1 (vi wide/portrait, en wide/portrait). See
+reports/2026-12-01-notification-revision.md for hashes, failed iterations and limits.
+This is no claim of continuous playback/listening, perfect acting or audience results.
+
+### Trending validation review (2026-12-01)
+
+Preflight now rejects missing/empty native shot lists and unsupported framing.
+compile_shots validates integer, ordered, nonoverlapping measured cue bounds against
+positive timeline duration while preserving pauses. Review extraction/verification
+share expected_samples; final verification requires every planned phase/transition
+label/time and distinct frame files, alongside existing image/source hashes. This
+proves completeness, not semantic or visual approval. direction.digest streams 1 MiB
+chunks instead of reading an entire video. See reports/2026-12-01-trending-review.md;
+no new picture/voice render or audience-retention result from this source review.
+
+### Reusable character performance (2026-12-01)
+
+Trending shots may opt into `performance.version=1` with `camera.view=profile`.
+Read scripts/trending/character-direction.md. performance.py provides continuous
+authored standing/seated profile poses facing either side, fixed-length two-link
+arms/legs, grounded feet, gaze/face keys, visible supports and pinned wrist contacts,
+plus phone/card/ball held in one hand. Three cast hair silhouettes/colors are optional.
+This supersedes the blanket profile/seated limitation only for this opt-in rig;
+legacy staged/custom figures are not automatically upgraded. Walking, view turns,
+finger articulation and phoneme sync remain unavailable. Author intentions/actions
+per story; never reuse complete fixture performances as a topic template.
+review_direction includes authored keys/contact holds in encoded frame coverage;
+editorial audit flags repeated physical keys even when editorial names change.
+performance_demo.py and review_performance.cjs produce explicitly silent cross-topic
+fixtures, browser contact/bone/seek checks and native 12fps exports, not narration.
+episodes/character_revision.py integrates the rig with preserved vi/en narration and
+bespoke scenery. Book composers and schedules are unchanged. See the character report
+for actual rendered editions, review findings and limitations; mechanics are not
+artistic approval or proof of retention.
+
+### New-topic character direction trial (2026-12-01)
+
+Owner commissioned breakup psychology, “will fate bring us back?”. Authored vi/en
+scripts and live publisher-deposited abstract evidence: trending/examples/after-breakup
+under scripts/; no claim of current market demand. `ensemble.py` adds independently
+scoped simultaneous profile actors with original cast designs; performance supports
+cup/letter, bob hair, a short shared surface and fixed elbow-bend direction.
+`verify_ensemble.py` compares actual browser wrists to each actor's own intent keys
+and checks bone/contact constraints and deterministic seek. This is not acting
+approval. `episodes/after_breakup.py` is bespoke, not a universal topic template.
+Final encoded review and remaining limitations belong in the dated director report;
+no schedule/workflow changes. Prior approved narration remains separate.

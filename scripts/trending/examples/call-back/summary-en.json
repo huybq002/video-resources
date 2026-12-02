@@ -1,0 +1,76 @@
+{
+  "genre": "storytelling",
+  "category": "situational-comedy",
+  "fiction": true,
+  "content_id": "original-call-back-demo",
+  "language": "en",
+  "title": "The Call That Could Wait",
+  "caption": "Original fictional directing example; not a researched trend.",
+  "sources": [],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "The missed call becomes a real conversation.",
+    "resolution": "Minh calls back and listens instead of continuing to scroll."
+  },
+  "beats": [
+    {
+      "narration": "Minh noticed the missed call. He thought he would call back right away.",
+      "stage": "hook",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Notices the missed call",
+        "emotion": "curious",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    },
+    {
+      "narration": "Then another notification appeared. Minh kept reading.",
+      "stage": "escalation",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Reads a new alert",
+        "emotion": "worried",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    },
+    {
+      "narration": "The screen lit up again. Minh remembered who was waiting.",
+      "stage": "twist",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Remembers the caller",
+        "emotion": "shock",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    },
+    {
+      "narration": "He stopped scrolling, called back, and listened. The conversation finally began.",
+      "stage": "closing",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Calls back and listens",
+        "emotion": "resolved",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    }
+  ]
+}

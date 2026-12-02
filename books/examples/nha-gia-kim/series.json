@@ -1,0 +1,41 @@
+{
+  "id": "nha-gia-kim",
+  "title": "Nhà giả kim",
+  "author": "Paulo Coelho",
+  "parts": [
+    {
+      "part": 1,
+      "title": "Giấc mơ và bước chân đầu tiên",
+      "summary": "part-01.json",
+      "status": "rendered-verified",
+      "duration_seconds": 152.74
+    },
+    {
+      "part": 2,
+      "title": "Ốc đảo và một lời cảnh báo",
+      "summary": "part-02.json",
+      "status": "rendered-verified",
+      "duration_seconds": 133.86
+    },
+    {
+      "part": 3,
+      "title": "Tình yêu, nhà giả kim và thử thách",
+      "summary": "part-03.json",
+      "status": "rendered-verified",
+      "duration_seconds": 100.34
+    },
+    {
+      "part": 4,
+      "title": "Kho báu và con đường trở về",
+      "summary": "part-04.json",
+      "status": "rendered-verified",
+      "duration_seconds": 143.93
+    }
+  ],
+  "youtube": {
+    "summary": "youtube.json",
+    "video_format": "youtube",
+    "status": "rendered-verified",
+    "duration_seconds": 532.1
+  }
+}

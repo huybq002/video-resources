@@ -1,0 +1,26 @@
+{
+  "commission": "Owner-selected topic; no claim this topic is currently trending",
+  "checked": "2026-12-01",
+  "evidence": [
+    {
+      "doi": "10.1177/0146167209352250",
+      "title": [
+        "Who Am I Without You? The Influence of Romantic Breakup on the Self-Concept"
+      ],
+      "source": "https://doi.org/10.1177/0146167209352250",
+      "abstract": "<jats:p>Romantic relationships alter the selves of the individuals within them. Partners develop shared friends and activities and even overlapping self-concepts. This intertwining of selves may leave individuals’ self-concepts vulnerable to change if the relationship ends. The current research examines several different types of self-concept change that could occur after a breakup and their relation to emotional distress. Across three studies, using varied methodologies, the authors examined change in both the content (Study 1a and 1b) and the structure of the self-concept, specifically, reduced self-concept clarity (Studies 1 through 3). As predicted, individuals experienced self-concept content change and reduced self-concept clarity post-breakup. Additionally, reduced clarity uniquely predicted post-breakup emotional distress.</jats:p>",
+      "access": "Crossref publisher-deposited title/abstract fetched live; full paper not reviewed",
+      "limits": "No individual prediction, causal inference, destiny claim, diagnostic claim or invented effect size."
+    },
+    {
+      "doi": "10.1111/fare.12336",
+      "title": [
+        "Coming Out and Getting Back In: Relationship Cycling and Distress in Same‐ and Different‐Sex Relationships"
+      ],
+      "source": "https://doi.org/10.1111/fare.12336",
+      "abstract": "<jats:sec><jats:title>Objective</jats:title><jats:p>To examine the role of on–off relationship cycling in psychological distress for individuals in same‐ and different‐sex relationships.</jats:p></jats:sec><jats:sec><jats:title>Background</jats:title><jats:p>Relationship processes have a robust effect on individual well‐being, and dissolution is associated with psychological distress that is normative and typically short‐lived. A prolonged history of terminating a relationship and then reconciling (i.e., on–off cycling), however, may facilitate more pervasive symptomology. Moreover, researchers have indicated that instability is similar for individuals in same‐ and different‐sex relationships, but cycling in same‐sex relationships has yet to be studied despite existing disparities for sexual minorities.</jats:p></jats:sec><jats:sec><jats:title>Method</jats:title><jats:p>Data from 545 individuals in same‐sex (<jats:italic>n</jats:italic> = 279) and different‐sex (<jats:italic>n</jats:italic> = 266) relationships were used to assess the association between on–off cycling and symptoms of depression and anxiety.</jats:p></jats:sec><jats:sec><jats:title>Results</jats:title><jats:p>The occurrence of cycling was similar across relationship types, but a greater frequency emerged in male–male relationships compared with female–female and different‐sex relationships. Regardless of relationship type, we found a positive association between relationship cycling and distress while controlling for known correlates of mental health.</jats:p></jats:sec><jats:sec><jats:title>Conclusion</jats:title><jats:p>Patterns of breakup and renewal were linked to increased symptoms of psychological distress, indicating the accumulation of relationship transitions can create added turmoil for individuals.</jats:p></jats:sec><jats:sec><jats:title>Implications</jats:title><jats:p>Due to the potential distress associated with this relational pattern, practitioners should assess for on–off instability. We also provide suggestions for encouraging individuals in distressed on–off relationships to make informed decisions about stabilizing or safely terminating their partnerships.</jats:p></jats:sec>",
+      "access": "Crossref publisher-deposited title/abstract fetched live; full paper not reviewed",
+      "limits": "No individual prediction, causal inference, destiny claim, diagnostic claim or invented effect size."
+    }
+  ]
+}

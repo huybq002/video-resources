@@ -1,0 +1,39 @@
+{
+  "id": "hoang-tu-be",
+  "parts": [
+    {
+      "part": 1,
+      "title": "Bông hoa và cuộc chia tay",
+      "summary": "part-01.json",
+      "status": "rendered-verified",
+      "duration_seconds": 151.22
+    },
+    {
+      "part": 2,
+      "title": "Những tinh cầu của người lớn",
+      "summary": "part-02.json",
+      "status": "rendered-verified",
+      "duration_seconds": 158.09
+    },
+    {
+      "part": 3,
+      "title": "Con cáo và điều không thể thay thế",
+      "summary": "part-03.json",
+      "status": "rendered-verified",
+      "duration_seconds": 159.86
+    },
+    {
+      "part": 4,
+      "title": "Trở về và một khoảng trống",
+      "summary": "part-04.json",
+      "status": "rendered-verified",
+      "duration_seconds": 162.42
+    }
+  ],
+  "youtube": {
+    "summary": "youtube.json",
+    "video_format": "youtube",
+    "duration_seconds": 631.59,
+    "status": "rendered-verified"
+  }
+}
