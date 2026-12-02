@@ -221,9 +221,16 @@ class Film:
         caps = []
         for (sid, i), L in sorted(self.lines.items(), key=lambda kv: kv[1]["k"]):
             ws = [w for w in self.words if w.get("line") == L["k"]]
-            if not ws:      # no word timings: spread the text over the line
-                toks = L["text"].split(); n = len(toks)
-                ws = [dict(w=tk, t0=L["t0"] + (L["t1"] - L["t0"]) * j / n, t1=L["t0"] + (L["t1"] - L["t0"]) * (j + 1) / n) for j, tk in enumerate(toks)]
+            toks = L["text"].split()
+            # Captions show the story's own words (the recogniser writes digits, drops or mishears words); the recogniser only
+            # supplies the timing. Same count of words: pair them one to one; otherwise spread the story's words by their length.
+            if ws and len(ws) == len(toks):
+                ws = [dict(w=tk, t0=w["t0"], t1=w["t1"]) for tk, w in zip(toks, ws)]
+            else:
+                a0, a1 = (ws[0]["t0"], ws[-1]["t1"]) if ws else (L["t0"], L["t1"])
+                tot = sum(len(tk) + 1 for tk in toks); acc = 0; ws = []
+                for tk in toks:
+                    ws.append(dict(w=tk, t0=a0 + (a1 - a0) * acc / tot, t1=a0 + (a1 - a0) * (acc + len(tk) + 1) / tot)); acc += len(tk) + 1
             chunk = []
             for j, w in enumerate(ws):
                 chunk.append(w)
