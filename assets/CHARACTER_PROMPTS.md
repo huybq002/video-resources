@@ -52,3 +52,27 @@ Cut the parts out automatically (green key), map each part to a joint of the eng
 ## Costumes
 - Keep one costume per character sheet. A different costume = a new sheet (Prompt A with a new outfit).
 - I can recolour flat-colour garments and hair by script, and add simple props (book, cup, bag, lantern) from the engine. I cannot invent new garment shapes in the same drawing style.
+
+## Prompt A2: missing body parts (use this after the first sheet; attach the first sheet as the reference)
+
+Using EXACTLY this character from the attached image (same face shape, skin tone, hair, outfit, colours, line weight, drawing style), create a NEW sheet that contains ONLY the following body parts, each drawn large, fully separated on a solid bright green (#00FF00) background, nothing touching or overlapping, front view, all at the same scale. Vector-friendly rules as before (thick uniform outline, flat colours, one hard-edged shade colour, no gradients, no soft shadows, no grain, no tiny details). No watermark, no sparkle logo, no text.
+1. hair back (the hair that sits behind the head and neck, as one shape)
+2. hair front (fringe and top layer, as one shape)
+3. neck (small)
+4. torso: jacket and white top from shoulders to the hip line, drawn COMPLETE as if both arms were removed (the sides of the jacket and the armpit areas fully drawn), NO arms, NO skirt, NO legs
+5. skirt, as its own part
+6. upper arm (jacket sleeve from shoulder to elbow), straight: LEFT and RIGHT
+7. forearm (sleeve from elbow to cuff, with the cuff), straight: LEFT and RIGHT
+8. hand, open and relaxed, with a short wrist stub: LEFT and RIGHT
+9. thigh (upper leg, skin), straight: LEFT and RIGHT
+10. lower leg (shin and ankle, skin), straight: LEFT and RIGHT
+11. shoe: LEFT and RIGHT (side-on, toes pointing right)
+Every limb part: rounded ends that extend a little beyond the joint so parts can overlap and rotate without gaps.
+Output: PNG, as large as possible.
+
+## What I found in the first sheet you sent (for your reference)
+- Style is consistent and the face parts (blank head, eyes with brows, mouths) are clean and usable as they are.
+- Arms and hands are still attached to the torso, the hair is only on the assembled figure, and torso, skirt and legs are merged on the left figure. That is why A2 asks for them separately.
+- File was WEBP (compressed, patchy colours). Please save or download as PNG.
+- The sheet has a small star watermark at the bottom right (I can remove it, but ask Gemini for none).
+- Resolution was 1376x768, so each part is small. Parts converted to SVG look smooth, so this is workable, but larger is better.
