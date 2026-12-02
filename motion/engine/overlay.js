@@ -32,7 +32,7 @@ export class Overlay {
   addCards(cards) {
     for (const c of cards) {
       const box = document.createElement('div');
-      box.style.cssText = `position:absolute;${c.pos === 'center' ? 'left:0;right:0;top:${c.top ?? '12%'};text-align:center' : 'left:70px;top:56px'};font:700 ${c.size ?? 64}px ${this.theme.titleFont ?? 'Patrick Hand, sans-serif'};color:${c.color ?? '#2b2622'};text-shadow:0 3px 0 rgba(255,255,255,.5);opacity:0`;
+      box.style.cssText = `position:absolute;${c.pos === 'center' ? `left:0;right:0;top:${c.top ?? '12%'};text-align:center` : 'left:70px;top:56px'};font:700 ${c.size ?? 64}px ${this.theme.titleFont ?? 'Patrick Hand, sans-serif'};color:${c.color ?? '#2b2622'};text-shadow:0 3px 0 rgba(255,255,255,.5);opacity:0`;
       box.innerHTML = [...c.text].map(ch => `<span style="display:inline-block;white-space:pre">${ch}</span>`).join('') + (c.sub ? `<div class="sub" style="font-size:.45em;opacity:0;margin-top:6px">${c.sub}</div>` : '');
       this.cardEl.appendChild(box);
       const tl = createTimeline({ autoplay: false })
