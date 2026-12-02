@@ -58,3 +58,19 @@ selection, including explicit CLI/summary names and normalized aliases. Blacklis
 in tiktok/voices.json overrides the older explicit-first rule. Historical audio is
 not rewritten. The breakup revision requests Ngọc Linh as an auditioned replacement;
 catalogue gender/style does not prove timbre, warmth or suitability by listening.
+
+
+## Owner-selected voice pool — 2026-12-02
+
+Future Vietnamese synthesis uses only Đức Trí, Ngọc Linh, Hải Đăng, Thanh Bình,
+and Mai Anh. Preferences: books/stories → Đức Trí or Ngọc Linh; mystery decoding
+→ Đức Trí; scientific explanations → Hải Đăng; behavioral psychology → Thanh Bình.
+Mai Anh is an additional flexible choice. Infer new topic/style needs within these
+five voices; keep one narrator per video. Store an explicit allowed voice or an
+appropriate voice_profile in a newly authored script. narrative defaults to Đức Trí,
+with Ngọc Linh for a female preference; reflective prefers Thanh Bình, dramatic Đức Trí,
+explanatory Hải Đăng, neutral Mai Anh. Flexible authored choices among the five remain
+valid. The allowlist and blacklist override explicit-first selection, including aliases;
+no implicit SDK default may bypass them. Other voices remain in the installed catalogue
+but are excluded from future selection. Existing approved audio is not regenerated.
+This applies to local Vietnamese voices; English Edge configuration is unchanged.

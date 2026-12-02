@@ -1,0 +1,79 @@
+{
+  "genre": "explainer",
+  "content_id": "sleep-paralysis-rem-overlap-2026-12-02",
+  "language": "en",
+  "title": "Sleep Paralysis: Awake, So Why Can You Not Move? — 1/2",
+  "caption": "Sourced sleep science, not a diagnosis. Original illustrative bedroom and subjective experiences, not a patient recording or brain scan. AI narration.",
+  "sources": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://medlineplus.gov/ency/article/000801.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958367/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116464/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6208952/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain REM muscle atonia overlapping waking awareness; distinguish perceived presence from an observed intruder.",
+    "resolution": "Identify waking awareness overlapping REM atonia and answer why the hand cannot move.",
+    "voice_direction": "One calm explanatory storyteller, no horror performance or shouted dialogue. Natural pace and measured punctuation."
+  },
+  "beats": [
+    {
+      "narration": "You are awake. Why will your hand not move?",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Imagine recognizing your bedroom and hearing the clock. You try to turn over. You know you want to move, but your arm remains still on the blanket.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Some people also feel pressure on their chest, or a presence beside the bed. The experience can be frightening. Feeling someone is there does not establish that someone actually is.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "This is sleep paralysis. It can occur while waking up or while falling asleep. A shadow figure is not required, and hallucinations do not occur in every episode.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "To understand it, do not picture the entire brain switching on at once. Sleep has several states, and features of sleep and wakefulness can briefly overlap.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Across the night, we cycle through non-REM and REM sleep. REM involves rapid eye movements and is commonly associated with vivid dreaming. REM is not another name for deep sleep.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "During REM, the tone of many voluntary muscles is strongly reduced. The nervous system maintains this inhibition, rather than allowing the body to perform every movement occurring in a dream.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Dreaming that you are running therefore need not send your legs running. This is a simplified account of a complex mechanism. It does not mean the whole body has switched off.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "In sleep paralysis, awareness of the surroundings is present while REM-related muscle atonia persists. These features have not completed their transition together.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "You try to lift your hand, but the intention does not produce the movement you expect. Our diagram uses a closed gate to illustrate inhibition. There is no literal lock inside the body.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The diaphragm continues working for breathing, although accessory respiratory muscles can be affected. Breathlessness or chest pressure may be felt. That sensation does not mean an object is sitting on your chest.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Episodes are usually brief, lasting seconds to minutes before movement returns. Even a short interval can feel distressingly long when you are frightened.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The key is an overlap between waking awareness and REM muscle atonia. That explains how you can recognize the room while temporarily being unable to move.",
+      "pause_after_ms": 240
+    }
+  ]
+}

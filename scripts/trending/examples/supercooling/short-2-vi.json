@@ -1,0 +1,90 @@
+{
+  "genre": "explainer",
+  "content_id": "supercooling-nucleation-and-heat-2026-12-02",
+  "language": "vi",
+  "title": "Đóng băng làm nước ấm lên?",
+  "caption": "Giải thích vật lý bằng minh họa gốc. Không phải Mpemba ngược; chuyển trắng không đồng nghĩa đông cứng hoàn toàn. Số liệu tính toán là mô hình lý tưởng, không phép đo. Có giọng kể AI.",
+  "sources": [
+    "https://van.physics.illinois.edu/ask/listing/1618",
+    "https://van.physics.illinois.edu/ask/listing/307315",
+    "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+    "https://arxiv.org/abs/1609.05271"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Hải Đăng",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain why rapidly crystallized water is often slush and complete freezing needs heat removal.",
+    "resolution": "Cold permits a metastable liquid, nucleation starts growth, latent heat warms the mixture; complete freezing requires further heat removal.",
+    "voice_direction": "One curious, clear science storyteller; natural pace, no character exchanges or sensational shouting."
+  },
+  "beats": [
+    {
+      "narration": "Vì sao đóng băng lại làm nước ấm lên?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Trong chai nước siêu lạnh vừa kết tinh, phần trắng đục có thể là các tinh thể băng nằm xen với nước lỏng. Nhìn giống một khối đã đông, nhưng bên trong có thể vẫn là hỗn hợp đá nhão.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Khi nước chuyển thành băng, nó giải phóng nhiệt ẩn đông đặc. Hãy nhớ chiều này: băng tan cần hấp thụ năng lượng; nước đông lại giải phóng năng lượng. Hình thành băng không phải tự sản xuất thêm cái lạnh.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Trong giai đoạn kết tinh nhanh, lượng nhiệt vừa giải phóng làm phần nước còn lại ấm lên. Bởi vậy, nước đang siêu lạnh có thể tăng nhiệt về gần không độ trong lúc một phần của nó trở thành băng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Khi hỗn hợp trở về gần nhiệt độ cân bằng, sự đông thêm bị hạn chế nếu nhiệt chưa được đưa ra ngoài. Băng và nước lỏng có thể cùng tồn tại. Mặt trước kết tinh đi rất nhanh, nhưng nhiệt vẫn cần đường thoát.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Thử một phép tính lý tưởng. Với một ki lô gam nước ban đầu ở âm năm độ, cần khoảng hai mươi mốt ki lô jun để tăng lên không độ. Đông đặc hoàn toàn một ki lô gam nước giải phóng khoảng ba trăm ba mươi ba ki lô jun.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Chỉ cần khoảng sáu phần trăm khối lượng đông lại đã đủ cung cấp lượng nhiệt làm ấm ấy. Đây là ước tính bỏ qua chai và trao đổi nhiệt với môi trường, không phải kết quả đo của chai đang minh họa.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Muốn phần nước còn lại tiếp tục đông, môi trường phải lấy thêm nhiệt đi. Đó là công việc của ngăn đá khi quá trình làm lạnh tiếp tục, không phải công việc của một cú gõ thứ hai.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Điều này cũng giải thích vì sao có chai làm được, có chai không. Nước chưa xuống dưới mốc đông đặc thì không ở trạng thái siêu lạnh; chai đã có mầm từ sớm có thể đông ngay trong ngăn đá.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nhãn nước tinh khiết không bảo đảm thành công. Số hạt, bề mặt chai, lịch sử làm lạnh và mức siêu lạnh đều có thể khác. Vì vậy không nên biến một thời gian để tủ hay một cú gõ thành công thức đúng cho mọi chai.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Cũng đừng dùng độ trắng để đo phần trăm băng. Những tinh thể phân bố khắp chai làm tán xạ ánh sáng, khiến cả vùng trông đục. Băng xuất hiện ở khắp nơi không có nghĩa ở khắp nơi chỉ còn băng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Tốc độ mặt trước lan đi và thời gian đông cứng hoàn toàn là hai đại lượng khác nhau. Hình trong video chỉ minh họa trình tự; muốn biết một chai cụ thể đã đông bao nhiêu cần quan sát hoặc đo phù hợp.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Bây giờ nối ba mắt xích lại: ngăn đá đưa nước xuống dưới mốc cân bằng; một mầm bền khởi đầu cho tinh thể; rồi nhiệt ẩn giải phóng quyết định quá trình có thể tiếp tục đến đâu.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Vậy tại sao chai đang lỏng lại đổi trắng sau một cú chạm? Vì cái lạnh đã được tạo ra từ trước, còn cú chạm có thể giúp mở đường cho kết tinh. Nó không xóa đi năng lượng và không đóng băng toàn bộ chỉ bằng lực gõ.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Điều thú vị nằm ở hai câu hỏi mà ta thường gộp làm một: băng có phải trạng thái thuận lợi, và băng đã có cơ hội bắt đầu hay chưa? Nhiệt độ trả lời một phần; tạo mầm quyết định bước khởi đầu.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Một cú gõ có thể mở đầu màn hóa băng. Nhưng để chai thực sự đông cứng, nhiệt vẫn phải được đưa ra ngoài. Thứ trông như phép thuật là sự gặp nhau của tạo mầm, phát triển tinh thể và bảo toàn năng lượng.",
+      "pause_after_ms": 280
+    }
+  ]
+}

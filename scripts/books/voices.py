@@ -48,12 +48,16 @@ def recommend(data,explicit=None,catalog=None):
         raise ValueError('Local synthesis requires a v3turbo catalogue; Cloud v4 IDs cannot be used here')
     policy=json.loads((ROOT/'tiktok/voices.json').read_text(encoding='utf-8'))
     blocked={normalise(n) for item in policy.get('blacklist',[]) for n in [item['voice'],*item.get('aliases',[])]}
+    permitted={normalise(n) for n in policy.get('allowed_voices',[])}
+    def blacklisted(v):
+        return any(normalise(n) in blocked for n in [v['id'],*v.get('aliases',[])])
     def allowed(v):
-        return not any(normalise(n) in blocked for n in [v['id'],*v.get('aliases',[])])
+        return not blacklisted(v) and (not permitted or normalise(v['id']) in permitted)
     requested=explicit or data.get('voice')
     if requested:
         chosen=resolve(requested,catalog)
-        if not allowed(chosen):raise ValueError(f'Voice {chosen["id"]!r} is blacklisted by owner policy; choose another voice.')
+        if blacklisted(chosen):raise ValueError(f'Voice {chosen["id"]!r} is blacklisted by owner policy; choose another voice.')
+        if not allowed(chosen):raise ValueError(f'Voice {chosen["id"]!r} is outside the owner allowlist; choose an approved voice.')
         return {'engine':'VieNeu','mode':'v3turbo','voice':chosen['id'],
                 'selection':'explicit-cli' if explicit else 'explicit-summary','requested_voice':requested,
                 'reason':'Owner/authored voice choice takes priority over content matching.',
@@ -61,6 +65,8 @@ def recommend(data,explicit=None,catalog=None):
     profile=data.get('voice_profile');matched=[]
     if profile and profile not in policy['profiles']:raise ValueError(f'Unknown voice_profile: {profile}')
     if profile:reason='Authored voice_profile.'
+    elif data.get('genre')=='book-summary':
+        profile='narrative';reason='Owner book narration preference: Đức Trí or Ngọc Linh.'
     elif data.get('genre')=='storytelling' and data.get('category')=='situational-comedy':
         profile='comic';reason='Original situational-comedy script with escalation and a twist.'
     else:
@@ -73,7 +79,11 @@ def recommend(data,explicit=None,catalog=None):
         if scores[best]>0:
             profile=best;matched=[term for term in policy['profiles'][best]['keywords'] if normalise(term) in text]
             reason='Script themes matched an editorial voice profile; tone is an inference from the text.'
-        else:profile='neutral';reason='No strong tone cues; prefer a natural, clear narration voice.'
+        elif data.get('genre')=='storytelling':
+            profile='narrative';reason='Owner story narration preference: Đức Trí or Ngọc Linh.'
+        elif data.get('genre')=='explainer':
+            profile='explanatory';reason='Explanatory narration without stronger topic cues.'
+        else:profile='neutral';reason='No strong tone cues; select within the owner-approved voice pool.'
     preferences=data.get('voice_preferences',{})
     candidates=[v for v in catalog if allowed(v)]
     for key in ('gender','region'):

@@ -139,3 +139,12 @@ motifs, restarted gestures, levitating props and abstract title cards substitute
 for a described action. A motif earns recurrence through a changed state. Log
 defects and fixes, rerender/re-extract affected editions and bind the manual review
 to the current video hash. Do not issue an artistic pass from self-assigned scores.
+
+
+Owner voice selection (2026-12-02): future VI narration must use only the five
+allowed voices in tiktok/voices.json. Books/stories: Đức Trí or Ngọc Linh; mystery:
+Đức Trí; science: Hải Đăng; behavioral psychology: Thanh Bình. Mai Anh is a flexible
+additional choice. Infer new topics within this pool and author an explicit allowed
+voice or appropriate voice_profile (narrative/reflective/dramatic/explanatory/etc.).
+Keep one narrator per video; preserve historical approved audio. Other installed
+voices are not candidates. English voices retain their own existing configuration.

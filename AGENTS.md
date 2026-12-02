@@ -362,3 +362,16 @@ hashes and exact excerpts; 730 encoded direction samples were viewed. ZIP entry 
 and SHA256 passed. Read reports/2026-12-02-bermuda-director-review.md for actual rejected
 iterations and remaining reading-speed warnings (VI 64/57/54, EN 0/0/0). No continuous
 listening, acoustic/artistic approval, current-trend evidence, schedule or posting claim.
+
+
+### Owner final Vietnamese voice selection (2026-12-02)
+
+Future local VI narration uses ONLY Đức Trí, Ngọc Linh, Hải Đăng, Thanh Bình and
+Mai Anh (tiktok/voices.json allowlist). Books/stories prefer Đức Trí or Ngọc Linh;
+mystery decoding Đức Trí; science Hải Đăng; behavioral psychology Thanh Bình.
+Mai Anh is flexible; infer other topics within this pool, one narrator per video.
+voices.py and direct TTS enforce allowed names/aliases before synthesis; automatic
+character voice pools also filter policy. narrative is the book/story default.
+Historical approved audio is retained; no new production was requested with this
+selection. This supersedes older Adam/other-voice recommendations for future work;
+English Edge and local v3turbo engine choice are unchanged.

@@ -28,15 +28,22 @@ def test_neutral_names_balanced_and_distinct():
 
 
 def test_explicit_kept_and_not_reused():
-    v = assign_voices(["An", "Bà Lan"], {"An": "Ngọc Huyền"})
-    assert v["An"] == "Ngọc Huyền"
-    assert v["Bà Lan"] != "Ngọc Huyền"
+    v = assign_voices(["An", "Bà Lan"], {"An": "Ngọc Linh"})
+    assert v["An"] == "Ngọc Linh"
+    assert v["Bà Lan"] != "Ngọc Linh"
 
 
 def test_more_speakers_than_voices_still_assigns():
     names = [f"Nhân vật {i}" for i in range(40)]
     v = assign_voices(names)
     assert len(v) == 40
+    assert set(v.values()) <= {"Đức Trí", "Ngọc Linh", "Hải Đăng", "Thanh Bình", "Mai Anh"}
+
+
+def test_unselected_explicit_voice_is_rejected():
+    import pytest
+    with pytest.raises(ValueError, match="allowlist"):
+        assign_voices(["An"], {"An": "Ngọc Huyền"})
 
 
 def test_english_voices_by_name():

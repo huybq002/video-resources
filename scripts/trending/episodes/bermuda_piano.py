@@ -67,10 +67,10 @@ def instrument(sample_root,sr):
     return sample
 
 
-def compose(master,sample):
+def compose(master,sample,sections=None,closing_pitches=None):
     voice,sr=sf.read(master/'voiceover.wav',dtype='float32');assert voice.ndim==1
     timing=json.loads((master/'timeline.json').read_text());cues=timing['cues']
-    music=np.zeros((len(voice),2),np.float32);events=[];sections=[]
+    music=np.zeros((len(voice),2),np.float32);events=[];section_records=[]
     def note(pitch,start,hold,gain,pan=0):
         at=round(start*sr);raw=sample(pitch);n=min(len(raw),round((hold+1.1)*sr),len(voice)-at)
         if n<=0:return
@@ -80,10 +80,10 @@ def compose(master,sample):
         attack=np.minimum(t/.003,1);a*=np.asarray(release*attack*gain,np.float32)[:,None]
         a[:,0]*=1-pan*.16;a[:,1]*=1+pan*.16;music[at:at+n]+=a
         events.append({'midi':pitch,'seconds':round(start,4),'key_hold':hold,'gain':gain})
-    for first,last,name,bpm,chords,melodies,dynamic in SECTIONS:
+    for first,last,name,bpm,chords,melodies,dynamic in (SECTIONS if sections is None else sections):
         begin=cues[first]['startMs']/1000+.12
         end=cues[last]['startMs']/1000 if last<len(cues) else cues[-1]['endMs']/1000
-        beat=60/bpm;sections.append({'first_beat':first,'end_beat':last,'start_s':begin,'end_s':end,'intent':name,'bpm':bpm})
+        beat=60/bpm;section_records.append({'first_beat':first,'end_beat':last,'start_s':begin,'end_s':end,'intent':name,'bpm':bpm})
         phrase=0;start=begin
         while start<end-1.6:
             chord=chords[phrase%len(chords)];melody=melodies[phrase%len(melodies)]
@@ -98,16 +98,16 @@ def compose(master,sample):
             if name=='wave energy without horror' and start+beat*4<end-1:
                 note(chord[0]+12,start+beat*4,beat*1.4,.27,-.2)
             phrase+=1;start=begin+phrase*beat*8
-    # A final D-minor voicing settles the opening question, without an abrupt loop.
+    # Settle the opening question with the supplied closing voicing (D minor by default).
     end=cues[-1]['endMs']/1000
-    for k,pitch in enumerate([50,57,65,74]):note(pitch,max(0,end-3.4)+k*.09,2.8,.32-k*.025)
+    for k,pitch in enumerate([50,57,65,74] if closing_pitches is None else closing_pitches):note(pitch,max(0,end-3.4)+k*.09,2.8,.32-k*.025)
     # Only quiet short room reflections, no synth pad, percussion or horror effect.
     dry=music.copy()
     for delay,gain in [(.071,.045),(.113,.03)]:
         n=round(delay*sr);music[n:]+=dry[:-n,::-1]*gain
     rms=float(np.sqrt(np.mean(music**2)));vrms=float(np.sqrt(np.mean(voice**2)))
     music*=vrms*.22/max(rms,1e-8)
-    return music,sr,{'composition':'Original cue-directed solo acoustic piano','instrument_attribution':ATTRIBUTION,'sections':sections,'events':events,'narration_rms_db':20*np.log10(max(vrms,1e-8))}
+    return music,sr,{'composition':'Original cue-directed solo acoustic piano','instrument_attribution':ATTRIBUTION,'sections':section_records,'events':events,'narration_rms_db':20*np.log10(max(vrms,1e-8))}
 
 
 def mix(project,music,sr,metadata):
@@ -138,7 +138,7 @@ def mix(project,music,sr,metadata):
     assert digest(project/'voiceover.wav')==before_voice,'Piano remix changed narration'
     temporary.replace(video)
     bed_rms=float(np.sqrt(np.mean(bed**2)));vrms=float(np.sqrt(np.mean(voice**2)))
-    record={**metadata,'style':'acoustic-piano-maritime','duration':duration,'voice_sha256':before_voice,
+    record={**metadata,'style':metadata.get('style','acoustic-piano-maritime'),'duration':duration,'voice_sha256':before_voice,
         'video_payload_before':picture,'video_payload_after':picture,'picture_stream_unchanged':True,
         'voice_file_unchanged':True,'master_gain':master,'score_sha256':digest(project/'score.wav'),
         'mix_sha256':digest(project/'mix.wav'),'peak_dbfs':20*np.log10(max(float(np.max(np.abs(combined))),1e-8)),

@@ -1,13 +1,14 @@
 {
   "engine": "VieNeu",
   "mode": "v3turbo",
-  "note": "Editorial tone recommendations use text cues and verified catalogue descriptions. They do not claim acoustic analysis. Current Hoàng tử bé and time-loop story retain explicit owner choices.",
-  "policy": "Blacklist applies before automatic and explicit selection, including aliases. Explicit choices otherwise take precedence.",
+  "note": "Owner-selected five-voice pool. Prefer topic mappings, infer new topics within this pool, and preserve historical approved audio. Metadata is not a new acoustic evaluation.",
+  "policy": "Blacklist and owner allowlist apply before automatic and explicit selection, including normalized aliases. Explicit allowed choices otherwise take precedence.",
   "profiles": {
     "comic": {
       "candidates": [
-        "Adam bựa",
-        "Adam"
+        "Mai Anh",
+        "Ngọc Linh",
+        "Hải Đăng"
       ],
       "styles": [
         "tu_nhien"
@@ -20,10 +21,9 @@
     },
     "reflective": {
       "candidates": [
-        "Thiện Minh",
         "Thanh Bình",
         "Ngọc Linh",
-        "Hải Đăng"
+        "Đức Trí"
       ],
       "styles": [
         "ke_chuyen",
@@ -36,14 +36,17 @@
         "kỷ niệm",
         "chia tay",
         "trưởng thành",
-        "bông hoa"
+        "bông hoa",
+        "tâm lý",
+        "hành vi",
+        "thiên kiến"
       ]
     },
     "dramatic": {
       "candidates": [
-        "Thiện Minh",
-        "Thiền Tâm Đức",
-        "Đức Trí"
+        "Đức Trí",
+        "Thanh Bình",
+        "Ngọc Linh"
       ],
       "styles": [
         "ke_chuyen",
@@ -55,15 +58,16 @@
         "dấu vết",
         "nghi phạm",
         "điều tra",
-        "bí mật"
+        "bí mật",
+        "giải mã",
+        "voynich",
+        "kim tự tháp"
       ]
     },
     "explanatory": {
       "candidates": [
         "Hải Đăng",
-        "Thùy Dung",
-        "Mai Anh",
-        "Minh Đức"
+        "Mai Anh"
       ],
       "styles": [
         "tu_nhien",
@@ -75,14 +79,17 @@
         "thói quen",
         "giải thích",
         "kỹ năng",
-        "thí nghiệm"
+        "thí nghiệm",
+        "khoa học",
+        "vật lý",
+        "dòng chảy",
+        "lực nổi"
       ]
     },
     "gentle": {
       "candidates": [
         "Ngọc Linh",
-        "Mỹ Duyên",
-        "Quỳnh Anh"
+        "Đức Trí"
       ],
       "styles": [
         "ke_chuyen",
@@ -98,12 +105,25 @@
     },
     "neutral": {
       "candidates": [
+        "Mai Anh",
         "Hải Đăng",
-        "Trúc Ly",
-        "Adam"
+        "Ngọc Linh",
+        "Thanh Bình",
+        "Đức Trí"
       ],
       "styles": [
         "tu_nhien"
+      ],
+      "keywords": []
+    },
+    "narrative": {
+      "candidates": [
+        "Đức Trí",
+        "Ngọc Linh"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
       ],
       "keywords": []
     }
@@ -117,5 +137,36 @@
       ],
       "reason": "Owner rejected the Vietnamese breakup narration as unpleasant on 2026-12-01. Block future automatic and explicit selection; do not rewrite historical audio."
     }
-  ]
+  ],
+  "allowed_voices": [
+    "Đức Trí",
+    "Ngọc Linh",
+    "Hải Đăng",
+    "Thanh Bình",
+    "Mai Anh"
+  ],
+  "allowed_aliases": {
+    "Minh Quân": "Hải Đăng",
+    "Minh Quân Pro": "Hải Đăng"
+  },
+  "owner_preferences": {
+    "updated": "2026-12-02",
+    "book-story": [
+      "Đức Trí",
+      "Ngọc Linh"
+    ],
+    "mystery": [
+      "Đức Trí"
+    ],
+    "science": [
+      "Hải Đăng"
+    ],
+    "behavioral-psychology": [
+      "Thanh Bình"
+    ],
+    "flexible": [
+      "Mai Anh"
+    ],
+    "other_topics": "Infer a suitable voice from the five allowed voices; one narrator per video. Preserve historical approved audio."
+  }
 }

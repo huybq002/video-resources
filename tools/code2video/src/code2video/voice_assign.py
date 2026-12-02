@@ -103,7 +103,15 @@ def _pools(mode: str, language: str) -> dict[str, list[str]]:
         for voice in EDGE_VOICES.get(language, []):
             pools.setdefault(EDGE_GENDER.get(voice["id"], "female"), []).append(voice["id"])
         return pools
-    return {k: list(v) for k, v in VIENEU_VOICES.get(mode, VIENEU_VOICES["v3turbo"]).items()}
+    from .voice_policy import require_allowed
+    def permitted(voice):
+        try:
+            require_allowed(voice)
+            return True
+        except ValueError:
+            return False
+    return {k: [voice for voice in v if permitted(voice)]
+            for k, v in VIENEU_VOICES.get(mode, VIENEU_VOICES["v3turbo"]).items()}
 
 
 def assign_voices(
@@ -116,6 +124,10 @@ def assign_voices(
 ) -> dict[str, str]:
     """Trả về map nhân vật → giọng; giữ nguyên lựa chọn tay trong ``explicit``."""
     voices = {k: v for k, v in (explicit or {}).items() if v}
+    if not language or language == "vi":
+        from .voice_policy import require_allowed
+        for voice in voices.values():
+            require_allowed(voice)
     pools = _pools(mode, language)
     taken = {v for v in voices.values()}
     counts = {"female": 0, "male": 0}

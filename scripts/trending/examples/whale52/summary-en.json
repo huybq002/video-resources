@@ -1,0 +1,84 @@
+{
+  "genre": "explainer",
+  "content_id": "whale52-science-2026-12-02",
+  "language": "en",
+  "title": "The 52-Hertz Whale: Does a Different Voice Mean Loneliness?",
+  "caption": "An original science explainer about the unusual 52 Hz acoustic source. Schematic illustrations, not identified animal anatomy. AI narration. Hybridization and vocal-anatomy differences remain unconfirmed hypotheses.",
+  "sources": [
+    "https://www.pmel.noaa.gov/vents/acoustics/whales/sounds/sounds_52blue.html",
+    "https://doi.org/10.1016/j.dsr.2004.08.006",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+    "https://www.nature.com/articles/s41586-024-07080-1",
+    "https://www.fisheries.noaa.gov/species/blue-whale",
+    "https://resource.npl.co.uk/acoustics/techguides/soundseawater/",
+    "https://resource.npl.co.uk/acoustics/techguides/seaabsorption/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Distinguish measured unusual calls from an unverified loneliness narrative.",
+    "resolution": "Different pitch does not establish social isolation; scientific curiosity and empathy can coexist with uncertainty.",
+    "voice_direction": "One calm science storyteller, no character dialogue."
+  },
+  "beats": [
+    {
+      "narration": "Does a different voice have to mean a lonely life?",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In the North Pacific, underwater microphones recorded an unusual call. Its central frequency was close to fifty-two hertz. That signal became the story of the loneliest whale in the world.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "But those are two different things. The instruments recorded sound, not loneliness. An unusual acoustic source does not establish that no other whale could hear it, recognize it, or respond.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Hertz counts vibrations per second. Fifty-two hertz is still a low sound to human ears, even though it is higher than many familiar low calls of blue and fin whales. Pitch is not the same as loudness.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The often-quoted comparison of ten to forty hertz describes some low calls, not the entire vocal repertoire of either species. And the name fifty-two does not mean every call must remain at one fixed frequency.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "How can a call cross an ocean? Sound is a pressure disturbance moving through water. Water particles vibrate near their resting positions and pass energy onward. They do not travel across the ocean alongside the sound.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In seawater, sound typically travels at about fifteen hundred meters per second, faster than in air. The actual speed varies with temperature, salinity, and pressure. The ocean is not one uniform body of water.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Low-frequency sound generally loses less energy to absorption than higher-frequency sound, helping it travel far under suitable conditions. But its energy still spreads out. Distance, the environment, and background noise affect how clearly a call arrives.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "A microphone picking up a call proves that the sound reached that microphone. It cannot count every companion beyond its listening area. And it cannot read the emotional life of the animal producing the sound.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Why might the voice be different? Hybrid ancestry or a difference in the sound-producing anatomy are possible hypotheses. But genetic samples or anatomical examinations firmly linked to this acoustic source have not established either explanation.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Research published in twenty twenty-four demonstrated specialized sound-producing structures in the larynx of baleen whales. Those experiments help explain a general mechanism. They were not an examination of the fifty-two-hertz whale itself.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Do not imagine a radio where a different tuning makes communication impossible. The pitch of a call does not, by itself, determine what another whale can hear. Detection, recognition, and response are three separate questions.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Perhaps the story moves us because an unanswered call is so easy to imagine. We place our own fear of not being understood inside that dark ocean. That is a human interpretation, not a diagnosis of a whale’s feelings.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The meaningful ending is not that an entire ocean abandoned this animal. It is curiosity about an unusual voice, paired with care about what remains unknown. We can care about a call without turning a hypothesis into a fact.",
+      "pause_after_ms": 180
+    }
+  ]
+}

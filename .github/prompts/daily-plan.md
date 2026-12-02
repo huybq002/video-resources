@@ -130,3 +130,12 @@ emotional arc. Every beat must change knowledge, action or stakes. Research can
 explain a mechanism, but must not predict an individual's fate or stop the story
 merely to display a citation. Record reference observations separately from verified
 demand evidence and from scientific claims. Keep one third-person storyteller.
+
+
+Owner voice selection (2026-12-02): future VI narration must use only the five
+allowed voices in tiktok/voices.json. Books/stories: Đức Trí or Ngọc Linh; mystery:
+Đức Trí; science: Hải Đăng; behavioral psychology: Thanh Bình. Mai Anh is a flexible
+additional choice. Infer new topics within this pool and author an explicit allowed
+voice or appropriate voice_profile (narrative/reflective/dramatic/explanatory/etc.).
+Keep one narrator per video; preserve historical approved audio. Other installed
+voices are not candidates. English voices retain their own existing configuration.
