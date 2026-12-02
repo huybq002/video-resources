@@ -53,7 +53,9 @@ def direct(story, voice, out_dir, looks, places, on_stage, fps=24, hangers=None)
                 last_char = who
             elif present and (b - a) > 1.4:     # narrator line: someone on stage reacts to what is said
                 lis = present[i % len(present)]
-                f.act(S, lis, "nod", a + (b - a) * 0.45, a + (b - a) * 0.45 + 0.9, emotion="think"); f.sfx(a + (b - a) * 0.45, "tick", 0.10)
+                verb, emo = ACT.get(emote, ("nod", "think"))
+                if verb in ("shout", "cheer") and not who in present: verb, emo = "nod", "think"
+                f.act(S, lis, verb, a + (b - a) * 0.45, a + (b - a) * 0.45 + 0.9, emotion=emo); f.sfx(a + (b - a) * 0.45, "tick", 0.10)
             # shot plan for this line (a long line is cut in two so no picture stays over ~4.6 s)
             cuts = [(ss, ee)]
             if ee - ss > MAXSHOT: mid = ss + (ee - ss) / 2; cuts = [(ss, mid), (mid, ee)]
@@ -66,8 +68,16 @@ def direct(story, voice, out_dir, looks, places, on_stage, fps=24, hangers=None)
                     f.shot(S, u0, u1, ("medium", "close")[(ncl + ci) % 2], on=who, push=0.04)
                 else:   # narrator: show the people the words are about
                     if len(present) > 1: f.shot(S, u0, u1, "two" if (i + ci) % 2 else "wide", **({"on": tuple(present[:2])} if (i + ci) % 2 else {}), push=0.05)
-                    else: f.shot(S, u0, u1, "wide", push=0.06)
+                    else:   # one silent figure: vary the picture so no kind repeats three times
+                        k = (i * 2 + ci + si) % 4
+                        if k == 0: f.shot(S, u0, u1, "wide", push=0.06)
+                        elif k == 1: f.shot(S, u0, u1, "medium", on=present[0], push=0.04)
+                        elif k == 2: f.shot(S, u0, u1, "reveal", cx=1180 if (si % 2) else 760, cy=640)
+                        else: f.shot(S, u0, u1, "close", on=present[0], push=0.04)
             if who in present: ncl += 1
+        for i, ln in enumerate(sc["lines"]):       # an on-screen phrase for a line that carries a key sentence
+            if ln.get("card"):
+                a, b = f.line(sid, i); f.card(a + 0.1, min(t1, b + 0.4), ln["card"], pos="center", size=64)
         # chapter card, then the score for this scene
         f.card(t0 + 0.1, min(t1, t0 + 2.4), sc.get("title", ""), size=46)
         f.sfx(t0 + 0.05, "whoosh", 0.16)
