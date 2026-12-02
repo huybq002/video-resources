@@ -20,20 +20,22 @@ async function boot() {
   const q = new URLSearchParams(location.search);
   const film = await (await fetch(q.get('film') || 'film.json')).json();
   const FPS = +(q.get('fps') || film.fps || 30), [FW, FH] = (q.get('size') ? q.get('size').split('x').map(Number) : film.size || [1920, 1080]);
+  // Portrait (9:16): the painted world stays 1920x1080; the screen is a tall window VW wide onto it, and the camera picks who is in it.
+  const PORTRAIT = FW < FH, VW = PORTRAIT ? HGT * FW / FH : W;
   window.DUR = film.duration; window.FPS = FPS;
   await initP5(); await initPhysics();
   if (document.fonts) { try { await document.fonts.load('48px "Patrick Hand"'); } catch {} }
 
   // ---- canvases: Pixi draws the world, a 2D canvas keeps the outgoing shot, OGL composites onto the visible canvas
   const app = new Application();
-  await app.init({ width: W, height: HGT, background: '#f4ead6', antialias: true, preference: 'webgl', preserveDrawingBuffer: true, autoStart: false, resolution: FW / W });   // the world is 1920x1080; a 720p film draws it at 2/3 (2.25x fewer pixels for software GL)
+  await app.init({ width: VW, height: HGT, background: '#f4ead6', antialias: true, preference: 'webgl', preserveDrawingBuffer: true, autoStart: false, resolution: FH / HGT });   // the world is 1920x1080; a 720p film draws it at 2/3 (2.25x fewer pixels for software GL)
   app.ticker.stop();
   const snap = document.createElement('canvas'); snap.width = app.canvas.width; snap.height = app.canvas.height; const snapCtx = snap.getContext('2d');
   const out = document.getElementById('out'); out.width = FW; out.height = FH;
   const post = new Post(out, FW, FH, paintGrain(7));
   const ins3d = new Insert3D(post.gl, FW, FH);
   for (const [name, url] of Object.entries(film.models || {})) await ins3d.load(name, url);
-  const overlay = new Overlay(document.getElementById('overlay'), film.theme || {});
+  const overlay = new Overlay(document.getElementById('overlay'), PORTRAIT ? { size: 62, bottom: Math.round(FH * 0.2), maxWidth: FW - 110, ...(film.theme || {}), ...(film.theme_portrait || {}) } : (film.theme || {}));
   overlay.addCards(film.cards || []);
 
   // ---- props (paper.js drawings) as textures
@@ -121,31 +123,50 @@ async function boot() {
     const f = Math.round(t * FPS);
     for (const p of S.parts) { p.sp.visible = t >= p.t0 && t <= p.t1; if (!p.sp.visible) continue; await p.layer.seekFrame(f - Math.round(p.t0 * FPS)); p.sp.texture.source.update(); }
     // camera: one world -> screen function, applied per depth (parallax)
-    const cam = camera(shot, t, S);
+    const cam = camera(shot, t, S, staged);
     for (const [d, f2] of [['sky', DEPTH.sky], ['far', DEPTH.far], ['farAmb', DEPTH.far], ['mid', 1], ['midAmb', 1], ['partFar', 1], ['act', 1], ['front', 1], ['near', DEPTH.near], ['nearAmb', DEPTH.near], ['partNear', DEPTH.near]]) {
       const L = S.layers[d], z = lerp(1, cam.z, Math.min(1, f2)) * (f2 > 1 ? 1 + (cam.z - 1) * (f2 - 1) * 0.5 : 1);
-      L.scale.set(z); L.x = W / 2 - (cam.x * f2 + (W / 2) * (1 - f2)) * z; L.y = HGT / 2 - (cam.y * Math.min(1, f2) + (HGT / 2) * (1 - Math.min(1, f2))) * z;
+      L.scale.set(z); L.x = VW / 2 - (cam.x * f2 + (W / 2) * (1 - f2)) * z; L.y = HGT / 2 - (cam.y * Math.min(1, f2) + (HGT / 2) * (1 - Math.min(1, f2))) * z;
     }
     app.renderer.render(S.root);
     return app.canvas;
   }
 
-  function camera(shot, t, S) {
+  // Portrait framing: follow whoever speaks (a smooth hand-over at each change of speaker), else the actors on stage, else the shot's own centre.
+  const speakers = (film.words || []).filter(w => w.who).sort((a, b) => a.t0 - b.t0);
+  function portraitFocus(shot, t, S, staged, fallbackX) {
+    const sc = S.sc, xOf = id => { const f = staged?.frames[id]; return f && f.visible ? f.at.x : null; };
+    const inScene = speakers.filter(w => S.actors[w.who] && w.t0 >= sc.t0 - 0.01 && w.t0 <= sc.t1);
+    let cur = null, prev = null;
+    for (const w of inScene) { if (w.t0 <= t + 0.15) { if (!cur || cur.who !== w.who) prev = cur; cur = w; } }
+    const here = cur && xOf(cur.who);
+    if (here != null) {
+      const px = prev ? xOf(prev.who) : null;
+      if (px != null && cur.t0 > shot.t0) return lerp(px, here, smooth(clamp((t - (cur.t0 - 0.15)) / 0.45)));
+      return here;
+    }
+    const xs = Object.keys(S.actors).map(xOf).filter(v => v != null);
+    return xs.length ? xs.reduce((a, b) => a + b, 0) / xs.length : fallbackX;
+  }
+
+  function camera(shot, t, S, staged) {
     const c = shot.cam || {}, u = (c.ease === 'linear' ? (x => x) : easeInOut)(clamp((t - shot.t0) / Math.max(0.01, shot.t1 - shot.t0)));
     const zz = c.z || [1, 1.05], cc = c.c || [[W / 2, HGT / 2]];
     let z = lerp(zz[0], zz[1] ?? zz[0], u), x = lerp(cc[0][0], (cc[1] || cc[0])[0], u), y = lerp(cc[0][1], (cc[1] || cc[0])[1], u);
+    if (PORTRAIT && !c.subject && !c.follow) z *= 1.4;   // a tall window on a wide set: come closer so people fill it
     // Frame the rendered pose, rather than an assumed standing head position.
     const subject = c.subject && S.actors[c.subject];
     if (subject?.hands && subject.view.visible) {
       const { head, hip } = subject.hands, face = subject.at.facing;
-      x = subject.at.x + face * (c.lookroom ?? 0.10) * W / z + lerp(-(c.pan || 0), c.pan || 0, u);
+      x = subject.at.x + face * (c.lookroom ?? 0.10) * VW / z + lerp(-(c.pan || 0), c.pan || 0, u);
       y = c.framing === 'close' ? head[1] + 25 * subject.s : lerp(head[1], hip[1], 0.62);
       if (c.partner && S.actors[c.partner]?.at) x = lerp(x, S.actors[c.partner].at.x, 0.20);
     }
+    else if (PORTRAIT && !c.follow) x = portraitFocus(shot, t, S, staged, x);
     if (c.follow && S.actors[c.follow]?.at) { const a = S.actors[c.follow]; x = a.at.x + (c.lead ?? 0) * a.at.facing; y = (c.followY ?? (a.at.y - 170 * a.s)); }
     if (c.shake) { x += noise1(t * 9, 1) * c.shake; y += noise1(t * 9, 2) * c.shake; }
     // never show outside the painted world
-    const hw = W / 2 / z, hh = HGT / 2 / z; x = clamp(x, hw, W - hw); y = clamp(y, hh, HGT - hh);
+    const hw = VW / 2 / z, hh = HGT / 2 / z; x = clamp(x, hw, W - hw); y = clamp(y, hh, HGT - hh);
     return { x, y, z };
   }
 
