@@ -1,13 +1,13 @@
 {
  "id": "the-hum-vi",
- "title": "Tiếng ù bí ẩn: âm thanh chỉ vài người nghe thấy",
+ "title": "Tiếng Ù bí ẩn: điều chúng ta thực sự biết",
  "lang": "vi",
  "style": "B3",
- "idea": "Giải thích tiếng ù trầm bí ẩn: hai nghi phạm chính, máy móc và đôi tai, và vì sao vẫn chưa có lời giải.",
- "topic": "bí ẩn",
+ "idea": "Giải thích Tiếng Ù qua các ca có ghi nhận (Taos, Windsor, West Seattle, Kokomo) và các lời giải thích chính, nói rõ phần lớn ca vẫn chưa có lời giải.",
+ "topic": "mystery",
  "keyword": "tieng u bi an giai thich",
  "format": "character",
- "duration_min": 1.2,
+ "duration_min": 1.6,
  "mood": "mystery",
  "narrator": {
   "name": "Người kể",
@@ -36,14 +36,14 @@
  "scenes": [
   {
    "id": 1,
-   "title": "Âm thanh lạ",
+   "title": "Tiếng ù",
    "place": "A quiet kitchen at midnight, a humming fridge and a dark window",
    "mood": "mystery",
    "value": "-",
    "lines": [
     {
      "who": "narrator",
-     "t": "Có người nghe thấy một tiếng ù mà không ai khác nghe được.",
+     "t": "Một tiếng ù trầm đều đều mà chỉ vài người nghe thấy.",
      "emote": "think"
     },
     {
@@ -53,71 +53,71 @@
     },
     {
      "who": "omar",
-     "t": "Anh có nghe gì đâu, Dana. Chắc cái tủ lạnh.",
+     "t": "Tôi có nghe gì đâu, Dana. Chắc cái tủ lạnh.",
      "emote": "doubt"
     },
     {
      "who": "narrator",
-     "t": "Những báo cáo về một tiếng ù trầm đều đều có từ hàng chục năm nay, ở nhiều thị trấn trên thế giới.",
+     "t": "Người ta gọi đó là Tiếng Ù. Có báo cáo ở Úc, Canada, Anh và Mỹ.",
      "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Ở Taos, bang New Mexico, một nghiên cứu cho thấy ít nhất hai phần trăm người nghe được nó.",
+     "emote": "calm"
     }
    ]
   },
   {
    "id": 2,
-   "title": "Nghi phạm một: máy móc",
+   "title": "Ca Windsor",
    "place": "A town street at night, one streetlamp and a distant factory",
    "mood": "tense",
    "value": "-",
    "lines": [
     {
+     "who": "narrator",
+     "t": "Windsor, Ontario, cuối năm hai nghìn không trăm mười một. Cư dân báo có tiếng ù rung trầm thấp.",
+     "emote": "worry"
+    },
+    {
      "who": "omar",
-     "t": "Hay là tại cái nhà máy kia?",
-     "emote": "think"
+     "t": "Hai mươi hai nghìn báo cáo trong một buổi tối?",
+     "emote": "surprise"
     },
     {
      "who": "narrator",
-     "t": "Đó là nghi phạm đầu tiên. Máy móc và đường ống tạo ra âm trầm, truyền đi hàng cây số.",
+     "t": "Âm thanh được ước tính phát ra từ một hòn đảo công nghiệp bên kia sông, nơi có một nhà máy thép.",
      "emote": "calm"
     },
     {
      "who": "dana",
-     "t": "Nhưng tiếng ù to nhất ban đêm, đến trưa gần như hết.",
-     "emote": "worry"
+     "t": "Rồi sao nữa?",
+     "emote": "doubt"
     },
     {
      "who": "narrator",
-     "t": "Âm trầm còn xuyên qua cả tường, nên đóng cửa sổ cũng chưa chắc đã hết.",
-     "emote": "calm"
+     "t": "Tháng tư năm hai nghìn không trăm hai mươi, các lò cao ngừng hoạt động. Tiếng ù biến mất.",
+     "emote": "relief"
     },
     {
      "who": "narrator",
-     "t": "Ban đêm xe cộ thưa dần, nên một tiếng rì trầm yếu ớt cũng nổi lên.",
+     "t": "Tiếng ù ở West Seattle được lần ra là máy bơm dỡ hàng từ tàu. Thay bộ giảm thanh, báo cáo chấm dứt.",
      "emote": "calm"
     }
    ]
   },
   {
    "id": 3,
-   "title": "Nghi phạm hai: đôi tai",
+   "title": "Ca đôi tai",
    "place": "A small clinic room with a hearing chart on the wall",
    "mood": "mystery",
    "value": "-",
    "lines": [
     {
      "who": "narrator",
-     "t": "Nghi phạm thứ hai chính là người nghe.",
+     "t": "Nhưng không phải tiếng ù nào cũng có máy móc phía sau.",
      "emote": "think"
-    },
-    {
-     "who": "lin",
-     "t": "Đôi khi tai hoặc não tự tạo ra một âm yếu. Ù tai là một ví dụ.",
-     "emote": "calm"
-    },
-    {
-     "who": "lin",
-     "t": "Trước hết ta kiểm tra thính lực. Sau đó mới tìm nguồn bên ngoài.",
-     "emote": "calm"
     },
     {
      "who": "dana",
@@ -126,36 +126,51 @@
     },
     {
      "who": "lin",
-     "t": "Không phải tưởng tượng. Thật với chị. Chỉ là không phải lúc nào cũng có ở bên ngoài.",
+     "t": "Tai chúng ta tự tạo ra những âm thanh nhỏ. Nhiều người nghe bình thường vẫn có, và hầu hết không để ý.",
      "emote": "calm"
     },
     {
      "who": "narrator",
-     "t": "Các nhà nghiên cứu chưa tìm ra một nguyên nhân chung cho mọi trường hợp.",
+     "t": "Năm hai nghìn không trăm lẻ chín, một chuyên gia thính học người Anh nói khoảng một phần ba trường hợp có nguồn vật lý.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Phần còn lại do chú ý quá kỹ vào những âm thanh nền nhỏ. Và phần lớn trường hợp vẫn chưa được giải thích.",
      "emote": "think"
+    },
+    {
+     "who": "lin",
+     "t": "Âm thanh đó là thật với chị.",
+     "emote": "calm"
     }
    ]
   },
   {
    "id": 4,
-   "title": "Vẫn còn bỏ ngỏ",
+   "title": "Vẫn bỏ ngỏ",
    "place": "The same quiet kitchen at midnight, the dark window behind them",
    "mood": "warm",
    "value": "+",
    "lines": [
     {
      "who": "narrator",
-     "t": "Vậy câu trả lời trung thực là: nhiều nguồn, và vài trường hợp vẫn chưa có lời giải.",
-     "emote": "calm"
+     "t": "Ở Kokomo, bang Indiana, người ta tìm ra hai cỗ máy và sửa chúng. Báo cáo về tiếng ù vẫn tiếp tục.",
+     "emote": "worry"
     },
     {
      "who": "omar",
-     "t": "Tối nay mình cùng lắng nghe nhé.",
+     "t": "Vậy là không có một đáp án chung?",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Các nhà nghiên cứu cũng nói vậy. Tiếng Ù dường như không phải một hiện tượng duy nhất.",
      "emote": "calm"
     },
     {
      "who": "dana",
-     "t": "Ừ. Khẽ thôi.",
+     "t": "Vậy tối nay tôi chỉ lắng nghe thôi.",
      "emote": "relief"
     },
     {

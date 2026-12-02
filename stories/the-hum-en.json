@@ -1,13 +1,13 @@
 {
  "id": "the-hum-en",
- "title": "The Hum: The Sound Only Some People Hear",
+ "title": "The Hum: What We Actually Know",
  "lang": "en",
  "style": "B3",
- "idea": "Explainer on the mysterious low hum: two main suspects, machines and the ear, and why it is still unsolved.",
+ "idea": "Explainer on the Hum, using documented cases (Taos, Windsor, West Seattle, Kokomo) and the main explanations, and saying plainly that most cases remain unexplained.",
  "topic": "mystery",
  "keyword": "the hum mystery explained",
  "format": "character",
- "duration_min": 1.2,
+ "duration_min": 1.6,
  "mood": "mystery",
  "narrator": {
   "name": "Narrator",
@@ -36,14 +36,14 @@
  "scenes": [
   {
    "id": 1,
-   "title": "The sound",
+   "title": "The Hum",
    "place": "A quiet kitchen at midnight, a humming fridge and a dark window",
    "mood": "mystery",
    "value": "-",
    "lines": [
     {
      "who": "narrator",
-     "t": "Some people hear a hum that no one else can.",
+     "t": "A steady low hum that only some people can hear.",
      "emote": "think"
     },
     {
@@ -58,66 +58,66 @@
     },
     {
      "who": "narrator",
-     "t": "Reports of a steady low hum go back decades, in towns around the world.",
+     "t": "It's called the Hum. People report it in Australia, Canada, the United Kingdom and the United States.",
      "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "In Taos, New Mexico, a study found that at least two percent of people could hear it.",
+     "emote": "calm"
     }
    ]
   },
   {
    "id": 2,
-   "title": "Suspect one: machines",
+   "title": "Case: Windsor",
    "place": "A town street at night, one streetlamp and a distant factory",
    "mood": "tense",
    "value": "-",
    "lines": [
     {
+     "who": "narrator",
+     "t": "Windsor, Ontario, late twenty eleven. Residents report a low droning vibration.",
+     "emote": "worry"
+    },
+    {
      "who": "omar",
-     "t": "Could it be that factory?",
-     "emote": "think"
+     "t": "Twenty-two thousand reports in a single evening?",
+     "emote": "surprise"
     },
     {
      "who": "narrator",
-     "t": "That's the first suspect. Machines and pipes make deep sound that carries for miles.",
+     "t": "The sound was estimated to come from an industrial island across the river, home to a steel mill.",
      "emote": "calm"
     },
     {
      "who": "dana",
-     "t": "But it's worst at night, and almost gone by noon.",
-     "emote": "worry"
+     "t": "And then?",
+     "emote": "doubt"
     },
     {
      "who": "narrator",
-     "t": "Low sound slips through walls too, so closing a window doesn't always help.",
-     "emote": "calm"
+     "t": "In April twenty twenty, the blast furnaces were shut down. The noise went away.",
+     "emote": "relief"
     },
     {
      "who": "narrator",
-     "t": "At night traffic fades, so a faint low rumble stands out.",
+     "t": "West Seattle's hum was traced to a pump unloading ships. New silencers, and the reports stopped.",
      "emote": "calm"
     }
    ]
   },
   {
    "id": 3,
-   "title": "Suspect two: the ear",
+   "title": "Case: the ear",
    "place": "A small clinic room with a hearing chart on the wall",
    "mood": "mystery",
    "value": "-",
    "lines": [
     {
      "who": "narrator",
-     "t": "The second suspect is the listener.",
+     "t": "But not every hum has a machine behind it.",
      "emote": "think"
-    },
-    {
-     "who": "lin",
-     "t": "Sometimes the ear or brain makes a faint tone itself. Tinnitus is one example.",
-     "emote": "calm"
-    },
-    {
-     "who": "lin",
-     "t": "First we test the hearing. Then we look for sources outside.",
-     "emote": "calm"
     },
     {
      "who": "dana",
@@ -126,13 +126,23 @@
     },
     {
      "who": "lin",
-     "t": "Not imagined. Real to you. Just not always outside.",
+     "t": "Our ears make small sounds of their own. Many people with normal hearing have them, and most never notice.",
      "emote": "calm"
     },
     {
      "who": "narrator",
-     "t": "Researchers have never found one cause for every hum case.",
+     "t": "In two thousand nine, a British hearing specialist said about a third of cases had a physical source.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "The rest came from tuning in too closely to quiet background sounds. And most cases stayed unexplained.",
      "emote": "think"
+    },
+    {
+     "who": "lin",
+     "t": "The sound is real to you.",
+     "emote": "calm"
     }
    ]
   },
@@ -145,17 +155,22 @@
    "lines": [
     {
      "who": "narrator",
-     "t": "So the honest answer: several sources, and a few cases still open.",
-     "emote": "calm"
+     "t": "In Kokomo, Indiana, two machines were found and fixed. Reports of the hum kept coming.",
+     "emote": "worry"
     },
     {
      "who": "omar",
-     "t": "Tonight, let's listen together.",
+     "t": "So there's no single answer?",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Researchers say the same. The Hum does not appear to be one single phenomenon.",
      "emote": "calm"
     },
     {
      "who": "dana",
-     "t": "Okay. Quietly.",
+     "t": "Then tonight, I'll just listen.",
      "emote": "relief"
     },
     {

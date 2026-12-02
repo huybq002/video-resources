@@ -1,13 +1,13 @@
 {
  "id": "art-of-war-vi",
- "title": "Binh Pháp Tôn Tử trong 75 giây",
+ "title": "Binh Pháp Tôn Tử: tóm tắt đủ 13 chương",
  "lang": "vi",
  "style": "B2",
- "idea": "Tóm tắt Binh Pháp Tôn Tử qua một nữ chỉ huy trẻ và cố vấn già.",
- "topic": "tóm tắt sách",
- "keyword": "binh phap ton tu tom tat",
+ "idea": "Tóm tắt từng chương Binh Pháp Tôn Tử (bản dịch Giles, phạm vi công cộng), trích dẫn nguyên tác, qua một nữ chỉ huy trẻ và cố vấn già.",
+ "topic": "book summary",
+ "keyword": "binh phap ton tu tom tat 13 chuong",
  "format": "explainer",
- "duration_min": 1.25,
+ "duration_min": 4,
  "mood": "tense",
  "narrator": {
   "name": "Người kể",
@@ -30,131 +30,332 @@
  "scenes": [
   {
    "id": 1,
-   "title": "Chiến thắng tốt nhất",
+   "title": "1. Kế",
    "place": "A windy hilltop camp above a river valley, tents and a map table",
    "mood": "tense",
    "value": "-",
    "lines": [
     {
      "who": "narrator",
-     "t": "Binh Pháp Tôn Tử đã hai mươi lăm thế kỷ tuổi.",
+     "t": "Binh Pháp Tôn Tử có mười ba chương ngắn.",
      "emote": "think"
     },
     {
      "who": "narrator",
-     "t": "Mà lời khuyên hay nhất của nó lại là cách tránh một trận đánh.",
-     "emote": "surprise"
-    },
-    {
-     "who": "mara",
-     "t": "Tavo, trại địch đông gấp đôi mình. Sáng mai ta đánh chứ?",
-     "emote": "worry"
-    },
-    {
-     "who": "tavo",
-     "t": "Chương ba. Thắng giỏi nhất là thắng mà không phải đánh.",
+     "t": "Đây là nội dung từng chương.",
      "emote": "calm"
     },
     {
      "who": "narrator",
-     "t": "Tôn Tử viết rằng tài thật sự là bẻ gãy ý chí kẻ thù mà không cần giao chiến.",
+     "t": "Chương một, Kế: xét trước năm điều. Đạo, Thiên, Địa, Tướng, và Pháp.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Mọi cuộc chiến đều dựa trên sự lừa dối.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Và vị tướng thắng trận đã tính toán rất nhiều trước khi đánh.",
      "emote": "think"
     }
    ]
   },
   {
    "id": 2,
-   "title": "Biết người biết ta",
+   "title": "2. Tác chiến",
    "place": "The same hilltop camp at dusk, a small fire beside the map table",
    "mood": "mystery",
    "value": "+",
    "lines": [
     {
-     "who": "tavo",
-     "t": "Trước hết, biết mình. Rồi mới biết người.",
-     "emote": "calm"
-    },
-    {
-     "who": "mara",
-     "t": "Ta có cung thủ giỏi. Ít ngựa. Quân thì mệt.",
-     "emote": "think"
-    },
-    {
      "who": "narrator",
-     "t": "Biết điểm mạnh, điểm yếu của mình, rồi tìm hiểu của đối phương. Thế là hết phải đoán mò.",
-     "emote": "calm"
+     "t": "Chương hai, Tác chiến: đánh nhau rất tốn kém, chiến dịch kéo dài làm kiệt quốc gia.",
+     "emote": "worry"
     },
     {
      "who": "tavo",
-     "t": "Trinh sát báo là bên kia sắp hết lương.",
+     "t": "Chưa từng có nước nào được lợi từ một cuộc chiến kéo dài.",
      "emote": "calm"
     },
     {
      "who": "mara",
-     "t": "Vậy ta không xông lên. Ta chờ.",
-     "emote": "relief"
+     "t": "Mục tiêu lớn là chiến thắng, không phải những chiến dịch lê thê.",
+     "emote": "think"
     }
    ]
   },
   {
    "id": 3,
-   "title": "Mềm như nước",
-   "place": "A river bank at dawn, tall reeds and a narrow stone ford",
+   "title": "3. Mưu công",
+   "place": "A golden wheat field at midday, a narrow path and distant hills",
    "mood": "hopeful",
-   "value": "+",
+   "value": "-",
    "lines": [
     {
      "who": "narrator",
-     "t": "Ý tiếp theo: hãy như nước.",
+     "t": "Chương ba, Mưu công: thắng tốt nhất là giữ cho đối phương nguyên vẹn.",
      "emote": "calm"
     },
     {
      "who": "tavo",
-     "t": "Nước rời chỗ cao, chảy về chỗ thấp. Địa hình thế nào, nước theo hình thế ấy.",
-     "emote": "calm"
-    },
-    {
-     "who": "narrator",
-     "t": "Đừng lặp lại một kế. Hợp với từng lúc, thì kẻ địch không đoán được mình.",
-     "emote": "think"
+     "t": "Tài giỏi nhất là bẻ gãy sức kháng cự của địch mà không cần đánh.",
+     "emote": "proud"
     },
     {
      "who": "mara",
-     "t": "Vậy ta qua bãi cạn, không qua cầu.",
-     "emote": "excited"
-    },
-    {
-     "who": "tavo",
-     "t": "Tốt. Bên kia sẽ dán mắt vào cây cầu.",
+     "t": "Biết địch, biết ta, trăm trận không phải lo kết quả.",
      "emote": "proud"
     }
    ]
   },
   {
    "id": 4,
-   "title": "Thắng trước khi đánh",
+   "title": "4. Quân hình",
    "place": "The hilltop camp at sunrise, the valley quiet below",
    "mood": "warm",
    "value": "+",
    "lines": [
     {
      "who": "narrator",
-     "t": "Quân địch kéo về mà không một mũi tên nào được bắn.",
-     "emote": "relief"
-    },
-    {
-     "who": "mara",
-     "t": "Ta thắng rồi, mà không ai ngã xuống.",
-     "emote": "joy"
+     "t": "Chương bốn, Quân hình: trước hết làm cho mình không thể bị đánh bại, rồi chờ thời cơ.",
+     "emote": "calm"
     },
     {
      "who": "tavo",
-     "t": "Kế sách thắng trước. Chiến trường chỉ gật đầu thôi.",
+     "t": "Đứng vững trước thất bại nằm trong tay ta. Thời cơ thì do địch đưa tới.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Vậy ta sửa điểm yếu của mình trước.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "5. Thế",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương năm, Thế: dùng cách đánh thẳng để giao chiến, dùng cách đánh vòng để thắng.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Chỉ có năm nốt nhạc, nhưng tổ hợp của chúng cho nhiều giai điệu hơn ta có thể nghe hết.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Ít nước đi, vô vàn cách kết hợp.",
+     "emote": "excited"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "6. Hư thực",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương sáu, Hư thực: tránh chỗ mạnh, đánh vào chỗ yếu.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Nước chảy theo hình thế của mặt đất nó đi qua.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Vậy đừng lặp lại chiến thuật đã thắng lần trước.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "7. Quân tranh",
+   "place": "A golden wheat field at midday, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương bảy, Quân tranh: tốc độ rất quan trọng, nhưng hành quân vội vã sẽ mất quân dọc đường.",
+     "emote": "worry"
+    },
+    {
+     "who": "tavo",
+     "t": "Nhanh như gió, chặt chẽ như rừng.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Và quân đội không có đoàn xe lương thì coi như mất.",
+     "emote": "worry"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "8. Cửu biến",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương tám, Cửu biến: biết lúc nào phải linh hoạt, và coi chừng năm tật xấu của một vị tướng.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Liều lĩnh dẫn đến diệt vong. Hèn nhát dẫn đến bị bắt. Nóng tính dễ bị khiêu khích.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Có những con đường không nên đi.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "9. Hành quân",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương chín, Hành quân: đóng trại khôn ngoan, và đọc những dấu hiệu mà địch để lộ.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Chim bay vụt lên là dấu hiệu của quân phục kích.",
+     "emote": "surprise"
+    },
+    {
+     "who": "mara",
+     "t": "Đối xử với lính nhân hậu, nhưng giữ kỷ luật sắt.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "10. Địa hình",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương mười, Địa hình: sáu loại địa thế, và sáu cách một vị tướng tự rước thất bại.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Coi binh lính như con, họ sẽ theo ta vào những thung lũng sâu nhất.",
+     "emote": "proud"
+    },
+    {
+     "who": "mara",
+     "t": "Nhưng nhân từ mà thiếu uy quyền thì chỉ nuông chiều thành hư.",
+     "emote": "worry"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "11. Cửu địa",
+   "place": "A golden wheat field at midday, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương mười một, Cửu địa: mỗi loại địa thế cần một cách đi riêng. Ở tuyệt địa, hãy chiến đấu.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Tốc độ là cốt lõi của chiến tranh.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Tận dụng lúc đối phương chưa kịp chuẩn bị.",
+     "emote": "excited"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "12. Hỏa công",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương mười hai, Hỏa công: năm cách đốt địch, kèm một lời cảnh báo phải biết dừng.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Không có lợi thì đừng hành động. Chưa nguy cấp thì đừng giao chiến.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Một vương quốc đã bị hủy diệt thì không thể sống lại.",
+     "emote": "sad"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "13. Dụng gián",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chương mười ba, Dụng gián: biết địch qua người khác. Có năm loại gián điệp.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Hiểu rõ thế trận của địch chỉ có thể có được từ con người.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Mục đích của việc dùng gián là hiểu biết về kẻ địch.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Mười ba chương, một chủ đề xuyên suốt: chuẩn bị, nắm sự thật, thắng mà không tốn kém vô ích.",
      "emote": "proud"
     },
     {
      "who": "narrator",
-     "t": "Trận nào của bạn có thể thắng mà không cần đánh?",
+     "t": "Bạn sẽ đọc chương nào trước?",
      "emote": "think"
     }
    ]

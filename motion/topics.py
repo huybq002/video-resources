@@ -9,8 +9,8 @@ TOPICS = {
     "art-of-war": dict(
         looks={"mara": dict(shirt="#c4544a", bottom="shorts", bottomColor="#5a3f28", hair="#2d2a26", hairStyle="long", shoes="#4a3a2e"),
                "tavo": dict(shirt="#6f8f5a", robe=True, hairStyle="bald", moustache=True, shoes="#5a3f28")},
-        places=lambda: [("hill", W.farm("morning")), ("camp-dusk", W.farm("dusk")), ("ford", W.wheat("day", gusts=[])), ("sunrise", W.farm("day"))],
-        on_stage=[["mara", "tavo"]] * 4),
+        places=lambda: [P for _ in range(4) for P in [("hill", W.farm("morning")), ("camp-dusk", W.farm("dusk")), ("field", W.wheat("day", gusts=[])), ("sunrise", W.farm("day"))]][:13],
+        on_stage=[["mara", "tavo"]] * 13),
     "the-hum": dict(
         looks={"dana": dict(shirt="#e0b04a", bottom="skirt", bottomColor="#6a4b88", hairStyle="curly", hair="#4a3024"),
                "omar": dict(shirt="#4f86c6", bottom="shorts", bottomColor="#334a70", hair="#2d2a26"),
