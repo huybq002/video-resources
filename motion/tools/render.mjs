@@ -7,11 +7,18 @@
 import fs from 'fs'; import path from 'path'; import http from 'http'; import { spawn, execFileSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { chromium } from 'playwright-core';
+import { assertVisuals } from './visual-check.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2), opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : d; };
 const dir = path.resolve(args[0] || '.');
 const film = JSON.parse(fs.readFileSync(path.join(dir, 'film.json'), 'utf8'));
+assertVisuals(film);
+// Direct render calls must also pick up shared rig/scenery fixes, even after a checkout.
+const bundle=path.join(ROOT,'dist/engine.js');
+const sources=[path.join(ROOT,'tools/bundle.mjs'),...fs.readdirSync(path.join(ROOT,'engine')).filter(f=>f.endsWith('.js')).map(f=>path.join(ROOT,'engine',f))];
+if(!fs.existsSync(bundle)||sources.some(f=>fs.statSync(f).mtimeMs>fs.statSync(bundle).mtimeMs))
+  execFileSync(process.execPath,[path.join(ROOT,'tools/bundle.mjs')],{stdio:'inherit'});
 const FPS = +opt('--fps', film.fps || 30), WK = +opt('--workers', 3), [FW, FH] = (opt('--size', null) || (film.size || [1920, 1080]).join('x')).split('x').map(Number);
 const out = path.resolve(opt('--out', path.join(dir, 'out', 'video.mp4')));
 fs.mkdirSync(path.dirname(out), { recursive: true });
@@ -35,7 +42,7 @@ async function openPage() {
   const errors = [];
   page.on('pageerror', e => errors.push(String(e))); page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   await page.goto(`http://127.0.0.1:${PORT}/m/page.html?film=/f/film.json&size=${FW}x${FH}&fps=${FPS}`);
-  await page.waitForFunction(() => window.READY || window.BOOT_ERROR, null, { timeout: 180000 });
+  await page.waitForFunction(() => window.READY || window.BOOT_ERROR, null, { timeout: 900000 });
   const be = await page.evaluate(() => window.BOOT_ERROR);
   if (be) throw new Error('page failed to boot: ' + be);
   return { browser, page, errors };

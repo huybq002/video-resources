@@ -16,7 +16,7 @@ function Caption({ cap, t, theme }) {
   const k = springStep(t - cap.t0, SPRING.stiff), out = cap.t1 - t < 0.18 ? Math.max(0, (cap.t1 - t) / 0.18) : 1;
   const words = cap.words?.length ? cap.words : [{ w: cap.text, t0: cap.t0, t1: cap.t1 }];
   return h('div', { style: { position: 'absolute', left: 0, right: 0, bottom: theme.bottom ?? 70, display: 'flex', justifyContent: 'center', opacity: Math.min(1, k) * out, transform: `translateY(${(1 - Math.min(1, k)) * 24}px) scale(${0.94 + 0.06 * k})` } },
-    h('div', { style: { background: theme.box ?? 'rgba(250,244,230,.92)', color: theme.ink ?? '#2b2622', padding: '10px 26px', borderRadius: 14, border: '3px solid #2b2622', font: `600 ${theme.size ?? 46}px ${theme.font ?? 'Patrick Hand, Comic Neue, sans-serif'}`, maxWidth: 1500, textAlign: 'center', boxShadow: '0 6px 0 rgba(0,0,0,.15)' } },
+    h('div', { style: { background: theme.box ?? 'rgba(250,244,230,.92)', color: theme.ink ?? '#2b2622', padding: '10px 26px', borderRadius: 14, border: '3px solid #2b2622', font: `600 ${theme.size ?? 46}px ${theme.font ?? 'Patrick Hand, Comic Neue, sans-serif'}`, maxWidth: theme.maxWidth ?? 1500, textAlign: 'center', boxShadow: '0 6px 0 rgba(0,0,0,.15)' } },
       words.map((w, i) => h('span', { key: i, style: { color: t >= w.t0 ? (theme.ink ?? '#2b2622') : (theme.dim ?? 'rgba(43,38,34,.45)'), transition: 'none' } }, (i ? ' ' : '') + w.w))));
 }
 
@@ -32,7 +32,7 @@ export class Overlay {
   addCards(cards) {
     for (const c of cards) {
       const box = document.createElement('div');
-      box.style.cssText = `position:absolute;${c.pos === 'center' ? 'left:0;right:0;top:40%;text-align:center' : 'left:70px;top:56px'};font:700 ${c.size ?? 64}px ${this.theme.titleFont ?? 'Patrick Hand, sans-serif'};color:${c.color ?? '#2b2622'};text-shadow:0 3px 0 rgba(255,255,255,.5);opacity:0`;
+      box.style.cssText = `position:absolute;${c.pos === 'center' ? `left:0;right:0;top:${c.top ?? '12%'};text-align:center` : 'left:70px;top:56px'};font:700 ${c.size ?? 64}px ${this.theme.titleFont ?? 'Patrick Hand, sans-serif'};color:${c.color ?? '#2b2622'};text-shadow:0 3px 0 rgba(255,255,255,.5);opacity:0`;
       box.innerHTML = [...c.text].map(ch => `<span style="display:inline-block;white-space:pre">${ch}</span>`).join('') + (c.sub ? `<div class="sub" style="font-size:.45em;opacity:0;margin-top:6px">${c.sub}</div>` : '');
       this.cardEl.appendChild(box);
       const tl = createTimeline({ autoplay: false })

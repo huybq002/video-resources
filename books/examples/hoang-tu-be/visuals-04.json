@@ -1,0 +1,49 @@
+{
+  "beats": [
+    {
+      "set": "prince_well",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_wall",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_farewell",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_night",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_empty",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_muzzle",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_stars",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_reflection",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_home",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    }
+  ]
+}

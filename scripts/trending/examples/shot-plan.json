@@ -1,0 +1,838 @@
+{
+  "style_id": "layered-cutout-explainer-v1",
+  "content_id": "replace-with-approved-topic",
+  "language": "vi",
+  "cast": {
+    "hero_color": "#c48147",
+    "listener_color": "#6b879b"
+  },
+  "editions": {
+    "youtube": [
+      [
+        {
+          "id": "original-0",
+          "role": "hook",
+          "subject": "Original hero",
+          "action": "Authored action 0",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "close-up",
+          "weight": 1,
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        },
+        {
+          "id": "original-1",
+          "role": "action",
+          "subject": "Original hero",
+          "action": "Authored action 1",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "weight": 2,
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "original-2",
+          "role": "b-roll",
+          "subject": "Original hero",
+          "action": "Authored action 2",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "diagram",
+          "labels": [
+            "Tín hiệu",
+            "Lựa chọn",
+            "Kết quả"
+          ],
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "original-3",
+          "role": "reaction",
+          "subject": "Original hero",
+          "action": "Authored action 3",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "medium",
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "original-4",
+          "role": "payoff",
+          "subject": "Original hero",
+          "action": "Authored action 4",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        },
+        {
+          "id": "original-5",
+          "role": "ending",
+          "subject": "Original hero",
+          "action": "Authored action 5",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ]
+    ],
+    "tiktok": [
+      [
+        {
+          "id": "original-0",
+          "role": "hook",
+          "subject": "Original hero",
+          "action": "Authored action 0",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "close-up",
+          "weight": 1,
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        },
+        {
+          "id": "original-1",
+          "role": "action",
+          "subject": "Original hero",
+          "action": "Authored action 1",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "weight": 2,
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "original-2",
+          "role": "b-roll",
+          "subject": "Original hero",
+          "action": "Authored action 2",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "diagram",
+          "labels": [
+            "Tín hiệu",
+            "Lựa chọn",
+            "Kết quả"
+          ],
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "original-3",
+          "role": "reaction",
+          "subject": "Original hero",
+          "action": "Authored action 3",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "medium",
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "original-4",
+          "role": "payoff",
+          "subject": "Original hero",
+          "action": "Authored action 4",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        },
+        {
+          "id": "original-5",
+          "role": "ending",
+          "subject": "Original hero",
+          "action": "Authored action 5",
+          "motivation": "Shows the next decision",
+          "set": "room",
+          "light": "day",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "palette": "normal",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information changes the shot",
+          "lighting": {
+            "source": "window",
+            "side": "left",
+            "color": "#fff0ca",
+            "intensity": 0.12,
+            "reason": "Separate face from set"
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Follow the same side of the phone action"
+          },
+          "acting": {
+            "intent": "Check the alert and decide",
+            "eyeline": "Toward the phone",
+            "continuity": "Same hand and phone",
+            "object_action": "Reveal the causal steps",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "gaze": "down",
+                "description": "Notice the signal"
+              },
+              {
+                "stage": "contact",
+                "at": 0.28,
+                "pose": "phone",
+                "emotion": "worried",
+                "gaze": "right",
+                "description": "Lift the same attached phone"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.66,
+                "pose": "phone",
+                "emotion": "resolved",
+                "gaze": "forward",
+                "description": "Choose the next action"
+              }
+            ]
+          }
+        }
+      ]
+    ]
+  },
+  "direction": {
+    "version": 1,
+    "script": {
+      "opening_question": "Why does the next alert change the decision?",
+      "contradiction": "A small alert delays the intended action.",
+      "mechanism": "This fixture models one fictional interruption, without scientific generalization.",
+      "payoff": "The character returns to the original goal.",
+      "limits": "Synthetic test script, not market research.",
+      "beats": [
+        {
+          "purpose": "Advance the original decision 0",
+          "visual_evidence": "Show action and consequence",
+          "cause_from": [],
+          "claim_ids": []
+        },
+        {
+          "purpose": "Advance the original decision 1",
+          "visual_evidence": "Show action and consequence",
+          "cause_from": [
+            0
+          ],
+          "claim_ids": [
+            "fixture-claim"
+          ]
+        },
+        {
+          "purpose": "Advance the original decision 2",
+          "visual_evidence": "Show action and consequence",
+          "cause_from": [
+            1
+          ],
+          "claim_ids": []
+        },
+        {
+          "purpose": "Advance the original decision 3",
+          "visual_evidence": "Show action and consequence",
+          "cause_from": [
+            2
+          ],
+          "claim_ids": []
+        }
+      ]
+    },
+    "claims": [
+      {
+        "id": "fixture-claim",
+        "text": "Synthetic test claim only",
+        "source": "https://example.org/source"
+      }
+    ],
+    "sets": {
+      "room": {
+        "kind": "room",
+        "identity": "Original home office",
+        "continuity": "Window on left, phone held in right hand.",
+        "layers": [
+          "Window and shelf",
+          "Hero and desk",
+          "Plant and ground shadow"
+        ]
+      }
+    },
+    "palettes": {
+      "normal": {
+        "wall": "#eadfc9",
+        "floor": "#b7a58b",
+        "sky": "#b6d9df",
+        "trim": "#6d8c88",
+        "meaning": "Clear ordinary baseline"
+      }
+    }
+  },
+  "note": "Synthetic schema fixture only; replace script, claims and all direction with researched content."
+}

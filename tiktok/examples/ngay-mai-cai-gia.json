@@ -1,0 +1,213 @@
+{
+  "genre": "storytelling",
+  "category": "speculative-drama",
+  "fiction": true,
+  "topic_id": "ngay-mai-cai-gia",
+  "title": "Tôi trả bốn tiếng rảnh bằng ký ức về mẹ",
+  "caption": "Tôi tưởng chỉ thuê người làm hộ một báo cáo. Cho đến khi tấm ảnh mẹ trên bàn bắt đầu mất nét. Truyện giả tưởng nguyên bản; nhân vật và sự kiện hư cấu, minh họa và giọng đọc AI (VieNeu). #KeChuyen #GiaTuong #GiaDinh",
+  "beats": [
+    {
+      "stage": "hook",
+      "narration": "Người đàn ông giống hệt tôi chỉ vào tấm ảnh mẹ: đừng nhận ca làm này. Anh ta chính là tôi, sau hai mươi năm.",
+      "captions": [
+        "Người này… là tôi?",
+        "Đừng nhận ca làm này!"
+      ],
+      "shot": {
+        "place": "Cổng sáng trong phòng tối",
+        "action": "Người lớn tuổi ngăn hiện tại nhận ca",
+        "emotion": "sửng sốt",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 350
+    },
+    {
+      "stage": "setup",
+      "narration": "Chuyện bắt đầu từ ứng dụng cho thuê chính mình của ngày mai. Nó trả tôi bốn tiếng rảnh nếu làm thay một báo cáo. Tôi bấm nhận, bỏ qua dòng chữ nhỏ.",
+      "captions": [
+        "Bốn tiếng rảnh",
+        "Tôi bỏ qua dòng chữ nhỏ"
+      ],
+      "shot": {
+        "place": "Màn hình nhận ca làm",
+        "action": "Bàn tay nhấn nhận trước dòng điều khoản",
+        "emotion": "chủ quan",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 150
+    },
+    {
+      "stage": "escalation",
+      "narration": "Mẹ gọi. Tôi tắt máy, nhắn: mai con về. Ngay lúc đó, khuôn mặt mẹ trong tấm ảnh trên bàn nhòe đi. Tôi dụi mắt. Nó vẫn đang biến mất.",
+      "captions": [
+        "Mẹ đang gọi…",
+        "Khuôn mặt mẹ biến mất"
+      ],
+      "shot": {
+        "place": "Bàn làm việc, ảnh gia đình",
+        "action": "Điện thoại rung, ảnh mẹ phai",
+        "emotion": "sợ hãi",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 400
+    },
+    {
+      "stage": "escalation",
+      "narration": "Tôi mở hợp đồng. Phí dịch vụ không phải tiền. Mỗi giờ được cho mượn, ứng dụng lấy một kỷ niệm. Tôi còn ba phút để hủy, trước khi ký ức bị xóa vĩnh viễn.",
+      "captions": [
+        "Phí: một kỷ niệm mỗi giờ",
+        "Còn ba phút để hủy"
+      ],
+      "shot": {
+        "place": "Điều khoản trên điện thoại",
+        "action": "Đồng hồ đếm ngược cạnh điều khoản",
+        "emotion": "hoảng hốt",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 250
+    },
+    {
+      "stage": "escalation",
+      "narration": "Tôi nhìn người đàn ông trước mặt. Anh đưa chiếc điện thoại cũ cho tôi. Trong máy là hàng trăm tin nhắn chưa gửi, tất cả chỉ có bốn chữ: mai con về nhé.",
+      "captions": [
+        "Hàng trăm tin chưa gửi",
+        "Mai con về nhé"
+      ],
+      "shot": {
+        "place": "Tin nhắn chưa gửi",
+        "action": "Mở hộp tin nhắn chưa gửi",
+        "emotion": "ngỡ ngàng",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 450
+    },
+    {
+      "stage": "escalation",
+      "narration": "Tôi hỏi mẹ anh còn ở nhà không. Anh im lặng rất lâu. Rồi anh nói: tôi không còn nhớ giọng mẹ nữa. Tôi đã đổi cả những buổi tối ấy để được rảnh.",
+      "captions": [
+        "Anh không còn nhớ giọng mẹ",
+        "Đã đổi quá nhiều buổi tối"
+      ],
+      "shot": {
+        "place": "Đối diện bản thân lớn tuổi",
+        "action": "Hai người nhìn nhau rồi cúi mặt",
+        "emotion": "hối tiếc",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 900
+    },
+    {
+      "stage": "twist",
+      "narration": "Tôi nhấn hủy. Màn hình đòi trả lại bốn tiếng bằng cách khóa ứng dụng vĩnh viễn. Báo cáo vẫn phải tự làm. Không còn người tương lai nào đến cứu tôi nữa.",
+      "captions": [
+        "Hủy và khóa vĩnh viễn?",
+        "Tự làm lấy báo cáo"
+      ],
+      "shot": {
+        "place": "Nút hủy hợp đồng",
+        "action": "Ngón tay chạm nút hủy",
+        "emotion": "quyết tâm",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 250
+    },
+    {
+      "stage": "closing",
+      "narration": "Tôi xác nhận. Cổng sáng khép lại. Trước khi biến mất, người đàn ông mỉm cười. Tấm ảnh trên bàn rõ dần. Điện thoại rung. Lần này, tôi nghe máy.",
+      "captions": [
+        "Tôi chọn hủy",
+        "Lần này, tôi nghe máy"
+      ],
+      "shot": {
+        "place": "Căn phòng lúc cổng đóng",
+        "action": "Cổng tắt, ảnh mẹ trở lại",
+        "emotion": "nhẹ nhõm",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 450
+    },
+    {
+      "stage": "closing",
+      "narration": "Mẹ hỏi: mai con có về không? Tôi nhìn chiếc bánh sinh nhật mẹ vừa gửi ảnh. Tôi đáp: không để đến mai nữa. Tối nay con về. Mẹ cười: để mẹ hâm cơm.",
+      "captions": [
+        "Không để đến mai nữa",
+        "Tối nay con về"
+      ],
+      "shot": {
+        "place": "Cuộc gọi bên cửa sổ",
+        "action": "Nhân vật nghe máy và đứng dậy",
+        "emotion": "ấm áp",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 550
+    },
+    {
+      "stage": "closing",
+      "narration": "Tối ấy, tôi về nhà trước khi nến tắt. Báo cáo hoàn thành muộn hơn dự định, bằng chính tay tôi. Còn tấm ảnh mới trong điện thoại, lần này có cả hai mẹ con.",
+      "captions": [
+        "Về trước khi nến tắt",
+        "Ảnh mới: có cả hai mẹ con"
+      ],
+      "shot": {
+        "place": "Đường về nhà và bàn cơm",
+        "action": "Đi qua phố, mở cửa rồi đứng cùng mẹ bên bàn cơm",
+        "emotion": "đoàn tụ",
+        "framing": "medium",
+        "props": [
+          "điện thoại",
+          "ảnh gia đình"
+        ]
+      },
+      "pause_after_ms": 0
+    }
+  ],
+  "voice_profile": "dramatic",
+  "score_style": "drama",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Hợp đồng lấy ký ức; nhân vật hủy, nhớ lại mẹ và thực sự về nhà.",
+    "resolution": "Hủy vĩnh viễn, tự hoàn thành báo cáo và về ăn tối cùng mẹ.",
+    "voice_direction": "Mở đầu cảnh báo ngắn, tăng căng thẳng ở điều khoản; chậm và tiết chế ở lời thú nhận; ấm hơn ở cuộc gọi và cảnh đoàn tụ. Không dùng tag emotion Cloud cho local."
+  },
+  "score_direction": {
+    "quiet_beat": 5,
+    "warm_from_beat": 8
+  }
+}

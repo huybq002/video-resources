@@ -1,0 +1,364 @@
+{
+ "id": "art-of-war-en",
+ "title": "The Art of War: All 13 Chapters in 4 Minutes",
+ "lang": "en",
+ "style": "B2",
+ "idea": "A chapter-by-chapter summary of Sun Tzu's Art of War (Giles translation, public domain), quoting the text, acted by a young commander and her old adviser.",
+ "topic": "book summary",
+ "keyword": "art of war summary all chapters",
+ "format": "explainer",
+ "duration_min": 4,
+ "mood": "tense",
+ "narrator": {
+  "name": "Narrator",
+  "gender": "male"
+ },
+ "cast": [
+  {
+   "id": "mara",
+   "name": "Mara",
+   "gender": "female",
+   "look": "young commander, red tunic, hair in a bun, a rolled map under one arm"
+  },
+  {
+   "id": "tavo",
+   "name": "Tavo",
+   "gender": "male",
+   "look": "old adviser, bald, grey beard, green robe, a walking stick"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "1. Laying Plans",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Sun Tzu's Art of War has thirteen short chapters.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Here is what each one says.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Chapter one, Laying Plans: judge five things first. The Moral Law, Heaven, Earth, the Commander, and method and discipline.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "All warfare is based on deception.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "And the general who wins makes many calculations before the battle.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "2. Waging War",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter two, Waging War: fighting is expensive, and a long campaign drains the state.",
+     "emote": "worry"
+    },
+    {
+     "who": "tavo",
+     "t": "There is no instance of a country having benefited from prolonged warfare.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Let your great object be victory, not lengthy campaigns.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "3. Attack by Stratagem",
+   "place": "A golden wheat field at midday, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter three, Attack by Stratagem: the best win takes the enemy whole and intact.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Supreme excellence consists in breaking the enemy's resistance without fighting.",
+     "emote": "proud"
+    },
+    {
+     "who": "mara",
+     "t": "And if you know the enemy and know yourself, you need not fear a hundred battles.",
+     "emote": "proud"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "4. Tactical Dispositions",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter four, Tactical Dispositions: first make yourself impossible to beat. Then wait for the opening.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Security against defeat lies in our own hands. The opportunity comes from the enemy.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "So we fix our own weak points first.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "5. Energy",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter five, Energy: use the direct method to join battle, and the indirect method to win.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "There are not more than five musical notes, yet their combinations give more melodies than can ever be heard.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Few moves, endless combinations.",
+     "emote": "excited"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "6. Weak Points and Strong",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter six, Weak Points and Strong: avoid what is strong, and strike what is weak.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Water shapes its course according to the nature of the ground over which it flows.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "So never repeat the tactics that won last time.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "7. Maneuvering",
+   "place": "A golden wheat field at midday, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter seven, Maneuvering: speed matters, but a rushed march loses men on the way.",
+     "emote": "worry"
+    },
+    {
+     "who": "tavo",
+     "t": "Let your rapidity be that of the wind, your compactness that of the forest.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "And an army without its baggage train is lost.",
+     "emote": "worry"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "8. Variation in Tactics",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter eight, Variation in Tactics: know when to bend the rules, and beware five faults in a general.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Recklessness leads to destruction. Cowardice leads to capture. A hasty temper can be provoked by insults.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "There are roads which must not be followed.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "9. The Army on the March",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter nine, The Army on the March: camp wisely, and read the signs the enemy gives away.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "The rising of birds in their flight is the sign of an ambuscade.",
+     "emote": "surprise"
+    },
+    {
+     "who": "mara",
+     "t": "And treat soldiers with humanity, but keep iron discipline.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "10. Terrain",
+   "place": "The same hilltop camp at dusk, a small fire beside the map table",
+   "mood": "mystery",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter ten, Terrain: six kinds of ground, and six ways a general courts defeat.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Regard your soldiers as your children, and they will follow you into the deepest valleys.",
+     "emote": "proud"
+    },
+    {
+     "who": "mara",
+     "t": "But kindness without authority makes spoilt children.",
+     "emote": "worry"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "11. The Nine Situations",
+   "place": "A golden wheat field at midday, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter eleven, The Nine Situations: each kind of ground needs its own move. On desperate ground, fight.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Rapidity is the essence of war.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "Take advantage of the enemy's unreadiness.",
+     "emote": "excited"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "12. The Attack by Fire",
+   "place": "The hilltop camp at sunrise, the valley quiet below",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter twelve, The Attack by Fire: five ways to burn the enemy, and a warning to hold back.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Move not unless you see an advantage. Fight not unless the position is critical.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "A kingdom that has once been destroyed can never come again into being.",
+     "emote": "sad"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "13. The Use of Spies",
+   "place": "A windy hilltop camp above a river valley, tents and a map table",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Chapter thirteen, The Use of Spies: know the enemy through other people. There are five kinds of spy.",
+     "emote": "calm"
+    },
+    {
+     "who": "tavo",
+     "t": "Knowledge of the enemy's dispositions can only be obtained from other men.",
+     "emote": "calm"
+    },
+    {
+     "who": "mara",
+     "t": "The end and aim of spying is knowledge of the enemy.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Thirteen chapters, one steady theme: prepare, know the facts, and win without needless cost.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Which chapter would you read first?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+  "genre": "explainer",
+  "fiction": true,
+  "content_id": "after-breakup-fate",
+  "language": "vi",
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice_profile": "reflective",
+  "title": "Còn duyên, hai người có quay lại?",
+  "caption": "Câu chuyện hư cấu. Nghiên cứu là nền giải thích, không dự đoán chuyện tình của một cá nhân. Hình ảnh hoạt họa gốc; có hỗ trợ AI.",
+  "sources": [
+    "https://doi.org/10.1177/0146167209352250",
+    "https://doi.org/10.1111/fare.12336"
+  ],
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Missing someone is not a promise of reunion; both choose whether to try again.",
+    "resolution": "Nhi returns the scarf; both choose a bounded opportunity to reconnect without promising an ending.",
+    "voice_direction": "Reflective, conversational narrator. No promised per-line emotional acting."
+  },
+  "beats": [
+    {
+      "narration": "Còn duyên, sẽ quay lại?",
+      "pause_after_ms": 180,
+      "stage": "hook",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Ba tháng sau chia tay, Nhi trở lại quán cũ. Ghế đối diện vẫn trống.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Trong túi cô còn chiếc khăn của An. Một món đồ nhỏ, nhưng rất khó trả.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "scarf",
+        "action": "scarf reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Cô nhớ lần hai người nhường nhau chỗ khô dưới mái hiên, giữa một cơn mưa.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "shelter",
+        "action": "shelter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Rồi nhớ cả lần An chờ ngoài cửa, còn cô im lặng ở phía bên kia.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "hallway",
+        "action": "hallway reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi không chỉ nhớ An. Cô nhớ cả người mình từng là khi hai người ở bên nhau.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "identity",
+        "action": "identity reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nghiên cứu về chia tay ghi nhận những thay đổi trong cách con người hiểu về bản thân, cùng sự đau buồn.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "research",
+        "action": "research reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhưng điều đó không chứng minh rằng hai người sinh ra để quay về với nhau.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "separate",
+        "action": "separate reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Trong câu chuyện này, Nhi bắt đầu gặp lại bạn cũ. Chiếc ghế bên cô không còn luôn để trống.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "friends",
+        "action": "friends reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Một tối, cô viết cho An: Em muốn nói chuyện về điều đã xảy ra. Anh có muốn gặp không?",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "letter",
+        "action": "letter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An đồng ý một cuộc hẹn. Nhi không biến lời đồng ý ấy thành lời hứa quay lại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "reply",
+        "action": "reply reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Cô mang chiếc khăn đến quán. Lần này, cô chuẩn bị lắng nghe cả câu trả lời mình không mong đợi.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "scarf",
+        "action": "scarf reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhớ nhau là một cảm xúc. Quay lại là một quyết định cần cả hai người.",
+      "pause_after_ms": 180,
+      "stage": "closing",
+      "shot": {
+        "place": "choice",
+        "action": "choice reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Quay lại, hay lặp lại?",
+      "pause_after_ms": 180,
+      "stage": "hook",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Trong cuộc hẹn sau chia tay, Nhi và An ngồi xuống. Giữa họ là chiếc khăn chưa được trả.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi nói: Em đã từng im lặng, rồi mong anh tự hiểu. Em không muốn gọi điều đó là duyên nữa.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "nhi",
+        "action": "nhi reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An không vội nắm tay cô. Anh đặt cốc xuống: Nếu gặp chuyện cũ, lần này mình sẽ làm gì khác?",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "an",
+        "action": "an reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Họ nhắc lại điều từng chia cắt mình: một người né tránh, người kia hỏi dồn, rồi cả hai đóng cửa.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "hallway",
+        "action": "hallway reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Một nghiên cứu khác ghi nhận mối liên hệ giữa việc chia tay rồi tái hợp nhiều lần và sự căng thẳng tâm lý.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "research",
+        "action": "research reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Đó là mối liên hệ trong dữ liệu, không phải lời tiên đoán rằng mọi cuộc tái hợp đều thất bại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "limits",
+        "action": "limits reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi xin một khoảng dừng để suy nghĩ, rồi chủ động nói tiếp. An chờ cô nói hết, thay vì đoán hộ.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "listen",
+        "action": "listen reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Vài tuần sau, họ vẫn gặp nhau. Không ai lấy một buổi chiều dịu dàng để xóa những điều chưa giải quyết.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi trả lại chiếc khăn. Cô không cần giữ một món đồ để giữ người kia ở lại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "return",
+        "action": "return reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Hai người chưa hứa một cái kết. Họ chọn tìm hiểu lại, và vẫn để nhau quyền nói không.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "together",
+        "action": "together reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nếu gọi đó là còn duyên, thì duyên mở ra một cơ hội gặp lại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "shelter",
+        "action": "shelter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Còn có ở lại bên nhau hay không, phụ thuộc vào lựa chọn của cả hai và cách họ đối xử với nhau từ đây.",
+      "pause_after_ms": 180,
+      "stage": "closing",
+      "shot": {
+        "place": "ending",
+        "action": "ending reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    }
+  ]
+}

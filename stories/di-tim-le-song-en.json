@@ -1,0 +1,539 @@
+{
+ "id": "di-tim-le-song-en",
+ "title": "Man's Search for Meaning: the whole book in minutes",
+ "lang": "en",
+ "style": "B1",
+ "idea": "Chapter-faithful summary of Viktor Frankl's Man's Search for Meaning (Vietnamese edition, NXB Tre 2011): three stages of camp life, logotherapy, tragic optimism, and a short note on the criticism.",
+ "topic": "book summary",
+ "keyword": "man's search for meaning summary",
+ "format": "explainer",
+ "duration_min": 4.5,
+ "mood": "warm",
+ "narrator": {
+  "name": "Narrator",
+  "gender": "male"
+ },
+ "cast": [
+  {
+   "id": "reader",
+   "name": "Reader",
+   "gender": "female",
+   "look": "a quiet reader, grey cardigan, short dark hair, an open book under one arm"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Opening",
+   "place": "A closed iron gate at dusk, a long empty road beyond it",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Three years, four camps. Then he wrote about the meaning of life.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Viktor Frankl, a psychiatrist from Vienna, wrote Man's Search for Meaning in just nine days.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "It has sold more than twelve million copies. It asks one thing: what do people live for?",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "How the book is built",
+   "place": "A quiet reading room with one lamp, a desk and an open book",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The book has two parts. Part one tells what he lived through in the camps.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Part two explains what he learned, called logotherapy. A postscript at the end is about optimism in tragedy.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Stage one: shock",
+   "place": "A cold night at a locked gate, one floodlight and bare fences",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Frankl splits a prisoner's reactions into three stages: arrival, getting used to the camp, and life after freedom.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "First comes shock. Everyone clings to the illusion that at the last minute they will be pardoned.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "One illusion after another is stripped away, until only a bare body is left.",
+     "emote": "sad"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Stage two: apathy",
+   "place": "A grey muddy road under heavy cloud, tools stacked at the edge",
+   "mood": "sad",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Then comes apathy. Feeling grows numb, like a shell that protects.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "All strength goes into one task: getting through today. Prisoners dream of bread, a cigarette, a hot bath.",
+     "emote": "tired"
+    },
+    {
+     "who": "narrator",
+     "t": "He writes that blows hurt less than insult, than being treated as if you were no longer human.",
+     "emote": "sad"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "The inner life",
+   "place": "A courtyard at dusk with one window glowing and a small tree",
+   "mood": "warm",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "But even in the camp, an inner life remained.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "On the freezing walk to work, he thought of his wife and spoke with her in his mind.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "He understood that love does not need the body to be present. Even not knowing whether she lived, that love stayed whole.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Prisoners still saw beauty: a sunset, a bird landing in front of you.",
+     "emote": "joy"
+    },
+    {
+     "who": "narrator",
+     "t": "And humor, which he called a weapon of the spirit.",
+     "emote": "joy"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Hope and the future",
+   "place": "A dim room at night, a calendar on the wall and a closed door",
+   "mood": "sad",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Frankl believed prisoners lived by looking toward the future. Whoever lost faith in the future was as good as finished.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "He tells of a prisoner who believed he would be free on a certain day.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "The day passed with nothing happening, and he fell ill and died.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "In the week from Christmas to the new year, deaths spiked, because many had believed they would be home by Christmas.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "But he also said himself: simply staying alive was extraordinary luck.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "The freedom to choose",
+   "place": "A wheat field at sunset, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Everything can be taken from a person but one thing: the freedom to choose their attitude in any circumstances.",
+     "emote": "proud",
+     "card": "Choose your attitude"
+    },
+    {
+     "who": "narrator",
+     "t": "Some walked through the huts comforting others, giving away their last piece of bread. They were few, but enough to prove it.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "What kind of person a prisoner became was a decision from within, not only a result of circumstances.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "He also saw only two kinds of people: the decent and the indecent. Both exist in every group, even among the guards.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Stage three: after freedom",
+   "place": "A wide meadow full of flowers under a bright morning sky",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The white flag went up, but no one went wild with joy. Freedom sounded like a word that had lost its meaning.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "One man asked another: are you happy today? The answer was: honestly, no.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "The body recovered first, then the mind. Some felt that having been treated unjustly gave them the right to do wrong.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl writes that they had to be led back to this: no one has the right to do wrong,",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "even after suffering injustice.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Then bitterness, when outsiders only shrugged. And disillusionment, coming home to find no one waiting.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "A few days after freedom, he walked across a meadow full of flowers, knelt down,",
+     "emote": "relief"
+    },
+    {
+     "who": "narrator",
+     "t": "and felt that his new life had begun.",
+     "emote": "relief"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Part two: the will to meaning",
+   "place": "A bright study with a chalkboard, a chair and a stack of papers",
+   "mood": "warm",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Freud stressed pleasure. Adler stressed power. Frankl held that the main human drive is the will to find meaning.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "He called it logotherapy, from the Greek word logos, meaning meaning.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "When the search for meaning is blocked, he called it the existential vacuum: boredom, emptiness, addiction.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "He even describes people who feel empty only on Sundays, when the busy week ends.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Turning the question around",
+   "place": "A modern street in daylight with three paths leading away",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "He turns the familiar question around. Do not ask what life gives us.",
+     "emote": "calm",
+     "card": "Life is asking you"
+    },
+    {
+     "who": "narrator",
+     "t": "Understand that life is asking us every day, and we answer with our actions.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "There is no general meaning.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Like chess, there is no best move in the world, only the best move for the position in front of you.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "There are three ways: do a deed or create something.",
+     "emote": "calm",
+     "card": "Three paths"
+    },
+    {
+     "who": "narrator",
+     "t": "Experience something, or love someone.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "And the attitude we take toward unavoidable suffering.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "On suffering",
+   "place": "A small room at night, a photograph on the table and a candle",
+   "mood": "sad",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Frankl is clear: you do not need suffering to find meaning.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "If it can be avoided, remove the cause, because needless suffering is more foolish than heroic.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "But if the pain cannot be avoided, we can still choose how to face it.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "He tells of a widowed doctor who could not get past his loss for two years.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl asked only: what if you had died first, and your wife were left behind?",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "The man understood that he was carrying the pain in her place, and he left at peace.",
+     "emote": "relief"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Beyond the self",
+   "place": "A courtyard at dusk with a bench and two paths crossing",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Meaning comes from turning toward something beyond yourself: a task, a person. He called it self-transcendence.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Happiness cannot be chased. It has to ensue.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "He offers a maxim: live as if you were living for the second time,",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "and about to make the same mistake as the first.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "He also proposed adding a Statue of Responsibility to the Statue of Liberty, because freedom is only half the truth.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "A technique: paradoxical intention",
+   "place": "A clinic room in daylight with a window and a plain desk",
+   "mood": "warm",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Fear makes the thing we fear come true. A young doctor feared sweating, so he sweated even more.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl told him to say to himself: next time I will sweat ten times as much.",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "After four years of misery, he was free of it within a week.",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl himself said this is not a cure for everything.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": "Postscript: tragic optimism",
+   "place": "A farm at sunrise, a full barn and a long road behind it",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "It means saying yes to life in spite of pain, guilt and death.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Pain can become growth. Guilt can become a chance to change. Death, because life is short, becomes a call to act responsibly.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "The past is not lost.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "What we did, whom we loved, and the pain we bore with courage are stored like a full barn.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "But optimism cannot be ordered. People need a reason to be happy.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "title": "The debate",
+   "place": "A grey meeting room with many chairs and a long table",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "The book has also drawn criticism.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Some scholars argue that the idea that a positive attitude helps survival could imply that those who died simply gave up.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Some historians question details of his account. Others have rejected those doubts.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Even so, in nineteen ninety-one it ranked among the ten most influential books in America.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "title": "Closing",
+   "place": "A wheat field at sunset, an open gate and a single path ahead",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "After the war he learned that his wife, parents and brother had died in the camps.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "He chose to stay in Vienna, keep working, and choose reconciliation over revenge.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "From Auschwitz we know what people are capable of. And from Hiroshima we know what is at stake.",
+     "emote": "calm",
+     "card": "What people can do, and what is at stake"
+    },
+    {
+     "who": "narrator",
+     "t": "Once, asked to give the meaning of his life in one sentence, he wrote: to help others find the meaning of theirs.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Today, what is life asking of you?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

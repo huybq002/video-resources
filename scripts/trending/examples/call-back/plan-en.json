@@ -1,0 +1,1384 @@
+{
+  "style_id": "layered-cutout-explainer-v1",
+  "content_id": "original-call-back-demo",
+  "language": "en",
+  "cast": {
+    "hero_color": "#c48147",
+    "listener_color": "#6b879b"
+  },
+  "editions": {
+    "youtube": [
+      [
+        {
+          "id": "call-back-00",
+          "role": "hook",
+          "subject": "Minh and the same phone",
+          "action": "Notice the missed call",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "worried",
+          "pose": "phone",
+          "framing": "close-up",
+          "weight": 2,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Notice the missed call",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "id": "call-back-01",
+          "role": "b-roll",
+          "subject": "Minh and the same phone",
+          "action": "Reveal the unread call",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "insert",
+          "weight": 3,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Reveal the unread call",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "labels": [
+            "Missed call",
+            "New alert",
+            "Call back"
+          ]
+        },
+        {
+          "id": "call-back-02",
+          "role": "action",
+          "subject": "Minh and the same phone",
+          "action": "Delay calling back",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "weight": 3,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Delay calling back",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "call-back-03",
+          "role": "b-roll",
+          "subject": "Minh and the same phone",
+          "action": "New notification interrupts the decision",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "New notification interrupts the decision",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "labels": [
+            "Missed call",
+            "New alert",
+            "Call back"
+          ]
+        },
+        {
+          "id": "call-back-04",
+          "role": "action",
+          "subject": "Minh and the same phone",
+          "action": "Reach toward the notification",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "medium",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "wipe",
+          "transition_reason": "Move from the notification interface back to the interrupted person",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "three-quarter",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Reach toward the notification",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "transition_ms": 400
+        }
+      ],
+      [
+        {
+          "id": "call-back-05",
+          "role": "reaction",
+          "subject": "Minh and the same phone",
+          "action": "Stop scrolling and remember the caller",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "shock",
+          "pose": "phone",
+          "framing": "close-up",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "move": {
+              "x": -0.015,
+              "push": 1.04,
+              "reason": "Approach the reaction when Minh remembers the waiting caller."
+            }
+          },
+          "acting": {
+            "intent": "Stop scrolling and remember the caller",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "shock",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "shock",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "id": "call-back-06",
+          "role": "b-roll",
+          "subject": "Minh and the same phone",
+          "action": "Compare the two choices",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "worried",
+          "pose": "phone",
+          "framing": "diagram",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Compare the two choices",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "labels": [
+            "Intention",
+            "Keep reading",
+            "Call back"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "call-back-07",
+          "role": "payoff",
+          "subject": "Minh and the same phone",
+          "action": "Choose to return the call",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "resolved",
+          "pose": "phone",
+          "framing": "medium",
+          "weight": 3,
+          "palette": "reconnection",
+          "held_prop": "phone",
+          "transition": "dissolve",
+          "transition_reason": "Contrast the previous browsing state with a deliberate call",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.3,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "three-quarter",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Choose to return the call",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "resolved",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "resolved",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "transition_ms": 400
+        },
+        {
+          "id": "call-back-08",
+          "role": "action",
+          "subject": "Minh and the same phone",
+          "action": "Bring the phone to the ear",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "resolved",
+          "pose": "call",
+          "framing": "medium",
+          "weight": 3,
+          "palette": "reconnection",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.3,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "three-quarter",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Bring the phone to the ear",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "phone",
+                "emotion": "resolved",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "id": "call-back-09",
+          "role": "ending",
+          "subject": "Minh and the same phone",
+          "action": "Listen as the conversation begins",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "joy",
+          "pose": "call",
+          "framing": "wide",
+          "weight": 4,
+          "palette": "reconnection",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.3,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Listen as the conversation begins",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "call",
+                "emotion": "joy",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        }
+      ]
+    ],
+    "tiktok": [
+      [
+        {
+          "id": "call-back-00",
+          "role": "hook",
+          "subject": "Minh and the same phone",
+          "action": "Notice the missed call",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "worried",
+          "pose": "phone",
+          "framing": "close-up",
+          "weight": 2,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "x": 0.47,
+            "scale": 2.65,
+            "floor": 1.13
+          },
+          "acting": {
+            "intent": "Notice the missed call",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "id": "call-back-01",
+          "role": "b-roll",
+          "subject": "Minh and the same phone",
+          "action": "Reveal the unread call",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "insert",
+          "weight": 3,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Reveal the unread call",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "labels": [
+            "Missed call",
+            "New alert",
+            "Call back"
+          ]
+        },
+        {
+          "id": "call-back-02",
+          "role": "action",
+          "subject": "Minh and the same phone",
+          "action": "Delay calling back",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "wide",
+          "weight": 3,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Delay calling back",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        }
+      ],
+      [
+        {
+          "id": "call-back-03",
+          "role": "b-roll",
+          "subject": "Minh and the same phone",
+          "action": "New notification interrupts the decision",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "insert",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "New notification interrupts the decision",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "curious",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "labels": [
+            "Missed call",
+            "New alert",
+            "Call back"
+          ]
+        },
+        {
+          "id": "call-back-04",
+          "role": "action",
+          "subject": "Minh and the same phone",
+          "action": "Reach toward the notification",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "curious",
+          "pose": "phone",
+          "framing": "medium",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "wipe",
+          "transition_reason": "Move from the notification interface back to the interrupted person",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "three-quarter",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "x": 0.48,
+            "scale": 1.7,
+            "floor": 0.98
+          },
+          "acting": {
+            "intent": "Reach toward the notification",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "curious",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "transition_ms": 400
+        }
+      ],
+      [
+        {
+          "id": "call-back-05",
+          "role": "reaction",
+          "subject": "Minh and the same phone",
+          "action": "Stop scrolling and remember the caller",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "shock",
+          "pose": "phone",
+          "framing": "close-up",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "move": {
+              "x": -0.015,
+              "push": 1.04,
+              "reason": "Approach the reaction when Minh remembers the waiting caller."
+            },
+            "x": 0.47,
+            "scale": 2.65,
+            "floor": 1.13
+          },
+          "acting": {
+            "intent": "Stop scrolling and remember the caller",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "shock",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "shock",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "id": "call-back-06",
+          "role": "b-roll",
+          "subject": "Minh and the same phone",
+          "action": "Compare the two choices",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "worried",
+          "pose": "phone",
+          "framing": "diagram",
+          "weight": 1,
+          "palette": "distraction",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.12,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now."
+          },
+          "acting": {
+            "intent": "Compare the two choices",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "worried",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "labels": [
+            "Intention",
+            "Keep reading",
+            "Call back"
+          ]
+        }
+      ],
+      [
+        {
+          "id": "call-back-07",
+          "role": "payoff",
+          "subject": "Minh and the same phone",
+          "action": "Choose to return the call",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "resolved",
+          "pose": "phone",
+          "framing": "medium",
+          "weight": 3,
+          "palette": "reconnection",
+          "held_prop": "phone",
+          "transition": "dissolve",
+          "transition_reason": "Contrast the previous browsing state with a deliberate call",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.3,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "three-quarter",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "x": 0.48,
+            "scale": 1.7,
+            "floor": 0.98
+          },
+          "acting": {
+            "intent": "Choose to return the call",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "rest",
+                "emotion": "worried",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "phone",
+                "emotion": "resolved",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "phone",
+                "emotion": "resolved",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          },
+          "transition_ms": 400
+        },
+        {
+          "id": "call-back-08",
+          "role": "action",
+          "subject": "Minh and the same phone",
+          "action": "Bring the phone to the ear",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "resolved",
+          "pose": "call",
+          "framing": "medium",
+          "weight": 3,
+          "palette": "reconnection",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.3,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "three-quarter",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "x": 0.48,
+            "scale": 1.7,
+            "floor": 0.98
+          },
+          "acting": {
+            "intent": "Bring the phone to the ear",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "phone",
+                "emotion": "resolved",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        },
+        {
+          "id": "call-back-09",
+          "role": "ending",
+          "subject": "Minh and the same phone",
+          "action": "Listen as the conversation begins",
+          "motivation": "Advance the cause and consequence of delaying the same call",
+          "set": "room",
+          "light": "night",
+          "emotion": "joy",
+          "pose": "call",
+          "framing": "wide",
+          "weight": 4,
+          "palette": "reconnection",
+          "held_prop": "phone",
+          "transition": "cut",
+          "transition_reason": "New information",
+          "lighting": {
+            "source": "lamp",
+            "side": "left",
+            "color": "#ffd79b",
+            "intensity": 0.3,
+            "reason": "Existing desk lamp isolates the face; warmer emphasis supports the resolved decision."
+          },
+          "camera": {
+            "view": "front",
+            "axis": "left",
+            "reason": "Preserve the right-hand phone and eye line; frame the information needed now.",
+            "x": 0.5,
+            "scale": 1.4,
+            "floor": 0.78
+          },
+          "acting": {
+            "intent": "Listen as the conversation begins",
+            "eyeline": "Phone screen, then the waiting caller through the call",
+            "continuity": "The same phone stays in the same right hand; no prop teleportation.",
+            "object_action": "Reveal three localized call/notification options",
+            "phases": [
+              {
+                "stage": "anticipation",
+                "at": 0,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "Look at the screen before deciding",
+                "gaze": "down"
+              },
+              {
+                "stage": "contact",
+                "at": 0.3,
+                "pose": "call",
+                "emotion": "joy",
+                "description": "Move the held phone with the hand toward the intended action",
+                "gaze": "right"
+              },
+              {
+                "stage": "reaction",
+                "at": 0.68,
+                "pose": "call",
+                "emotion": "resolved",
+                "description": "React to the interruption or settle into listening",
+                "gaze": "forward"
+              }
+            ]
+          }
+        }
+      ]
+    ]
+  },
+  "direction": {
+    "version": 1,
+    "script": {
+      "opening_question": "Will Minh actually return the call?",
+      "contradiction": "The phone that could connect him keeps delaying the conversation.",
+      "mechanism": "A fictional chain of successive interruptions, not a scientific generalization.",
+      "payoff": "The same phone is used to connect with the waiting person.",
+      "limits": "Original invented events. This is a directing example, not a claim about psychology or trending demand.",
+      "beats": [
+        {
+          "purpose": "Establish an unfulfilled intention",
+          "visual_evidence": "Missed call insert followed by a delayed response",
+          "cause_from": [],
+          "claim_ids": []
+        },
+        {
+          "purpose": "Show the interruption",
+          "visual_evidence": "Notification insert and hand moving toward the screen",
+          "cause_from": [
+            0
+          ],
+          "claim_ids": []
+        },
+        {
+          "purpose": "Turn attention back to the caller",
+          "visual_evidence": "Close reaction replaces the scrolling gesture",
+          "cause_from": [
+            1
+          ],
+          "claim_ids": []
+        },
+        {
+          "purpose": "Resolve the original question",
+          "visual_evidence": "Phone reaches ear and the character listens",
+          "cause_from": [
+            2
+          ],
+          "claim_ids": []
+        }
+      ]
+    },
+    "claims": [],
+    "sets": {
+      "room": {
+        "kind": "room",
+        "identity": "Minh’s original home office at night",
+        "continuity": "Same shelf, left window and desk; right hand holds the same phone throughout.",
+        "layers": [
+          "Window and shelf",
+          "Hero and desk",
+          "Plant and ground shadow"
+        ]
+      }
+    },
+    "palettes": {
+      "distraction": {
+        "wall": "#33405b",
+        "floor": "#5c6072",
+        "sky": "#192b46",
+        "trim": "#8291a4",
+        "meaning": "Cool screen-focused isolation in the same room."
+      },
+      "reconnection": {
+        "wall": "#48516a",
+        "floor": "#777168",
+        "sky": "#192b46",
+        "trim": "#a39c89",
+        "meaning": "Warmer emphasis around the existing practical desk lamp; no time-of-day change."
+      }
+    }
+  }
+}
