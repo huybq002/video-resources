@@ -42,7 +42,7 @@ async function openPage() {
   const errors = [];
   page.on('pageerror', e => errors.push(String(e))); page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
   await page.goto(`http://127.0.0.1:${PORT}/m/page.html?film=/f/film.json&size=${FW}x${FH}&fps=${FPS}`);
-  await page.waitForFunction(() => window.READY || window.BOOT_ERROR, null, { timeout: 180000 });
+  await page.waitForFunction(() => window.READY || window.BOOT_ERROR, null, { timeout: 900000 });
   const be = await page.evaluate(() => window.BOOT_ERROR);
   if (be) throw new Error('page failed to boot: ' + be);
   return { browser, page, errors };
