@@ -208,6 +208,22 @@ def check_trending_direction(project, data):
         sys.path.insert(0, str(ROOT / 'scripts/trending'))
         from direction import verify_project
         verify_project(project)
+        if data.get('scene_contract') == 1:
+            from review_audio import verify_receipt
+            verify_receipt(project)
+
+
+def check_scene_preflight(output, project):
+    """HF can exit zero while reporting layout/contrast warnings; inspect its data."""
+    paths=re.findall(r'Report: (.+\.json)',output)
+    if not paths:raise ValueError('Marked scenic production requires a structured HyperFrames check report')
+    path=Path(paths[-1]);path=path if path.is_absolute() else Path(project)/path
+    report=json.loads(path.read_text())
+    if not report.get('ok'):raise ValueError('HyperFrames preflight failed')
+    for category in ('lint','layout','contrast'):
+        if report.get(category,{}).get('warningCount',0):
+            raise ValueError('Resolve HyperFrames '+category+' warnings before rendering a scenic production')
+    return report
 
 
 def main():
@@ -231,7 +247,13 @@ def main():
             from retention import check_project
             check_project(args.project)
             from code2video.pipeline import render_hyperframes
-            subprocess.run(['npx', '--yes', 'hyperframes', 'check'], cwd=args.project, check=True)
+            if data.get('scene_contract') == 1:
+                check=subprocess.run(['npx','--yes','hyperframes','check'],cwd=args.project,check=True,capture_output=True,text=True)
+                print(check.stdout,flush=True)
+                if check.stderr:print(check.stderr,file=sys.stderr,flush=True)
+                check_scene_preflight(check.stdout,args.project)
+            else:
+                subprocess.run(['npx', '--yes', 'hyperframes', 'check'], cwd=args.project, check=True)
             render_hyperframes(args.project, args.project / 'output.mp4', hyperframes_command='npx --yes hyperframes', fps=30)
             from score import score
             score(args.project)

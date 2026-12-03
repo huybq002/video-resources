@@ -172,12 +172,20 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         sid=f's{i}';a=shot['startMs']/1000;b=shot['endMs']/1000;length=b-a
         phases=shot['acting'].get('phases') if shot['framing'] not in ('insert','diagram') else None
         phases=phases or [{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
-        if shot.get('performance') or shot.get('ensemble'):
+        if shot.get('performance') or shot.get('ensemble') or shot.get('scene_graph'):
             phases=[{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
         performances=[];phase_svgs=[]
+        if shot.get("scene_graph"):
+            from scene_graph import materialize
+            graph_svg,layer_records=materialize(shot["scene_graph"],plan_path.parent,w,h,sid)
+            shot["scene_layers"]=layer_records
+            for item in layer_records:
+                manifest.append({"file":item["file"],"sha256":item["sha256"],"provenance":item["provenance"]})
         for j,phase in enumerate(phases):
             pid=f'{sid}-p{j}';pose_shot={**shot,'pose':phase['pose'],'emotion':phase['emotion'],'gaze':phase.get('gaze','forward')}
-            if shot.get('svg_asset'):
+            if shot.get('scene_graph'):
+                svg=graph_svg.replace('</svg>',light_overlay(shot,w,h,pid)+'</svg>')
+            elif shot.get('svg_asset'):
                 svg=native_svg(phase.get('svg_asset',shot['svg_asset']),shot.get('provenance'))
                 if '</svg>' not in svg:raise ValueError('Native SVG resource needs a closed root')
                 before,after=svg.rsplit('</svg>',1)
@@ -187,7 +195,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
             asset=f'shot-{i+1:03d}-phase-{j+1}.svg';(assets/asset).write_text(svg)
             phase_svgs.append(svg)
             manifest.append({'file':'assets/'+asset,'sha256':hashlib.sha256(svg.encode()).hexdigest(),
-                             'provenance':shot.get('provenance','Original Python/SVG drawing: scripts/trending/visuals.py')})
+                             'provenance':shot.get('provenance','Original authored scene-graph geometry; see hashed source layers.' if shot.get('scene_graph') else 'Original Python/SVG drawing: scripts/trending/visuals.py')})
             performances.append(f'<div class="performance" id="{pid}"><div class="camera">{svg}</div></div>')
             t=a+length*phase['at'];end=a+length*phases[j+1]['at'] if j+1<len(phases) else b
             anim.append(f'tl.set("#{pid}",{{opacity:1}},{t});')
@@ -201,7 +209,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
                     if not any(target in c.split() for c in re.findall(r'class=[\"\']([^\"\']*)[\"\']',svg)):
                         raise ValueError('Performance SVG missing required articulated target '+target)
                 anim.extend(compile_animation(shot['performance'],f'#{pid}',a,length))
-            elif not shot.get('svg_asset') and shot['framing'] not in ('insert','diagram'):
+            elif not shot.get('svg_asset') and not shot.get('scene_graph') and shot['framing'] not in ('insert','diagram'):
                 segment=end-t
                 # Pose, face and held prop change together; the prop remains on its hand socket.
                 anim.append(f'tl.fromTo("#{pid} .head",{{rotation:-2,transformOrigin:"50% 80%"}},{{rotation:0,duration:{min(.3,segment*.2)},ease:"sine.out"}},{t});')
@@ -209,6 +217,9 @@ def compose(summary_path, project, plan_path, gsap_path=None):
                     anim.append(f'tl.fromTo("#{pid} .eyes",{{scaleY:1,transformOrigin:"50% 50%"}},{{scaleY:.05,duration:.1,repeat:1,yoyo:true}},{t+segment*.55});')
                 if phase['pose']!='rest':
                     anim.append(f'tl.fromTo("#{pid} .arm-right",{{rotation:6,transformOrigin:"0% 0%"}},{{rotation:0,duration:{min(.25,segment*.2)},ease:"sine.out"}},{t});')
+        if shot.get('scene_graph'):
+            from scene_graph import compile_camera
+            anim.extend(compile_camera(shot['scene_graph'],sid,a,length,w,h))
         anim.extend(compile_motion(shot.get('motion',[]),sid,a,length,phase_svgs))
         scenes.append(f'<section class="scene" id="{sid}" aria-label="{html.escape(shot["action"],quote=True)}">{"".join(performances)}</section>')
         incoming=shot.get('transition','cut');duration_ms=shot.get('transition_ms',0) if incoming!='cut' else 0
@@ -223,7 +234,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         move=shot['camera'].get('move')
         if move:
             anim.append(f'tl.fromTo("#{sid} .camera",{{x:0,scale:1,transformOrigin:"50% 45%"}},{{x:{move.get("x",0)*w},scale:{move.get("push",1)},duration:{length},ease:"sine.inOut"}},{a});')
-        if not shot.get('svg_asset') and shot['framing'] in ('insert','diagram'):
+        if not shot.get('svg_asset') and not shot.get('scene_graph') and shot['framing'] in ('insert','diagram'):
             for n in range(3):
                 anim.append(f'tl.fromTo("#{sid} .n{n}",{{opacity:.25}},{{opacity:1,duration:{min(.35,length*.12)}}},{a+length*(.12+n*.20)});')
     # Global verbatim chunks span shot changes; no manually invented summary captions.

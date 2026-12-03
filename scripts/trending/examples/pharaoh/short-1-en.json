@@ -1,0 +1,73 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-evidence-2026-12-03",
+  "language": "en",
+  "title": "The Curse and the Survivors",
+  "caption": "Original illustrations and AI narration. Historical evidence, real fungal hazards and unconfirmed case causation are distinguished.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Test the death-list narrative against the full cohort and distinguish fungal hazard from historical causation.",
+    "resolution": "Historical cohort does not support early death; limitations remain.",
+    "voice_direction": "One restrained documentary storyteller, curious rather than horror or character dialogue."
+  },
+  "beats": [
+    {
+      "narration": "A tomb opens. Someone dies. What turns those two events into a curse?",
+      "pause_after_ms": 260
+    },
+    {
+      "narration": "In November 1922, Howard Carter’s expedition discovered Tutankhamun’s tomb. A long-hidden doorway opened onto extraordinary treasures, and a story that would frighten the public.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "In 1923, the expedition’s patron, Lord Carnarvon, died. Newspapers linked his death to the tomb. But a death occurring after an excavation does not establish that the excavation caused it.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The BMJ study describes an infection at a mosquito bite, followed by septicaemia and pneumonia. That reported history is not confirmation of an ancient fungal infection.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "To test the curse, collecting names of the dead is not enough. How many people were involved? Who survived? How long did comparable people who did not enter the tomb live?",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "In 2002, researcher Mark Nelson identified forty-four Westerners recorded by Carter in Egypt at relevant times. This was not the entire excavation workforce.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Twenty-five were classified as potentially exposed at specified openings of sealed areas. Nineteen formed the comparison pool. This classification came from historical records, not measured doses of a toxin.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Death dates were available for all twenty-five exposed people, but only eleven comparison people. Mean ages at death in those documented groups were about seventy and seventy-five.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The analysis found no statistically significant association between that exposure classification and survival. Increasing the recorded number of exposures did not establish a clear early-death effect either.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Not detecting a difference does not prove the groups were identical. The small sample, missing records, and exclusion of many Egyptians limit what this study can establish.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A death list feels ominous when its denominator disappears. Long-lived people rarely anchor a sensational story. Selecting only deaths can make an ordinary record look like a sinister pattern.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "These data do not support a curse causing early death. That does not make every archaeological space harmless. A biological hazard is a separate question, requiring a different kind of evidence.",
+      "pause_after_ms": 260
+    }
+  ]
+}

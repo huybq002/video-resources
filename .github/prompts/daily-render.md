@@ -148,3 +148,27 @@ additional choice. Infer new topics within this pool and author an explicit allo
 voice or appropriate voice_profile (narrative/reflective/dramatic/explanatory/etc.).
 Keep one narrator per video; preserve historical approved audio. Other installed
 voices are not candidates. English voices retain their own existing configuration.
+
+
+### Cập nhật tool cảnh và kiểm lời kể — 2026-12-03
+
+Mọi video trending mới: đặt `scene_contract=1` trong summary của master và từng
+phần. Đọc `scripts/trending/README.md`, `scene_graph.py` và `stagecraft.py`. Tác giả
+phải vẽ layer background/action/foreground thật ở đúng tỷ lệ; mỗi cảnh có trạng thái
+trước–sau và narration_link đúng câu đang kể. Thêm không gian/hình học mới khi cần,
+không lấy nguyên cảnh chủ đề cũ rồi đổi chữ/màu. Dùng điểm tựa cho chân/đồ vật, pivot
+cho tiếp xúc, camera_path khi cần dẫn mắt vào thông tin; chuyển động máy quay không
+thay thế diễn biến. Xem editorial-audit về hình học thực và so với các tập gần nhất.
+
+Trước render, chạy review_audio.py trên voiceover.wav thật, lưu vào review/speech;
+không dùng script làm transcript. Sửa vòng lặp lời kể bị TTS sinh thêm dù script
+không lặp. Receipt bị chặn nếu audio, summary hoặc transcript thay đổi. Kiểm tra
+pivot/tua ngược bằng browser_scene_graph.cjs và xem khung hình encoded đủ hai tỷ lệ.
+ASR có thể nhận sai; không báo đã nghe hoặc giọng đạt nếu chưa thực sự nghe được.
+
+Cross-topic check / đối chiếu tập khác: chạy
+`python3 scripts/trending/editorial_audit.py --project <new-project> --compare-project <recent-other-topic-project>`
+(có thể lặp --compare-project). Lưu các project thực đã đối chiếu và đọc cảnh báo
+matching_action_geometry; không tính bản dịch/tỷ lệ khác của cùng content_id là
+một chủ đề mới. Kiểm tra này cần scene_layers để so riêng hành động; tập legacy
+phẳng vẫn phải xem hình và đối chiếu thủ công, không báo “không lặp” từ dữ liệu thiếu.

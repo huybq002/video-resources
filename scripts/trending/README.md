@@ -74,6 +74,62 @@ compose master and every staged part using that part's local summary and timelin
 Re-author portrait staging; never crop the completed wide picture. This module does
 not create a schedule or publish anything. The deleted daily workflow is not restored.
 
+## Authored locations and object actions (2026-12-03)
+
+For new commissioned/daily trending videos, set `summary.scene_contract=1` in the
+master and every part. This opts into actual `scene_graph` resources in **every**
+shot and a hash-bound speech repetition review before render/verify. Historical
+productions remain on their original contracts; do not strip markers to bypass gates.
+
+`scene_graph.py` accepts 3–12 local native SVG layers: background, action and
+foreground geometry, with an optional fixed overlay for readable in-story text.
+Each graph declares `space`, an actual `before`/`after` change, and `narration_link`
+equal to that local spoken beat. Layers require provenance. A label alone cannot
+satisfy a geometry layer. The compiler scopes IDs, binds all original layer hashes,
+and applies authored `motion` to actual object classes. `pivot:[x,y]` keeps a rotating
+tool at a native wrist/contact point. Targets, finite ranges and pivots are validated.
+
+`stagecraft.py` supplies drawing primitives and eleven distinct starting spaces:
+desert, chamber, press, clinic, archive, registry, street, home, airway, lab and
+museum. These are optional starting structures, **not automatic topic selection**.
+Extend/replace geometry when a story needs another place; never change headings
+on a previous episode to simulate a new scene. `floor_at()` / `surface_at()` put
+visible supports at the author's actual foot/object contact heights. Author these
+heights independently for each ratio and inspect occlusion in actual frames.
+
+An optional `scene_graph.camera_path` has normalized `{cx,cy,zoom}` from/to viewports
+and a narrative `reason`. Zoom is 1–2; the viewport must stay inside the native
+scene. Physical layers move together; fixed text remains readable. Camera transforms
+use SVG attribute interpolation to avoid GSAP origin changes on reverse seek with
+negative or changing geometry bounds. A camera move must reveal narrated information;
+it cannot replace the missing object action or justify a generic repeated diagram.
+
+`editorial-audit.json` compares actual background/action geometry while ignoring
+names, labels and simple fill/stroke recolors. It flags one background occupying
+more than half the film and the same action returning more than twice. These are
+review warnings, not automatic artistic acceptance or a quota demanding unrelated
+location changes. Different geometry still does not establish semantic novelty.
+
+Before rendering a marked project, transcribe its **actual** prepared audio:
+
+```bash
+python3 scripts/trending/review_audio.py --audio <project>/voiceover.wav \
+  --summary <project>/summary.json --out <project>/review/speech --model base
+node scripts/trending/tests/browser_scene_graph.cjs <project>
+```
+
+Speech review requires faster-whisper plus FFmpeg in the selected Python environment.
+It detects unexpected repeated eight-token spans relative to the authored script;
+changing speech/text/transcript invalidates its receipt. A supplied timestamped ASR
+cache is allowed only when it really transcribes this exact audio, never the script.
+ASR does not prove word-perfect pronunciation, prosody or complete semantic coverage.
+Listen when audio audition is available; state explicitly when it is not.
+
+The browser check exercises actual tool pivots and reverse-seek PNG identity at every
+shot. Use an available Playwright package via `PLAYWRIGHT_MODULE` and Chrome via
+`PUPPETEER_EXECUTABLE_PATH`. It checks mechanics, never expression or artistic quality.
+The Pharaoh revision is an authored integration example, not a universal scene template.
+
 ## Review
 
 ```bash
@@ -143,3 +199,21 @@ Commissioned cross-topic example: `episodes/after_breakup.py` and
 `verify_ensemble.py` checks actual browser wrists against each actor's own keys.
 The original conversation, scarf and locations are not a new default scene template.
 See `character-direction.md` for support surfaces, elbow bending and review limits.
+
+Cross-topic check / đối chiếu tập khác: chạy
+`python3 scripts/trending/editorial_audit.py --project <new-project> --compare-project <recent-other-topic-project>`
+(có thể lặp --compare-project). Lưu các project thực đã đối chiếu và đọc cảnh báo
+matching_action_geometry; không tính bản dịch/tỷ lệ khác của cùng content_id là
+một chủ đề mới. Kiểm tra này cần scene_layers để so riêng hành động; tập legacy
+phẳng vẫn phải xem hình và đối chiếu thủ công, không báo “không lặp” từ dữ liệu thiếu.
+
+For supported objects, `Stage.rest_on(target, at=.995)` adds a scene-graph contact
+against the actual `.support-surface` geometry created by `surface_at()`. The browser
+compares the transformed object's bottom with the transformed support top (<=2px,
+including the pre-cut sampling margin), and requires horizontal overlap. Missing
+physical targets fail compilation. Encoded review also samples these contacts.
+A deliberately floated 20px negative control must be detected. These bounds check
+simple resting objects, not finger articulation, collision simulation or all actors.
+Marked render also inspects the structured HyperFrames report: exit 0 alone cannot
+bypass source lint, text-layout or contrast warnings. Reading-time findings remain
+explicit editorial warnings; they are not silently reclassified as a pass.

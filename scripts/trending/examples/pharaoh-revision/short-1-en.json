@@ -1,0 +1,90 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-revision-2026-12-03",
+  "language": "en",
+  "title": "Who counted the survivors?",
+  "caption": "Original illustrations and AI narration; sources and scientific limits in the description.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Count the living and test a clinical explanation against case evidence.",
+    "resolution": "No significant association in a limited historical cohort; real fungal hazards do not establish the historical cause.",
+    "voice_direction": "One restrained storyteller. Short spoken sentences; no character dialogue or repeated recap."
+  },
+  "beats": [
+    {
+      "narration": "A deadly pharaoh’s curse?",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "In November nineteen twenty-two, Howard Carter’s expedition discovered Tutankhamun’s tomb in Egypt.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "A doorway opened, lamplight entered the darkness, and an archaeological discovery was about to become a frightening story.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Months later, the expedition’s patron, Carnarvon, died; his death was soon linked to the opening.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "In newspaper stories, two events became a curse: disturb the king’s resting place, then pay the price.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "But the illness history reported in a BMJ study begins with an infected mosquito bite.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Septicaemia and pneumonia followed; that account does not confirm an ancient fungal infection.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "To test the curse, widen the list: besides those who died, how long did the other people live?",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "In two thousand and two, Mark Nelson identified forty-four Westerners in the relevant historical records.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Twenty-five were classified as potentially exposed; nineteen formed the comparison pool.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Among people with recorded death dates, mean age at death was about seventy in the exposed group and seventy-five in the comparison group.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "However, eight comparison death dates were missing; the study also excluded much of the excavation workforce, including many Egyptians.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The analysis detected no statistically significant association between exposure and survival; the small sample does not establish that the groups were identical.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Keep the deaths and leave the living out of the story, and an ordinary list can begin to look ominous.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "That is the weakness in the curse: a death after an opening does not establish a death caused by it.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "These historical data do not support a curse causing early death; what about real airborne hazards?",
+      "pause_after_ms": 230
+    }
+  ],
+  "scene_contract": 1
+}

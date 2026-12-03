@@ -1,0 +1,73 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-evidence-2026-12-03",
+  "language": "vi",
+  "title": "Lời nguyền và những người sống sót",
+  "caption": "Minh họa gốc, giọng AI. Tách thống kê lịch sử, nguy cơ nấm có thật và nguyên nhân chưa xác nhận.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Đức Trí",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Test the death-list narrative against the full cohort and distinguish fungal hazard from historical causation.",
+    "resolution": "Historical cohort does not support early death; limitations remain.",
+    "voice_direction": "One restrained documentary storyteller, curious rather than horror or character dialogue."
+  },
+  "beats": [
+    {
+      "narration": "Mở một lăng mộ, rồi có người chết. Điều gì biến hai sự kiện ấy thành một lời nguyền?",
+      "pause_after_ms": 260
+    },
+    {
+      "narration": "Tháng mười một năm 1922, đoàn của Howard Carter tìm thấy lăng Tutankhamun. Một cánh cửa bị che khuất suốt nhiều thế kỷ mở ra cả kho tàng, lẫn một câu chuyện khiến công chúng sợ hãi.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Năm 1923, nhà tài trợ Lord Carnarvon qua đời. Báo chí gắn cái chết ấy với lăng mộ. Nhưng một chuyện xảy ra sau cuộc khai quật chưa đủ chứng minh nó xảy ra vì cuộc khai quật.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Bài nghiên cứu đăng trên BMJ mô tả ông bị nhiễm trùng tại chỗ muỗi đốt, sau đó nhiễm trùng huyết và viêm phổi. Chẩn đoán được thuật lại ấy không phải bằng chứng xác nhận nhiễm nấm cổ đại.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Muốn kiểm tra lời nguyền, đừng chỉ gom tên người đã chết. Ta phải hỏi: tổng cộng có bao nhiêu người liên quan, ai còn sống, và nhóm tương tự không vào mộ sống được bao lâu?",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Năm 2002, nhà nghiên cứu Mark Nelson dùng ghi chép của Carter để xác định bốn mươi bốn người phương Tây có mặt ở Ai Cập trong những thời điểm liên quan. Đây không phải toàn bộ lực lượng khai quật.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Hai mươi lăm người được xếp vào nhóm có khả năng phơi nhiễm theo các lần mở khu vực niêm kín. Mười chín người còn lại là nhóm so sánh. Cách chia này dựa vào hồ sơ lịch sử, không phải đo liều độc chất.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Có ngày mất của cả hai mươi lăm người phơi nhiễm, nhưng chỉ mười một người trong nhóm so sánh. Tuổi mất trung bình của hai nhóm có dữ liệu là khoảng bảy mươi và bảy mươi lăm.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Phân tích không tìm thấy liên hệ có ý nghĩa thống kê giữa cách xếp phơi nhiễm ấy và sống còn. Nó cũng không tìm thấy nguy cơ tử vong sớm rõ ràng do số lần tiếp xúc tăng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nhưng không tìm thấy khác biệt không có nghĩa đã chứng minh hai nhóm giống hệt nhau. Mẫu nhỏ, hồ sơ thiếu, và việc bỏ ngoài nhiều người Ai Cập đều giới hạn kết luận.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Một danh sách tử vong dễ gây ám ảnh vì nó bỏ mất mẫu số. Người sống lâu ít xuất hiện trong câu chuyện giật gân. Nếu chỉ giữ những cái chết, ta có thể tạo ra một chuỗi đáng sợ từ dữ liệu bình thường.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Vậy dữ liệu này không ủng hộ một lời nguyền gây chết sớm. Điều đó không biến một không gian khảo cổ thành nơi vô hại. Nguy cơ sinh học là một câu hỏi khác, cần một loại bằng chứng khác.",
+      "pause_after_ms": 260
+    }
+  ]
+}

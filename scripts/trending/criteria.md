@@ -125,3 +125,26 @@ Record what was rejected, what changed and which new encoded evidence was inspec
 Re-render affected editions and invalidate stale reviews. Do not stop because three
 self-assigned scores say “excellent”; report remaining defects and the actual scope
 of visual/audio review. Audience emotion and retention require viewer evidence.
+
+## Layered setting and real speech gates (2026-12-03)
+
+For new trending work, retain `scene_contract=1` on the localized master and all
+parts. Read README.md's authored-locations contract. Draw actual native background,
+state-changing action and foreground layers per shot; `narration_link` must equal
+the actual local sentence. Explicit floor/surface contacts and motivated viewport
+paths support staging; metadata and recoloring cannot replace new geometry/actions.
+Review actual geometry-usage warnings against recent episodes before encoding.
+
+Run review_audio.py on the actual prepared narration. A repeated generated phrase
+can exist even when the script has no duplicate and the WAV decodes cleanly. Reject
+unexpected ASR repetition, repair the affected speech deliberately, then regenerate
+measurement/parts/pictures if timings changed. Do not blanket-resynthesize approved
+speech for a picture-only change. Render/verify checks hash-bound speech receipts
+for the new contract. ASR and sample counts never establish acoustic approval.
+
+Cross-topic check / đối chiếu tập khác: chạy
+`python3 scripts/trending/editorial_audit.py --project <new-project> --compare-project <recent-other-topic-project>`
+(có thể lặp --compare-project). Lưu các project thực đã đối chiếu và đọc cảnh báo
+matching_action_geometry; không tính bản dịch/tỷ lệ khác của cùng content_id là
+một chủ đề mới. Kiểm tra này cần scene_layers để so riêng hành động; tập legacy
+phẳng vẫn phải xem hình và đối chiếu thủ công, không báo “không lặp” từ dữ liệu thiếu.

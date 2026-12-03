@@ -28,6 +28,8 @@ def validate(motions):
                 if k.startswith('scale') and not 0<=v<=4:raise ValueError('Object motion scale outside 0..4')
         if not isinstance(m.get('reason'),str) or not m['reason'].strip():
             raise ValueError('Object motion requires a visible narrative reason')
+        if 'pivot' in m and (not isinstance(m['pivot'],list) or len(m['pivot'])!=2 or any(type(v) not in (int,float) or not math.isfinite(v) or abs(v)>4000 for v in m['pivot'])):
+            raise ValueError('Object pivot needs two finite native SVG coordinates')
         if m.get('origin','50% 50%') not in ('0% 0%','0% 50%','50% 50%','50% 100%','100% 50%'):
             raise ValueError('Unsupported object motion origin')
     return motions
@@ -44,11 +46,11 @@ def compile_motion(motions, sid, start, duration, svgs):
             if not any(name in c.split() for c in classes):
                 raise ValueError(f'Object motion target {name} missing from a phase resource')
         target=f'#{sid} {m["target"]}'
-        before={**m['from'],'transformOrigin':m.get('origin','50% 50%')}
+        before={**m['from'],**({'svgOrigin':' '.join(str(v) for v in m['pivot']),'smoothOrigin':False} if 'pivot' in m else {'transformOrigin':m.get('origin','50% 50%')})}
         after={**m['to'],'duration':duration*(m['end']-m['start']),'ease':m.get('ease','sine.inOut'),'immediateRender':False}
         # Explicit initial state, rather than relying on GSAP's future fromTo side effects.
-        first={k:v for k,v in before.items() if k=='transformOrigin' or (target,k) not in seen}
-        later={k:v for k,v in before.items() if k!='transformOrigin' and (target,k) in seen}
+        first={k:v for k,v in before.items() if k in ('transformOrigin','svgOrigin') or (target,k) not in seen}
+        later={k:v for k,v in before.items() if k not in ('transformOrigin','svgOrigin') and (target,k) in seen}
         if first:out.append(f'tl.set({json.dumps(target)},{json.dumps(first)},{start});')
         if later:out.append(f'tl.set({json.dumps(target)},{json.dumps(later)},{start+duration*m["start"]});')
         seen.update((target,k) for k in m['from'])

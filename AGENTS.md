@@ -400,3 +400,59 @@ entry SHA256 passed. Read reports/2026-12-02-supercooling-director-review.md for
 iterations, actual paths and limits. HF preflight can return ok/exit 0 with layout
 warnings: inspect structured findings before render. No continuous listening,
 artistic/perfect-quality, trend/retention, posting or schedule claim.
+
+### Commissioned Pharaoh documentary (2026-12-03) — OWNER REJECTED
+
+The owner subsequently rejected this v1 despite technical checks: repetitive scenes
+and generated speech repetition. Retain it as rejection evidence, not an approved
+example. Actual ASR found a Vietnamese clause repeated around 31–41s although the
+script contained it once. The new tool/revision work is documented below.
+
+`scripts/trending/examples/pharaoh/` and `episodes/pharaoh.py` author six native
+editions under outputs/pharaoh, VI Đức Trí / EN Emma, with preserved narration and
+exact-PCM portrait halves. BMJ's 44 recorded Westerners are not the whole excavation
+workforce: exposure/comparison pools are 25/19, known death dates 25/11; mean ages
+70/75 are not years since excavation. Non-significance does not prove equivalence.
+CDC establishes general Aspergillus risk, not a confirmed 1923 diagnosis or the
+millennia-long survival of implicated spores. All original art is schematic.
+`episodes/pharaoh_piano.py` applies five new piano sections after picture rendering;
+the checked Salamander sample ledger includes Fs2 for the low register. Final
+independent verification passed all six, full audio/video decoding, source/audio/
+picture/review/delivery hashes, zero frozen/black and zero layout/contrast/lint
+warnings. 724 encoded direction samples were viewed (723 unique frame hashes across
+the six editions). Two reading-time warnings remain in EN portrait part 2; all other
+editions have none. ZIP CRC and entry SHA256 passed. See the dated Pharaoh director
+report for rejected iterations, final paths and limits. Sample review is not
+continuous listening or acoustic/artistic approval; no trend/retention, posting,
+commit or schedule claim.
+
+### Owner rejected stock backgrounds; reusable scenic contract (2026-12-03)
+
+New trending work opts into summary.scene_contract=1 (master and every part), as
+required by daily/manual handoff prompts. scene_graph.py compiles original native
+background/action/foreground SVG geometry plus fixed readable overlays, with exact
+local narration_link, before/after states and source-layer hashes. stagecraft.py
+supplies optional scenic construction primitives and eleven starting spaces, plus
+authored floor_at/surface_at contact heights. Extend the geometry for each actual
+story; these are not universal topic templates. motion.py supports native wrist
+pivots; camera_path uses narrated viewports and SVG attribute interpolation, fixing
+a real reverse-seek origin shift with negative geometry bounds.
+
+editorial_audit compares actual background/action geometry without names/text/simple
+recolors; --compare-project compares isolated action geometry against explicit other
+topics and reports legacy flat drawings as uncomparable, never a novelty pass.
+review_audio.py checks real timestamped ASR for generated repeated phrases absent
+from the script; marked video.py render/verify requires current WAV/summary/transcript
+hashes and no flagged repeats. ASR is not word-accuracy, listening or prosody approval.
+Existing approved legacy contracts stay intact. Local trial/revision is authored in
+examples/pharaoh-revision and episodes/pharaoh_revision.py; the rejected v1 remains
+in outputs/pharaoh. No workflow activation, posting or automatic commit.
+
+Final v2 proof: all six local editions in outputs/pharaoh-v2 independently verified,
+81 unit/regression tests passed, browser pivot/support/negative-control/seek checks
+passed, and 616 final encoded direction samples were viewed. Three portrait editions
+retain 1/1/4 reading-time warnings; no final layout/contrast/lint warning or detected
+frozen/black interval. Two encoded revisions were rejected before final correction.
+ZIP entry CRC/SHA256 passed. See reports/2026-12-03-scene-tool-pharaoh-revision.md for
+actual checks, rejected frames, remaining simple/text-led illustration limits and
+the absence of continuous playback/listening or automatic artistic approval.

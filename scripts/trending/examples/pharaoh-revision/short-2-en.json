@@ -1,0 +1,66 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-revision-2026-12-03",
+  "language": "en",
+  "title": "Does mold solve the curse?",
+  "caption": "Original illustrations and AI narration; sources and scientific limits in the description.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Count the living and test a clinical explanation against case evidence.",
+    "resolution": "No significant association in a limited historical cohort; real fungal hazards do not establish the historical cause.",
+    "voice_direction": "One restrained storyteller. Short spoken sentences; no character dialogue or repeated recap."
+  },
+  "beats": [
+    {
+      "narration": "Aspergillus is a common mold; its spores can be present in everyday air, not just ancient tombs.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "When we breathe in, those tiny particles can travel with the air into the respiratory tract.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Most exposed people do not become ill; the body’s defenses usually handle the inhaled spores.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "For people with weakened immunity or lung disease, those defenses can be less effective and illness becomes more likely.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "In severe invasive disease, the fungus can grow in the lungs and spread to other organs.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "But attributing a particular death to that fungus requires appropriate clinical samples, testing, and illness history.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The word pneumonia in an old account does not supply that evidence; fungal causation in these historical cases remains unconfirmed.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The tomb’s age is not the spores’ age: the sources examined do not establish survival from the original burial.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The scientific answer has two clear boundaries: the statistics do not support the curse, and a real fungal hazard does not identify the historical culprit.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "What needs opening is not a new curse, but the part of the record that the sensational story left out.",
+      "pause_after_ms": 230
+    }
+  ],
+  "scene_contract": 1
+}

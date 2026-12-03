@@ -10,6 +10,19 @@ spec.loader.exec_module(video)
 
 
 class BookVideoTests(unittest.TestCase):
+    def test_scenic_preflight_blocks_warnings_even_when_renderer_reports_ok(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);report=root/'check.json'
+            for category in ('lint','layout','contrast'):
+                report.write_text(json.dumps({'ok':True,category:{'warningCount':1}}))
+                with self.assertRaisesRegex(ValueError,category+' warnings'):
+                    video.check_scene_preflight('Report: '+str(report),root)
+            report.write_text(json.dumps({'ok':True,'layout':{'warningCount':0},'craft':{'warningCount':2}}))
+            video.check_scene_preflight('Report: '+str(report),root)
+    def test_scenic_preflight_requires_actual_report(self):
+        with self.assertRaisesRegex(ValueError,'structured'):
+            video.check_scene_preflight('Renderer completed successfully',Path('.'))
+
     def story(self):
         return json.loads((Path(__file__).resolve().parents[3] / 'tiktok/examples/san-sale.json').read_text())
 

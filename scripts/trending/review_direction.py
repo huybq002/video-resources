@@ -26,6 +26,8 @@ def expected_samples(plan, version=2):
         for m in shot.get('motion',[]):
             if not any(abs(f-m['end'])<.015 for f,_ in points):
                 points.append((m['end'],'contact '+m['target']))
+        for contact in shot.get('scene_graph',{}).get('contacts',[]):
+            points.append((contact['at'],'rest '+contact['target']+' on '+contact['support']))
         performance=shot.get('performance',{})
         for key in performance.get('keys',[]):
             fraction=min(key['at'],.995)

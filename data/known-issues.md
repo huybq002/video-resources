@@ -48,3 +48,17 @@ and saying so is what stops the same night failing again next week.
   instead of identical detail cuts and an explicit receiving state for a longer
   scarf return. This is an editorial correction, not a generic semantic validator.
   Actual chronological MP4 review is still required; lint and motion counts missed it.
+
+
+- 2026-12-03 Pharaoh rejection: decoded speech could repeat a clause absent from
+  the script while duration/hash/audio-presence checks passed. review_audio.py now
+  compares actual timestamped ASR repetitions against authored occurrences, binds
+  WAV/summary/transcript, and blocks marked scene_contract=1 render/verify when
+  missing/stale/flagged. ASR can miss or misrecognize words; it is not listening.
+- 2026-12-03 layered camera trial: GSAP CSS/SVG svgOrigin changed from 0 to a
+  negative scene bounding-box coordinate on reverse seek, displacing an entire
+  airway scene by ~40px. scene_graph.compile_camera now interpolates the SVG
+  transform attribute directly. Browser checks exercise every authored shot for
+  reverse-seek PNG identity and rotating brush wrist contacts. Check actual
+  encoded output again after any camera/source change; mechanical tests are not
+  artistic approval.
