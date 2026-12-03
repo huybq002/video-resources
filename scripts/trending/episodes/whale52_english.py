@@ -23,7 +23,11 @@ original_artwork=base.artwork
 def english_artwork(i,v,fmt,lang):
  global current_width
  current_width=630 if fmt=='tiktok' else 1480
- return original_artwork(i,v,fmt,lang)
+ svg,motions,family=original_artwork(i,v,fmt,lang)
+ if i==9:
+  for m in motions:
+   m.update(start=0,end=1,**{'from':{'x':-120,'opacity':.55},'to':{'x':0,'opacity':1}})
+ return svg,motions,family
 
 def build():
  from assemble_editions import assemble

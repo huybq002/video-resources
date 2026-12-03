@@ -78,3 +78,27 @@ are zero. Text below floor refers to 26 px informational labels (runtime floor
 exports but less readable on a small phone. There is also transient title
 overlap during the final dissolve and the hearing cursor crosses question text.
 These limitations are retained, not hidden by suppressing checks.
+
+## English addition requested by owner
+
+One Edge Emma narrator; all visible annotations and captions localized, with
+>=28 px informational text and measured portrait wrapping. Master 171.684 s;
+parts 77.664 s and 95.640 s, exact PCM ranges [0,7) and [7,14).
+
+EN v1 was rejected: longer measured beats exposed whole-shot static tween
+holds overlapping active particle/tissue oscillations after scene splitting.
+Fixed slice_motion to retain only intersecting windows, adding a static hold
+only when the target has no active segment. The first hook now uses its actual
+weighted time fraction when slicing. A focused regression test passed.
+Existing Vietnamese outputs were not recomposed or changed.
+EN v1 part 2 also failed frozen-picture checks in the hypothesis panels;
+continuous panel arrival now lasts through the explanation. v1 retained in
+rejected-en-v1.
+
+Final EN v2 review: [{"edition": "youtube", "samples": 124, "warnings": {}}, {"edition": "shorts/part-01", "samples": 58, "warnings": {"craft": 1}}, {"edition": "shorts/part-02", "samples": 70, "warnings": {}}]. All 252 planned direction samples
+were viewed. Independent verification passed full video/audio decode, native
+geometry, delivery, direction/source hashes and exact PCM parts. Zero detected
+frozen/black intervals. The single craft warning is a first-part caption held
+1.43 s against a 1.50 s floor; it is retained. No continuous listening or
+acoustic/artistic approval claimed. Title dissolve overlap and the cursor
+crossing text remain as disclosed in the Vietnamese review.

@@ -91,6 +91,22 @@ def artwork(i,v,fmt,lang):
   b+=line(x0,bot-90,x1,bot-90,FOAM,3)+group(label(cx,bot+30,'Ta đang kể câu chuyện của ai?',32,GOLD),'reflection');anim('reflection',{'opacity':.2},{'opacity':1},'Reveal the human interpretive question without claiming a whale mental state')
  return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}">{b}</svg>',motions,family
 
+def slice_motion(motions,lo,hi):
+ """Retain active motion windows, with one static state only for idle targets."""
+ active=[];idle={}
+ for original in motions:
+  m={**original,'from':original['from'].copy(),'to':original['to'].copy()}
+  start,end=m['start'],m['end'];a=max(start,lo);z=min(end,hi)
+  def state(f):return {k:m['from'][k]+(m['to'][k]-m['from'][k])*f for k in m['from']}
+  if z>a:
+   before=state((a-start)/(end-start));after=state((z-start)/(end-start))
+   m.update(start=(a-lo)/(hi-lo),end=(z-lo)/(hi-lo),**{'from':before,'to':after});active.append(m)
+  else:
+   value=m['from'] if hi<=start else m['to']
+   if m['target'] not in idle or end<=lo:idle[m['target']]={**m,'start':0,'end':1,'from':value.copy(),'to':value.copy()}
+ targets={m['target'] for m in active}
+ return active+[m for target,m in idle.items() if target not in targets]
+
 def make_plan(project,indices,gsap):
  summary=json.loads((project/'summary.json').read_text());timing=json.loads((project/'timeline.json').read_text());fmt=summary['video_format'];shots=[]
  (project/'resources').mkdir(exist_ok=True)
@@ -100,15 +116,14 @@ def make_plan(project,indices,gsap):
   beat=[]
   for v in range(count):
    svg,motions,family=artwork(index,v,fmt,summary['language']);sid=f'whale52-{index:02d}-{v}';rel=f'resources/{sid}.svg';(project/rel).write_text(svg)
-   # A longer explanation continues from the prior state instead of replaying it.
+   # Only active sub-intervals may tween a property; whole-shot static holds
+   # would otherwise overlap the next local oscillation after a split.
    if count>1:
-    for m in motions:
-     start,end=m['start'],m['end'];a=max(start,v/count);z=min(end,(v+1)/count)
-     def state(f):return {k:m['from'][k]+(m['to'][k]-m['from'][k])*f for k in m['from']}
-     if z>a:
-      before=(a-start)/(end-start);after=(z-start)/(end-start);m.update(start=(a-v/count)*count,end=(z-v/count)*count,**{'from':state(before),'to':state(after)})
-     elif (v+1)/count<=start:m.update(start=0,end=1,to=m['from'].copy())
-     else:m.update(start=0,end=1,**{'from':m['to'].copy()})
+    if local==0 and duration>3000:
+     lengths=[2400]+[(duration-2400)/(count-1)]*(count-1)
+     lo=sum(lengths[:v])/duration;hi=sum(lengths[:v+1])/duration
+    else:lo=v/count;hi=(v+1)/count
+    motions=slice_motion(motions,lo,hi)
    shot={'id':sid,'role':'hook' if local==0 and v==0 else 'ending' if local==len(indices)-1 and v==count-1 else 'b-roll' if index in (3,5,7,9,10) else 'action','subject':HEAD[index],'action':PURPOSE[index],'motivation':PURPOSE[index],'new_information':PURPOSE[index],'visual_family':family,'weight':1,'set':family,'light':'night','emotion':'curious','pose':'point','framing':'insert','palette':'marine-acoustics','svg_asset':rel,'provenance':'Original schematic whale and acoustics SVG. No identified animal likeness, measured waveform, competitor assets or recorded whale sound.','lighting':{'source':'ambient','side':'left','color':'#e9f6ff','intensity':.02,'reason':'Restrained marine ambient light preserves the vector and evidence colors; storm and harbor light are drawn in the authored scene.'},'camera':{'view':'front','axis':'neutral','reason':'Native orthographic acoustic schematic or illustrative animal. Portrait is laid out independently; no cropping from the landscape export.'},'acting':{'intent':PURPOSE[index],'eyeline':'Track the named physical object, vector direction or missing evidence field','continuity':'Stable blue whale silhouette, gold sound and mint reference quantities. No drawing is an identified animal or calibrated measurement.','object_action':PURPOSE[index]},'motion':motions,'transition':'dissolve' if index==13 and v==0 else 'cut','transition_reason':'Return from inference limits to an illustrative animal and its call' if index==13 else 'Disclose the next acoustic mechanism or inference limit.'}
    if shot['transition']!='cut':shot['transition_ms']=300
    if duration/count>7000:shot['hold_reason']='A continuous physical demonstration or evidence comparison completes without restarting merely to create a cut; inspect its actual intermediate states.'

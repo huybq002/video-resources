@@ -1,0 +1,3 @@
+Đọc .github/prompts/create-reviewed-video.md và thực hiện đầy đủ quy trình.
+
+Ý tưởng video: [nội dung bạn muốn làm]

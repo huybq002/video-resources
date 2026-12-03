@@ -375,3 +375,28 @@ character voice pools also filter policy. narrative is the book/story default.
 Historical approved audio is retained; no new production was requested with this
 selection. This supersedes older Adam/other-voice recommendations for future work;
 English Edge and local v3turbo engine choice are unchanged.
+
+### Reusable commissioned-video prompt (2026-12-02)
+
+`.github/prompts/create-reviewed-video.md` is the owner's copyable Vietnamese
+handoff prompt for an AI without conversation history. It covers request/idea,
+source verification, writer/screenwriter/director revisions, narration-to-picture
+mapping, topic voice policy, native editions, actual encoded review, scoped fixes,
+independent final verification and checked ZIP delivery. Its gates describe work
+to perform; the prompt itself is not evidence of a rendered or approved video.
+
+
+### Commissioned supercooling explainer (2026-12-02)
+
+`scripts/trending/examples/supercooling/` and `episodes/supercooling.py` author
+six native scientific editions under outputs/supercooling (VI Hải Đăng / EN Emma).
+Supercooling is distinguished from inverse Mpemba; the idealized ~6% mass estimate
+is not bottle data, and the ending explains the latent-heat limit. Original topic
+art and five-section piano preserve measured speech and exact PCM portrait halves.
+All six independently passed full audio/video decoding, source/picture/voice/review/
+delivery hashes, zero frozen/black and zero layout/contrast warnings. 894 final encoded
+samples were viewed; reading-speed warnings remain VI 96/69/76, EN 0/0/1. ZIP CRC and
+entry SHA256 passed. Read reports/2026-12-02-supercooling-director-review.md for rejected
+iterations, actual paths and limits. HF preflight can return ok/exit 0 with layout
+warnings: inspect structured findings before render. No continuous listening,
+artistic/perfect-quality, trend/retention, posting or schedule claim.
