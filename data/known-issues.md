@@ -62,3 +62,23 @@ and saying so is what stops the same night failing again next week.
   reverse-seek PNG identity and rotating brush wrist contacts. Check actual
   encoded output again after any camera/source change; mechanical tests are not
   artistic approval.
+
+- 2026-12-04 MV owner rejection: v6 removed awkward actions but retained identical
+  notebook, lantern, pot and standing pictures across multiple shot IDs. Technical
+  decode and frame sampling had been mistaken for sufficient repetition review.
+  Added reusable musicvideo drawing/characters/scene_camera and source+encoded
+  shot_audit gates; masked title/lyrics cannot hide identical pictures. Actual v6
+  preflight reports 61 near-duplicate pairs. New v7 authors new subjects/states;
+  exact regression commands and semantic limits are in scripts/musicvideo/README.md.
+  Similarity thresholds do not certify visual novelty or artistic approval.
+
+- 2026-12-04 Blood Falls visual rejection: a triangular scarlet apron beside pointed
+  mountains read as a volcano/lava instead of a glacier seep. Passing decode/layout
+  checks did not catch the wrong visual interpretation. Added mandatory script →
+  scene/object inventory → viewed visual references → supported geometry/action →
+  snapshot/encoded comparison to the commissioned prompt and trending criteria.
+  Blood Falls now has a per-scene research ledger using actual field Fig 1 and TEM
+  Fig 9 from Sklute et al. (2022); revised broad grooved cliff, low earthy irregular
+  deposit and freezing-state symbols preserve narration. This is an editorial
+  correction, not automatic visual approval. Final results belong in the episode
+  director report; no general claim that a research ledger prevents all drawing errors.

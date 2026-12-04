@@ -136,7 +136,12 @@ class Stage:
         title=label(tx,ty,self.title,size,col='#f3ead7',width=tw)
         rows=title.count('<text ')
         title=rect(tx-tw/2-18,ty-size-12,tw+36,rows*size*1.25+25,'#233746',10)+title
-        for name,role,body in [('architecture','background',self.bg),('events','action',self.action),('foreground','foreground',self.fg),('heading','overlay',title+self.overlay)]:
+        bodies={'background':self.bg,'action':self.action,'foreground':self.fg,'overlay':self.overlay}
+        color_plan=getattr(self,'color_direction',None)
+        if color_plan is not None:
+            from color_direction import apply
+            bodies=apply(self,color_plan)
+        for name,role,body in [('architecture','background',bodies['background']),('events','action',bodies['action']),('foreground','foreground',bodies['foreground']),('heading','overlay',title+bodies['overlay'])]:
             q=d/(name+'.svg');q.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.w} {self.h}">{body}</svg>')
             layers.append({'id':name,'role':role,'svg_asset':str(q.relative_to(project)),'provenance':'Original native code-drawn geometry; illustrative setting, not a historical reconstruction or clinical measurement.'})
-        return {'version':1,'space':self.space,'before':before,'after':after,'narration_link':narration_link,'layers':layers,'contacts':self.contacts}
+        return {'version':1,'space':self.space,'before':before,'after':after,'narration_link':narration_link,'layers':layers,'contacts':self.contacts,**({'color_direction':color_plan} if color_plan is not None else {})}

@@ -19,7 +19,7 @@ Hãy thực hiện công việc, không chỉ trả về kế hoạch hoặc k�
 Câu hỏi trung tâm cần trả lời: [nếu chưa có, tự đề xuất trong brief]
 Thể loại: [giải thích khoa học / giải mã bí ẩn / tâm lý hành vi / sách-kể chuyện / khác]
 Người xem mục tiêu: [mặc định người trưởng thành phổ thông, không cần kiến thức chuyên ngành]
-Ngôn ngữ và bản xuất: [mặc định VI + EN; master 16:9 và các phần 9:16 dựng riêng]
+Ngôn ngữ và bản xuất: [mặc định đủ 6 video: VI + EN, mỗi ngôn ngữ gồm 1 master 16:9 và 2 phần 9:16 dựng riêng]
 Thời lượng: [theo lượng nội dung cần truyền tải, không kéo dài cho đủ phút]
 Phong cách hình ảnh/tham khảo: [nếu có; học ngữ pháp kể bằng hình, không chép tài sản]
 Nhạc: [mặc định piano nguyên bản, tiết chế, hợp diễn biến]
@@ -87,7 +87,7 @@ Ghi các câu/beat bị loại và nội dung đã thay. Không tự cho ba đi�
 
 VI/EN được viết tự nhiên theo ngôn ngữ, giữ cùng cơ chế và mức độ chắc chắn; đo thời lượng riêng. Master đủ nội dung, không ép vào mục tiêu 8–12 phút cũ. Chia 9:16 theo các ranh giới kể chuyện có hook, ngữ cảnh và câu trả lời riêng. Nếu giới hạn phần ngắn xung đột với nội dung, sửa cấu trúc trước khi chốt tiếng; đừng cắt ngang kết luận hoặc tăng tốc giọng.
 
-Theo cấu hình series hiện hành, mỗi phần dọc nằm trong 30–180 giây; số phần tùy nội dung và thời lượng đo của từng ngôn ngữ, không mặc định luôn có tám file hay luôn có hai phần. Xác minh lại giới hạn nếu cấu hình đã đổi.
+Mặc định bàn giao đúng 6 video: mỗi ngôn ngữ VI/EN có một master ngang và hai phần dọc. Mỗi phần dọc nằm trong 30–180 giây; lập cấu trúc nội dung và đo riêng từng ngôn ngữ để chia thành hai phần có nghĩa, phủ đủ lời kể của master. Không bỏ nội dung hoặc tăng tốc giọng để ép đủ hai phần. Nếu nội dung không thể đáp ứng đồng thời số phần và giới hạn thời lượng, báo rõ xung đột trước khi chốt tiếng để người dùng quyết định điều chỉnh. Chỉ thay số bản/ngôn ngữ khi người dùng yêu cầu rõ; không tự giảm thành hai video hoặc tăng thành tám video.
 
 ## 4. LẬP BẢNG LỜI KỂ → HÌNH → HÀNH ĐỘNG
 
@@ -123,7 +123,7 @@ Chỉ hứa chuyển động mà engine hoặc tài nguyên đã tạo thực hi
 | Chủ đề | Ưu tiên |
 |---|---|
 | Sách/kể chuyện | Đức Trí hoặc Ngọc Linh |
-| Giải mã bí ẩn | Đức Trí |
+| Giải mã bí ẩn | Đức Trí or Hải Đăng |
 | Giải thích khoa học | Hải Đăng |
 | Tâm lý hành vi | Thanh Bình |
 | Vai trò linh hoạt/chủ đề khác | Suy ra trong nhóm trên, có thể chọn Mai Anh |
@@ -141,6 +141,12 @@ Preflight direction/claims, lint và kiểm tra asset/timing trước render. V�
 Đọc cả báo cáo có cấu trúc của preflight, không chỉ exit code hoặc trường `ok`: một số công cụ vẫn trả thành công khi còn cảnh báo layout/vùng an toàn. Sửa các cảnh báo chữ bị che, ra ngoài vùng an toàn hoặc chồng nhau trước khi tốn thời gian render; ngoại lệ phụ đề dưới chỉ áp dụng đúng phạm vi được chủ project chọn.
 
 Với compiler trending hiện hành, summary mang `visual_style=layered-cutout-explainer-v1` và shot plan có `direction.version=1`. Giữ các marker/receipt bắt buộc theo phiên bản project; không xóa chúng hoặc bỏ qua verifier để xuất một bản không đạt.
+
+### Cải tiến phải quay lại công cụ dùng chung
+
+Mỗi cải tiến của chủ sở hữu phải được cập nhật vào helper/gate đang dùng và hướng dẫn, kèm hồi quy có ý nghĩa khi sửa logic. Không chỉ nhân bản episode rồi sửa riêng một video. Giữ phần kịch bản, tài nguyên và dàn cảnh theo từng chủ đề; không biến cảnh của bài cũ thành template cho mọi bài mới.
+
+Với MV minh họa Cairo, đọc `scripts/musicvideo/README.md`. Dùng `characters.py` cho người/tư thế tiết chế, `scene_camera` cho toàn bộ người–ghế–sàn; action chưa được hỗ trợ phải bị chặn hoặc thay bằng cận vật/kết quả. Dùng `studio.py`/`shot_audit.py` để so hình thật ở preflight và MP4, bỏ vùng lyric khi so. Thay caption/tên cảnh không tạo ra cảnh mới. Sửa cảnh lặp bằng chủ thể/trạng thái/chi tiết mới có chức năng; không dùng rung/zoom hoặc đổi màu để giả đa dạng. Audit hình không thay việc xem chuỗi và đánh giá lặp ngữ nghĩa.
 
 ## 6. RENDER, XEM VIDEO VỪA TẠO, SỬA VÀ LÀM LẠI
 
@@ -217,6 +223,23 @@ Chạy verifier cuối sau mọi thay đổi ảnh/âm thanh. Report phải dự
 
 ## 8. ĐÓNG GÓI VÀ BÀN GIAO
 
+### Export / expose: đủ 6 video
+
+Trừ khi người dùng yêu cầu bộ bản xuất khác, phải xuất và cung cấp đường dẫn truy cập riêng cho đủ sáu MP4 sau:
+
+| Bản | Ngôn ngữ | Khung hình | Nội dung |
+|---|---|---|---|
+| `vi-master` | VI | 1920×1080, 16:9 | Master đầy đủ |
+| `vi-part-01` | VI | 1080×1920, 9:16 | Phần 1 dựng native |
+| `vi-part-02` | VI | 1080×1920, 9:16 | Phần 2 dựng native |
+| `en-master` | EN | 1920×1080, 16:9 | Master đầy đủ |
+| `en-part-01` | EN | 1080×1920, 9:16 | Phần 1 dựng native |
+| `en-part-02` | EN | 1080×1920, 9:16 | Phần 2 dựng native |
+
+Hai phần dọc của mỗi ngôn ngữ phải phủ liên tục, không chồng lấn toàn bộ các beat/lời kể của master tương ứng, giữ đúng excerpt PCM và kết thúc có nghĩa. Tất cả sáu bản phải được render, kiểm định và xem mẫu hình mã hóa riêng; không suy ra bản dịch hoặc bản dọc đạt từ kết quả của master VI.
+
+Lưu manifest nhận diện đủ sáu edition, đường dẫn MP4, ngôn ngữ, tỷ lệ, thời lượng đo, SHA256 và kết quả kiểm tra. Kiểm tra không thiếu/trùng edition, file tồn tại và hash khớp. ZIP phải chứa đủ sáu MP4 cuối; README và trả lời bàn giao phải có link từng video cùng link ZIP. File MP3, WebM, thumbnail hoặc một đường dẫn ZIP không thay thế sáu video bắt buộc. Không đánh dấu bàn giao hoàn tất khi còn thiếu bản; nếu có ngoại lệ do người dùng yêu cầu, ghi lại yêu cầu đó và bộ bản xuất thực tế.
+
 Chuẩn bị các MP4 cuối, mô tả/title theo ngôn ngữ, nguồn kiến thức, credit/giấy phép nhạc và hình, thumbnail đúng nội dung cùng README nhận diện từng bản. Không đưa render bị loại vào thư mục final. Nếu cần upload Drive, tạo ZIP tên rõ ràng; mở kiểm tra CRC và đối chiếu SHA256 từng entry với file nguồn. Có ZIP chưa chứng minh các video bên trong đạt.
 
 Rà cả phần ngoài video: tên tập, tiêu đề credit nhạc, mô tả, ngôn ngữ và timestamp phải đúng tập hiện tại. Khi tái sử dụng công cụ hoặc giấy phép nhạc cụ, đừng để sót tên/cốt truyện/credit sáng tác của tập cũ. Timestamp phải lấy từ timeline đo được sau bản sửa cuối.
@@ -261,3 +284,39 @@ Cross-topic check / đối chiếu tập khác: chạy
 matching_action_geometry; không tính bản dịch/tỷ lệ khác của cùng content_id là
 một chủ đề mới. Kiểm tra này cần scene_layers để so riêng hành động; tập legacy
 phẳng vẫn phải xem hình và đối chiếu thủ công, không báo “không lặp” từ dữ liệu thiếu.
+
+### Chỉ đạo màu sau phản hồi rập khuôn — 2026-12-04
+
+Đọc tiktok/references/color-direction-2026-12-04.md. Lập color script theo đoạn:
+ánh sáng/vật liệu thực, độ sáng nền, tách chủ thể, màu ký hiệu và lý do đổi/giữ màu.
+Không mặc định xanh xám–teal–vàng cho mọi chủ đề, không đổi palette theo số thứ tự.
+Có thể dùng nền sáng trung tính cho phần phân tích; cảnh đêm/biển/đất vẫn cần sắc độ
+đúng bối cảnh. Giữ ý nghĩa màu ký hiệu khoa học và nhận diện nhân vật xuyên suốt.
+Stage.color_direction và color_direction.py áp dụng map màu riêng từng layer thật.
+Xem ảnh trước/sau cả hai tỷ lệ; bắt lỗi chữ vàng trên nền kem, đường sóng nhạt,
+chủ thể lẫn nền. Sửa rồi kiểm lại MP4 nếu bàn giao bản video đã đổi màu. Tham khảo
+clip không có nghĩa đã nghiên cứu toàn kênh hay được phép tái sử dụng hình của họ.
+
+Chủ dự án nhấn mạnh logic ngày/đêm: color_direction.context phải có mode physical/
+diagram, thời điểm, nguồn sáng và màu bầu trời thực. Đêm giữ tối, chỉ sáng cục bộ từ
+đèn/cửa sổ/trăng; không biến thành ngày để đa dạng màu. Bình minh/hoàng hôn phải có
+chuyển thời gian hoặc cảnh giải thích khác được xác định rõ. Không nhầm màu quy ước
+trong sơ đồ với màu ánh sáng thật. Kiểm cùng nguồn/hướng sáng qua các cut liên tục.
+
+### Nghiên cứu cảnh và vật thể trước tạo hình — owner rule 2026-12-04
+
+Bắt buộc theo thứ tự: **nghiên cứu chủ đề → kịch bản lời kể → phân tích cảnh và vật thể → nghiên cứu thị giác từng vật thể/quá trình → tạo hình → xem hình thực → sửa → render**. Không vẽ trước bằng hình dung rồi tìm nguồn để hợp thức hóa. Mỗi lần kịch bản thêm vật thể hoặc cơ chế chưa được nghiên cứu, quay lại bước nghiên cứu trước khi dựng cảnh đó.
+
+Sau khi viết kịch bản, lập `scene-research.md` (hoặc JSON tương đương) cho từng beat/cảnh:
+
+| Câu kể và chức năng cảnh | Vật thể/ranh giới cần thấy | Nguồn đã mở xem, ảnh/hình và vị trí | Đặc điểm quan sát được | Cấu tạo, điểm tiếp xúc và chiều chuyển động | Cách dựng và phần giản lược | Sai nghĩa dễ gặp / cách kiểm |
+|---|---|---|---|---|---|---|
+
+- Nghiên cứu **từng vật thể quan trọng**, không chỉ cơ chế chung: hình dáng, tỷ lệ tương đối, vật liệu/màu thực, môi trường xung quanh, cấu tạo và quan hệ không gian. Với chuyển động, nghiên cứu nơi khởi phát → đường đi → tiếp xúc → hậu quả và những phần đứng yên. Một URL hoặc tên hình không chứng minh đã xem: lưu ảnh tham chiếu/crop hoặc vị trí figure/timestamp, ghi điều thực sự thấy cùng giới hạn.
+- Ưu tiên ảnh thực địa, sơ đồ chuyên ngành và mô tả trong nguồn gốc. Phân biệt ngoại hình quan sát được với mô hình cấu tạo suy ra; phần chưa biết phải thể hiện như suy luận. Không tự chế hình học ngầm, hướng lực hay tỷ lệ rồi trình bày thành dữ liệu đo.
+- Nguồn dùng để tham khảo không mặc nhiên cho phép tái sử dụng. Ghi riêng quyền sử dụng nếu đưa ảnh vào phim; hình tự vẽ phải nguyên bản và đúng đặc điểm cần giải thích.
+- Trước tạo hình, đạo diễn phải trả lời: người xem nhận ra đây là vật gì khi bỏ tiêu đề/phụ đề không; hình có gợi nhầm một hiện tượng khác không; chuyển động có thực hiện điều câu kể nói không? Thiếu nguồn hoặc chưa hiểu hình học/cơ chế thì nghiên cứu tiếp hoặc chọn cách minh họa có căn cứ, không lấp bằng cảnh stock.
+- Xem native snapshot trước render và MP4 sau render, đối chiếu lại với tham chiếu. Chữ ghi đúng không cứu được hình sai. Ghi cụ thể cảnh bị bác, nét hình/chuyển động gây sai nghĩa, sửa gì và ảnh nào chứng minh đã sửa. Kiểm tra hình dạng/logic không được thay bằng điểm số, hash hoặc số cảnh.
+- Ví dụ Blood Falls: xác định vách sông băng, vị trí nước rỉ và lớp cặn đỏ nâu loang trên băng/moraine theo ảnh thực; không biến thành núi lửa, miệng phun hay dung nham. Phần dưới băng chỉ là mặt cắt mô hình có nhãn, không phải ảnh hồ đỏ đã quan sát.
+
+Đây là gate biên tập bắt buộc. Không ghi “đã đạt” chỉ vì có ledger; phải thực sự mở xem tham chiếu và hình dựng. Lưu bảng nghiên cứu cùng bằng chứng xem/sửa vào báo cáo bàn giao.

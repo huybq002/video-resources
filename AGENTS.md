@@ -456,3 +456,88 @@ frozen/black interval. Two encoded revisions were rejected before final correcti
 ZIP entry CRC/SHA256 passed. See reports/2026-12-03-scene-tool-pharaoh-revision.md for
 actual checks, rejected frames, remaining simple/text-led illustration limits and
 the absence of continuous playback/listening or automatic artistic approval.
+
+### Commissioned Skyquakes explainer (2026-12-03)
+
+`scripts/trending/examples/skyquakes/` and `episodes/skyquakes.py` author six native
+editions under outputs/skyquakes: VI Hải Đăng / EN Emma masters and two exact-PCM
+portrait parts per language. Eight cached primary pages support source/propagation
+separation, inversion, sonic shocks, documented airbursts, ocean microbaroms and
+some shallow quakes; USGS access is deposited abstracts, not full-text reading.
+No universal cause or current market-demand claim. Waveforms/rays are schematic;
+the labelled opening rumble is original audible synthesis, not field infrasound.
+`skyquakes_piano.py` applies an original five-section Salamander piano arrangement
+AFTER ordinary render; reapply after re-render, then regenerate delivery/review.
+First encoded master was rejected for nine near-static intervals; subsequent native
+portrait review rejected floating shoreline/sensor positions. Both rejected exports
+and reasons remain under outputs/skyquakes/rejected. Final independent verify passed
+all six, full decoding, native sizes, direction/delivery and source/audio hashes;
+814 encoded direction samples were viewed. Reading-time warnings remain VI 68/53/47,
+EN 0/2/0; no final lint/layout/contrast warnings or detected frozen/black intervals.
+65 selected tests passed in the appropriate venv. ZIP CRC/SHA256 passed. Read
+reports/2026-12-03-skyquakes-director-review.md for sources, failed iterations, simple
+illustration/caption limits and absence of continuous playback/listening approval.
+No schedule change, posting or commit.
+
+
+### Owner: every improvement must update the tool (2026-12-04)
+
+Do not keep owner-requested fixes only in a commissioned episode. Update the
+applicable reusable helpers/gates, meaningful regressions for logic fixes and
+production instructions. Music-video Cairo tools are documented in
+scripts/musicvideo/README.md: characters.py supplies restrained curved figures,
+scene_camera includes supports, and shot_audit.py/studio.py compare actual
+pictures excluding lyrics in preflight and encoded review, bound to helper hashes.
+New Finding My Own Beat v7 uses these modules. Its new shot plan is specific to
+that song, not a generic topic template. v6 is rejected for repeated scenes;
+61 near-duplicate image pairs are not 61 distinct semantic issues. Historical
+audio/video remain intact. Actual render/review status belongs in its report;
+no schedule, posting, continuous-listening or automatic artistic-approval claim.
+
+### Owner palette rejection / Seed investigation (2026-12-04)
+
+Read tiktok/references/color-direction-2026-12-04.md. Owner's TikTok link resolves
+one @minhhai.property2 OCR explainer; 23 actual frames from that clip were viewed,
+not a channel-wide sample (profile listing inaccessible). Stage.write now supports
+opt-in stage.color_direction via color_direction.py: authored per-layer exact color
+maps, reason/continuity, protected semantic colors; no automatic palette cycling.
+Legacy without opt-in remains intact. Future criteria/handoff require narrative color
+scripts and real contrast review. Silent before/after study uses 24 native browser
+PNGs, six scenes in each ratio; rejected pale label/wave contrast was corrected.
+Three focused tests pass. No old MP4/voice/ZIP regenerated or new video claimed.
+Seed English support was verified from official research/evaluation and commercial
+Volcengine voice catalogue. No configured Seed service credentials or synthesis test;
+EN remains Edge. Original seed-tts-eval is evaluation, not local inference weights.
+Confirm service generation/endpoint/voice/account availability before integration.
+See reports/2026-12-04-color-direction.md; no commit or schedule change.
+Owner clarification: color variety must obey day/night and light continuity.
+color_direction.context declares physical/diagram, time, source and sky colors;
+unexplained bright night skies are rejected. Neutral diagrams do not change the
+exterior time. Five focused tests pass after the two light/time regressions.
+
+### Scene/object visual research before drawing (owner rule 2026-12-04)
+
+Commissioned-video prompt and trending criteria now require script → scene/object
+inventory → research actual appearance/structure/material/contact/action using viewed
+primary visual references → original geometry → native snapshot and encoded review.
+Keep scene-research.md/JSON with per-beat references, observed features, simplifications,
+uncertainty and concrete rejection/fix evidence. Bare URLs/labels/hash checks do not
+prove visual research or correctness. Blood Falls' first triangular scarlet fan was
+rejected for reading as a volcano/lava; compare real glacier-face/deposit geometry
+before replacement. This is an editorial requirement, not automatic semantic approval.
+
+
+### Commissioned time-perception explainer (2026-12-04)
+
+`scripts/trending/examples/time-compression/` and episodes/time_compression.py create
+six native VI/EN editions under outputs/time-compression (Thanh Bình/Emma, original
+reflective piano). Sources distinguish experienced passage, retrospective event
+duration and decade-passage judgments; the 120-person study did not support the
+shortcut that fewer autobiographical memories explains faster perceived decades.
+Actual final verification/package both exited 0; 810 final encoded direction samples
+were reviewed, with an archived label-occlusion/phone-ownership rejection and picture
+revision preserving narration. See reports/2026-12-04-time-compression-director-review.md
+for retained reading warnings and limitations: simplified character motion, no
+continuous listening/acoustic approval, supplementary visual references added late
+rather than falsely claimed as pre-drawing research. ZIP CRC/per-entry hashes passed.
+No schedule, posting, commit or audience-retention claim.

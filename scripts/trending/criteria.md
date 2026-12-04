@@ -148,3 +148,51 @@ Cross-topic check / đối chiếu tập khác: chạy
 matching_action_geometry; không tính bản dịch/tỷ lệ khác của cùng content_id là
 một chủ đề mới. Kiểm tra này cần scene_layers để so riêng hành động; tập legacy
 phẳng vẫn phải xem hình và đối chiếu thủ công, không báo “không lặp” từ dữ liệu thiếu.
+
+## Color direction after the owner's palette rejection (2026-12-04)
+
+Read `tiktok/references/color-direction-2026-12-04.md`. Author a color script by
+narrative section: actual light/material, background value, subject separation,
+semantic accent, and the reason for a change or hold. Do not cycle a preset by
+shot number. A mystery need not tint every explanatory desk blue; a light neutral
+evidence section can separate observation from analysis, while real night/sea/earth
+retain their own lighting/materials. Keep causal marker and character colors stable.
+
+Stage authors can set `stage.color_direction` (version 1, name, reason, continuity,
+protected hex colors, per-role explicit color maps); `stagecraft.write` applies it
+to actual layers with `color_direction.py`. Maps do not replace geometry, acting,
+lighting or topic-specific composition. The opt-in API leaves legacy assets intact.
+Always compare actual native before/after snapshots, inspect thin diagram strokes
+and text against their immediate backgrounds, fix failed contrasts, and review the
+encoded result if delivering a revised video. A palette name/receipt is not approval.
+
+Owner clarification: color must obey time and light, not decorate the sequence.
+Declare color context mode (physical/diagram), time (day/night/dawn/dusk, or
+not-applicable only for diagrams), actual light source and actual sky colors.
+Do not turn a physical night into cream daylight. A bright night sky requires a
+specific visible luminous-event reason; windows/lights illuminate local surfaces,
+not the entire sky. Dawn/dusk changes require a narrated time transition or an
+explicitly labelled different explanatory view. Warm/cold air colors in a diagram
+are semantic encodings, not evidence that real air glows. Preserve light direction,
+cast/material identity and time continuity across cuts in the same place.
+
+## Scene and object research before drawing (owner rule 2026-12-04)
+
+After the narration/script pass, decompose each beat into its location, important
+objects, interfaces and actual physical change. Before authoring geometry, create
+`scene-research.md` or equivalent JSON: beat/narration, object, viewed primary visual
+reference (figure/frame/location, cached image when available), observed shape,
+relative scale, material/color, structure/support/contact, action path and outcome,
+proposed simplification, uncertainty and misleading alternative interpretation.
+Research newly introduced objects before drawing them. A bare URL is not evidence
+that its image was viewed; identify what was actually observed. Knowledge-source
+mapping alone does not establish visual accuracy or permission to reuse images.
+
+Reject a scene if its unlabelled picture reads as a different object/process, if
+motion has no supported cause/contact/outcome, or if inferred subsurface geometry
+looks like direct observation. Compare native preflight and encoded frames against
+the references; record concrete rejection → geometry/action fix → reviewed image.
+Do not use titles, unique IDs or mechanical passes to excuse a misleading picture.
+For Blood Falls, distinguish a glacier-face brine seep and rust-colored deposit fan
+from a volcanic cone, lava eruption or an observed red underground lake. This is a
+mandatory editorial gate; current automated receipts do not certify it semantically.

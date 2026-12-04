@@ -1,0 +1,86 @@
+{
+  "genre": "explainer",
+  "content_id": "time-compression-2026-12-04",
+  "language": "en",
+  "title": "A long day · a short year?",
+  "caption": "Original illustrative story and diagrams; AI narration; scientific sources and limits in description.",
+  "sources": [
+    "https://link.springer.com/article/10.3758/s13423-025-02833-z",
+    "https://link.springer.com/article/10.3758/s13421-026-01879-1",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0195397"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "behavioral-psychology",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Distinguish time passing now from a duration reconstructed later.",
+    "resolution": "Subjective time involves attention, encoding and reconstructing experience; age is not a universal accelerator, and a counted-memory-only explanation is not established.",
+    "voice_direction": "One calm, warm, restrained storyteller. Reflective piano, no multi-character dialogue or exaggerated emotional promises."
+  },
+  "beats": [
+    {
+      "narration": "Some days feel as though they will never end. So why does a whole year seem to vanish when we look back?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "On Monday morning, Linh sets her coffee beside the calendar. The same commute, the same work. Then suddenly, the calendar says December.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "To understand that feeling, separate two questions: how is time passing right now, and how long does a past interval seem in memory?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Waiting for a bus in the rain, Linh keeps checking the clock. Attention clings to every minute, and the wait can feel painfully slow.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Absorbed in finishing a model, she forgets the clock. When she looks up, the afternoon is gone. The immediate feeling also depends on attention.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "But remembering last month does not mean counting every second again. We draw on what we can recall and how we organize it.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Memory is not a continuously running camera. A trip may return in episodes: an unfamiliar station, the first hill, dinner somewhere you have never been.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Changes in place, activity, or goals can divide experience into distinct events. Those boundaries help us reconstruct the sequence.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In experiments using naturalistic events, memory for event boundaries is related to estimates of elapsed duration.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Now imagine many similar mornings: the same travel card, elevator, and desk. In hindsight, separating those days can become difficult.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Those days did exist. But when searching memory, we may retrieve the whole stretch as one familiar summary: another ordinary week.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Two intervals can have equal clock time yet be reconstructed differently in memory. This is an illustration, not a measurement of the brain.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "That does not establish a rule that adding more events always lengthens a day. Attention, emotion, the question asked, and what is remembered can all matter.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "An enjoyable holiday can fly by as you experience it, yet contain many chapters in hindsight. Those two feelings need not contradict each other.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "So compression in hindsight does not mean the clock sped up. It shows that memory does not preserve the past as one uninterrupted film.",
+      "pause_after_ms": 280
+    }
+  ]
+}

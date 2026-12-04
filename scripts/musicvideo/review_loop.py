@@ -21,6 +21,7 @@ def save(p, data):
 
 def init():
     dest = ROOT / 'analysis/issue-ledger.json'
+    dest.parent.mkdir(parents=True, exist_ok=True)
     if dest.exists():
         return
     issues = [
@@ -37,6 +38,11 @@ def init():
         ('I11', 'Ánh sáng và chiều sâu phải phục vụ diễn biến', 'visual'),
         ('I12', 'Rà liên tục nhịp nhạc và chuyển động thực thời gian', 'playback-review'),
     ]
+    if ROOT.name != 'finding-my-own-beat-v5':
+        issues = [('R01','Tạo hình/điểm đỡ và hành động đã xem trên MP4','visual'),
+                  ('R02','Cảnh lặp: preflight và encoded picture audit','editorial'),
+                  ('R03','Lyric gốc và timing được xác nhận','external-input'),
+                  ('R04','Nghe-xem liên tục toàn bài','playback-review')]
     save(dest, {'version': 1, 'complete': False, 'iterations': [], 'issues': [
         dict(id=i, description=d, category=c, status='open', evidence=[])
         for i, d, c in issues
@@ -67,6 +73,12 @@ def check_stop():
         print(json.dumps({'can_stop_as_complete': False, 'open_issues': opened},
                          ensure_ascii=False, indent=2))
         return 2
+    if (ROOT / 'analysis/visual-contract.json').exists():
+        for name in ['preflight-16x9.json','preflight-9x16.json','encoded-shot-audit.json']:
+            audit = load(ROOT / 'analysis' / name)
+            assert audit['passed'], f'repetition gate failed: {name}'
+            for entry in audit['sources'] + audit.get('videos', []):
+                assert digest(Path(entry['file'])) == entry['sha256'], f'stale audit: {name}'
     verification = load(ROOT / 'verification.json')
     assert verification['render_source_sha256'] == digest(SOURCE), 'stale render source'
     for e in verification['editions']:
@@ -90,7 +102,10 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('command', choices=['init', 'snapshot', 'check-stop'])
     ap.add_argument('--name')
+    ap.add_argument('--project', type=Path, default=ROOT)
+    ap.add_argument('--source', type=Path, default=SOURCE)
     args = ap.parse_args()
+    ROOT, SOURCE = args.project, args.source
     if args.command == 'init':
         init()
     elif args.command == 'snapshot':

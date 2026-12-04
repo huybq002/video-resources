@@ -1,0 +1,65 @@
+{
+  "genre": "explainer",
+  "content_id": "blood-falls-2026-12-04",
+  "language": "en",
+  "title": "Red against white ice",
+  "caption": "Original science illustrations, AI narration; sources and limits in description.",
+  "sources": [
+    "https://doi.org/10.1017/jog.2017.16",
+    "https://doi.org/10.3389/fspas.2022.843174"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain both liquid brine and the red surface deposit.",
+    "resolution": "Brine stays liquid through salinity and local freezing heat; oxidation creates iron-bearing colored particles at the outlet.",
+    "voice_direction": "One clear measured narrator, curious without horror."
+  },
+  "beats": [
+    {
+      "narration": "Why does a blood-red stain run across this Antarctic ice?",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "This is Blood Falls, at the end of Taylor Glacier in Antarctica. An orange-red fan spreads across the ice. It is not blood.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The stranger part lies underneath. Inside and beneath this cold glacier, salty water can remain liquid.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "That brine carries dissolved iron and abundant salts. When it escapes, it brings hidden subsurface chemistry into the open.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "But do not picture a giant red lake that scientists have directly seen. Researchers trace the water using signals that penetrate ice.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A 2017 study used radar to map a brine-bearing zone inside the glacier, upstream of the outlet.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "From those data, the team inferred pressurized brine entering crevasses and travelling toward the ice margin. This is an interpretation, not an underground photograph.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Why does it not all freeze solid? Salt lowers the freezing temperature. Concentrated brine does not freeze like fresh water.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "As some water freezes, it also releases heat into its surroundings. That heat, together with high salinity, helps sustain liquid pathways.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "That solves the first half: neither blood nor a warm river is needed for brine to move through cold ice and reach the surface.",
+      "pause_after_ms": 250
+    }
+  ]
+}

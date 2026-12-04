@@ -217,3 +217,23 @@ simple resting objects, not finger articulation, collision simulation or all act
 Marked render also inspects the structured HyperFrames report: exit 0 alone cannot
 bypass source lint, text-layout or contrast warnings. Reading-time findings remain
 explicit editorial warnings; they are not silently reclassified as a pass.
+
+### Authored color layers (2026-12-04)
+
+Optional `stage.color_direction` is applied during `Stage.write` through
+`color_direction.py`: version/name/reason/continuity, protected semantic colors,
+and explicit source→target maps under roles background/action/foreground/overlay.
+Only SVG fill/stroke/stop-color attributes change; maps are simultaneous and never
+rewrite prose, coordinates or timing. Author counterparts for each actual set;
+`paper_evidence(reason)` is a starting neutral workspace, not a universal grade.
+Legacy exports without the field keep their original SVGs. Compare actual native
+snapshots and contrast before a picture revision. Example silent still study:
+`python scripts/trending/examples/color-direction/preview.py`. This does not render
+or approve a production video. See tiktok/references/color-direction-2026-12-04.md.
+
+Before authoring a new scene, follow the mandatory scene/object visual-research
+pass in `criteria.md` and `.github/prompts/create-reviewed-video.md`: script → scene
+and object inventory → viewed primary references → supported geometry/action →
+native snapshots → encoded comparison. Keep `scene-research.md` with the edition's
+research. A claim URL, scene ID or passing receipt cannot establish that an object
+looks or moves correctly. Newly introduced objects require research before drawing.
