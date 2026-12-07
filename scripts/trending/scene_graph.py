@@ -4,6 +4,8 @@ Assets are authored, not inferred from nouns. This compiler binds actual backgro
 geometry and all layer files; it cannot certify that an action explains narration.
 """
 import hashlib
+import base64
+import io
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
@@ -13,6 +15,8 @@ ROLES={'background','action','foreground'}
 def validate(graph):
     if not isinstance(graph,dict) or graph.get('version')!=1:
         raise ValueError('scene_graph.version=1 required')
+    if 'embedded_ensemble' in graph and graph['embedded_ensemble'] is not True:
+        raise ValueError('embedded_ensemble must explicitly be true; actor rig bindings are checked by the ensemble compiler')
     for key in ('space','before','after','narration_link'):
         if not isinstance(graph.get(key),str) or not graph[key].strip():
             raise ValueError('Scene graph requires '+key)
@@ -75,8 +79,29 @@ def materialize(graph,root,w,h,scope):
             raise ValueError('Scene layer must be an existing local SVG inside the project')
         svg=path.read_text();doc=ET.fromstring(svg)
         if doc.attrib.get('viewBox')!=f'0 0 {w} {h}':raise ValueError('Scene layer needs native aspect dimensions')
-        if any(el.tag.rsplit('}',1)[-1] in ('script','foreignObject','image','audio','video') for el in doc.iter()):
+        if any(el.tag.rsplit('}',1)[-1] in ('script','foreignObject','audio','video') for el in doc.iter()):
             raise ValueError('Scene layers must contain self-contained SVG geometry')
+        raster_records=[]
+        declared={a['file']:a for a in layer.get('raster_assets',[])}
+        for el in doc.iter():
+            if el.tag.rsplit('}',1)[-1]!='image':continue
+            href=el.get('href','')
+            asset=declared.get(href)
+            if not asset or any(not isinstance(asset.get(k),str) or not asset[k].strip() for k in ('source','creator','license','adaptation','sha256')):
+                raise ValueError('Raster image needs explicit local source, creator, license, adaptation and hash')
+            raster=(root/href).resolve()
+            if not raster.is_relative_to(root) or raster.suffix.lower() not in ('.png','.jpg','.jpeg','.webp') or not raster.is_file():
+                raise ValueError('Raster image must remain inside the project')
+            payload=raster.read_bytes()
+            if hashlib.sha256(payload).hexdigest()!=asset['sha256']:raise ValueError('Raster source hash changed')
+            from PIL import Image
+            with Image.open(io.BytesIO(payload)) as bitmap:
+                bitmap.verify();mime=Image.MIME[bitmap.format]
+            # Embed only validated local raster bytes. No remote requests or active SVG.
+            encoded='data:'+mime+';base64,'+base64.b64encode(payload).decode()
+            svg,count=re.subn(r'\bhref\s*=\s*([\"\x27])'+re.escape(href)+r'\1',lambda _: 'href="'+encoded+'"',svg)
+            if not count:raise ValueError('Validated raster reference could not be embedded')
+            raster_records.append({**asset,'provenance':asset['creator']+'; '+asset['license']+'; '+asset['source']+'; '+asset['adaptation']})
         if layer['role']!='overlay' and not any(el.tag.rsplit('}',1)[-1] in ('path','rect','circle','ellipse','polygon','line','polyline') for el in doc.iter()):
             raise ValueError('A layer label is not scene geometry')
         # Explicit scope avoids SVG gradient/clip collisions across all simultaneous shots.
@@ -88,7 +113,7 @@ def materialize(graph,root,w,h,scope):
         target.append(f'<g class="layer-{layer["id"]}">{svg[start:end]}</g>')
         records.append({'file':str(path.relative_to(root)),'role':layer['role'],'id':layer['id'],
             'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'geometry_sha256':geometry_hash(path.read_text(),geometry_only=True),
-            'drawing_sha256':geometry_hash(path.read_text()),'provenance':layer['provenance']})
+            'drawing_sha256':geometry_hash(path.read_text()),'provenance':layer['provenance'],'raster_assets':raster_records})
     for contact in graph.get('contacts',[]):
         for key in ('target','support'):
             if not any(contact[key][1:] in c.split() for c in re.findall(r'class=[\"\']([^\"\']*)[\"\']',''.join(bodies))):

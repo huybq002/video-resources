@@ -13,34 +13,40 @@ from batch import check_excerpt
 spec=importlib.util.spec_from_file_location('blood_author',ROOT/'scripts/trending/examples/blood-falls/author.py');author=importlib.util.module_from_spec(spec);spec.loader.exec_module(author)
 RANGES=author.RANGES;CHANGES=author.CHANGES
 SPACES=['glacier-face','dry-valley','basal-cutaway','brine-chemistry','surface-inference','radar-section','pressure-conduit','freezing-comparison','latent-heat-boundary','connected-outlet','air-interface','oxidation-boundary','rust-comparison','microscope-sample','amorphous-structure','outlet-color-origin','marine-history','reservoir-alternatives','episodic-apron','glacier-resolution']
-INK='#25343c';RUST='#a9542c';IRON='#935326';SALT='#644692';ICE='#dcecf0';WATER='#638b9e';PAPER='#f5f3ed'
+INK='#132c40';RUST='#a63e23';IRON='#93411f';SALT='#6033a3';ICE='#dcecf0';WATER='#16749b';PAPER='#fffdf7'
 def drawing(i,fmt,lang,variant=0):
  p=fmt=='tiktok';en=lang=='en';s=Stage(fmt,'lab',author.HEAD[i][en],lang);s.space=SPACES[i];w,h=s.w,s.h;x=w*(.43 if p else .5);y=h*(.52 if p else .51);left=w*.15;right=w*(.73 if p else .86);uw=right-left
  s.bg=rect(0,0,w,h,PAPER);s.fg=path(f'M0 {h*.84}H{w}',stroke='#d8d6d0',sw=3);s.action='';s.overlay=''
- def tx(xx,yy,a,size=30,col=INK,width=None):return label(xx,yy,a[en] if isinstance(a,tuple) else a,size,col,width or uw)
+ def tx(xx,yy,a,size=38,col=INK,width=None):return label(xx,yy,a[en] if isinstance(a,tuple) else a,size,col,width or uw)
  def g(body,n):s.action+=group(body,n)
- def mv(n,a,b,start=0,end=.95,why=None,origin='50% 50%'):s.move(n,a,b,start,end,why,origin=origin)
- def note(a):s.overlay+=tx(x,(1180 if p else h*.77),a,30)
+ def mv(n,a,b,start=0,end=.95,why=None,origin='50% 50%'):
+  # A reveal must become legible promptly, rather than wash out for a whole sentence.
+  if 'opacity' in a and 'opacity' in b and b['opacity']>a['opacity']:
+   end=min(end,start+.22)
+  s.move(n,a,b,start,end,why,origin=origin)
+ def note(a):
+  yy=430 if p else h*.19
+  s.overlay+=rect(w*.06,yy-44,w*.84,110 if p else 90,'#fffdf7',12,INK,2)+tx(x,yy,a,38)
  def glacier(cut=False):
   # Field reference: Sklute 2022 Fig 1A,C. Broad ice cliff behind a low,
   # irregular ochre apron; no pointed red cone, vent or erupting mountain.
-  s.bg=rect(0,0,w,h,'#cedde4')
-  s.bg+=path(f'M0 {h*.34}Q{w*.17} {h*.25} {w*.32} {h*.34}T{w*.61} {h*.35}L{w} {h*.30}V{h}H0Z','#777a77','#777a77',2)
-  s.bg+=path(f'M0 {h*.39}Q{w*.20} {h*.31} {w*.40} {h*.39}Q{w*.57} {h*.33} {w*.74} {h*.40}L{w*.93} {h*.45}L{w*.92} {h*.65}L{w*.70} {h*.66}L{w*.54} {h*.62}L{w*.31} {h*.65}L0 {h*.67}Z','#e1e8e8','#acbec4',3)
+  s.bg=rect(0,0,w,h,'#c8e4f3')
+  s.bg+=path(f'M0 {h*.34}Q{w*.17} {h*.25} {w*.32} {h*.34}T{w*.61} {h*.35}L{w} {h*.30}V{h}H0Z','#475866','#475866',2)
+  s.bg+=path(f'M0 {h*.39}Q{w*.20} {h*.31} {w*.40} {h*.39}Q{w*.57} {h*.33} {w*.74} {h*.40}L{w*.93} {h*.45}L{w*.92} {h*.65}L{w*.70} {h*.66}L{w*.54} {h*.62}L{w*.31} {h*.65}L0 {h*.67}Z','#f1faff','#6b91a7',3)
   for k in range(22):
    xx=w*(.02+k*.041);top=h*(.39+.018*math.sin(k*.8));bottom=h*(.64+.014*math.cos(k))
-   s.bg+=path(f'M{xx} {top}q{-w*.012} {h*.08} 0 {h*.14}L{xx-w*.006} {bottom}',stroke=['#b0c1c6','#c2ced0','#98adb5'][k%3],sw=3+k%3)
-  s.bg+=path(f'M0 {h*.68}L{w*.31} {h*.64}L{w*.52} {h*.61}L{w*.71} {h*.67}L{w} {h*.67}V{h}H0Z','#a5a198','#8b8a83',3)
+   s.bg+=path(f'M{xx} {top}q{-w*.012} {h*.08} 0 {h*.14}L{xx-w*.006} {bottom}',stroke=['#7193a7','#9cb9c8','#60859c'][k%3],sw=3+k%3)
+  s.bg+=path(f'M0 {h*.68}L{w*.31} {h*.64}L{w*.52} {h*.61}L{w*.71} {h*.67}L{w} {h*.67}V{h}H0Z','#b4a797','#796b5e',3)
   for k in range(20):
    xx=w*((k*.137)%1);yy=h*(.70+((k*.061)% .22));s.bg+=ellipse(xx,yy,8+k%4*4,4+k%3*3,['#7b807e','#c6c7bf','#8f9089'][k%3])
   s.fg=path(f'M0 {h*.88}Q{w*.22} {h*.85} {w*.48} {h*.90}T{w} {h*.87}V{h}H0Z','#d9ddda','#c5cece',3)
   if cut:
-   s.bg+=rect(left,h*.48,uw*.75,h*.21,'#c7dadd',3)+rect(left,h*.68,uw*.75,h*.065,'#898a82',3)
+   s.bg+=rect(left,h*.48,uw*.75,h*.21,'#dfedf8',3)+rect(left,h*.68,uw*.75,h*.065,'#776452',3)
  def fan(n='fan'):
   # A low rough-edged surface deposit, not a growing red triangular solid.
-  b=path(f'M{w*.51} {h*.61}Q{w*.47} {h*.63} {w*.44} {h*.65}L{w*.37} {h*.68}L{w*.41} {h*.70}L{w*.30} {h*.74}L{w*.38} {h*.76}L{w*.28} {h*.79}Q{w*.52} {h*.84} {w*.83} {h*.79}L{w*.75} {h*.76}L{w*.79} {h*.73}L{w*.67} {h*.72}L{w*.64} {h*.67}L{w*.56} {h*.65}Z','#ad673e','#ad673e',3)
+  b=path(f'M{w*.51} {h*.61}Q{w*.47} {h*.63} {w*.44} {h*.65}L{w*.37} {h*.68}L{w*.41} {h*.70}L{w*.30} {h*.74}L{w*.38} {h*.76}L{w*.28} {h*.79}Q{w*.52} {h*.84} {w*.83} {h*.79}L{w*.75} {h*.76}L{w*.79} {h*.73}L{w*.67} {h*.72}L{w*.64} {h*.67}L{w*.56} {h*.65}Z','#a94827','#a94827',3)
   for k in range(13):
-   xx=w*(.37+k*.027);yy=h*(.72+.035*math.sin(k*1.3));b+=ellipse(xx,yy,w*.025,h*.009,['#ba8457','#9b5431','#c59b71'][k%3])
+   xx=w*(.37+k*.027);yy=h*(.72+.035*math.sin(k*1.3));b+=ellipse(xx,yy,w*.025,h*.009,['#cf8750','#893c25','#d3a778'][k%3])
   for k in range(4):
    b+=path(f'M{w*.52} {h*.62}Q{w*(.43+k*.05)} {h*.70} {w*(.36+k*.12)} {h*.79}',stroke=['#754b35','#c28e61'][k%2],sw=5+k)
   g(b,n)
@@ -63,7 +69,7 @@ def drawing(i,fmt,lang,variant=0):
    note(('Đo tín hiệu → diễn giải','Measure signals → interpret'))
   elif i==5:
    s.action+=rect(left,h*.42,95,38,INK,6)
-   g(path(f'M{left+45} {h*.46}L{x} {h*.70}L{right-45} {h*.46}',stroke='#644692',sw=7),'radar-pulse');mv('radar-pulse',{'opacity':.05},{'opacity':1},end=.7)
+   g(path(f'M{left+45} {h*.46}L{x} {h*.70}L{right-45} {h*.46}',stroke='#6033a3',sw=7),'radar-pulse');mv('radar-pulse',{'opacity':.05},{'opacity':1},end=.7)
    g(ellipse(x,h*.70,uw*.23,24,WATER),'radar-return');mv('radar-return',{'opacity':0},{'opacity':1},start=.4)
    note(('Tín hiệu radar minh họa','Illustrative radar signal'))
   elif i==15:
@@ -72,13 +78,13 @@ def drawing(i,fmt,lang,variant=0):
    g(path(f'M{w*.52} {h*.61}Q{w*.54} {h*.70} {w*.66} {h*.78}',stroke='#dd6a43',sw=19),'new-pulse');mv('new-pulse',{'scaleY':.02},{'scaleY':1},end=.7,origin='0% 0%')
    g(ellipse(w*.76,h*.79,w*.045,h*.015,'#c3cbc8'),'eroded-edge');mv('eroded-edge',{'opacity':0},{'opacity':1},start=.6)
  elif i==3:
-  s.action+=path(f'M{left} {y-190}V{y+190}Q{x} {y+245} {right} {y+190}V{y-190}',stroke=INK,sw=9)+rect(left+7,y-70,uw-14,260,'#e1e9eb',12)
+  s.action+=path(f'M{left} {y-190}V{y+190}Q{x} {y+245} {right} {y+190}V{y-190}',stroke=INK,sw=9)+rect(left+7,y-70,uw-14,260,'#dceef9',12)
   for k in range(16):
    xx=left+40+(k%4)*(uw-80)/3;yy=y-30+(k//4)*55;col=IRON if k%2 else SALT;n='ion'+str(k);g(circle(xx,yy,13,col),n);mv(n,{'x':-12,'y':5},{'x':12,'y':-6},end=.95)
   note(('Sắt hòa tan · muối · ký hiệu phóng đại','Dissolved iron · salt · enlarged symbols'))
  elif i==7:
   for k in range(2):
-   xx=left+k*uw*.54;s.action+=rect(xx,y-160,uw*.44,310,'#dbe4e7',12,INK,5)+tx(xx+uw*.22,y-200,('Nước ngọt' if k==0 else 'Nước mặn') if not en else ('Fresh' if k==0 else 'Salty'),30,width=uw*.45)
+   xx=left+k*uw*.54;s.action+=rect(xx,y-160,uw*.44,310,'#e9f4fc',12,INK,5)+tx(xx+uw*.22,y-200,('Nước ngọt' if k==0 else 'Nước mặn') if not en else ('Fresh' if k==0 else 'Salty'),30,width=uw*.45)
    g(rect(xx+7,y-150,uw*.44-14,290,ICE if k==0 else WATER,8),'freezing'+str(k));mv('freezing'+str(k),{'opacity':0},{'opacity':1 if k==0 else .6},start=.15)
    if k:
     for j in range(9):s.action+=circle(xx+20+j%3*uw*.12,y-100+j//3*90,9,SALT)
@@ -92,13 +98,13 @@ def drawing(i,fmt,lang,variant=0):
    yy=y-100+k*100;g(path(f'M{left+uw*.59} {yy}q35 -12 70 0t70 0',stroke='#426d84',sw=4),'liquid-ripple'+str(k));mv('liquid-ripple'+str(k),{'x':-8},{'x':8},end=.95)
   note(('So sánh định tính · không phải số đo','Qualitative comparison, not measurements'))
  elif i==8:
-  s.action+=rect(left,y-170,uw,340,'#c6dbe4',14)+path(f'M{x} {y-170}V{y+170}',stroke=INK,sw=5)
+  s.action+=rect(left,y-170,uw,340,'#b6d8ee',14)+path(f'M{x} {y-170}V{y+170}',stroke=INK,sw=5)
   g(rect(left,y-170,uw*.45,340,ICE,12),'growing-ice');mv('growing-ice',{'scaleX':.2},{'scaleX':1},end=.85,origin='0% 50%')
   for k in range(3):
    yy=y-100+k*100;g(path(f'M{x-30} {yy}h{uw*.30}l-25 -20m25 20l-25 20',stroke='#b65822',sw=9),'heat'+str(k));mv('heat'+str(k),{'x':-35,'opacity':0},{'x':35,'opacity':1},start=.12+k*.1)
   note(('Nhiệt truyền ra khi đóng băng','Heat leaves the freezing boundary'))
  elif i==11:
-  s.action+=rect(left,y-180,uw,360,'#e7e3dc',14)+tx(x,y-230,('Sau khi gặp không khí','After air contact'),32)
+  s.action+=rect(left,y-180,uw,360,'#f0e8dc',14)+tx(x,y-230,('Sau khi gặp không khí','After air contact'),32)
   for k in range(8):
    xx=left+uw*(.12+(k%4)*.24);yy=y-70+(k//4)*140
    g(circle(xx,yy,10,IRON),'dissolved'+str(k));mv('dissolved'+str(k),{'opacity':1},{'opacity':0},end=.65)
@@ -106,7 +112,7 @@ def drawing(i,fmt,lang,variant=0):
    g(cluster,'aggregate'+str(k));mv('aggregate'+str(k),{'scale':.05,'opacity':0},{'scale':1,'opacity':1},start=.15+k*.03)
   note(('Hạt chứa sắt · sơ đồ phóng đại','Iron-bearing particles · enlarged schematic'))
  elif i==10:
-  s.bg+=rect(left,y-220,uw*.45,440,ICE,14)+rect(left+uw*.45,y-220,uw*.55,440,'#e7e3dc',14)
+  s.bg+=rect(left,y-220,uw*.45,440,ICE,14)+rect(left+uw*.45,y-220,uw*.55,440,'#f0e8dc',14)
   s.action+=tx(left+uw*.22,y-260,('Ít oxy','Oxygen-poor'),30,width=uw*.45)+tx(left+uw*.75,y-260,('Không khí','Air'),30,width=uw*.45)
   s.action+=path(f'M{left} {y+45}H{right}',stroke=WATER,sw=60)
   for k in range(7):
@@ -127,8 +133,8 @@ def drawing(i,fmt,lang,variant=0):
  elif i==14:
   for row in range(4):
    for col in range(4):
-    xx=left+30+col*uw*.12;yy=y-150+row*90;s.action+=circle(xx,yy,15,'#9f8c7b')
-    if col<3:s.action+=path(f'M{xx+16} {yy}h{uw*.12-32}',stroke='#9f8c7b',sw=4)
+    xx=left+30+col*uw*.12;yy=y-150+row*90;s.action+=circle(xx,yy,15,'#68594e')
+    if col<3:s.action+=path(f'M{xx+16} {yy}h{uw*.12-32}',stroke='#68594e',sw=4)
   for k in range(10):
    xx=x+uw*.12+(k%3)*uw*.10+math.sin(k)*12;yy=y-130+k//3*95;g(circle(xx,yy,17+k%3*5,RUST),'amorphous'+str(k));mv('amorphous'+str(k),{'opacity':0},{'opacity':1},start=k*.045)
   s.action+=path(f'M{x-20} {y-210}V{y+210}',stroke=INK,sw=3)
@@ -159,7 +165,7 @@ def drawing(i,fmt,lang,variant=0):
  if i==6:
   s.bg=rect(0,0,w,h,'#dcecf0');s.fg=poly([(0,h*.81),(w,h*.78),(w,h),(0,h)],'#8b8378');s.action='';s.motions=[]
   d=f'M{left} {y+180}L{x-70} {y+150}L{x-20} {y+30}L{right-70} {y+70}L{right} {y-180}'
-  s.action+=path(d,stroke='#a5bac1',sw=42)+path(d,stroke=WATER,sw=20)
+  s.action+=path(d,stroke='#89a9c0',sw=42)+path(d,stroke=WATER,sw=20)
   for k,(xx,yy) in enumerate([(left+uw*.18,y+165),(x-55,y+110),(x+uw*.2,y+50),(right-25,y-70)]):
    g(circle(xx,yy,9,'#f1f7f8'),'brine-front'+str(k));mv('brine-front'+str(k),{'opacity':0},{'opacity':1},start=k*.18)
   s.overlay=tx(x,1180 if p else h*.72,('Áp lực đẩy qua khe · sơ đồ','Pressure through crevasses · schematic'),30)
@@ -197,7 +203,7 @@ def make_plan(project,indices,gsap=None):
    authored.append(shot)
   shots.append(authored)
  claims=[{'id':f'claim-{i}','text':author.TEXT[i][1],'source':summary['sources'][author.SOURCE_MAP[i]]} for i in indices]
- direction={'version':1,'sets':{SPACES[i]:{'kind':'custom','identity':SPACES[i]+' original blood-falls geometry','continuity':'Taylor ice and valley stone, muted blue brine, purple salt and rust-red surface particles persist as consistent material symbols.','layers':['Original environmental or scientific cross-section geometry','Changing narrated objects and pressure/evidence actions','Original foreground/support geometry and fixed readable heading']} for i in indices},'palettes':{'ice-chemistry':{'wall':'#f5f3ed','floor':'#a29a8a','sky':'#c7dce5','trim':'#b94127','meaning':'Ice whites and stone gray describe the valley; rust red is reserved for surface iron deposits, purple for salt, muted blue for brine. Analytical scenes use neutral paper.'}},'claims':claims,
+ direction={'version':1,'sets':{SPACES[i]:{'kind':'custom','identity':SPACES[i]+' original blood-falls geometry','continuity':'Taylor ice and valley stone, muted blue brine, purple salt and rust-red surface particles persist as consistent material symbols.','layers':['Original environmental or scientific cross-section geometry','Changing narrated objects and pressure/evidence actions','Original foreground/support geometry and fixed readable heading']} for i in indices},'palettes':{'ice-chemistry':{'wall':'#fffdf7','floor':'#a29a8a','sky':'#c7dce5','trim':'#b94127','meaning':'Ice whites and stone gray describe the valley; rust red is reserved for surface iron deposits, purple for salt, muted blue for brine. Analytical scenes use neutral paper.'}},'claims':claims,
   'script':{'opening_question':summary['beats'][0]['narration'],'contradiction':'Red surface color does not prove a red underground lake; ancient salt does not date each water drop.','mechanism':'Salinity and latent heat sustain liquid pathways; exposure to air oxidizes dissolved iron, forming colored amorphous iron-bearing particles.','payoff':summary['retention']['resolution'],'limits':'Original schematic graphics, not radar data, micrographs or measured reservoir geometry. Exact water age and reservoir form are not established.','beats':[{'purpose':CHANGES[i][1],'visual_evidence':CHANGES[i][0]+' → '+CHANGES[i][1],'cause_from':[] if local==0 else [local-1],'claim_ids':[f'claim-{i}']} for local,i in enumerate(indices)]}}
  plan={'style_id':summary['visual_style'],'content_id':summary['content_id'],'language':summary['language'],'cast':{'hero_color':'#739c9a','listener_color':'#bb936c'},'captions':{'phrase_layout':True},'direction':direction,'editions':{fmt:shots}}
  (project/'input-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n');compose(project/'summary.json',project,project/'input-plan.json',gsap);print('COMPOSED',project,timing['durationMs'],len(shots),flush=True)

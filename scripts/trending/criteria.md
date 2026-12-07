@@ -196,3 +196,50 @@ Do not use titles, unique IDs or mechanical passes to excuse a misleading pictur
 For Blood Falls, distinguish a glacier-face brine seep and rust-colored deposit fan
 from a volcanic cone, lava eruption or an observed red underground lake. This is a
 mandatory editorial gate; current automated receipts do not certify it semantically.
+
+### Gate chất lượng hình và phối màu — owner correction 2026-12-04
+
+Không bàn giao hoặc báo video hoàn thành khi chất lượng hình chưa đạt. Sau mỗi lần render phải mở hình từ MP4 thực và đánh giá lại: tách vật thể khỏi nền, tương phản màu/sáng tối, cỡ chữ ở kích thước xem thực, phân cấp điểm nhìn, màu vật liệu đúng nguồn, chuyển động và ý nghĩa khớp câu kể. Kiểm thêm bản thu nhỏ như trên điện thoại; chữ phụ hoặc màu nhạt không được làm mất cơ chế chính. Trạng thái đầu/giữa/cuối phải rõ; không kéo opacity thấp suốt câu khiến vật thể khó thấy. Không tăng bão hòa tùy tiện làm sai màu tự nhiên.
+
+Nếu còn khó nhìn, hình sai nghĩa hoặc chất lượng chưa đạt: ghi trạng thái nội bộ **rejected / đang sửa**, sửa và render lại rồi xem lại. Không lấy pass kỹ thuật, số ảnh đã xem, hash hay báo cáo làm thay thế chất lượng thị giác. Chỉ xuất gói bàn giao sau khi không còn lỗi hình đã nhận diện; báo cáo cuối phải nêu bằng chứng trước/sau và giới hạn thật. Nhận xét chất lượng của chủ dự án có ưu tiên hơn self-review trước đó.
+
+## Curiosity and rhythmic narration (owner correction, 2026-12-04)
+
+Use `tiktok/references/viewer-rhythm-2026-12-04.md`: a concrete opening question,
+early partial answer, motivated follow-up and resolved ending are hypotheses to
+check against real viewing analytics. Do not turn cognition papers into watch-time
+claims or prescribe constant fast cuts. Each picture must reveal action/evidence.
+Author a beat's vocal intent and natural phrase boundaries before synthesis. Vary
+real pauses and use only the chosen engine's supported controls. Do not infer
+emotion from tags, alter approved audio for a picture-only fix or silently switch
+voices on failure. With `delivery.version=1`, run normal prepare and retain the
+phrase/PCM receipt; actual narration and exact excerpt integrity are gated during
+render/verify. Supply a no-music audition and report the scope of listening honestly.
+
+### Research phải quyết định hình dựng — owner rejection 2026-12-04
+
+Có file nguồn hoặc đã xem một figure chưa đủ. Trước khi tạo **mỗi vật thể quan trọng**, nghiên cứu riêng hình dáng ngoài, tỷ lệ, chất liệu/bề mặt, màu và ánh sáng thực, cấu tạo/quan hệ không gian và cơ chế cần minh họa. Ghi rõ nét nào trong tài nguyên tạo ra tương ứng với đặc điểm nào quan sát ở nguồn; mở đối chiếu ảnh nguồn và hình dựng cạnh nhau. Nếu chưa đủ căn cứ để tạo vật thể thì nghiên cứu thêm, không lấp bằng hình học sơ sài rồi thêm nhãn đúng.
+
+Đối với hiện tượng có thật, không được coi khối tam giác, tường trắng, nét ống gấp khúc hay các chấm màu là ngoại hình chân thực của địa điểm/vật thể. Sơ đồ có thể giản lược cơ chế nhưng không thay thế toàn bộ trải nghiệm thị giác và cảnh quan quan sát được. Nhãn “minh họa” không cứu được hình kém, sai đặc trưng hoặc không có sức hấp dẫn thị giác. Màu sinh động phải đến từ chất liệu, ánh sáng và phân lớp có chủ đích, không chỉ tăng saturation hoặc tô màu mạnh lên hình sai.
+
+Trước khi chạy toàn bộ sáu bản, dựng thử **một cảnh thực địa chủ đạo và một cảnh cơ chế khó nhất**, xem ở kích thước thật và kích thước điện thoại, đối chiếu nguồn. Bác thử nghiệm nếu địa điểm không nhận ra được, vật thể thiếu cấu tạo/chất liệu, bố cục giống slide sơ sài hoặc không truyền đạt điều đáng xem. Chỉ nhân rộng hướng thiết kế sau khi tự giải quyết các lỗi này. Không tự xóa trạng thái owner-rejected chỉ nhờ sửa palette, đủ số ảnh kiểm hoặc pass kỹ thuật. Bản bị chủ dự án bác phải được đánh dấu lịch sử, tách khỏi gói bàn giao hiện hành.
+
+Research correction after second visual rejection (2026-12-04): a real Blood Falls deposit may have cone/fan relief (2022 study introduction and Fig1). Earlier instructions against a cone mean **no volcanic/lava interpretation**, not flattening genuine terrain into a carpet. Preserve observed relief, fissures, irregular channels, crust, debris, scale and light. A source must determine those visible features before replacement object creation; do not keep the rejected geometry and only repaint it. Research evidence and rule updates are not a deliverable-quality video.
+
+Profile leg review: both knees bend toward the authored facing direction; the
+whole actor mirrors for reverse facing. Check actual sole/floor contact in standing
+and seated shots, independently visible near/far legs, and furniture posts that
+can be mistaken for an extra shin. Do not certify anatomy from fixed bone lengths
+alone. `verify_ensemble.py` now checks these browser constraints with a deliberately
+raised-shoe negative control; encoded silhouettes still need visual review.
+
+Owner character correction (2026-12-04): standing people must look upright, without
+bowed or crouched knees when the story calls for standing still. Stationary scenes
+may use a visually reviewed Internet illustration with a verified reuse license,
+pinned source/hash and credits. Prefer coherent head/body variants from one collection.
+Do not rig/deform static art merely to add movement; show narrated actions through
+purposeful hand/object shots. Place feet and seated hips against visible supports,
+preserve aspect ratio and inspect native-size samples. A passing floor/bone test does
+not approve the character's appeal. Current pinned option: Open Peeps (CC0),
+`scripts/trending/licensed_people.py`; the old profile look is owner-rejected for this
+revision. Do not silently reuse it for stationary people in subsequent videos.

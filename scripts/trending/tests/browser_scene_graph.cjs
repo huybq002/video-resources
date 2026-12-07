@@ -4,7 +4,7 @@ const fs=require('fs'),path=require('path'),crypto=require('crypto');
 (async()=>{
  const dir=path.resolve(process.argv[2]),out=path.join(dir,'review','scene-graph-browser');fs.mkdirSync(out,{recursive:true});
  const edit=JSON.parse(fs.readFileSync(path.join(dir,'edit-plan.json'))),portrait=JSON.parse(fs.readFileSync(path.join(dir,'summary.json'))).video_format==='tiktok';
- const browser=await chromium.launch({executablePath:process.env.PUPPETEER_EXECUTABLE_PATH||'/opt/google/chrome/chrome',args:['--no-sandbox','--allow-file-access-from-files']});
+ const browser=await chromium.launch({executablePath:process.env.PUPPETEER_EXECUTABLE_PATH||'/opt/google/chrome/chrome',args:['--no-sandbox','--allow-file-access-from-files','--disable-partial-raster','--disable-lcd-text']});
  try{
  const page=await browser.newPage({viewport:portrait?{width:1080,height:1920}:{width:1920,height:1080}});await page.goto('file://'+path.join(dir,'index.html'));await page.evaluate(()=>document.fonts.ready);
  const pivots=[];
@@ -35,11 +35,12 @@ const fs=require('fs'),path=require('path'),crypto=require('crypto');
  const samples=[];
  for(let i=0;i<edit.shots.length;i++){
   const s=edit.shots[i],t=(s.startMs+(s.endMs-s.startMs)*.70)/1000;
-  await page.evaluate(t=>{window.__timelines.trending.seek(t)},t);let first=await page.screenshot();
-  await page.evaluate(()=>{window.__timelines.trending.seek(0)});await page.evaluate(t=>{window.__timelines.trending.seek(t)},t);let reverse=await page.screenshot();
+  await page.evaluate(t=>{window.__timelines.trending.seek(t)},t);let first=await page.screenshot();let before=await page.locator('#root').evaluate(el=>el.outerHTML);
+  await page.evaluate(()=>{window.__timelines.trending.seek(0)});await page.evaluate(t=>{window.__timelines.trending.seek(t)},t);let reverse=await page.screenshot();let after=await page.locator('#root').evaluate(el=>el.outerHTML);
+  if(before!==after)throw Error('Reverse seek changed actual drawing/style DOM '+s.id);
   if(!first.equals(reverse)){fs.writeFileSync(path.join(out,'seek-first.png'),first);fs.writeFileSync(path.join(out,'seek-reverse.png'),reverse);throw Error('Non-deterministic reverse seek '+s.id);}
   let file=`scene-${String(i).padStart(2,'0')}.png`;fs.writeFileSync(path.join(out,file),first);samples.push({shot:s.id,seconds:t,file,sha256:crypto.createHash('sha256').update(first).digest('hex')});
  }
- fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify({status:'browser-mechanics-only',html_sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,'index.html'))).digest('hex'),direction_sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,'direction-check.json'))).digest('hex'),pivots,contacts,negative_control_float_detected,reverse_seek_pixel_identity:true,samples},null,2)+'\n');console.log(JSON.stringify({pivots,contacts,negative_control_float_detected,samples:samples.length,reverse_seek_pixel_identity:true}));
+ fs.writeFileSync(path.join(out,'checks.json'),JSON.stringify({status:'browser-mechanics-only',html_sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,'index.html'))).digest('hex'),direction_sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(dir,'direction-check.json'))).digest('hex'),pivots,contacts,negative_control_float_detected,reverse_seek_pixel_identity:true,reverse_seek_dom_identity:true,samples},null,2)+'\n');console.log(JSON.stringify({pivots,contacts,negative_control_float_detected,samples:samples.length,reverse_seek_pixel_identity:true}));
  }finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exit(1)});

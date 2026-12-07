@@ -14,6 +14,11 @@ from video import verify as verify_video
 
 def main():
  p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=ROOT/'outputs/blood-falls');a=p.parse_args();root=a.root.resolve();records=[]
+ if (root/'final-source-lock.json').exists():
+  for relative,locked in json.loads((root/'final-source-lock.json').read_text())['projects'].items():
+   project=root/relative
+   for key,name in [('html','index.html'),('direction','direction-check.json'),('narration','voiceover.wav')]:
+    assert digest(project/name)==locked[key],'Final locked picture/narration source changed: '+relative+'/'+name
  ledger=json.loads((root/'research/source-ledger.json').read_text())
  for item in ledger['sources']:assert digest(root/'research'/item['cached_file'])==item['sha256'],'Scientific source cache changed'
  for item in ledger.get('visual_references',[]):assert digest(root/'research'/item['file'])==item['sha256'],'Visual reference cache changed'
@@ -30,6 +35,17 @@ def main():
    verify_receipt(project)
    if cut=='youtube':verify_receipt(project,'output.mp4','review/encoded-speech')
    edit=json.loads((project/'edit-plan.json').read_text());assert all(s.get('scene_layers') for s in edit['shots'])
+   if (root/'media/manifest.json').exists():
+    licensed=json.loads((root/'media/manifest.json').read_text());used=[]
+    for shot in edit['shots']:
+     for layer in shot['scene_layers']:
+      for asset in layer.get('raster_assets',[]):
+       assert asset['license'].startswith('CC BY 4.0') and asset['source']=='https://doi.org/10.3389/fspas.2022.843174'
+       assert any(all(asset[k]==entry[k] for k in ('file','sha256','source','creator','license','adaptation')) for entry in licensed.values()),'Uncredited or changed photographic crop'
+       assert digest(project/asset['file'])==asset['sha256'],'Photographic crop changed after compilation'
+       used.append(asset['file'])
+    assert any(x.endswith('field.jpg') for x in used),'Documentary remake missing actual field observation'
+    if cut!='shorts/part-01':assert any(x.endswith('amorphous.jpg') for x in used),'Documentary remake missing actual HRTEM evidence'
    mechanics=json.loads((project/'review/scene-graph-browser/checks.json').read_text());assert mechanics['reverse_seek_pixel_identity'] and len(mechanics['samples'])==len(edit['shots'])
    assert mechanics['html_sha256']==digest(project/'index.html') and mechanics['direction_sha256']==digest(project/'direction-check.json')
    assert len(mechanics['contacts'])==sum(len(s.get('scene_graph',{}).get('contacts',[])) for s in edit['shots'])
@@ -78,6 +94,9 @@ def main():
    records[-1]['piano']={k:piano[k] for k in ('style','music_below_voice_db','peak_dbfs','score_sha256','mix_sha256','picture_stream_unchanged','voice_file_unchanged')}
    print('VERIFIED',lang,cut,flush=True)
  report={'status':'technical-integrity-verified-not-artistic-or-listening-approval','editions':records,'piano_instrument':json.loads((root/'music/sample-license.json').read_text()),'source_ledger':json.loads((root/'research/source-ledger.json').read_text()),'code_sha256':{p:digest(ROOT/p) for p in ('scripts/trending/episodes/blood_falls.py','scripts/trending/episodes/blood_falls_piano.py','scripts/trending/stagecraft.py','scripts/trending/scene_graph.py','scripts/trending/motion.py','scripts/trending/review_direction.py','scripts/books/video.py','scripts/trending/review_audio.py','scripts/trending/compose.py','scripts/trending/direction.py')},'limits':['Encoded sampled frames were viewed; receipts alone do not approve artistic quality.','No continuous playback/listening or acoustic voice approval is claimed.','No audience-retention or current market-trend result.','Speech ASR detected no unexpected eight-token repetitions; it can miss errors and is not acoustic approval.','Caption timing within measured cues is estimated; Vietnamese whitespace-token reading warnings are retained.']}
+ if (root/'media/manifest.json').exists():
+  report['licensed_visual_assets']=json.loads((root/'media/manifest.json').read_text())
+  report['code_sha256']['scripts/trending/episodes/blood_falls_remake.py']=digest(ROOT/'scripts/trending/episodes/blood_falls_remake.py')
  (root/'verification.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
  print('Six encoded editions, exact PCM parts, native dimensions, audio/video decoding and all frame hashes verified.')
 

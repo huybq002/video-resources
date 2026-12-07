@@ -541,3 +541,118 @@ for retained reading warnings and limitations: simplified character motion, no
 continuous listening/acoustic approval, supplementary visual references added late
 rather than falsely claimed as pre-drawing research. ZIP CRC/per-entry hashes passed.
 No schedule, posting, commit or audience-retention claim.
+
+### Gate chất lượng hình và phối màu — owner correction 2026-12-04
+
+Không bàn giao hoặc báo video hoàn thành khi chất lượng hình chưa đạt. Sau mỗi lần render phải mở hình từ MP4 thực và đánh giá lại: tách vật thể khỏi nền, tương phản màu/sáng tối, cỡ chữ ở kích thước xem thực, phân cấp điểm nhìn, màu vật liệu đúng nguồn, chuyển động và ý nghĩa khớp câu kể. Kiểm thêm bản thu nhỏ như trên điện thoại; chữ phụ hoặc màu nhạt không được làm mất cơ chế chính. Trạng thái đầu/giữa/cuối phải rõ; không kéo opacity thấp suốt câu khiến vật thể khó thấy. Không tăng bão hòa tùy tiện làm sai màu tự nhiên.
+
+Nếu còn khó nhìn, hình sai nghĩa hoặc chất lượng chưa đạt: ghi trạng thái nội bộ **rejected / đang sửa**, sửa và render lại rồi xem lại. Không lấy pass kỹ thuật, số ảnh đã xem, hash hay báo cáo làm thay thế chất lượng thị giác. Chỉ xuất gói bàn giao sau khi không còn lỗi hình đã nhận diện; báo cáo cuối phải nêu bằng chứng trước/sau và giới hạn thật. Nhận xét chất lượng của chủ dự án có ưu tiên hơn self-review trước đó.
+
+### Research phải quyết định hình dựng — owner rejection 2026-12-04
+
+Có file nguồn hoặc đã xem một figure chưa đủ. Trước khi tạo **mỗi vật thể quan trọng**, nghiên cứu riêng hình dáng ngoài, tỷ lệ, chất liệu/bề mặt, màu và ánh sáng thực, cấu tạo/quan hệ không gian và cơ chế cần minh họa. Ghi rõ nét nào trong tài nguyên tạo ra tương ứng với đặc điểm nào quan sát ở nguồn; mở đối chiếu ảnh nguồn và hình dựng cạnh nhau. Nếu chưa đủ căn cứ để tạo vật thể thì nghiên cứu thêm, không lấp bằng hình học sơ sài rồi thêm nhãn đúng.
+
+Đối với hiện tượng có thật, không được coi khối tam giác, tường trắng, nét ống gấp khúc hay các chấm màu là ngoại hình chân thực của địa điểm/vật thể. Sơ đồ có thể giản lược cơ chế nhưng không thay thế toàn bộ trải nghiệm thị giác và cảnh quan quan sát được. Nhãn “minh họa” không cứu được hình kém, sai đặc trưng hoặc không có sức hấp dẫn thị giác. Màu sinh động phải đến từ chất liệu, ánh sáng và phân lớp có chủ đích, không chỉ tăng saturation hoặc tô màu mạnh lên hình sai.
+
+Trước khi chạy toàn bộ sáu bản, dựng thử **một cảnh thực địa chủ đạo và một cảnh cơ chế khó nhất**, xem ở kích thước thật và kích thước điện thoại, đối chiếu nguồn. Bác thử nghiệm nếu địa điểm không nhận ra được, vật thể thiếu cấu tạo/chất liệu, bố cục giống slide sơ sài hoặc không truyền đạt điều đáng xem. Chỉ nhân rộng hướng thiết kế sau khi tự giải quyết các lỗi này. Không tự xóa trạng thái owner-rejected chỉ nhờ sửa palette, đủ số ảnh kiểm hoặc pass kỹ thuật. Bản bị chủ dự án bác phải được đánh dấu lịch sử, tách khỏi gói bàn giao hiện hành.
+
+Research correction after second visual rejection (2026-12-04): a real Blood Falls deposit may have cone/fan relief (2022 study introduction and Fig1). Earlier instructions against a cone mean **no volcanic/lava interpretation**, not flattening genuine terrain into a carpet. Preserve observed relief, fissures, irregular channels, crust, debris, scale and light. A source must determine those visible features before replacement object creation; do not keep the rejected geometry and only repaint it. Research evidence and rule updates are not a deliverable-quality video.
+
+### Stationary character replacement (owner correction, 2026-12-04)
+
+Owner rejected the profile rig's appearance even after mechanical knee/sole fixes.
+Standing people must look upright. For still scenes use a reviewed, properly licensed
+Internet illustration instead of deforming that rig. `licensed_people.py` supplies
+Open Peeps (Pablo Stanley, CC0), with original source/derivative hashes, mirror commit
+and credits under `scripts/trending/assets/people/open-peeps/`. Same head across
+standing/seated variants; separate authored seats/supports, aspect-preserving placement
+and explicit foot anchors. No walking or articulated acting is claimed for still art.
+Use causal hand/object inserts for narrated actions. The render/verify gate checks
+source and actual scene bindings; `review_licensed_people.cjs` checks browser floor
+bounds, uniform scale and a deliberately floating negative control. These do not
+approve aesthetics. `time_compression_v2.py` opts into the new art; new narration and
+accepted v1 remain separate. Final encoded status belongs in the dated revision report;
+source changes/browser checks alone are not proof of six completed replacement videos.
+
+Owner follow-up 2026-12-04: **every newly authored video containing characters must
+research/view suitable Internet character references before selecting/drawing them**,
+including books, fiction, explainers, still and animated people. The shared static
+Open Peeps library is installed above. Read scripts/trending/character-research.md;
+write per-project cached-source/license observations and cast decisions in
+character-research.json, then actual native-preview observations before render.
+New summaries/plans opt into character_research_version=1; historical approved audio
+is not resynthesized to add it. compose.py gates opted plans and licensed people;
+normal video.py render/verify gates opted summaries/receipts and licensed people.
+The gate validates evidence/hashes/declared decisions, not that an author read sources
+or artistic quality; unmarked legacy hand drawings are not automatically identified.
+Never drop a required marker/receipt to bypass the owner's research rule.
+
+Time-compression replacement completion (2026-12-04): six native editions now exist
+under outputs/time-compression-v2 with reviewed licensed static people and new
+phrase-directed narration (VI Thanh Bình, EN Emma). Independent verification/full
+decoding and 14-entry ZIP CRC/hashes passed; 1,146 encoded direction samples on 97
+boards were viewed. Eight rejected picture rounds remain separate. Read
+reports/2026-12-04-time-compression-rhythm-character-revision.md for actual changes,
+reading-speed warnings, small secondary annotation limits and evidence. Static art
+is not articulated acting; no continuous listening or retention result is claimed.
+
+
+### Blood Falls documentary remake after visual rejection (2026-12-04)
+
+New outputs/blood-falls-remake replaces the rejected illustrated delivery with credited
+CC BY 4.0 Sklute et al. 2022 field/TEM crops and original qualitative shaded sections;
+source scale bars/colors are retained. Per-object research precedes replacement art.
+Author: episodes/blood_falls_remake.py; shared scene_graph/compose now validate and
+hash-bind declared local raster assets with source/creator/license/adaptation metadata.
+Fifteen scene-graph/raster tests passed. Six native VI/EN editions preserve narration
+and piano, including four exact-PCM portrait excerpts. Actual final encoded review
+viewed 426 frames on 38 boards; two internal failed revisions remain archived.
+Independent verification/full decoding and ZIP CRC/entry hashes passed. Read
+reports/2026-12-04-blood-falls-remake.md for reading-speed warnings and limits.
+Original outputs/blood-falls remains rejected. Sample review does not establish
+continuous listening, owner artistic approval or audience results. No posting/commit.
+
+### Colored character availability (owner follow-up, 2026-12-07)
+
+`licensed_people.py` now supports six `*-color` standing/seated Open Peeps variants
+in assets/people/open-peeps-color, with independent manifest/source hashes. Neutral
+aliases adult-woman/adult-man/older-adult accept the suffix. Prefer a suitable color
+palette for future character videos; research sources first, maintain each cast's
+skin/hair/costume colors and review light/dark background separation in native and
+phone-size previews. Do not treat color as new articulated acting. The original
+monochrome catalogue, existing videos/audio and their receipts remain unchanged.
+See reports/2026-12-07-colored-characters.md for actual preview/test evidence;
+this change produces a library/preview, not a newly rendered production video.
+
+### Time compression color picture revision (2026-12-07)
+
+Owner subsequently requested applying the colored figures to the existing video.
+`episodes/time_compression_color.py` now produces six native editions locally under
+`outputs/time-compression-color`, preserving approved v2 narration, piano score/mix,
+summary and timeline byte-for-byte. Teal Linh, terracotta friend and muted-blue older
+adult replace the monochrome figures at their existing anchors; only person-bearing
+concept backgrounds are lightened for separation. An overly broad initial background
+change failed freeze detection and was rejected, then corrected without threshold
+overrides. Actual encoded review covered 1,146 samples on 97 viewed boards; independent
+verification/full decoding and the 14-entry ZIP CRC/SHA checks passed. See
+`reports/2026-12-07-time-compression-color.md` for paths, hashes, retained reading-speed
+warnings, small labels/shoe-level caption overlaps and static-pose limits. No continuous
+listening, new articulated acting, posting, schedule or commit claimed.
+
+
+### Commissioned magnetar documentary (2026-12-07)
+
+`scripts/trending/examples/magnetar/` and `episodes/magnetar.py` author an independent
+NASA-sourced science explainer, with licensed credited NASA/JPL-Caltech and Goddard
+artist concepts, a Blue Marble photographic composite and original causal diagrams.
+Six native VI Hải Đăng/EN Emma editions under outputs/magnetar passed independent
+verification; four portrait cuts preserve exact master PCM. Original four-section
+piano uses credited Salamander samples, including low C2/D-sharp2 notes. Actual final
+420 encoded direction samples across 38 boards were viewed; rejected label overlaps
+and native receiver stillness were repaired without changing detector thresholds.
+Read reports/2026-12-07-magnetar-director-review.md for rejected iterations, caption
+reading warnings, actual checks and scientific/artistic limits. Artist close-ups are
+not observations of a resolved surface; field curves and receivers are schematic,
+flare energy is estimated and universal FRB origins remain open. Checked six-video ZIP
+is local; no continuous listening, owner artistic approval, audience result, schedule,
+commit or posting is claimed.

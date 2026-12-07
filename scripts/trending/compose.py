@@ -145,6 +145,12 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         raise ValueError('Trending composer accepts storytelling/explainer only')
     timing=json.loads((project/'timeline.json').read_text())
     plan=json.loads(plan_path.read_text())
+    if plan.get('character_research_version') == 1 or any(
+        shot.get('licensed_people') for beats in plan.get('editions',{}).values()
+        for beat in beats for shot in beat
+    ):
+        from character_research import verify as verify_character_research
+        verify_character_research(project)
     if not (project/'voiceover.wav').is_file():
         raise ValueError('Prepare real narration first; this composer never fabricates audio')
     if json.loads((project/'summary.json').read_text()) != summary:
@@ -178,9 +184,14 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         if shot.get("scene_graph"):
             from scene_graph import materialize
             graph_svg,layer_records=materialize(shot["scene_graph"],plan_path.parent,w,h,sid)
+            if 'data-person=' in graph_svg:
+                from character_research import verify as verify_character_research
+                verify_character_research(project)
             shot["scene_layers"]=layer_records
             for item in layer_records:
                 manifest.append({"file":item["file"],"sha256":item["sha256"],"provenance":item["provenance"]})
+                for raster in item.get('raster_assets',[]):
+                    manifest.append({k:raster[k] for k in ('file','sha256','provenance')})
         for j,phase in enumerate(phases):
             pid=f'{sid}-p{j}';pose_shot={**shot,'pose':phase['pose'],'emotion':phase['emotion'],'gaze':phase.get('gaze','forward')}
             if shot.get('scene_graph'):

@@ -1,0 +1,71 @@
+{
+  "genre": "explainer",
+  "content_id": "black-hole-accretion-2026-12-07",
+  "language": "en",
+  "title": "Dark within · brilliant outside",
+  "caption": "Sourced science explainer; simulations distinguished from observations; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "https://imagine.gsfc.nasa.gov/science/objects/active_galaxies1.html",
+    "https://arxiv.org/abs/astro-ph/0306208",
+    "https://imagine.gsfc.nasa.gov/science/objects/black_holes2.html",
+    "https://esahubble.org/wordbank/quasar/",
+    "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world/",
+    "https://www.eso.org/public/images/eso1907a/",
+    "https://esahubble.org/images/potw1346a/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Show why hot matter outside an event horizon radiates, and why only some active systems can dominate a galaxy.",
+    "resolution": "Dissipation heats accreting gas outside the horizon; escaping radiation is not from inside. Sufficient feeding can power a quasar; quiet systems can remain dark.",
+    "voice_direction": "One curious and lucid science narrator; clear pauses around horizon, transport directions and observed-versus-simulated images. No shouting or horror voice."
+  },
+  "beats": [
+    {
+      "narration": "Light cannot escape a black hole, yet its surroundings can outshine an entire galaxy. Where does that apparent contradiction come from?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "The crucial boundary is the event horizon. Light already inside cannot return to an observer outside.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The accretion disk lies outside that boundary. The brilliant source is hot surrounding gas, not light escaping from inside.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Approaching gas usually has sideways motion. Carrying angular momentum, it does not simply drop straight inward. It collects into a disk.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Different regions orbit at different rates. Inner gas generally circles faster, shearing and distorting structures within the disk.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "In ionized gas, magnetic stresses and turbulence help transport angular momentum outward. Some gas can then drift inward.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "As gas moves deeper into the gravitational field, energy is released. Dissipation converts part of that energy into heat.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Calling this friction is shorthand. It is not two rocks rubbing together, but a hot, magnetized and turbulent flow.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Around stellar-mass black holes, gas can reach millions of degrees and emit X-rays. Temperatures and spectra depend on the system; not every disk is identical.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "That light is emitted before the gas crosses the event horizon. Our first answer is simple: matter still outside can illuminate space.",
+      "pause_after_ms": 380
+    }
+  ]
+}

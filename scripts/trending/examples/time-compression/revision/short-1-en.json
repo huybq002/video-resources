@@ -1,0 +1,413 @@
+{
+  "genre": "explainer",
+  "content_id": "time-compression-revision-2026-12-04",
+  "language": "en",
+  "title": "A long day · a short year?",
+  "caption": "Original illustrative story and diagrams; AI narration; scientific sources and limits in description.",
+  "sources": [
+    "https://link.springer.com/article/10.3758/s13423-025-02833-z",
+    "https://link.springer.com/article/10.3758/s13421-026-01879-1",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0195397"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "behavioral-psychology",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2200,
+    "hook_payoff": "Distinguish time passing now from a duration reconstructed later.",
+    "resolution": "Subjective time involves attention, encoding and reconstructing experience; age is not a universal accelerator, and a counted-memory-only explanation is not established.",
+    "voice_direction": "One curious storyteller; patient discomfort, absorbed surprise, clear evidence, warmth in small lived details and a quiet resolved ending. No shouting, fake laughter or guaranteed per-line emotion."
+  },
+  "beats": [
+    {
+      "narration": "A wait for the bus can feel endless. Yet a whole year can seem gone... in a glance. Why?",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Invite curiosity through a quiet contradiction, then let the question land.",
+        "segments": [
+          {
+            "text": "A wait for the bus can feel endless.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Yet a whole year can seem gone... in a glance.",
+            "pause_after_ms": 520,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Why?",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "On Monday morning, Linh sets her coffee beside the calendar. The same commute, the same work. Then suddenly, the calendar says December.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Recognizable daily detail, then a small surprise at December.",
+        "segments": [
+          {
+            "text": "On Monday morning, Linh sets her coffee beside the calendar.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "The same commute, the same work.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Then suddenly, the calendar says December.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "To understand that feeling, separate two questions: how is time passing right now, and how long does a past interval seem in memory?",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Guide the viewer through two distinct questions without lecturing.",
+        "segments": [
+          {
+            "text": "To understand that feeling, separate two questions: how is time passing right now, and how long does a past interval seem in memory?",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Waiting for a bus in the rain, Linh keeps checking the clock. Attention clings to every minute, and the wait can feel painfully slow.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "Let the uncomfortable wait feel patient rather than dramatic horror.",
+        "segments": [
+          {
+            "text": "Waiting for a bus in the rain, Linh keeps checking the clock.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Attention clings to every minute, and the wait can feel painfully slow.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Absorbed in finishing a model, she forgets the clock. When she looks up, the afternoon is gone. The immediate feeling also depends on attention.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "Lift the energy with absorption, then a surprised realization.",
+        "segments": [
+          {
+            "text": "Absorbed in finishing a model, she forgets the clock.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "When she looks up, the afternoon is gone.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "The immediate feeling also depends on attention.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "But remembering last month does not mean counting every second again. We draw on what we can recall and how we organize it.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Lower the pace for an inward search through memory.",
+        "segments": [
+          {
+            "text": "But remembering last month does not mean counting every second again.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "We draw on what we can recall and how we organize it.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Memory is not a continuously running camera. A trip may return in episodes: an unfamiliar station, the first hill, dinner somewhere you have never been.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Warm recollection; separate the station, hill and dinner as distinct moments.",
+        "segments": [
+          {
+            "text": "Memory is not a continuously running camera.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "A trip may return in episodes: an unfamiliar station, the first hill, dinner somewhere you have never been.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Changes in place, activity, or goals can divide experience into distinct events. Those boundaries help us reconstruct the sequence.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "A clear discovery; stress changes of place, activity and goal.",
+        "segments": [
+          {
+            "text": "Changes in place, activity, or goals can divide experience into distinct events.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Those boundaries help us reconstruct the sequence.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "In experiments using naturalistic events, memory for event boundaries is related to estimates of elapsed duration.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Plain, precise evidence; no triumphant science-announcer voice.",
+        "segments": [
+          {
+            "text": "In experiments using naturalistic events, memory for event boundaries is related to estimates of elapsed duration.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Now imagine many similar mornings: the same travel card, elevator, and desk. In hindsight, separating those days can become difficult.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Recognizable repetition, then make the loss of distinct days noticeable.",
+        "segments": [
+          {
+            "text": "Now imagine many similar mornings: the same travel card, elevator, and desk.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "In hindsight, separating those days can become difficult.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Those days did exist. But when searching memory, we may retrieve the whole stretch as one familiar summary: another ordinary week.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Reassure before landing the familiar ordinary-week phrase.",
+        "segments": [
+          {
+            "text": "Those days did exist.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "But when searching memory, we may retrieve the whole stretch as one familiar summary: another ordinary week.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Two intervals can have equal clock time yet be reconstructed differently in memory. This is an illustration, not a measurement of the brain.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Separate equal clock time from a remembered interval; mark the illustration limit.",
+        "segments": [
+          {
+            "text": "Two intervals can have equal clock time yet be reconstructed differently in memory.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "This is an illustration, not a measurement of the brain.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "That does not establish a rule that adding more events always lengthens a day. Attention, emotion, the question asked, and what is remembered can all matter.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Gently challenge an appealing shortcut; articulate the qualifying factors.",
+        "segments": [
+          {
+            "text": "That does not establish a rule that adding more events always lengthens a day.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Attention, emotion, the question asked, and what is remembered can all matter.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "An enjoyable holiday can fly by as you experience it, yet contain many chapters in hindsight. Those two feelings need not contradict each other.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "A delighted holiday recollection, then the apparent paradox resolves.",
+        "segments": [
+          {
+            "text": "An enjoyable holiday can fly by as you experience it, yet contain many chapters in hindsight.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Those two feelings need not contradict each other.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "So compression in hindsight does not mean the clock sped up. It shows that memory does not preserve the past as one uninterrupted film.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "A calm local payoff; the clock did not speed up.",
+        "segments": [
+          {
+            "text": "So compression in hindsight does not mean the clock sped up.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "It shows that memory does not preserve the past as one uninterrupted film.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "delivery": {
+    "version": 1,
+    "basis": "Owner explicitly requested rhythmic, emotionally directed narration. Same selected voice identities; measured pauses, not asserted emotion."
+  }
+}

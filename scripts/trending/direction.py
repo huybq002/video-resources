@@ -89,9 +89,12 @@ def validate_direction(summary, plan, fmt, emotions, poses):
             validate_scene_graph(shot['scene_graph'])
             if shot['scene_graph']['narration_link'] != summary['beats'][beat_index]['narration']:
                 raise ValueError('Scene graph narration_link must match the actual local spoken beat')
-            if shot.get('svg_asset') or shot.get('performance') or shot.get('ensemble'):
+            embedded = shot['scene_graph'].get('embedded_ensemble') is True
+            if shot.get('svg_asset') or shot.get('performance') or (shot.get('ensemble') and not embedded):
                 raise ValueError('Scene graph cannot be mixed with a second drawing/actor compiler')
-            if not shot.get('motion'):
+            if embedded and not shot.get('ensemble'):
+                raise ValueError('Embedded ensemble requires its actual authored actor bindings')
+            if not shot.get('motion') and not (embedded and shot.get('ensemble')):
                 raise ValueError('Stateful scene graph requires authored object motion')
         light=shot.get('lighting',{})
         if light.get('source') not in ('window','lamp','moon','ambient') or light.get('side') not in ('left','right'):
@@ -103,7 +106,8 @@ def validate_direction(summary, plan, fmt, emotions, poses):
         if 'ensemble' in shot:
             from ensemble import validate_ensemble
             validate_ensemble(shot['ensemble'],plan.get('cast',{}))
-            if shot.get('performance') or not shot.get('svg_asset') or camera['view']!='profile' or shot['framing'] in ('insert','diagram','reverse'):
+            native = shot.get('svg_asset') or shot.get('scene_graph',{}).get('embedded_ensemble') is True
+            if shot.get('performance') or not native or camera['view']!='profile' or shot['framing'] in ('insert','diagram','reverse'):
                 raise ValueError('Ensemble requires a native custom profile actor shot, without a second performance')
         elif shot.get('performance'):
             from performance import validate as validate_performance

@@ -237,3 +237,94 @@ and object inventory → viewed primary references → supported geometry/action
 native snapshots → encoded comparison. Keep `scene-research.md` with the edition's
 research. A claim URL, scene ID or passing receipt cannot establish that an object
 looks or moves correctly. Newly introduced objects require research before drawing.
+
+Owner quality gate (2026-12-04): an encoded export must be re-evaluated for actual color/readability, object separation and causal picture quality. Known visual failures keep the production rejected/in revision; technical passes and review reports do not authorize handoff. See criteria.md.
+
+### Measured phrase narration (opt-in, 2026-12-04)
+
+See `tiktok/references/viewer-rhythm-2026-12-04.md` for primary research and limits.
+New authored summaries can set `delivery.version=1`, with each beat's
+`delivery={intent, segments:[{text,pause_after_ms,edge_prosody}]}`. Normal `video.py
+prepare` uses `scripts/books/directed_narration.py`; legacy summaries are unchanged.
+Phrases must preserve all narration tokens in order. Only natural clause/sentence
+boundaries should be authored; a valid token check cannot approve cadence.
+VI retains allowed VieNeu voices; punctuation and measured pauses are supported,
+per-line emotion tags are not. English uses strict same-voice Edge synthesis and
+bounded native prosody. No silent speaker fallback or post pitch/speed modification.
+Render/verify checks actual phrase PCM and pauses, including exact assembled excerpt
+provenance. Record listening limits and supply an audition rather than claiming
+emotion from an intent label. Regenerate all measured outputs when audio changes.
+
+A scene graph can explicitly mark `embedded_ensemble=true` when its actual action
+layer contains the independently scoped rigs drawn by `draw_ensemble`. The shot's
+`ensemble` provides animation bindings; missing scopes/rigs still fail. It cannot
+also supply a competing SVG or performance drawing. This enables supported native
+settings around existing profile actors, not new walking or lip-sync capabilities.
+
+### Profile legs and physical floor contacts (2026-12-04)
+
+The original standing solver bent left/right knees in opposite directions, creating
+a bow-legged silhouette on a profile body. Both local knees now bend forward; the
+outer actor transform mirrors the entire figure when facing left. Far/near legs
+have distinct material values, both shoe soles end at local floor y=0, and desk
+legs are drawn behind the person beyond the shins. Existing encoded videos are
+not rewritten automatically. `verify_ensemble.py` now binds source/images and checks
+actual browser soles, knee direction, bone lengths and each actor's wrist contacts.
+These are mechanical constraints; native encoded standing/seated silhouettes still
+need viewing. No walking, changing foot anchors or weight-transfer animation is
+claimed.
+
+### Licensed static people (owner correction, 2026-12-04)
+
+For stationary people, prefer a reviewed illustration library to the rejected rigid
+profile silhouette. `licensed_people.py` embeds six composed Open Peeps illustrations
+(Pablo Stanley, CC0), pinned under `assets/people/open-peeps/manifest.json` with source
+URLs, mirror commit, source/derivative hashes and modification notes. Only illustration
+assets are reused; no mirror application code is copied. Standing illustrations have
+upright legs; seated illustrations use separate drawings and authored visible seats.
+Do not warp the art to fake walking, arm movement or speech. Cut to authored hand/object
+inserts when narration describes an action. Keep head identity between poses.
+
+`illustration()` preserves aspect ratio, mirrors the whole figure and places the
+actual ink base at a native floor anchor. Each production writes `licensed-people.json`
+binding the action SVG and transforms. `video.py render/verify` requires this receipt
+when the HTML contains licensed people. `review_licensed_people.cjs PROJECT` measures
+actual browser bounds/scales and deliberately raises one figure to prove the floor
+check detects a fault. This checks static placement, not acting, seat contact or visual
+quality; view both native ratios and encoded frames separately. The episode
+`time_compression_v2.py` demonstrates authored placement, not a universal topic template.
+
+Mandatory research for newly authored character videos: read
+`character-research.md`. `character_research.py` validates real cached Internet
+references, reuse-license evidence, story-specific cast decisions and actual preview
+image files; opted-in compose/render gates reject missing/stale evidence. Future
+character summaries/plans set `character_research_version=1`. This is an authoring
+rule for every genre; technical detection does not infer arbitrary people in legacy
+unmarked art, and never constitutes proof of reading or aesthetic approval.
+
+List reusable still characters with `python scripts/trending/licensed_people.py list`.
+New stories can use neutral aliases `adult-woman-standing`, `adult-man-standing`,
+`older-adult-standing` and their `-seated` versions, assigning their own cast names
+through the placement instance. The original episode IDs remain stable for receipts.
+
+Licensed documentary raster material may be included inside a native `scene_graph`
+SVG using `<image href="assets/...jpg">` and a matching layer `raster_assets` entry.
+Each entry requires local `file`, SHA256, source URL, creator, license and adaptation.
+`scene_graph.materialize` validates and embeds the source bytes; compose binds both
+SVG and raster files to direction receipts. Unlisted/remote images and changed bytes
+fail. Retain scientific scale bars and honest source/adaptation credits; these checks
+do not certify scientific interpretation, image rights or visual quality. See the
+Blood Falls documentary remake for original qualitative sections alongside credited
+2022 field/TEM crops, rather than fabricated realistic geometry.
+
+### Colored still characters
+
+`licensed_people.illustration('adult-woman-standing-color', x, floor, height)`
+selects a pinned Open Peeps color derivative; man/older-adult and seated variants
+are available too. Original paths/placement geometry are retained, with authored
+paint and vector interior masks. Assets and palettes are in
+`assets/people/open-peeps-color/manifest.json`; the old monochrome manifest is
+unchanged. Include normal licensed-person receipts and character research. Review
+color separation in the actual set and native ratios (see character-research.md).
+Offline regeneration: `python scripts/trending/color_people.py` requires Inkscape,
+Pillow, NumPy and SciPy; ordinary video rendering uses the resulting SVG files.

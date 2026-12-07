@@ -2,6 +2,7 @@
 import hashlib,json,shutil,subprocess,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[4];root=ROOT/'outputs/blood-falls';final=root/'final';final.mkdir(exist_ok=True)
+assert not (root/'QUALITY-REJECTED.md').exists(), 'Owner rejected visual quality; revise and review encoded pictures before packaging'
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 v=json.loads((root/'verification.json').read_text());assert len(v['editions'])==6
 shutil.copyfile(root/'research/scene-research.md',final/'scene-research.md')

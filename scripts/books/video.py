@@ -138,6 +138,9 @@ def prepare(args):
     args.project.mkdir(parents=True, exist_ok=True)
     for stale in ('verified.json','delivery.json'):
         (args.project / stale).unlink(missing_ok=True)
+    if data.get('delivery',{}).get('version') == 1:
+        from directed_narration import prepare as prepare_directed
+        return prepare_directed(args.summary,args.project,args.voice)
     language = data.get('language', 'vi')
     tts, selection = narration_adapter(data, args.voice)
     if data.get('retention'):
@@ -204,10 +207,24 @@ def verify(project, expected_genre=None):
 
 
 def check_trending_direction(project, data):
+    if data.get('character_research_version') == 1 or (project / 'character-research.json').exists():
+        sys.path.insert(0, str(ROOT / 'scripts/trending'))
+        from character_research import verify as verify_character_research
+        verify_character_research(project, require_preview=True)
+    if data.get('delivery',{}).get('version') == 1:
+        from directed_narration import verify_delivery
+        verify_delivery(project)
     if data.get('visual_style') == 'layered-cutout-explainer-v1' or (project / 'direction-check.json').exists():
         sys.path.insert(0, str(ROOT / 'scripts/trending'))
         from direction import verify_project
         verify_project(project)
+        # Licensed still figures must retain the same pinned source and placement
+        # receipt as the actual SVGs, including during picture-only revisions.
+        if 'data-person=' in (project / 'index.html').read_text():
+            from character_research import verify as verify_character_research
+            verify_character_research(project, require_preview=True)
+            from licensed_people import verify_project as verify_people
+            verify_people(project)
         if data.get('scene_contract') == 1:
             from review_audio import verify_receipt
             verify_receipt(project)
@@ -248,7 +265,9 @@ def main():
             check_project(args.project)
             from code2video.pipeline import render_hyperframes
             if data.get('scene_contract') == 1:
-                check=subprocess.run(['npx','--yes','hyperframes','check'],cwd=args.project,check=True,capture_output=True,text=True)
+                # Cached CLI output omits the structured Report path. A scenic
+                # production needs a fresh report for its strict preflight gate.
+                check=subprocess.run(['npx','--yes','hyperframes','check','--no-cache'],cwd=args.project,check=True,capture_output=True,text=True)
                 print(check.stdout,flush=True)
                 if check.stderr:print(check.stderr,file=sys.stderr,flush=True)
                 check_scene_preflight(check.stdout,args.project)

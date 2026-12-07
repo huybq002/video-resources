@@ -156,3 +156,14 @@ không dùng script làm transcript. Sửa vòng lặp lời kể bị TTS sinh 
 không lặp. Receipt bị chặn nếu audio, summary hoặc transcript thay đổi. Kiểm tra
 pivot/tua ngược bằng browser_scene_graph.cjs và xem khung hình encoded đủ hai tỷ lệ.
 ASR có thể nhận sai; không báo đã nghe hoặc giọng đạt nếu chưa thực sự nghe được.
+
+
+CHARACTER RESOURCE RULE (owner 2026-12-04): Every new script that uses characters
+must carry character_research_version=1 before narration is prepared. Research/view
+appropriate Internet character references for the actual cast before assigning art
+in its resource brief: source URLs, cached image/license evidence, visual observations,
+pose/clothing requirements and story fit. The render worker must carry this evidence
+into per-project character-research.json and add actual native preview observations.
+Read scripts/trending/character-research.md. Open Peeps (Pablo Stanley, CC0) is pinned
+for stationary characters; its neutral cast aliases are reusable after assessing
+fit for the new story. Do not default to the owner-rejected bent-leg profile rig.

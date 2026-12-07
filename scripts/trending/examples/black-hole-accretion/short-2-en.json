@@ -1,0 +1,71 @@
+{
+  "genre": "explainer",
+  "content_id": "black-hole-accretion-2026-12-07",
+  "language": "en",
+  "title": "A bright galactic center",
+  "caption": "Sourced science explainer; simulations distinguished from observations; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "https://imagine.gsfc.nasa.gov/science/objects/active_galaxies1.html",
+    "https://arxiv.org/abs/astro-ph/0306208",
+    "https://imagine.gsfc.nasa.gov/science/objects/black_holes2.html",
+    "https://esahubble.org/wordbank/quasar/",
+    "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world/",
+    "https://www.eso.org/public/images/eso1907a/",
+    "https://esahubble.org/images/potw1346a/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Show why hot matter outside an event horizon radiates, and why only some active systems can dominate a galaxy.",
+    "resolution": "Dissipation heats accreting gas outside the horizon; escaping radiation is not from inside. Sufficient feeding can power a quasar; quiet systems can remain dark.",
+    "voice_direction": "One curious and lucid science narrator; clear pauses around horizon, transport directions and observed-versus-simulated images. No shouting or horror voice."
+  },
+  "beats": [
+    {
+      "narration": "But how can a compact region outshine a whole galaxy? Consider supermassive black holes receiving a substantial supply of gas.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Some active galactic nuclei, called quasars, outshine their host galaxies. These are exceptionally powerful systems, not a property of every black hole.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "In this Hubble image, quasar three C, two seventy-three appears as a brilliant point. The picture does not resolve the gas disk into distinct visible rings.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Powerful activity needs a continuing gas supply. When that supply dwindles, the system can fade. A black hole is not an everlasting lamp.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "What about the arched light in this simulation? Gravity bends light paths, letting us see parts of the disk behind the black hole.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Those two arches are not a pair of upright disks. They are distorted views of the same disk, depending on viewing angle.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "The first image of the black hole in galaxy M eighty-seven was reconstructed from radio observations. Orange represents signal intensity, not a visible-light photograph of fire.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The dark central region is the black hole shadow. It reflects light capture and bending, not a photograph looking into the interior.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Other black holes are hard to find because little luminous matter surrounds them. The absence of a bright disk does not mean the absence of a black hole.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Inside the event horizon, light still cannot escape. It is hot infalling matter outside that can turn the surroundings into one of the universe’s most powerful beacons.",
+      "pause_after_ms": 380
+    }
+  ]
+}

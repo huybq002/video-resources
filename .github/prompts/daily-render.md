@@ -172,3 +172,16 @@ Cross-topic check / đối chiếu tập khác: chạy
 matching_action_geometry; không tính bản dịch/tỷ lệ khác của cùng content_id là
 một chủ đề mới. Kiểm tra này cần scene_layers để so riêng hành động; tập legacy
 phẳng vẫn phải xem hình và đối chiếu thủ công, không báo “không lặp” từ dữ liệu thiếu.
+
+CHARACTER RESEARCH — OWNER RULE 2026-12-04: Before selecting/drawing any character,
+read scripts/trending/character-research.md and research/view Internet references
+for the actual cast, poses, clothing and story settings. Cache source/license evidence,
+record observations and design decisions in each project's character-research.json.
+Every newly authored character summary/plan must set character_research_version=1;
+do not mutate historical approved narration merely to add this marker. View native
+previews and append image hashes/observations before rendering. Normal render/verify
+checks opted receipts; licensed Open Peeps scenes also require them automatically.
+For stationary people use the reviewed CC0 Open Peeps library where appropriate,
+not the rejected bent-leg rig. Keep source geometry, consistent heads, upright legs
+and visible seats/floor. Use causal object inserts for actions; still art is not
+walking/lip-sync/hand acting. A technical pass does not replace encoded visual review.

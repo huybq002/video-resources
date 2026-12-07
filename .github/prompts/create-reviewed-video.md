@@ -320,3 +320,65 @@ Sau khi viết kịch bản, lập `scene-research.md` (hoặc JSON tương đư
 - Ví dụ Blood Falls: xác định vách sông băng, vị trí nước rỉ và lớp cặn đỏ nâu loang trên băng/moraine theo ảnh thực; không biến thành núi lửa, miệng phun hay dung nham. Phần dưới băng chỉ là mặt cắt mô hình có nhãn, không phải ảnh hồ đỏ đã quan sát.
 
 Đây là gate biên tập bắt buộc. Không ghi “đã đạt” chỉ vì có ledger; phải thực sự mở xem tham chiếu và hình dựng. Lưu bảng nghiên cứu cùng bằng chứng xem/sửa vào báo cáo bàn giao.
+
+### Gate chất lượng hình và phối màu — owner correction 2026-12-04
+
+Không bàn giao hoặc báo video hoàn thành khi chất lượng hình chưa đạt. Sau mỗi lần render phải mở hình từ MP4 thực và đánh giá lại: tách vật thể khỏi nền, tương phản màu/sáng tối, cỡ chữ ở kích thước xem thực, phân cấp điểm nhìn, màu vật liệu đúng nguồn, chuyển động và ý nghĩa khớp câu kể. Kiểm thêm bản thu nhỏ như trên điện thoại; chữ phụ hoặc màu nhạt không được làm mất cơ chế chính. Trạng thái đầu/giữa/cuối phải rõ; không kéo opacity thấp suốt câu khiến vật thể khó thấy. Không tăng bão hòa tùy tiện làm sai màu tự nhiên.
+
+Nếu còn khó nhìn, hình sai nghĩa hoặc chất lượng chưa đạt: ghi trạng thái nội bộ **rejected / đang sửa**, sửa và render lại rồi xem lại. Không lấy pass kỹ thuật, số ảnh đã xem, hash hay báo cáo làm thay thế chất lượng thị giác. Chỉ xuất gói bàn giao sau khi không còn lỗi hình đã nhận diện; báo cáo cuối phải nêu bằng chứng trước/sau và giới hạn thật. Nhận xét chất lượng của chủ dự án có ưu tiên hơn self-review trước đó.
+
+### Nhịp kể và giữ sự chú ý — yêu cầu bổ sung 2026-12-04
+
+Đọc `tiktok/references/viewer-rhythm-2026-12-04.md`. Mở bằng nghịch lý/tình huống cụ
+thể gắn với lời hứa của tiêu đề, trả lời từng phần sớm, chỉ mở câu hỏi mới khi có
+thông tin mới và kết thúc bằng câu trả lời có giới hạn đúng nguồn. Không suy diễn
+bài nghiên cứu trí nhớ thành bằng chứng tăng watch-time; chỉ dữ liệu người xem sau
+đăng mới kiểm tra được giả thuyết giữ chân.
+
+Giọng kể cần có nhịp và dụng ý cảm xúc theo ý nghĩa: tò mò, ngập ngừng hợp lý,
+ngạc nhiên nhỏ, rõ ràng khi nói bằng chứng, ấm và lắng ở kết. Chia cụm tự nhiên,
+không chặt vụn từng từ hoặc dừng đều mọi câu. Có thể dùng opt-in
+`delivery.version=1` với helper `scripts/books/directed_narration.py`, được gọi từ
+`video.py prepare`. Kiểm tra token không đổi, WAV cụm thật, khoảng nghỉ PCM thật,
+TTS cùng danh tính giọng và native prosody nếu engine hỗ trợ. VieNeu v3turbo không
+được hứa diễn cảm từng dòng bằng thẻ emotion; không hậu xử lý đổi tốc/cao độ để
+che hạn chế. Nghe thử hoặc xuất mẫu không nhạc cho người dùng; nếu chưa nghe liên
+tục phải nói rõ, không lấy ASR/receipt làm chứng nhận truyền cảm. Khi chủ yêu cầu
+đổi cách đọc, tạo phiên bản audio mới và làm lại các timeline/bản cắt có liên quan.
+
+### Research phải quyết định hình dựng — owner rejection 2026-12-04
+
+Có file nguồn hoặc đã xem một figure chưa đủ. Trước khi tạo **mỗi vật thể quan trọng**, nghiên cứu riêng hình dáng ngoài, tỷ lệ, chất liệu/bề mặt, màu và ánh sáng thực, cấu tạo/quan hệ không gian và cơ chế cần minh họa. Ghi rõ nét nào trong tài nguyên tạo ra tương ứng với đặc điểm nào quan sát ở nguồn; mở đối chiếu ảnh nguồn và hình dựng cạnh nhau. Nếu chưa đủ căn cứ để tạo vật thể thì nghiên cứu thêm, không lấp bằng hình học sơ sài rồi thêm nhãn đúng.
+
+Đối với hiện tượng có thật, không được coi khối tam giác, tường trắng, nét ống gấp khúc hay các chấm màu là ngoại hình chân thực của địa điểm/vật thể. Sơ đồ có thể giản lược cơ chế nhưng không thay thế toàn bộ trải nghiệm thị giác và cảnh quan quan sát được. Nhãn “minh họa” không cứu được hình kém, sai đặc trưng hoặc không có sức hấp dẫn thị giác. Màu sinh động phải đến từ chất liệu, ánh sáng và phân lớp có chủ đích, không chỉ tăng saturation hoặc tô màu mạnh lên hình sai.
+
+Trước khi chạy toàn bộ sáu bản, dựng thử **một cảnh thực địa chủ đạo và một cảnh cơ chế khó nhất**, xem ở kích thước thật và kích thước điện thoại, đối chiếu nguồn. Bác thử nghiệm nếu địa điểm không nhận ra được, vật thể thiếu cấu tạo/chất liệu, bố cục giống slide sơ sài hoặc không truyền đạt điều đáng xem. Chỉ nhân rộng hướng thiết kế sau khi tự giải quyết các lỗi này. Không tự xóa trạng thái owner-rejected chỉ nhờ sửa palette, đủ số ảnh kiểm hoặc pass kỹ thuật. Bản bị chủ dự án bác phải được đánh dấu lịch sử, tách khỏi gói bàn giao hiện hành.
+
+Research correction after second visual rejection (2026-12-04): a real Blood Falls deposit may have cone/fan relief (2022 study introduction and Fig1). Earlier instructions against a cone mean **no volcanic/lava interpretation**, not flattening genuine terrain into a carpet. Preserve observed relief, fissures, irregular channels, crust, debris, scale and light. A source must determine those visible features before replacement object creation; do not keep the rejected geometry and only repaint it. Research evidence and rule updates are not a deliverable-quality video.
+
+Rà soát chân nhân vật ở cả tư thế đứng/ngồi và hai hướng nhìn: gối không bẻ ra
+hai phía như cơ thể chính diện khi đang vẽ profile; phân biệt chân gần/xa, đế giày
+chạm sàn, chân bàn/ghế không bị đọc thành chân người thứ ba. Test xương đúng độ
+dài chưa đủ; phải mở ảnh MP4 và xem tư thế. Kiểm tra đối chứng bằng cách cố ý nâng
+giày trong fixture/browser để chắc gate sàn thật sự bắt được lỗi.
+
+Nhân vật — yêu cầu chủ dự án 2026-12-04: người đứng yên phải đứng thẳng tự nhiên,
+không gập gối/chân vòng kiềng. Ưu tiên minh họa đẹp lấy từ bộ tài nguyên Internet có
+giấy phép rõ ràng cho cảnh tĩnh; giữ nguồn, license, SHA256 và ghi công. Có thể dùng
+Open Peeps (Pablo Stanley, CC0) đã pin qua `scripts/trending/licensed_people.py`.
+Giữ cùng đầu/tóc giữa các tư thế, đúng tỷ lệ, đế chân chạm sàn, người ngồi có ghế đỡ.
+Không kéo méo nhân vật tĩnh để giả diễn xuất; lời kể nói hành động thì dựng cảnh cận
+tay/đồ vật phù hợp. Xem cả ảnh native và frame MP4; kiểm tra chân kỹ thuật không thể
+thay cho đánh giá thẩm mỹ. Không mặc định dùng lại rig profile cũ đã bị chủ chê xấu.
+
+BẮT BUỘC RESEARCH NHÂN VẬT TRƯỚC KHI DỰNG (owner 2026-12-04): bất kỳ video mới
+nào có nhân vật đều phải tìm và xem hình mẫu trên Internet trước khi chọn/vẽ nhân
+vật. Áp dụng cả sách, kể chuyện và giải thích, nhân vật tĩnh lẫn động. Đọc
+`scripts/trending/character-research.md`; lưu nguồn/ảnh, quyền dùng, creator, SHA256,
+đặc điểm quan sát và cách áp dụng cho từng người/bối cảnh trong
+`PROJECT/character-research.json`. Summary/plan mới có nhân vật đặt
+`character_research_version=1`. Sau preview native phải thật sự xem, ghi lỗi/sửa và
+hash ảnh trước render; `character_research.py PROJECT --require-preview` kiểm tra.
+Không chỉ thêm link sau khi dựng, không coi receipt là bằng chứng đã nhìn ảnh, không
+bỏ marker để né gate. Có thể dùng lại bộ Open Peeps đã pin sau khi đánh giá độ phù
+hợp với câu chuyện mới. Không sửa audio đã duyệt chỉ để thêm marker vào dự án cũ.

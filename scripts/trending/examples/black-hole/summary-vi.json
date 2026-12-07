@@ -1,0 +1,75 @@
+{
+  "genre": "explainer",
+  "content_id": "black-hole-2026-12-07",
+  "language": "vi",
+  "title": "Hố đen — Vì sao không thấy bề mặt?",
+  "caption": "Giọng AI; mô phỏng NASA có ghi nguồn và sơ đồ nhân quả nguyên bản.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "https://www.damtp.cam.ac.uk/user/tong/gr/six.pdf",
+    "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Distinguish emitting gas, causal horizon and lensed shadow.",
+    "resolution": "A horizon is a causal boundary, not material; outside light reveals its imprint. The inward-future claim is bounded to Schwarzschild classical geometry.",
+    "voice_direction": "One curious, clear narrator; pause around the distinction between horizon and shadow."
+  },
+  "beats": [
+    {
+      "narration": "Vì sao chúng ta có hình hố đen, nhưng không ai nhìn thấy bề mặt của nó? Vòng sáng ấy có phải một lớp vỏ đang cháy?",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Không. Vật chất nóng bên ngoài có thể phát sáng. Trường hấp dẫn bẻ cong đường truyền ánh sáng, khiến đĩa khí trông như quấn lên trên và xuống dưới.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Chân trời sự kiện không phải lớp đất đá hay bức tường vật chất. Nó là ranh giới của vùng mà tín hiệu không thể thoát ra tới nơi xa.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Hãy xem sơ đồ không thời gian: chiều lên biểu diễn tương lai, chiều ngang là khoảng cách ra ngoài. Các cạnh nón ánh sáng giới hạn những hướng tín hiệu có thể đi.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Ở bên ngoài, một tia sáng hướng ra có thể đi xa hơn. Vật có khối lượng phải đi bên trong nón, vì không thể chạy nhanh hơn ánh sáng.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vì thế, câu trả lời đầu tiên là: ta quan sát ánh sáng thoát được từ vùng bên ngoài, chứ không chụp được một lớp vỏ của hố đen.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Nhưng vì sao quay đầu cũng không giúp thoát? Ta dùng mô hình đơn giản: hố đen không quay, không mang điện, với tọa độ đi qua chân trời một cách trơn tru.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Trong sơ đồ này, ngay tại chân trời, tia sáng hướng ra nằm dọc ranh giới. Đi sâu vào trong, ngay cả hướng ánh sáng cố ra ngoài cũng đi về bán kính nhỏ hơn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Mọi đường đi vật lý hướng về tương lai đều nằm trong nón ấy. Đây là giới hạn nhân quả của không thời gian, không phải động cơ chưa đủ mạnh.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Trong mô hình cổ điển này, người rơi vào tiến tới kỳ dị ở bán kính bằng không. Kỳ dị báo hiệu giới hạn của mô tả hiện tại; ta không biết vật chất thật sự ra sao ở đó.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Còn vùng tối trong ảnh là bóng hố đen, hình thành bởi những đường ánh sáng bị bắt giữ và bẻ cong. Nó không phải ảnh chụp một bề mặt, cũng không trùng với kích thước chân trời.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Hố đen không giấu một bức tường đen sau vòng lửa. Điều bị che khuất là một miền không thể gửi tín hiệu trở ra. Ta thấy dấu vết của ranh giới ấy, qua ánh sáng bên ngoài.",
+      "pause_after_ms": 320
+    }
+  ]
+}

@@ -65,7 +65,9 @@ def geometry(spec,t):
     elbows={hand:ik(s,p[hand],96,90,spec.get('arm_bend',{}).get(hand,1 if hand=='right' else -1)) for hand,s in shoulders.items()}
     feet=spec.get('feet',{'left':[-32,-12],'right':[32,-12]} if spec['stance']=='standing' else {'left':[100,-12],'right':[155,-12]})
     hips={'left':(-22,hip[1]),'right':(22,hip[1])}
-    knees={hand:ik(hips[hand],feet[hand],130,130,-1 if spec['stance']=='seated' or hand=='right' else 1) for hand in hips}
+    # Both legs belong to a profile figure. Opposite knee bends made a standing
+    # person bow-legged; facing is mirrored by the containing actor, not by one knee.
+    knees={hand:ik(hips[hand],feet[hand],130,130,-1) for hand in hips}
     return {'pose':p,'hip':hip,'shoulders':shoulders,'elbows':elbows,'hips':hips,'knees':knees,'feet':feet,'head':body((0,-239))}
 
 
@@ -170,10 +172,23 @@ def drawing(spec,color,design=None):
     b+='<ellipse cx="55" cy="9" rx="145" ry="15" fill="#173e3920" stroke="none"/>'
     if spec['stance']=='seated':
         b+='<path d="M-52 -145H55M-42 -145V0M47 -145V0M-51 -145V-280" stroke="#76918d" stroke-width="12" fill="none"/>'
+    # Furniture remains behind the seated body. Its near support is beyond the
+    # shins, so a vertical desk leg cannot read as the person's third leg.
+    for item in spec.get('supports',[]):
+        x,y=item['point']
+        if item['kind']=='desk':
+            b+=f'<path d="M{x-65} {y+12}H{x+140}M{x+65} {y+12}V0M{x+125} {y+12}V0" fill="none" stroke="#947255" stroke-width="13"/>'
+            b+=f'<path d="M{x+15} {y+4}h80m-70 -6h60" stroke="#4d7875" stroke-width="2"/>'
+        elif item['kind']=='surface':
+            b+=f'<path d="M{x-65} {y+12}H{x+140}" fill="none" stroke="#283d48" stroke-width="13"/>'
+        else:
+            b+=f'<path d="M{x} {y}L{x-40} {y+95}M{x-40} {y+95}V0M{x-80} 0H{x+5}" fill="none" stroke="#748c8c" stroke-width="13"/><circle cx="{x}" cy="{y}" r="10" fill="#dfa851"/>'
     for hand in ('left','right'):
-        b+=limb('leg',hand,pants,29)
+        far_pants='#'+''.join(f'{round(int(pants[i:i+2],16)*.82):02x}' for i in (1,3,5))
+        b+=limb('leg',hand,far_pants if hand=='left' else pants,29)
         fx,fy=geometry(spec,0)['feet'][hand]
-        b+=f'<path d="M{fx-14} {fy-5}h26l24 12q4 9 -9 9h-41Z" fill="{INK}"/>'
+        # Ankle y=-12 places this flat sole exactly on local y=0.
+        b+=f'<path class="rig-shoe-{hand}" d="M{fx-14} {fy-7}h26l24 13q4 6 -9 6h-41Z" fill="{INK}" stroke="none"/>'
     b+=limb('arm','left',color if design.get('outfit') in ('cardigan','collared-shirt') else skin,26 if design.get('outfit') in ('cardigan','collared-shirt') else 22)
     b+=f'<g class="rig-torso" {attrs("torso")}><path d="M-43 -153Q0 -174 43 -153L48 0Q0 16 -48 0Z" fill="{color}"/><path d="M-14 -155V-202H14V-155" fill="{skin}"/><path d="M-19 -151Q0 -132 19 -151" fill="none" stroke="#ffffff55"/>'
     if design.get('outfit')=='cardigan':
@@ -190,15 +205,6 @@ def drawing(spec,color,design=None):
     b+=f'<ellipse cx="-26" cy="3" rx="13" ry="18" fill="{skin}"/><path d="M-30 -1Q-18 -5 -21 9" stroke="#a7745b" fill="none"/>'
     b+=f'<ellipse class="rig-eye" cx="26" cy="-7" rx="8" {attrs("eye")} fill="#fdf6e9" stroke="none"/><ellipse class="rig-pupil" rx="3.5" {attrs("pupil")} fill="{INK}" stroke="none"/>'
     b+=f'<path class="rig-brow" {attrs("brow")} fill="none"/><path class="rig-mouth" {attrs("mouth")} fill="none"/></g>'
-    for item in spec.get('supports',[]):
-        x,y=item['point']
-        if item['kind']=='desk':
-            b+=f'<path d="M{x-65} {y+12}H{x+140}M{x-50} {y+12}V0M{x+125} {y+12}V0" fill="none" stroke="#947255" stroke-width="13"/>'
-            b+=f'<path d="M{x+15} {y+4}h80m-70 -6h60" stroke="#4d7875" stroke-width="2"/>'
-        elif item['kind']=='surface':
-            b+=f'<path d="M{x-65} {y+12}H{x+140}" fill="none" stroke="#283d48" stroke-width="13"/>'
-        else:
-            b+=f'<path d="M{x} {y}L{x-40} {y+95}M{x-40} {y+95}V0M{x-80} 0H{x+5}" fill="none" stroke="#748c8c" stroke-width="13"/><circle cx="{x}" cy="{y}" r="10" fill="#dfa851"/>'
     b+=limb('arm','right',color if design.get('outfit') in ('cardigan','collared-shirt') else skin,26 if design.get('outfit') in ('cardigan','collared-shirt') else 22)
     for hand in ('left','right'):
         b+=f'<g class="rig-hand-{hand}" {attrs("hand-"+hand)}>'
@@ -225,6 +231,6 @@ def compile_animation(spec,selector,start,duration):
             last_attributes[name]=attributes
             params={'attr':attributes}
             if i:params.update(duration=round((t-previous)*duration,5),ease='none')
-            out.append(f'tl.{"to" if i else "set"}({json.dumps(selector+" .rig-"+name)},{json.dumps(params,separators=(',',':'))},{round(start+previous*duration,5)});')
+            out.append(f'tl.{"to" if i else "set"}({json.dumps(selector+" .rig-"+name)},{json.dumps(params,separators=(",",":"))},{round(start+previous*duration,5)});')
         previous=t
     return out

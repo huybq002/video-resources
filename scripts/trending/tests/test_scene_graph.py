@@ -9,6 +9,34 @@ from test_compose import fixture
 import compose
 
 class SceneGraphTests(unittest.TestCase):
+ def test_embedded_actor_requires_explicit_binding_and_real_scoped_geometry(self):
+  from direction import validate_direction
+  from compose import EMOTIONS,POSES
+  from ensemble import draw_ensemble,compile_ensemble
+  from test_ensemble import EnsembleTests,CAST
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);s,t,p=fixture();stage,g=self.setup_graph(root)
+   g['narration_link']=s['beats'][0]['narration'];shot=p['editions']['youtube'][0][0]
+   actors=EnsembleTests().actors();p['cast']=CAST
+   shot.update(scene_graph=g,ensemble=actors,framing='medium');shot['camera']['view']='profile'
+   with self.assertRaisesRegex(ValueError,'second drawing'):validate_direction(s,p,'youtube',EMOTIONS,POSES)
+   g['embedded_ensemble']=True
+   shot.pop('ensemble')
+   with self.assertRaisesRegex(ValueError,'actual authored actor'):validate_direction(s,p,'youtube',EMOTIONS,POSES)
+   shot['ensemble']=actors
+   validate_direction(s,p,'youtube',EMOTIONS,POSES)
+   # The marker never substitutes for matching SVG scopes and actual rig nodes.
+   svg,_=materialize(g,root,1920,1080,'fixture')
+   with self.assertRaises(ValueError):compile_ensemble(actors,svg,'#s0',0,2)
+   stage.action+=draw_ensemble(actors,CAST,1920,1080)
+   bound=stage.write(root,'bound','Actor notices','Actor responds',s['beats'][0]['narration']);bound['embedded_ensemble']=True
+   svg,_=materialize(bound,root,1920,1080,'fixture')
+   compiled=compile_ensemble(actors,svg,'#s0',0,2)
+   self.assertTrue(any('.actor-nhi .rig-' in x for x in compiled));self.assertTrue(any('.actor-an .rig-' in x for x in compiled))
+   from scene_graph import validate
+   for wrong in (False,1,'true'):
+    bound['embedded_ensemble']=wrong
+    with self.assertRaisesRegex(ValueError,'explicitly be true'):validate(bound)
  def setup_graph(self,root,fmt='youtube',space='home'):
   s=Stage(fmt,space,'Synthetic fixture, not production');s.action=group(circle(s.x,s.y,60,'#b7a1cf'),'specimen');s.move('specimen',{'x':0},{'x':100})
   return s,s.write(root,'native','A specimen starts here','It reaches the surface','Synthetic narration demonstrates a physical transfer')

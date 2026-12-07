@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "black-hole-2026-12-07",
+  "language": "en",
+  "title": "Nonrotating, uncharged model",
+  "caption": "AI narration; credited NASA simulation and original causal diagrams.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "https://www.damtp.cam.ac.uk/user/tong/gr/six.pdf",
+    "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Distinguish emitting gas, causal horizon and lensed shadow.",
+    "resolution": "A horizon is a causal boundary, not material; outside light reveals its imprint. The inward-future claim is bounded to Schwarzschild classical geometry.",
+    "voice_direction": "One curious, clear narrator; pause around the distinction between horizon and shadow."
+  },
+  "beats": [
+    {
+      "narration": "Why does turning around fail? Use a simple model: a nonrotating, uncharged black hole, in coordinates that pass smoothly through its horizon.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "In this diagram, an outward ray at the horizon follows the boundary. Inside, even light aimed outward moves toward smaller radius.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Every future-directed physical path stays within that cone. This is a causal limit of spacetime, rather than a shortage of engine power.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "In this classical model, an infaller reaches the singularity at zero radius. It marks a limit of the description; we do not know the actual state of matter there.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "The dark region in an image is the black-hole shadow, shaped by captured and bent light paths. It is not a photographed surface, nor is its size identical to the horizon.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "A black hole does not hide a black wall behind a ring of fire. It hides a region that cannot send signals back out. We see its imprint through light from outside.",
+      "pause_after_ms": 320
+    }
+  ]
+}
