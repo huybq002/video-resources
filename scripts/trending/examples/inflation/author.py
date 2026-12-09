@@ -25,6 +25,7 @@ from motion import compile_motion
 
 LANG = 'en'
 SUMMARY = {}
+TIMING = None  # measured narration timing (voice.py); None = estimate from word count
 WORDS_PER_SECOND = {'en': 2.4, 'vi': 3.6}  # vi counts syllables (space-separated), spoken faster than English words
 VI = json.loads((HERE / 'vi-labels.json').read_text(encoding='utf-8'))
 
@@ -76,6 +77,11 @@ TITLES = ['Same basket, higher price?', 'It has a name', 'Inflation: prices in g
 
 
 def durations():
+    if TIMING:
+        ends = [0.0] + [line['end'] for line in TIMING['lines']]
+        if len(ends) - 1 != len(SUMMARY['beats']):
+            raise ValueError('timing.json does not match the script: re-run voice.py')
+        return [round(b - a, 3) for a, b in zip(ends, ends[1:])]
     beats = SUMMARY['beats']
     out = [max(3.0, len(b['narration'].split()) / WORDS_PER_SECOND[LANG]) + b.get('pause_after_ms', 0) / 1000 for b in beats]
     out[-1] += SUMMARY['retention']['tail_ms'] / 1000
@@ -94,7 +100,7 @@ def basket(s, name, cx, top, width, start, end):
               start + (end - start) * (.45 + .15 * k), min(end, start + (end - start) * (.7 + .15 * k)), why, size=size)
 
 
-def scene(i, fmt):
+def scene(i, fmt, seconds=None):
     s = WhiteboardStage(fmt, _(TITLES[i]), lang=LANG)
     L = layout(s)
     x0, y0, W, H = L['x'], L['y'], L['w'], L['h']
@@ -124,7 +130,7 @@ def scene(i, fmt):
         rows = math.ceil(10 / per)
         block = rows * 76
         ra = y0 + H * .06
-        rb = y0 + H * .06 + block + (H * .30 if wide else H * .26)
+        rb = y0 + H * .06 + block + (H * .36 if wide else H * .26)
         note(s, 'today', cx, ra - 12, 'today: 10 coins buy 10 loaves', .02, .12, 'State the starting purchasing power.', size=32)
         coins(s, 'c1', rx, ra + 20, 10, .06, .20, 'Ten coins today.', per_row=per, r=20)
         goods(s, 'g1', 'loaf', rx + cw + gap, ra + 20, 10, .18, .34, 'Ten coins buy ten loaves today.', per_row=per, size=62)
@@ -141,12 +147,12 @@ def scene(i, fmt):
         note(s, 'pct', cx - W * .01, y0 + H * .62, '+3%', .56, .66, 'Name the rate of change.', size=46, color=CORAL)
         note(s, 'eg', cx, y0 + H * .88, 'example numbers, not data', .76, .88, 'Flag that the numbers are invented.', size=30)
     elif i == 4:
-        info = bars(s, 'ch', x0, y0, W, H * .78, [('bread', 8, CORAL, '+8%'), ('milk', 3, BLUE, '+3%'), ('rent', 3, BLUE, '+3%'), ('fuel', -2, GREEN, '-2%')],
+        info = bars(s, 'ch', x0 + W * .05, y0, W * .9, H * .72, [('bread', 8, CORAL, '+8%'), ('milk', 3, BLUE, '+3%'), ('rent', 3, BLUE, '+3%'), ('fuel', -2, GREEN, '-2%')],
                     .02, .72, 'Each item\'s price changes by a different amount.')
         level = info['bars'][1]['top']
-        s.stroke('avg', f'M{x0} {level}H{x0 + W}', .70, .84, 'The average of all four changes is one number.', color=CORAL, width=6)
-        note(s, 'avg-note', x0 + W * .90, level - 16, 'average: +3%', .82, .93, 'Name the average.', size=36, color=CORAL)
-        note(s, 'eq', cx, y0 + H * 1.07, 'example numbers: every item counts equally', .86, .98, 'Say how this example weights items.', size=28)
+        s.stroke('avg', f'M{x0 + W * .05} {level}H{x0 + W * .95}', .70, .84, 'The average of all four changes is one number.', color=CORAL, width=6)
+        note(s, 'avg-note', x0 + W * .86, level - 16, 'average: +3%', .82, .93, 'Name the average.', size=30, color=CORAL)
+        note(s, 'eq', cx, y0 + H * .96, 'example numbers: every item counts equally', .86, .98, 'Say how this example weights items.', size=28)
     elif i == 5:
         info = bars(s, 'ix', x0 + W * .15, y0, W * .7, H * .74, [('starting basket', 100, BLUE, '100'), ('same basket, later', 107, CORAL, '107')],
                     .02, .62, 'An index sets the starting basket to 100 and prices it again.', vmin=0, vmax=120)
@@ -195,7 +201,7 @@ def scene(i, fmt):
     elif i == 9:
         series = [{'label': 'prices +3%', 'color': CORAL, 'points': [(k, round(100 * 1.03 ** k, 2)) for k in range(11)]},
                   {'label': 'pay +2%', 'color': BLUE, 'points': [(k, round(100 * 1.02 ** k, 2)) for k in range(11)]}]
-        ends = line_chart(s, 'pp', x0, y0, W, H * .72, series, .02, .72, 'Prices and pay both rise, but not equally.', 0, 10, 95, 140,
+        ends = line_chart(s, 'pp', x0 + W * .08, y0, W * .84, H * .72, series, .02, .72, 'Prices and pay both rise, but not equally.', 0, 10, 95, 140,
                           x_ticks=[(0, 'start'), (5, '5 years'), (10, '10 years')])
         pr, pa = ends
         s.stroke('gap', f'M{pr["x"] + 14} {pr["y"]}V{pa["y"]}', .72, .82, 'The gap between the two lines is lost buying power.', color=INK, width=6)
@@ -222,8 +228,20 @@ def scene(i, fmt):
                 arrow(s, f'r{k}', px(prev) + 80, py(prev) - 26, px(k) - 80, py(k) + 26, a - .06, a + .02, 'Each step is a higher price for the same basket.', color=INK, head=20)
             prev = k
         note(s, 'end', cx, y0 + H * .98, 'the same basket, a shrinking coin', .84, .97, 'Close on the opening question\'s answer.', size=38, color=CORAL)
+    charts.ambient(s, seconds or durations()[i])
+    charts.fit(s)
     charts.tween_budget(s)
     return s
+
+
+def camera(sid, start, dur, i, portrait):
+    """Scene-level motion that never stops: a quick slide-in, then a slow push-in or drift to the cut.
+    The caption sits outside .stage, so only the picture moves."""
+    dx = (1 if i % 2 == 0 else -1) * (60 if portrait else 90)
+    drift = (1 if i % 2 else -1) * (14 if portrait else 24)
+    return [f'tl.set("#{sid} .stage",{{scale:1,x:0,y:0,transformOrigin:"50% 50%"}},{start:.3f});',
+            f'tl.fromTo("#{sid} svg",{{opacity:0,x:{dx}}},{{opacity:1,x:0,duration:.4,ease:"power2.out",immediateRender:false}},{start:.3f});',
+            f'tl.to("#{sid} .stage",{{scale:{1.07 if i % 3 else 1.05},x:{drift},y:{-drift // 2},duration:{dur:.3f},ease:"none",immediateRender:false}},{start:.3f});']
 
 
 def build(out, gsap, formats=('youtube', 'tiktok')):
@@ -237,23 +255,24 @@ def build(out, gsap, formats=('youtube', 'tiktok')):
         shutil.copyfile(gsap, root / 'gsap.min.js')
         parts, anim, shots = [], [], []
         for i, beat in enumerate(SUMMARY['beats']):
-            s = scene(i, fmt)
+            s = scene(i, fmt, dur[i])
             sid = f's{i}'
             graph = s.write(root, sid, 'Blank paper', 'Chart and objects drawn for this sentence', beat['narration'])
             svg, assets = materialize(graph, root, s.w, s.h, sid)
-            parts.append(f'<section id="{sid}" class="scene">{svg}<div class="caption">{html.escape(beat["narration"])}</div></section>')
+            parts.append(f'<section id="{sid}" class="scene"><div class="stage">{svg}</div><div class="caption">{html.escape(beat["narration"])}</div></section>')
             end = starts[i] + dur[i]
             anim += [f'tl.set("#{sid}",{{opacity:1}},{starts[i]:.3f});', f'tl.set("#{sid}",{{opacity:0}},{end:.3f});']
+            anim += camera(sid, starts[i], dur[i], i, s.p)
             anim += compile_motion(s.motions, sid, starts[i], dur[i], [svg])
             shots.append({'id': sid, 'start': round(starts[i], 3), 'duration': round(dur[i], 3), 'tweens': len(s.motions), 'assets': assets})
         w, h = s.w, s.h
-        css = (f'html,body{{margin:0}}.scene{{position:absolute;inset:0;opacity:0}}svg{{width:{w}px;height:{h}px}}'
+        css = (f'html,body{{margin:0}}.scene{{position:absolute;inset:0;opacity:0}}.stage{{position:absolute;inset:0}}svg{{width:{w}px;height:{h}px}}'
                f'.caption{{position:absolute;bottom:{220 if s.p else 70}px;left:12%;width:76%;font:600 {40 if s.p else 42}px/1.35 "DejaVu Sans",sans-serif;text-align:center}}'
                + caption_css('paper-ink'))
         doc = (f'<!doctype html><html lang="{LANG}"><meta charset="utf-8"><script src="gsap.min.js"></script><style>{css}</style><body>{"".join(parts)}'
                f'<script>const tl=gsap.timeline({{paused:true}});{"".join(anim)}window.__timelines={{trending:tl}};</script></body></html>')
         (root / 'index.html').write_text(doc, encoding='utf-8')
-        (root / 'proof.json').write_text(json.dumps({'status': 'silent-trial-estimated-timing-not-production', 'language': LANG, 'width': w, 'height': h,
+        (root / 'proof.json').write_text(json.dumps({'status': 'measured-voice-timing' if TIMING else 'silent-trial-estimated-timing-not-production', 'language': LANG, 'width': w, 'height': h,
                                                      'duration': round(total, 2), 'shots': shots}, ensure_ascii=False, indent=2), encoding='utf-8')
         records.append({'format': fmt, 'width': w, 'height': h, 'duration': round(total, 2)})
     (out / 'index.json').write_text(json.dumps(records, indent=2), encoding='utf-8')
@@ -264,10 +283,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--gsap', type=Path, required=True)
+    parser.add_argument('--timing', type=Path, help='timing.json from voice.py: scene lengths follow the measured voice')
     parser.add_argument('--lang', choices=('en', 'vi'), default='en')
     parser.add_argument('--formats', nargs='+', choices=('youtube', 'tiktok'),
                         help='default: both for en, tiktok only for vi (the Vietnamese edition is published on TikTok)')
     args = parser.parse_args()
     set_language(args.lang)
+    if args.timing:
+        TIMING = json.loads(args.timing.read_text(encoding='utf-8'))
     args.out.mkdir(parents=True, exist_ok=True)
     print(json.dumps(build(args.out, args.gsap, tuple(args.formats or (('tiktok',) if args.lang == 'vi' else ('youtube', 'tiktok')))), indent=1))

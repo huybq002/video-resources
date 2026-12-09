@@ -40,10 +40,15 @@ def _window(start, end, i, n, overlap=.35):
     return a, min(end, a + length)
 
 
-def _appear(s, name, body, start, end, reason, grow_from=None):
-    """Group the shape under one class and fade it in; grow_from=(x, y) also scales it up from that point on Y."""
+def _appear(s, name, body, start, end, reason, grow_from=None, idle=None):
+    """Group the shape under one class and fade it in; grow_from=(x, y) also scales it up from that point on Y.
+    idle: optional ambient motion once visible (see ambient())."""
     s._name(name)
     s.action += group(body, name)
+    if idle is not None:
+        if not hasattr(s, '_live'):
+            s._live = []
+        s._live.append((name, idle, end))
     if grow_from is None:
         s.move(name, {'opacity': 0}, {'opacity': 1}, start, end, why=reason, ease='sine.out')
     else:
@@ -60,17 +65,76 @@ def tween_budget(s, limit=MAX_TWEENS):
     return len(s.motions)
 
 
-def layout(s):
-    """Chart box (x, y, w, h) clear of the heading above and the bottom caption, per aspect ratio."""
+# The chart is designed in a smaller "design space" and enlarged by K about the middle of its real box, so
+# every stroke, label and object grows together and the picture fills the frame instead of floating in it.
+K_PORTRAIT, K_LANDSCAPE = 1.3, 1.2
+
+
+def scale(s):
+    return K_PORTRAIT if s.p else K_LANDSCAPE
+
+
+def real_box(s):
+    """The area the finished picture may occupy on screen: below the heading, above the bottom caption."""
     w, h = s.w, s.h
     if s.p:
-        return {'x': w * .12, 'y': h * .30, 'w': w * .74, 'h': h * .36}
-    return {'x': w * .16, 'y': h * .30, 'w': w * .68, 'h': h * .46}
+        return {'x': w * .05, 'y': h * .25, 'w': w * .90, 'h': h * .47}
+    return {'x': w * .08, 'y': h * .22, 'w': w * .84, 'h': h * .54}
+
+
+def layout(s):
+    """Chart box (x, y, w, h) in design space: real_box(s) shrunk by scale(s) about its centre. Call fit(s) last."""
+    r, k = real_box(s), scale(s)
+    cx, cy = r['x'] + r['w'] / 2, r['y'] + r['h'] / 2
+    return {'x': cx - r['w'] / 2 / k, 'y': cy - r['h'] / 2 / k, 'w': r['w'] / k, 'h': r['h'] / k, 'k': k, 'cx': cx, 'cy': cy}
+
+
+def fit(s):
+    """Enlarge everything drawn so far by scale(s) about the box centre. Call once, after the scene is complete."""
+    L = layout(s)
+    s.action = f'<g transform="translate({L["cx"]:.2f} {L["cy"]:.2f}) scale({L["k"]}) translate({-L["cx"]:.2f} {-L["cy"]:.2f})">{s.action}</g>'
+
+
+def _idle_states(idle):
+    """idle: ('y', -9) bob, ('scale', 1.07) pulse, or {'x': dx, 'y': dy} slide. Returns (base, away)."""
+    if isinstance(idle, dict):
+        return {k: 0 for k in idle}, dict(idle)
+    prop, amp = idle
+    return ({prop: 1} if prop == 'scale' else {prop: 0}), {prop: amp}
+
+
+def ambient(s, seconds, period=2.8):
+    """Keep every object that asked for idle motion moving, gently, from its reveal to the end of the scene,
+    so the picture never sits still while the sentence is spoken. Segments are dealt round-robin so the
+    tween budget is shared; the scene never goes over MAX_TWEENS."""
+    if seconds <= 0:
+        raise ValueError('ambient needs the scene length in seconds')
+    seg = max(period / 2, .8) / seconds
+    queues = []
+    for n, (name, idle, appears) in enumerate(getattr(s, '_live', [])):
+        base, away = _idle_states(idle)
+        t0 = min(.97, appears + (n % 4) * .25 * seg)
+        queue, j = [], 0
+        while t0 < .97:
+            a, b = t0, min(1.0, t0 + seg)
+            frm, to = (base, away) if j % 2 == 0 else (away, base)
+            queue.append((name, a, b, frm, to))
+            t0, j = b, j + 1
+        queues.append(queue)
+    room = MAX_TWEENS - len(s.motions)
+    while room > 0 and any(queues):
+        for queue in queues:
+            if queue and room > 0:
+                name, a, b, frm, to = queue.pop(0)
+                s.move(name, frm, to, a, b, why='Idle motion keeps the drawn object alive while the sentence is spoken.', ease='sine.inOut')
+                room -= 1
+    return len(s.motions)
 
 
 def note(s, name, x, y, text, start, end, reason, size=32, color=INK, width=None):
     """A centred handwritten label that fades in. Cost: 1 tween."""
-    _appear(s, name, label(x, y, text, size, col=color, width=width or s.w * .6), start, end, reason)
+    _appear(s, name, label(x, y, text, size, col=color, width=width or s.w * .6), start, end, reason,
+            idle=('scale', 1.06) if color == CORAL else None)
 
 
 def arrow(s, name, x1, y1, x2, y2, start, end, reason, color=INK, width=6, head=24):
@@ -86,6 +150,9 @@ def arrow(s, name, x1, y1, x2, y2, start, end, reason, color=INK, width=6, head=
     (ax, ay), (bx, by) = wing(1), wing(-1)
     s.stroke(name, f'M{x1:.2f} {y1:.2f}L{x2:.2f} {y2:.2f}M{ax:.2f} {ay:.2f}L{x2:.2f} {y2:.2f}L{bx:.2f} {by:.2f}',
              start, end, reason, color=color, width=width)
+    if not hasattr(s, '_live'):
+        s._live = []
+    s._live.append((name, {'x': round(ux * 12, 2), 'y': round(uy * 12, 2)}, end))
 
 
 def coins(s, name, x, y, n, start, end, reason, per_row=10, r=24, groups=1):
@@ -103,7 +170,7 @@ def coins(s, name, x, y, n, start, end, reason, per_row=10, r=24, groups=1):
         bodies[min(groups - 1, k // per_group)] += coin
     for g, body in enumerate(bodies):
         a, b = _window(start, end, g, groups)
-        _appear(s, f'{name}-{g}' if groups > 1 else name, body, a, b, reason)
+        _appear(s, f'{name}-{g}' if groups > 1 else name, body, a, b, reason, idle=('y', -8))
     rows = math.ceil(n / per_row)
     return {'x': x, 'y': y, 'w': min(n, per_row) * (2 * r + 8) - 8, 'h': rows * (2 * r + 8) - 8}
 
@@ -157,7 +224,7 @@ def goods(s, name, kind, x, y, n, start, end, reason, ghost=0, per_row=10, size=
     span_end = end if not ghosts else start + (end - start) * .8
     for g, body in enumerate(bodies):
         a, b = _window(start, span_end, g, groups)
-        _appear(s, f'{name}-{g}' if groups > 1 else name, body, a, b, reason)
+        _appear(s, f'{name}-{g}' if groups > 1 else name, body, a, b, reason, idle=('y', -8))
     if ghosts:
         _appear(s, f'{name}-ghost', ghosts, span_end, end, reason + ' The missing slots show what is no longer bought.')
     rows = math.ceil(n / per_row)
@@ -172,7 +239,7 @@ def price_tag(s, name, x, y, text, start, end, reason, color=CORAL, size=34):
     left, top = x - tw / 2, y - th / 2
     shape = path(f'M{left} {y}L{left + 26} {top}H{left + tw}V{top + th}H{left + 26}Z', '#fffdf7', color, 5)
     shape += circle(left + 26, y, 5, color)
-    _appear(s, name, shape + label(x + 14, y + size * .32, text, size, col=INK, width=tw), start, end, reason)
+    _appear(s, name, shape + label(x + 14, y + size * .32, text, size, col=INK, width=tw), start, end, reason, idle=('y', -7))
     return tw
 
 
@@ -226,7 +293,8 @@ def bars(s, name, x, y, w, h, items, start, end, reason, vmin=None, vmax=None, a
     cat_y = max([y + h + 46] + [b['bottom'] + 38 + 52 for b in found if b['value'] < 0])
     cats = ''.join(label(b['cx'], cat_y, b['text'], 28, col=INK, width=w / n * .95) for b in found)
     late = end - (end - start) * .2
-    _appear(s, f'{name}-values', vals, late, end - (end - start) * .08, reason + ' Values are read after the bars have grown.')
+    _appear(s, f'{name}-values', vals, late, end - (end - start) * .08, reason + ' Values are read after the bars have grown.',
+            idle=('scale', 1.06))
     _appear(s, f'{name}-cats', cats, late, end, reason + ' Category names label the bars.')
     return {'zero_y': zero, 'bars': found, 'category_y': cat_y}
 
@@ -260,7 +328,8 @@ def line_chart(s, name, x, y, w, h, series, start, end, reason, xmin, xmax, ymin
             tail += label(min(ex, x + w - 40), ey - 24, sr['label'], 30, col=sr.get('color', INK), width=w * .4)
     late = end - (end - start) * .15
     if tail:
-        _appear(s, f'{name}-ends', tail, late, end, reason + ' Series names appear once the lines are complete.')
+        _appear(s, f'{name}-ends', tail, late, end, reason + ' Series names appear once the lines are complete.',
+            idle=('scale', 1.05))
     if x_ticks:
         ticks = ''.join(label(xm(v), y + h + 44, t, 26, col=INK, width=120) for v, t in x_ticks)
         _appear(s, f'{name}-ticks', ticks, late, end, reason + ' Tick labels show the time scale.')

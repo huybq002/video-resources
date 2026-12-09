@@ -66,6 +66,30 @@ class ChartHelperTests(unittest.TestCase):
             self.assertGreater(box['y'], s.h * .25)
             self.assertLess(box['y'] + box['h'] + 70, s.h - caption_bottom - 100)
 
+    def test_picture_fills_the_frame_but_not_the_caption(self):
+        for fmt, min_fill_w in (('youtube', .8), ('tiktok', .88)):
+            s = WhiteboardStage(fmt, 'Fill')
+            box, real = charts.layout(s), charts.real_box(s)
+            self.assertGreaterEqual(real['w'], s.w * min_fill_w)
+            self.assertAlmostEqual(box['w'] * box['k'], real['w'])
+            charts.fit(s)
+            self.assertIn(f'scale({box["k"]})', s.action)
+            self.assertLess(real['y'] + real['h'], s.h * (.76 if fmt == 'youtube' else .72) + 1)
+
+    def test_ambient_motion_continues_after_reveal_within_budget(self):
+        s = WhiteboardStage('tiktok', 'Alive')
+        charts.coins(s, 'c', 100, 400, 10, .05, .3, 'Coins appear.')
+        charts.arrow(s, 'a', 100, 800, 400, 800, .3, .5, 'Arrow.')
+        before = len(s.motions)
+        charts.ambient(s, 8.0)
+        idle = s.motions[before:]
+        self.assertGreater(len(idle), 4)
+        self.assertLessEqual(len(s.motions), charts.MAX_TWEENS)
+        self.assertGreaterEqual(min(m['start'] for m in idle), .3)
+        self.assertGreater(max(m['end'] for m in idle), .9)
+        with self.assertRaises(ValueError):
+            charts.ambient(s, 0)
+
     def test_ghost_goods_are_a_separate_faint_group(self):
         s = WhiteboardStage('youtube', 'Ghosts')
         charts.goods(s, 'g', 'loaf', 100, 400, 10, .1, .6, 'Money now buys fewer loaves.', ghost=3)
