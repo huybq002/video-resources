@@ -1,0 +1,108 @@
+{
+  "genre": "explainer",
+  "content_id": "cosmic-web-2026-12-08",
+  "language": "vi",
+  "title": "Mạng lưới vũ trụ — Ai đã đan những sợi thiên hà?",
+  "caption": "Giải thích có nguồn; sơ đồ nguyên bản, không phải bản đồ đo đạc; giọng AI.",
+  "sources": [
+    "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+    "https://www.illustris-project.org/about/",
+    "https://science.nasa.gov/mission/wmap/",
+    "https://www.desi.lbl.gov/mapping-the-universe/",
+    "https://www.desi.lbl.gov/redshifts-and-distance/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain the origin of the web and how redshift surveys and models test its existence.",
+    "resolution": "Gravity amplifies primordial density differences amid expansion; galaxies trace only part of the matter web. Maps are observational evidence, simulations are tests and voids are underdense rather than empty.",
+    "voice_direction": "One lucid, curious science narrator, punctuation-led pauses; no invented emotional voice tags."
+  },
+  "beats": [
+    {
+      "narration": "Nếu mỗi chấm sáng là một thiên hà, vì sao bức tranh lớn lại giống một mạng nhện, với những khoảng trống mênh mông?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Ở quy mô hàng trăm triệu năm ánh sáng, thiên hà không phân bố đều. Chúng tập trung thành những dải dài, những mảng và những nút giao đông đúc.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đó là mạng lưới vũ trụ. Từ siêu sợi gợi hình ảnh rất mạnh, nhưng các sợi này không phải dây rắn nối những thiên hà lại với nhau.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Muốn hiểu chúng xuất hiện thế nào, hãy trở về vũ trụ sơ khai. Khi ấy vật chất gần như đồng đều, nhưng vẫn có những chênh lệch mật độ rất nhỏ.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Một vùng hơi đặc hơn có lực hút hấp dẫn mạnh hơn. Vật chất xung quanh dần chuyển về đó, khiến vùng ấy càng đậm đặc và tiếp tục hút thêm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Quá trình ấy diễn ra trong một vũ trụ đang giãn nở. Vật chất vẫn có thể gom lại ở một số nơi, dù khoảng cách trên quy mô lớn đang tăng.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Vật chất không chỉ dồn về những quả cầu riêng lẻ. Hấp dẫn trong phân bố ba chiều không đều tạo ra cả những mảng, những sợi và những nút đậm đặc.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Trong mô hình vũ trụ học hiện nay, vật chất tối chiếm phần lớn khối lượng vật chất. Nó tạo nên một bộ khung hấp dẫn mà khí thông thường cũng chịu ảnh hưởng.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Khí có thể nguội đi, tập trung và tạo sao trong các quầng vật chất. Những thiên hà sáng vì vậy đánh dấu một phần cấu trúc rộng hơn, chứ không phải toàn bộ vật chất.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vậy mạng lưới không được đan từ bên ngoài. Nó lớn dần qua hàng tỷ năm, khi hấp dẫn khuếch đại những chênh lệch ban đầu trong vũ trụ giãn nở.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Làm sao biết mạng lưới vũ trụ không chỉ là hình đẹp do máy tính vẽ? Ta cần biết các thiên hà nằm ở đâu trong không gian.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Một ảnh bầu trời chỉ cho thấy hướng nhìn. Hai thiên hà trông sát nhau vẫn có thể cách nhau rất xa theo chiều sâu.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Những khảo sát như DESI đo phổ ánh sáng. Độ dịch đỏ, kết hợp với mô hình vũ trụ học, giúp suy ra khoảng cách và dựng bản đồ ba chiều.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Trên các bản đồ ấy xuất hiện những vùng đông thiên hà xen với khoảng trống lớn. Còn mô phỏng kiểm tra xem các định luật và điều kiện ban đầu có tạo ra cấu trúc tương tự không.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Những sợi phát sáng liên tục trong hình minh họa thường biểu diễn mật độ vật chất. Mắt người không thể nhìn thấy cả mạng như những dây đèn giữa trời.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Khoảng trống vũ trụ cũng không rỗng tuyệt đối. Chúng có ít thiên hà và ít vật chất hơn trung bình, nhưng vẫn có thể chứa khí và những thiên hà thưa thớt.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Ở các nút giao, những cụm thiên hà có thể hình thành. Tuy vậy, không phải mọi siêu cấu trúc được đặt tên đều là một khối đang bị hấp dẫn giữ chặt.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Hình bọt xà phòng là một phép so sánh hữu ích: vùng đông vật chất bao quanh vùng thưa. Nó không có nghĩa vũ trụ chứa những màng bong bóng rắn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Các sơ đồ ở đây đã phóng đại kích thước thiên hà và độ tương phản để dễ thấy. Chúng không phải ảnh chụp, bản đồ đo đạc hay mô phỏng số chính xác.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Từ một chênh lệch rất nhỏ đến một cấu trúc khổng lồ: mạng lưới vũ trụ là dấu vết của hấp dẫn tác động suốt lịch sử, còn những chấm sáng chỉ hé lộ một phần bức tranh.",
+      "pause_after_ms": 380
+    }
+  ]
+}

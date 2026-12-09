@@ -1,0 +1,59 @@
+{
+  "genre": "explainer",
+  "content_id": "derinkuyu-2026-12-09",
+  "language": "en",
+  "title": "Derinkuyu — Survival Beneath the Rock",
+  "caption": "AI narration; original illustrative architectural diagrams, not surveyed plans or historical footage. Rediscovery anecdote and total capacity not independently established.",
+  "sources": [
+    "https://www.kulturportali.gov.tr/turkiye/nevsehir/gezilecekyer/derinkuyu-yeralti-sehri"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "A refuge needs coordinated air, water, provisions, spaces and defensive passages.",
+    "resolution": "The carved spaces demonstrate an organised refuge; popular figures and rediscovery details remain distinguished from verified source evidence."
+  },
+  "beats": [
+    {
+      "narration": "Beyond a cellar wall lies an underground network. The story of its rediscovery in 1963 made Derinkuyu famous. But how could people live and shelter beneath the ground?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "First, forget the image of an eighteen-storey building buried underground. These are rooms cut into rock, linked by passages, stairs and tunnels sometimes only wide enough for one person.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Eighteen levels and twenty thousand people are widely repeated figures. They should not be treated as a counted population. The Turkish Culture Portal describes an eight-level city, only part of which can be visited.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Rooms alone cannot sustain life underground. Ventilation shafts connect the spaces below with the surface, allowing air exchange. A completely sealed refuge could not sustain a community.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Water and food had to be available too. The official account records wells, storerooms and wine-making spaces. These supported prolonged shelter, rather than merely connecting empty caves.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Religious and communal spaces reveal organised life: churches, meeting rooms and a missionary school are documented. The chambers did not all serve the same purpose.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Narrow passages could also be blocked by large circular stones. In this schematic, a door rolls from its side recess to block the passage. Closing a tunnel is different from sealing every air shaft.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "The remarkable feature is how the parts work together: routes, air, water, stores and communal spaces. A refuge must protect people while maintaining the necessities of life.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "The wall-breaking story makes a compelling opening, but the official source used here does not confirm those details. The firmer evidence is the work of turning rock into an organised refuge, rather than the magic of a secret city.",
+      "pause_after_ms": 300
+    }
+  ]
+}

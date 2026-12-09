@@ -1,0 +1,68 @@
+{
+  "genre": "explainer",
+  "content_id": "gravitational-lensing-2026-12-08",
+  "language": "vi",
+  "title": "Kính lúp vũ trụ hé lộ điều gì?",
+  "caption": "Sourced science explainer; AI narration; credited observations and original qualitative diagrams.",
+  "sources": [
+    "https://science.nasa.gov/universe/how-gravity-warps-light/",
+    "https://esahubble.org/wordbank/gravitational-lensing/",
+    "https://esawebb.org/images/weic2209a/",
+    "https://esahubble.org/images/potw2050a/",
+    "https://esahubble.org/news/heic1525/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve apparent arcs and multiple images, then reveal their use and measurement limits.",
+    "resolution": "Foreground mass curves the paths of background light; image geometry depends on alignment and mass distribution. Magnification and distortions expose distant sources and constrain inferred mass, without glass or physical galaxy copies.",
+    "voice_direction": "One curious lucid narrator; questions breathe, mechanisms clear, resolved closing. Wording and measured PCM pauses, no unsupported emotion tags."
+  },
+  "beats": [
+    {
+      "narration": "Nếu cụm thiên hà là kính lúp tự nhiên, nó giúp ta thấy gì? Hãy trở lại ảnh của Webb: những cung mảnh có thể hé lộ chi tiết của các thiên hà rất xa.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Thấu kính có thể làm hình ảnh chiếm diện tích biểu kiến lớn hơn và tăng tổng lượng ánh sáng ta nhận từ nguồn. Nó không tự tạo thêm năng lượng cho thiên hà.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Nhờ đó, kính thiên văn có thể nghiên cứu những nguồn vốn quá mờ hoặc quá nhỏ để phân biệt. Nhưng độ phóng đại không đồng đều, và ảnh thường bị méo.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Làm sao biết hai cung là ảnh của cùng một nguồn? Nhà thiên văn đối chiếu màu, phổ ánh sáng, cấu trúc và mô hình thấu kính; trông giống nhau thôi chưa đủ.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Các đường đi cũng không nhất thiết có cùng thời gian truyền. Nếu nguồn thay đổi độ sáng, biến đổi có thể xuất hiện ở những ảnh khác nhau vào những thời điểm khác nhau.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Thấu kính còn là cách cân khối lượng. Từ vị trí và mức biến dạng của nhiều ảnh, các nhà nghiên cứu ràng buộc mô hình khối lượng của cụm phía trước.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Khối lượng suy ra gồm cả vật chất phát sáng lẫn vật chất tối. Tuy nhiên, bản đồ ấy là kết quả suy luận có giả định và sai số, không phải ảnh chụp trực tiếp vật chất tối.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Không phải mọi thấu kính đều tạo ra vòng nổi bật. Thấu kính yếu chỉ làm lệch hình dạng rất ít; người ta cần thống kê nhiều thiên hà để tách tín hiệu khỏi hình dạng vốn có.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Ảnh thiên văn ở đây ghép nhiều dải quan sát thành màu để ta nhìn được cấu trúc. Còn sơ đồ đã phóng đại góc và khoảng cách; đừng đọc chúng như tỷ lệ thật.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vũ trụ không đặt một tấm kính trước thiên hà. Khối lượng uốn đường ánh sáng, khiến một nguồn xa hiện thành cung, vòng hoặc nhiều ảnh, đồng thời mở thêm một cửa sổ để đo vũ trụ.",
+      "pause_after_ms": 380
+    }
+  ]
+}

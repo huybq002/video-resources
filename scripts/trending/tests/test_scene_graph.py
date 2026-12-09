@@ -9,6 +9,26 @@ from test_compose import fixture
 import compose
 
 class SceneGraphTests(unittest.TestCase):
+ def test_picture_viewport_is_unfilled_and_outside_camera_world(self):
+  import xml.etree.ElementTree as ET
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp);_,g=self.setup_graph(root)
+   plain,_=materialize(g,root,1920,1080,'plain')
+   self.assertNotIn('clipPath',plain)
+   g['picture_viewport']=[0,160,1920,570]
+   svg,_=materialize(g,root,1920,1080,'shot')
+   doc=ET.fromstring(svg);ns={'s':'http://www.w3.org/2000/svg'}
+   clip=doc.find('s:defs/s:clipPath',ns)
+   self.assertEqual(clip.get('id'),'shot-picture-viewport')
+   self.assertEqual(clip[0].attrib,{'x':'0','y':'160','width':'1920','height':'570'})
+   parent=next(el for el in doc if el.get('clip-path'))
+   self.assertEqual(parent.get('clip-path'),'url(#shot-picture-viewport)')
+   self.assertEqual(parent[0].get('class'),'stage-world')
+   # Overlays are siblings outside both the camera and the clipping group.
+   self.assertTrue(any(el.get('class')=='layer-heading' for el in doc))
+   for bounds in ([0,0,1921,10],[0,-1,10,10],[0,0,0,10],[0,0,float('nan'),1]):
+    g['picture_viewport']=bounds
+    with self.assertRaisesRegex(ValueError,'viewport'):materialize(g,root,1920,1080,'bad')
  def test_embedded_actor_requires_explicit_binding_and_real_scoped_geometry(self):
   from direction import validate_direction
   from compose import EMOTIONS,POSES

@@ -19,10 +19,10 @@ Hãy thực hiện công việc, không chỉ trả về kế hoạch hoặc k�
 Câu hỏi trung tâm cần trả lời: [nếu chưa có, tự đề xuất trong brief]
 Thể loại: [giải thích khoa học / giải mã bí ẩn / tâm lý hành vi / sách-kể chuyện / khác]
 Người xem mục tiêu: [mặc định người trưởng thành phổ thông, không cần kiến thức chuyên ngành]
-Ngôn ngữ và bản xuất: [mặc định đủ 6 video: VI + EN, mỗi ngôn ngữ gồm 1 master 16:9 và 2 phần 9:16 dựng riêng]
+Ngôn ngữ và bản xuất: [mặc định đủ 4 video: VI + EN, mỗi ngôn ngữ gồm 1 bản đầy đủ 16:9 và 1 bản đầy đủ 9:16 dựng native, không chia phần]
 Thời lượng: [theo lượng nội dung cần truyền tải, không kéo dài cho đủ phút]
 Phong cách hình ảnh/tham khảo: [nếu có; học ngữ pháp kể bằng hình, không chép tài sản]
-Nhạc: [mặc định piano nguyên bản, tiết chế, hợp diễn biến]
+Nhạc: [tạo nhạc nền nguyên bản riêng cho mỗi video/chủ đề đang thực hiện; chọn thể loại, nhạc cụ và nhịp phù hợp nội dung, không mặc định piano]
 Điều phải giữ / phải tránh: [nếu có]
 Tài nguyên/âm thanh đã được duyệt cần giữ: [nếu có]
 Thư mục đầu ra: [chọn ID riêng cho tập này]
@@ -85,9 +85,9 @@ Ba lượt biên tập trước TTS:
 
 Ghi các câu/beat bị loại và nội dung đã thay. Không tự cho ba điểm số “xuất sắc” rồi coi như duyệt.
 
-VI/EN được viết tự nhiên theo ngôn ngữ, giữ cùng cơ chế và mức độ chắc chắn; đo thời lượng riêng. Master đủ nội dung, không ép vào mục tiêu 8–12 phút cũ. Chia 9:16 theo các ranh giới kể chuyện có hook, ngữ cảnh và câu trả lời riêng. Nếu giới hạn phần ngắn xung đột với nội dung, sửa cấu trúc trước khi chốt tiếng; đừng cắt ngang kết luận hoặc tăng tốc giọng.
+VI/EN được viết tự nhiên theo ngôn ngữ, giữ cùng cơ chế và mức độ chắc chắn; đo thời lượng riêng. Nội dung đầy đủ, không ép vào mục tiêu 8–12 phút cũ. Bản dọc giữ trọn câu chuyện/lời giải như bản ngang cùng ngôn ngữ, không chia thành phần ngắn hoặc cắt ngang kết luận.
 
-Mặc định bàn giao đúng 6 video: mỗi ngôn ngữ VI/EN có một master ngang và hai phần dọc. Mỗi phần dọc nằm trong 30–180 giây; lập cấu trúc nội dung và đo riêng từng ngôn ngữ để chia thành hai phần có nghĩa, phủ đủ lời kể của master. Không bỏ nội dung hoặc tăng tốc giọng để ép đủ hai phần. Nếu nội dung không thể đáp ứng đồng thời số phần và giới hạn thời lượng, báo rõ xung đột trước khi chốt tiếng để người dùng quyết định điều chỉnh. Chỉ thay số bản/ngôn ngữ khi người dùng yêu cầu rõ; không tự giảm thành hai video hoặc tăng thành tám video.
+Mặc định bàn giao đúng 4 video: VI/EN, mỗi ngôn ngữ có một bản ngang và một bản dọc đầy đủ. Thời lượng theo nội dung và lời kể đo được; không áp giới hạn 30–180 giây của phần ngắn lên bản dọc đầy đủ, không lược nội dung hoặc tăng tốc giọng để ép thời lượng. Chỉ chia phần hoặc thay bộ bản xuất khi người dùng yêu cầu rõ.
 
 ## 4. LẬP BẢNG LỜI KỂ → HÌNH → HÀNH ĐỘNG
 
@@ -132,7 +132,7 @@ Chỉ dẫn mới của người dùng/cấu hình hiện hành có ưu tiên. K
 
 Prepare lời kể thật, xem `voice.json`, `timeline.json` và thời lượng đo được. Không thay TTS lỗi bằng WAV im lặng, fixture, dry-run hoặc âm thanh tăng tốc. Chốt hash lời kể khi nội dung đã đạt. Các lần sửa hình phải giữ nguyên lời kể đã chốt, trừ khi phát hiện cần sửa nội dung; khi đó ghi rõ và làm mới mọi đầu ra phụ thuộc.
 
-Master 1920×1080; phần dọc 1080×1920, dựng vị trí, tỷ lệ, chữ và sơ đồ riêng. Không crop bản ngang hoàn chỉnh rồi gọi là bản dọc native. Dùng đoạn PCM đúng từ master cho mỗi phần, retime cue theo chỉ số beat cục bộ và kiểm tra ranh giới. Một ngôn ngữ không được dùng timeline ngôn ngữ kia.
+Bản ngang 1920×1080; bản dọc đầy đủ 1080×1920, dựng vị trí, tỷ lệ, chữ và sơ đồ riêng. Không crop bản ngang hoàn chỉnh rồi gọi là bản dọc native. Hai tỷ lệ cùng ngôn ngữ dùng toàn bộ cùng lời kể PCM và timeline, giữ đủ beat, khoảng nghỉ và phần kết; kiểm tra PCM trùng khớp. Một ngôn ngữ không được dùng timeline ngôn ngữ kia. Chỉ dùng split-narration/excerpt khi người dùng yêu cầu chia phần.
 
 Phụ đề lời kể ở dưới bằng `caption_layout.py`; kiểm tra hai dòng, tương phản, tốc độ đọc và khoảng an toàn. Chữ trong cảnh vẫn phải theo vùng an toàn thông thường. Không đốt nhãn công cụ/AI, footer sản xuất hoặc bộ đếm beat lên hình; disclosure nằm ở mô tả đăng.
 
@@ -162,7 +162,13 @@ python3 scripts/books/delivery.py --project <project> --check
 
 Đây là ví dụ: đọc `--help`/mã khi cần để dùng đúng phiên bản; không chép một cờ không tồn tại. Episode có thể cần composer riêng. Không gọi batch verifier khi chưa có cấu trúc plan/staging mà nó yêu cầu. Chọn verifier tương ứng và bổ sung kiểm tra độc lập còn thiếu, không thay gate bằng một báo cáo do mình viết.
 
-Nếu dùng piano riêng, áp dụng sau bước có thể khôi phục nhạc mặc định. Dùng giai điệu mới theo diễn biến, nhạc thấp hơn giọng, kiểm tra peak/ducking và giấy phép nhạc cụ. Sau remux phải làm mới delivery, hash và review gắn với file cuối; xác minh video stream không đổi và lời kể không bị thay ngoài ý muốn.
+### Nhạc nền riêng phù hợp từng video
+
+Mỗi video/chủ đề mới phải được tạo thêm nhạc nền nguyên bản riêng cho nội dung đang thực hiện. Trước khi tạo, ghi brief nhạc: sắc thái, nhạc cụ/âm sắc, nhịp độ hoặc không nhịp, điểm vào/ra, khoảng lặng và thay đổi theo từng cảnh/lời kể. Chọn theo nội dung thực tế; không mặc định piano, ambient hay một phong cách cố định, không tái dùng nguyên bản nhạc của tập trước rồi chỉ đổi tên hoặc giảm âm lượng. Các bản tỷ lệ/ngôn ngữ của cùng một tập có thể dùng chung chất liệu nhạc mới đó, nhưng phải bố trí cue, độ dài và chuyển đoạn theo timeline đo riêng của từng bản.
+
+Rà độ phù hợp của nhạc với chủ đề, cảm xúc, nhịp dựng và mức tập trung nghe lời kể. Ghi vấn đề cụ thể và sửa nhạc/phối/cue khi lệch; pass peak/RMS/ducking không chứng minh nhạc phù hợp. Nếu không có khả năng nghe trực tiếp, nói rõ giới hạn và xuất mẫu phối thật cùng mẫu nhạc riêng để nghe thử; không tự tuyên bố đã nghe hoặc duyệt thẩm mỹ.
+
+Áp dụng nhạc riêng sau bước render có thể khôi phục nhạc mặc định. Giữ nhạc thấp hơn giọng, kiểm tra peak/ducking, đầu/đuôi nốt và khoảng lặng; ghi nguồn gốc sáng tác, giấy phép nhạc cụ/sample nếu có. Sau remux phải làm mới delivery, hash và review gắn với file cuối; xác minh video stream không đổi và lời kể không bị thay ngoài ý muốn.
 
 Mỗi vòng sau render có bốn phần bắt buộc:
 
@@ -172,11 +178,13 @@ Mỗi vòng sau render có bốn phần bắt buộc:
 - Không khoảng đen/đóng băng ngoài chủ ý, âm thanh rỗng, clipping, thiếu phần kết hoặc cue lệch khỏi thời lượng.
 - Edit plan phủ liên tục timeline; direction receipt, asset, lời kể, ảnh review và delivery đều khớp hash hiện tại.
 - Kiểm tra layout, contrast, tốc độ đọc; sửa hoặc báo rõ cảnh báo còn lại. Không hạ ngưỡng để biến lỗi thành pass.
-- Kiểm tra chính xác PCM của từng phần và nguồn nhạc master nếu dùng excerpt.
+- Kiểm tra PCM lời kể trùng khớp giữa hai tỷ lệ cùng ngôn ngữ. Chỉ kiểm tra ranh giới excerpt khi người dùng yêu cầu chia phần.
 
 **B. Xem hình mã hóa theo trình tự**
 
 Trích từ MP4 cuối: đầu/giữa/cuối từng cảnh, trước/sau cut, các phase diễn xuất, thời điểm tiếp xúc, trạng thái vật và điểm mở/đóng kết luận. Bao phủ cả chuyển động, không chỉ khung giữa đẹp nhất. Dùng contact sheet để xem tổng thể và mở frame lớn khi khó đọc. Thực sự mở và xem tất cả mẫu đã yêu cầu; việc trích ảnh hoặc có file hash không chứng minh đã xem.
+
+Giữ frame nguồn ở độ phân giải native; chỉ thu nhỏ thumbnail trong contact sheet. Mở riêng frame native tại cuối zoom/travel và lúc vật đi gần nhãn: ảnh tổng quan nhỏ có thể che mất việc cắt đầu trang tư liệu hoặc chuyển động đè chữ. `review_direction.py` lưu frame native cho các lượt trích mới; receipt cũ không tự trở thành bằng chứng kiểm tra ở độ phân giải đầy đủ.
 
 Ở mỗi chuỗi, đối chiếu câu kể với hình và hỏi:
 
@@ -211,7 +219,7 @@ Tiếp tục vòng sửa khi còn lỗi cụ thể làm sai cơ chế, thiếu k
 
 Một bản sẵn sàng bàn giao khi:
 
-1. Câu hỏi mở đầu và các câu hỏi phát sinh quan trọng đã có lời giải/giới hạn rõ; từng phần dọc có kết thúc riêng.
+1. Câu hỏi mở đầu và các câu hỏi phát sinh quan trọng đã có lời giải/giới hạn rõ; bản dọc giữ đủ nội dung và phần kết của bản ngang cùng ngôn ngữ.
 2. Các claim chính có nguồn hỗ trợ đúng phạm vi; mô hình và hư cấu được phân biệt.
 3. Đã xem các chuỗi hình mã hóa bắt buộc; các lỗi thấy được đã sửa và xem lại, hình phù hợp đúng lời kể.
 4. Kiểm tra kỹ thuật độc lập trên toàn bộ file cuối đã qua; lời kể/excerpt/native edition/delivery/review đều khớp.
@@ -223,22 +231,20 @@ Chạy verifier cuối sau mọi thay đổi ảnh/âm thanh. Report phải dự
 
 ## 8. ĐÓNG GÓI VÀ BÀN GIAO
 
-### Export / expose: đủ 6 video
+### Export / expose: đủ 4 video
 
-Trừ khi người dùng yêu cầu bộ bản xuất khác, phải xuất và cung cấp đường dẫn truy cập riêng cho đủ sáu MP4 sau:
+Trừ khi người dùng yêu cầu bộ bản xuất khác, phải xuất và cung cấp đường dẫn truy cập riêng cho đủ bốn MP4 sau:
 
 | Bản | Ngôn ngữ | Khung hình | Nội dung |
 |---|---|---|---|
-| `vi-master` | VI | 1920×1080, 16:9 | Master đầy đủ |
-| `vi-part-01` | VI | 1080×1920, 9:16 | Phần 1 dựng native |
-| `vi-part-02` | VI | 1080×1920, 9:16 | Phần 2 dựng native |
-| `en-master` | EN | 1920×1080, 16:9 | Master đầy đủ |
-| `en-part-01` | EN | 1080×1920, 9:16 | Phần 1 dựng native |
-| `en-part-02` | EN | 1080×1920, 9:16 | Phần 2 dựng native |
+| `vi-master` | VI | 1920×1080, 16:9 | Bản ngang đầy đủ |
+| `vi-portrait` | VI | 1080×1920, 9:16 | Bản dọc đầy đủ, dựng native |
+| `en-master` | EN | 1920×1080, 16:9 | Bản ngang đầy đủ |
+| `en-portrait` | EN | 1080×1920, 9:16 | Bản dọc đầy đủ, dựng native |
 
-Hai phần dọc của mỗi ngôn ngữ phải phủ liên tục, không chồng lấn toàn bộ các beat/lời kể của master tương ứng, giữ đúng excerpt PCM và kết thúc có nghĩa. Tất cả sáu bản phải được render, kiểm định và xem mẫu hình mã hóa riêng; không suy ra bản dịch hoặc bản dọc đạt từ kết quả của master VI.
+Bản dọc mỗi ngôn ngữ phải giữ toàn bộ beat/lời kể và PCM của bản ngang tương ứng, không chia phần. Tất cả bốn bản phải được render, kiểm định và xem mẫu hình mã hóa riêng; không suy ra bản dịch hoặc bản dọc đạt từ kết quả của master VI.
 
-Lưu manifest nhận diện đủ sáu edition, đường dẫn MP4, ngôn ngữ, tỷ lệ, thời lượng đo, SHA256 và kết quả kiểm tra. Kiểm tra không thiếu/trùng edition, file tồn tại và hash khớp. ZIP phải chứa đủ sáu MP4 cuối; README và trả lời bàn giao phải có link từng video cùng link ZIP. File MP3, WebM, thumbnail hoặc một đường dẫn ZIP không thay thế sáu video bắt buộc. Không đánh dấu bàn giao hoàn tất khi còn thiếu bản; nếu có ngoại lệ do người dùng yêu cầu, ghi lại yêu cầu đó và bộ bản xuất thực tế.
+Lưu manifest nhận diện đủ bốn edition, đường dẫn MP4, ngôn ngữ, tỷ lệ, thời lượng đo, SHA256 và kết quả kiểm tra. Kiểm tra không thiếu/trùng edition, file tồn tại và hash khớp. ZIP phải chứa đủ bốn MP4 cuối; README và trả lời bàn giao phải có link từng video cùng link ZIP. File MP3, WebM, thumbnail hoặc một đường dẫn ZIP không thay thế bốn video bắt buộc. Không đánh dấu bàn giao hoàn tất khi còn thiếu bản; nếu có ngoại lệ do người dùng yêu cầu, ghi lại yêu cầu đó và bộ bản xuất thực tế.
 
 Chuẩn bị các MP4 cuối, mô tả/title theo ngôn ngữ, nguồn kiến thức, credit/giấy phép nhạc và hình, thumbnail đúng nội dung cùng README nhận diện từng bản. Không đưa render bị loại vào thư mục final. Nếu cần upload Drive, tạo ZIP tên rõ ràng; mở kiểm tra CRC và đối chiếu SHA256 từng entry với file nguồn. Có ZIP chưa chứng minh các video bên trong đạt.
 
@@ -352,7 +358,7 @@ Có file nguồn hoặc đã xem một figure chưa đủ. Trước khi tạo **
 
 Đối với hiện tượng có thật, không được coi khối tam giác, tường trắng, nét ống gấp khúc hay các chấm màu là ngoại hình chân thực của địa điểm/vật thể. Sơ đồ có thể giản lược cơ chế nhưng không thay thế toàn bộ trải nghiệm thị giác và cảnh quan quan sát được. Nhãn “minh họa” không cứu được hình kém, sai đặc trưng hoặc không có sức hấp dẫn thị giác. Màu sinh động phải đến từ chất liệu, ánh sáng và phân lớp có chủ đích, không chỉ tăng saturation hoặc tô màu mạnh lên hình sai.
 
-Trước khi chạy toàn bộ sáu bản, dựng thử **một cảnh thực địa chủ đạo và một cảnh cơ chế khó nhất**, xem ở kích thước thật và kích thước điện thoại, đối chiếu nguồn. Bác thử nghiệm nếu địa điểm không nhận ra được, vật thể thiếu cấu tạo/chất liệu, bố cục giống slide sơ sài hoặc không truyền đạt điều đáng xem. Chỉ nhân rộng hướng thiết kế sau khi tự giải quyết các lỗi này. Không tự xóa trạng thái owner-rejected chỉ nhờ sửa palette, đủ số ảnh kiểm hoặc pass kỹ thuật. Bản bị chủ dự án bác phải được đánh dấu lịch sử, tách khỏi gói bàn giao hiện hành.
+Trước khi chạy toàn bộ bốn bản, dựng thử **một cảnh thực địa chủ đạo và một cảnh cơ chế khó nhất**, xem ở kích thước thật và kích thước điện thoại, đối chiếu nguồn. Bác thử nghiệm nếu địa điểm không nhận ra được, vật thể thiếu cấu tạo/chất liệu, bố cục giống slide sơ sài hoặc không truyền đạt điều đáng xem. Chỉ nhân rộng hướng thiết kế sau khi tự giải quyết các lỗi này. Không tự xóa trạng thái owner-rejected chỉ nhờ sửa palette, đủ số ảnh kiểm hoặc pass kỹ thuật. Bản bị chủ dự án bác phải được đánh dấu lịch sử, tách khỏi gói bàn giao hiện hành.
 
 Research correction after second visual rejection (2026-12-04): a real Blood Falls deposit may have cone/fan relief (2022 study introduction and Fig1). Earlier instructions against a cone mean **no volcanic/lava interpretation**, not flattening genuine terrain into a carpet. Preserve observed relief, fissures, irregular channels, crust, debris, scale and light. A source must determine those visible features before replacement object creation; do not keep the rejected geometry and only repaint it. Research evidence and rule updates are not a deliverable-quality video.
 
@@ -382,3 +388,28 @@ hash ảnh trước render; `character_research.py PROJECT --require-preview` ki
 Không chỉ thêm link sau khi dựng, không coi receipt là bằng chứng đã nhìn ảnh, không
 bỏ marker để né gate. Có thể dùng lại bộ Open Peeps đã pin sau khi đánh giá độ phù
 hợp với câu chuyện mới. Không sửa audio đã duyệt chỉ để thêm marker vào dự án cũ.
+
+
+Owner correction 2026-12-07: narration captions and explanatory annotations use text only, no filled background boxes or enclosing borders that obscure the picture. Use restrained text shadow/outline for legibility, maintain bottom narration placement and validate actual encoded readability. Existing approved media are not regenerated automatically.
+### Phong cách tham chiếu Aiducation — yêu cầu chủ dự án 2026-12-09
+
+Đọc `tiktok/references/aiducation-study-2026-12-09.md`. Với minh họa tâm lý/kể chuyện
+mới, ưu tiên nền giấy ngà, nét mực đen, áo nhân vật màu và điểm nhấn đỏ san hô/vàng
+ít, có nghĩa. Dùng `scripts/trending/whiteboard.py` khi phù hợp: vẽ path hiện dần,
+fill/nhãn hiện ngắn rồi giữ kết quả theo câu kể; không gọi fade là vẽ tay/diễn xuất.
+Xuất scene_graph và motion thật; `plan.captions.theme="paper-ink"` bảo đảm chữ tối
+trên giấy, vẫn ở đáy, không nền/hộp. Font Patrick Hand có OFL/source hash; thêm
+giấy phép/credit vào pack nếu dùng. Đây không phải xác nhận font của kênh tham chiếu.
+Mỗi tập cần phép ví/hình/thao tác mới, không lấy nguyên truyện mẫu rồi thay chữ.
+Giữ màu, vật liệu, ánh sáng ngày/đêm của cảnh vật lý đã nghiên cứu; giấy là đoạn
+sơ đồ rõ ràng, không ép mọi chủ đề/ảnh tài liệu thành cùng một background.
+Giữ đầy đủ gate hiện hành và audio đã duyệt khi chỉ sửa hình. Phong cách này thay
+ưu tiên cutout cũ cho các đoạn phù hợp; không tự thay giọng/nhạc hoặc hồi sinh job.
+
+### Kiểm tra ảnh trích từ nguồn video
+
+Một JPEG giải mã được vẫn có thể chỉ là khung đen do cách seek/trích ảnh. Xem ảnh
+nguồn đã trích trước khi đưa vào cảnh; nếu tua nhanh cho khung rỗng, giải mã tuần tự
+và chọn lại khung có nội dung. `scene_graph.materialize` chặn raster đục hoàn toàn
+gần đen (mọi kênh <=2/255), nhưng vẫn cho qua cảnh thiên văn tối có sao sáng. Đây là
+chốt hẹp cho lỗi trích ảnh, không phải đánh giá tính thực tế hay thẩm mỹ.

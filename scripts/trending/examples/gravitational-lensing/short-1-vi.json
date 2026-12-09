@@ -1,0 +1,68 @@
+{
+  "genre": "explainer",
+  "content_id": "gravitational-lensing-2026-12-08",
+  "language": "vi",
+  "title": "Một thiên hà, vì sao thành cung?",
+  "caption": "Sourced science explainer; AI narration; credited observations and original qualitative diagrams.",
+  "sources": [
+    "https://science.nasa.gov/universe/how-gravity-warps-light/",
+    "https://esahubble.org/wordbank/gravitational-lensing/",
+    "https://esawebb.org/images/weic2209a/",
+    "https://esahubble.org/images/potw2050a/",
+    "https://esahubble.org/news/heic1525/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve apparent arcs and multiple images, then reveal their use and measurement limits.",
+    "resolution": "Foreground mass curves the paths of background light; image geometry depends on alignment and mass distribution. Magnification and distortions expose distant sources and constrain inferred mass, without glass or physical galaxy copies.",
+    "voice_direction": "One curious lucid narrator; questions breathe, mechanisms clear, resolved closing. Wording and measured PCM pauses, no unsupported emotion tags."
+  },
+  "beats": [
+    {
+      "narration": "Cung sáng này không phải một thiên hà hình lưỡi liềm. Vì sao ánh sáng từ một thiên hà xa lại bị kéo thành đường cong quanh cụm thiên hà phía trước?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Hãy tách bức ảnh thành ba lớp: thiên hà phát sáng ở rất xa, cụm thiên hà nặng nằm giữa đường, và kính thiên văn ở phía chúng ta.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Theo thuyết tương đối rộng, khối lượng làm cong không-thời gian. Ánh sáng đi qua vùng ấy có đường truyền bị uốn so với đường thẳng trong một hình dung không có cụm thiên hà.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Không cần ánh sáng phải xuyên qua một mặt kính. Lực hấp dẫn của toàn bộ cụm, gồm cả vật chất tối, tạo nên hiệu ứng thấu kính.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Ánh sáng từ cùng một thiên hà có thể đến kính thiên văn theo nhiều đường khác nhau. Ở đây, các đường chỉ là sơ đồ để nhìn rõ hình học.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Kính thiên văn ghi nhận hướng ánh sáng đến. Nếu kéo ngược các hướng ấy như những đường thẳng, ta suy ra các vị trí biểu kiến khác nhau trên bầu trời.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vì thế, một nguồn có thể xuất hiện nhiều lần. Các ảnh còn có thể bị kéo dài, đảo hướng hoặc biến dạng; không có nhiều bản sao vật chất của thiên hà được tạo ra.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Khi nguồn, thấu kính và người quan sát gần thẳng hàng, hình ảnh có thể tạo thành vòng Einstein. Vòng gần tròn đẹp nhất cần cả sự thẳng hàng lẫn phân bố khối lượng phù hợp.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Lệch khỏi sự thẳng hàng, vòng có thể trở thành những cung hoặc nhiều ảnh tách biệt. Hình dạng còn phụ thuộc cấu trúc phức tạp của khối lượng phía trước.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đó là câu trả lời cho những cung sáng: thiên hà nguồn vẫn ở phía sau. Thứ thay đổi là đường ánh sáng đến chúng ta, và hình ảnh mà đường ấy tạo nên.",
+      "pause_after_ms": 380
+    }
+  ]
+}

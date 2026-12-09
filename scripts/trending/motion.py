@@ -3,7 +3,7 @@ import json
 import math
 import re
 
-PROPERTIES = {'x','y','rotation','scale','scaleX','scaleY','opacity'}
+PROPERTIES = {'x','y','rotation','scale','scaleX','scaleY','opacity','strokeDashoffset'}
 EASES = {'none','sine.inOut','sine.out','power2.inOut','power2.out','power3.out','back.out(1.2)'}
 
 
@@ -25,6 +25,7 @@ def validate(motions):
                 if type(v) not in (int,float) or not math.isfinite(v) or abs(v)>4000:
                     raise ValueError('Object motion values must be finite and bounded')
                 if k=='opacity' and not 0<=v<=1:raise ValueError('Object motion opacity outside 0..1')
+                if k=='strokeDashoffset' and not 0<=v<=1000:raise ValueError('Normalized ink reveal offset outside 0..1000')
                 if k.startswith('scale') and not 0<=v<=4:raise ValueError('Object motion scale outside 0..4')
         if not isinstance(m.get('reason'),str) or not m['reason'].strip():
             raise ValueError('Object motion requires a visible narrative reason')
@@ -45,6 +46,11 @@ def compile_motion(motions, sid, start, duration, svgs):
             classes=re.findall(r'class=[\"\']([^\"\']*)[\"\']',svg)
             if not any(name in c.split() for c in classes):
                 raise ValueError(f'Object motion target {name} missing from a phase resource')
+            if 'strokeDashoffset' in m['from'] or 'strokeDashoffset' in m['to']:
+                import xml.etree.ElementTree as ET
+                matched=[el for el in ET.fromstring(svg).iter() if name in el.get('class','').split()]
+                if not matched or any(el.tag.rsplit('}',1)[-1]!='path' or el.get('pathLength')!='1000' or el.get('stroke-dasharray')!='1000' or el.get('fill','none')!='none' for el in matched):
+                    raise ValueError('Ink reveal requires unfilled paths with pathLength and stroke-dasharray 1000')
         target=f'#{sid} {m["target"]}'
         before={**m['from'],**({'svgOrigin':' '.join(str(v) for v in m['pivot']),'smoothOrigin':False} if 'pivot' in m else {'transformOrigin':m.get('origin','50% 50%')})}
         after={**m['to'],'duration':duration*(m['end']-m['start']),'ease':m.get('ease','sine.inOut'),'immediateRender':False}

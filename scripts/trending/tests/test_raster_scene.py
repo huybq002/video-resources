@@ -18,6 +18,13 @@ class RasterSceneTests(unittest.TestCase):
   with tempfile.TemporaryDirectory() as d:
    root=Path(d);g=self.fixture(root);svg,records=materialize(g,root,1920,1080,'s0')
    self.assertIn('data:image/png;base64,',svg);self.assertEqual(records[0]['raster_assets'][0]['file'],'photo.png')
+ def test_credited_image_is_valid_scene_geometry_without_dummy_shapes(self):
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);g=self.fixture(root);p=root/g['layers'][0]['svg_asset']
+   p.write_text(p.read_text().replace('<rect width="1920" height="1080"/>',''))
+   svg,records=materialize(g,root,1920,1080,'photo-only')
+   self.assertIn('data:image/png;base64,',svg)
+   self.assertEqual(records[0]['raster_assets'][0]['creator'],'Study author')
  def test_missing_credit_and_changed_source_fail(self):
   with tempfile.TemporaryDirectory() as d:
    root=Path(d);g=self.fixture(root);bad=copy.deepcopy(g);bad['layers'][0]['raster_assets'][0].pop('license')
@@ -34,4 +41,15 @@ class RasterSceneTests(unittest.TestCase):
    p.write_text(p.read_text().replace('href="photo.png"',"href = 'photo.png'"))
    svg,_=materialize(g,root,1920,1080,'s0')
    self.assertIn('data:image/png;base64,',svg);self.assertNotIn("href = 'photo.png'",svg)
+ def test_failed_black_extraction_rejected_but_dark_stars_retained(self):
+  with tempfile.TemporaryDirectory() as d:
+   root=Path(d);g=self.fixture(root)
+   for lit in (False,True):
+    im=Image.new('RGB',(16,16),(1,1,1))
+    if lit:im.putpixel((8,8),(200,220,255))
+    im.save(root/'photo.png')
+    g['layers'][0]['raster_assets'][0]['sha256']=hashlib.sha256((root/'photo.png').read_bytes()).hexdigest()
+    if lit:materialize(g,root,1920,1080,'stars')
+    else:
+     with self.assertRaisesRegex(ValueError,'near-black frame'):materialize(g,root,1920,1080,'failed-frame')
 if __name__=='__main__':unittest.main()

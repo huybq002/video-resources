@@ -72,7 +72,7 @@ def geometry_hash(svg, *, geometry_only=False):
 
 
 def materialize(graph,root,w,h,scope):
-    validate(graph);root=Path(root).resolve();bodies=[];overlays=[];records=[]
+    validate(graph);root=Path(root).resolve();bodies=[];overlays=[];records=[];backdrops=[]
     for layer in graph['layers']:
         path=(root/layer['svg_asset']).resolve()
         if not path.is_relative_to(root) or path.suffix!='.svg' or not path.is_file():
@@ -97,12 +97,19 @@ def materialize(graph,root,w,h,scope):
             from PIL import Image
             with Image.open(io.BytesIO(payload)) as bitmap:
                 bitmap.verify();mime=Image.MIME[bitmap.format]
+            # A valid JPEG can still be a failed all-black extracted video frame.
+            # Keep genuinely dark astronomy images: reject only opaque images
+            # with no channel brighter than 2/255 anywhere, not dark averages.
+            with Image.open(io.BytesIO(payload)) as bitmap:
+                alpha=bitmap.getchannel('A').getextrema() if 'A' in bitmap.getbands() else (255,255)
+                if alpha==(255,255) and max(hi for _,hi in bitmap.convert('RGB').getextrema())<=2:
+                    raise ValueError('Raster is an empty near-black frame; decode another source frame and inspect it')
             # Embed only validated local raster bytes. No remote requests or active SVG.
             encoded='data:'+mime+';base64,'+base64.b64encode(payload).decode()
             svg,count=re.subn(r'\bhref\s*=\s*([\"\x27])'+re.escape(href)+r'\1',lambda _: 'href="'+encoded+'"',svg)
             if not count:raise ValueError('Validated raster reference could not be embedded')
             raster_records.append({**asset,'provenance':asset['creator']+'; '+asset['license']+'; '+asset['source']+'; '+asset['adaptation']})
-        if layer['role']!='overlay' and not any(el.tag.rsplit('}',1)[-1] in ('path','rect','circle','ellipse','polygon','line','polyline') for el in doc.iter()):
+        if layer['role']!='overlay' and not any(el.tag.rsplit('}',1)[-1] in ('path','rect','circle','ellipse','polygon','line','polyline','image') for el in doc.iter()):
             raise ValueError('A layer label is not scene geometry')
         # Explicit scope avoids SVG gradient/clip collisions across all simultaneous shots.
         for ident in re.findall(r'\bid=[\"\']([^\"\']+)[\"\']',svg):
@@ -110,7 +117,9 @@ def materialize(graph,root,w,h,scope):
             svg=svg.replace(f'id="{ident}"',f'id="{scoped}"').replace(f"id='{ident}'",f"id='{scoped}'").replace(f'url(#{ident})',f'url(#{scoped})').replace(f'href="#{ident}"',f'href="#{scoped}"')
         start=svg.index('>')+1;end=svg.rfind('</svg>')
         target=overlays if layer['role']=='overlay' else bodies
-        target.append(f'<g class="layer-{layer["id"]}">{svg[start:end]}</g>')
+        body=f'<g class="layer-{layer["id"]}">{svg[start:end]}</g>'
+        target.append(body)
+        if layer['role']=='background':backdrops.append(body)
         records.append({'file':str(path.relative_to(root)),'role':layer['role'],'id':layer['id'],
             'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'geometry_sha256':geometry_hash(path.read_text(),geometry_only=True),
             'drawing_sha256':geometry_hash(path.read_text()),'provenance':layer['provenance'],'raster_assets':raster_records})
@@ -118,7 +127,22 @@ def materialize(graph,root,w,h,scope):
         for key in ('target','support'):
             if not any(contact[key][1:] in c.split() for c in re.findall(r'class=[\"\']([^\"\']*)[\"\']',''.join(bodies))):
                 raise ValueError('Scene contact target missing from actual physical layers')
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">'+'<g class="stage-world">'+''.join(bodies)+'</g>'+''.join(overlays)+'</svg>',records
+    world='<g class="stage-world">'+''.join(bodies)+'</g>'
+    if 'picture_viewport' in graph:
+        import math
+        bounds=graph['picture_viewport']
+        if not isinstance(bounds,list) or len(bounds)!=4 or any(type(v) not in (int,float) or not math.isfinite(v) for v in bounds):
+            raise ValueError('Picture viewport requires four finite native coordinates')
+        x,y,vw,vh=bounds
+        if x<0 or y<0 or vw<=0 or vh<=0 or x+vw>w or y+vh>h:
+            raise ValueError('Picture viewport must remain inside the native scene')
+        # Clip outside the animated world so camera movement cannot move the
+        # viewport or place enlarged objects over fixed reading annotations.
+        # A clip adds no fill, caption background, border or visible rectangle.
+        ident=scope+'-picture-viewport'
+        world='<g class="stage-world">'+''.join(b for b in bodies if b not in backdrops)+'</g>'
+        world=f'<defs><clipPath id="{ident}"><rect x="{x}" y="{y}" width="{vw}" height="{vh}"/></clipPath></defs>'+''.join(backdrops)+f'<g clip-path="url(#{ident})">'+world+'</g>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}">'+world+''.join(overlays)+'</svg>',records
 
 
 def compile_camera(graph,sid,start,duration,w,h):

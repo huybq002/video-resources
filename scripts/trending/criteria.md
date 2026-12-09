@@ -243,3 +243,19 @@ preserve aspect ratio and inspect native-size samples. A passing floor/bone test
 not approve the character's appeal. Current pinned option: Open Peeps (CC0),
 `scripts/trending/licensed_people.py`; the old profile look is owner-rejected for this
 revision. Do not silently reuse it for stationary people in subsequent videos.
+
+
+Owner correction 2026-12-07: narration captions and explanatory annotations use text only, no filled background boxes or enclosing borders that obscure the picture. Use restrained text shadow/outline for legibility, maintain bottom narration placement and validate actual encoded readability. Existing approved media are not regenerated automatically.
+# Owner reference style — 2026-12-09
+
+For new psychology/story illustrations, read
+`tiktok/references/aiducation-study-2026-12-09.md`: original paper/ink composition,
+limited coral/yellow accents, simple colored-shirt people and causal progressive
+reveals. `whiteboard.py` authors real native scene_graph assets and bounded motion;
+select `captions.theme=paper-ink` for dark text-only bottom captions. This preference
+supersedes a blanket requirement for shaded cutout imagery on those segments.
+It does not waive sourced physical appearance, day/night lighting, claim checks,
+full native editions, encoded review or writer/screenwriter/director revisions.
+Do not copy the channel's scripts/assets or dark caption pill. A repeated paper
+canvas is a workspace, not evidence of varied storytelling. Author new object
+relationships/actions, and preserve diagrams' result states long enough to read.

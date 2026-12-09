@@ -20,7 +20,7 @@ class Scene:
   self.i=index;self.p=fmt=='tiktok';self.w,self.h=(1080,1920) if self.p else (1920,1080);self.lang=lang;self.en=lang=='en';self.cx=self.w*(.43 if self.p else .5);self.cy=810 if self.p else 470;self.bg=rect(0,0,self.w,self.h,BG);self.action='';self.fg='';self.overlay='';self.used=[];self.motions=[]
   rng=random.Random(731)
   for k in range(95):self.bg+=circle(rng.uniform(0,self.w),rng.uniform(0,self.h),rng.choice([.8,1.1,1.7]),['#393443','#615969','#8e8396'][k%3])
- def t(self,x,y,text,size=34,col=INK,width=None):return label(x,y,text[self.en] if isinstance(text,tuple) else text,size,col,width or self.w*(.70 if self.p else .83))
+ def t(self,x,y,text,size=34,col=INK,width=None):return label(x,y,text[self.en] if isinstance(text,tuple) else text,size,col,width or self.w*(.70 if self.p else .83)).replace('<text ', '<text style="text-shadow:0 2px 3px #000" ')
  def g(self,b,n):self.action+=group(b,n)
  def mv(self,n,a,b,start=0,end=1,reason='The narrated physical state changes without restarting.',pivot=None):
   m={'target':'.'+n,'start':start,'end':end,'from':a,'to':b,'origin':'50% 50%','ease':'none','reason':reason}
@@ -28,7 +28,7 @@ class Scene:
   self.motions.append(m)
  def reveal(self,b,n,start=.2):self.g(b,n);self.mv(n,{'opacity':0},{'opacity':1},start,min(.96,start+.2))
  def note(self,text):
-  y=1180 if self.p else 835;self.overlay+=rect(self.w*.07,y-43,self.w*(.76 if self.p else .86),98,BG,12)+self.t(self.cx,y,text,29,MUTED)
+  y=1180 if self.p else 835;self.overlay+=self.t(self.cx,y,text,29,MUTED)
  def image(self,name,x,y,w,h):
   self.used.append(name);return f'<image href="{MEDIA[name]["file"]}" x="{x}" y="{y}" width="{w}" height="{h}" preserveAspectRatio="xMidYMid meet"/>'
  def simulation(self):
@@ -37,7 +37,7 @@ class Scene:
   for k in range(36):
    self.action+=f'<g class="nasa-frame-{k}" style="opacity:{0 if k else 1}">'+self.image(f'nasa-frame-{k:02d}',xx,yy,ww,hh)+'</g>'
    if k:self.mv('nasa-frame-'+str(k),{'opacity':0},{'opacity':1},k/36,min(.999,k/36+.0003),reason='Chronological source simulation frame; illustrative playback timing, not a physical clock.')
-  self.overlay+=self.t(self.cx,1100 if self.p else 765,('Mô phỏng · NASA GSFC/Jeremy Schnittman','Simulation · NASA GSFC/Jeremy Schnittman'),26,MUTED)
+  self.overlay+=self.t(self.cx,1100 if self.p else 765,('Mô phỏng · NASA GSFC/Jeremy Schnittman','Simulation · NASA GSFC/Jeremy Schnittman'),28,MUTED)
  def write(self,project,sid,before,after,narration):
   d=project/'resources'/sid;d.mkdir(parents=True,exist_ok=True);(project/'assets/documentary').mkdir(parents=True,exist_ok=True)
   for name in self.used:shutil.copyfile(R/'media'/(name+'.jpg'),project/MEDIA[name]['file'])
@@ -80,13 +80,16 @@ def draw(i,fmt,lang,variant=0):
   s.simulation();s.note(('Ánh sáng ở ngoài · không thoát ra từ trong','Exterior light · no escape from inside') if i==0 else ('Một đĩa khí · hình ảnh thay đổi vì ánh sáng bị bẻ cong','One gas disk · light bending changes its image'))
   if i==15:
    # The small physical inset is explanatory geometry, not another luminous disk.
-   s.overlay+=ellipse(x,440 if p else 155,125,28,'#a88269')+ellipse(x,440 if p else 155,40,15,BG)+s.t(x,490 if p else 210,('Đĩa vật lý · nhìn nghiêng','Physical disk · side view'),26,MUTED)
+   s.overlay+=ellipse(x,440 if p else 155,125,28,'#a88269')+ellipse(x,440 if p else 155,40,15,BG)+s.t(x,490 if p else 210,('Đĩa vật lý · nhìn nghiêng','Physical disk · side view'),28,MUTED)
  elif i==1:
+  if p:s.bg=rect(0,0,s.w,s.h,'#292336')
   s.action+=horizon(x,y,245 if p else 250);rr=245 if p else 250
   for k in range(7):
    xx=x+(k-3)*50;s.bg+=path(f'M{xx} {y-350}Q{x+(k-3)*110} {y} {xx} {y+350}',stroke='#292331',sw=2)
-  s.g(arrow(x+80,y-80,-70,100,AMBER,10),'interior-ray');s.mv('interior-ray',{'x':90,'y':-50,'opacity':1},{'x':-25,'y':60,'opacity':.25},.04,.92)
-  s.overlay+=s.t(x,y-300,('CHÂN TRỜI SỰ KIỆN','EVENT HORIZON'),34,MUTED)+s.t(x,y+70,('KHÔNG THỂ THOÁT','NO ESCAPE'),31,INK,330)
+  for k,(dx,dy) in enumerate([(-150,-100),(150,-100),(-150,100),(150,100)]):
+   packet=arrow(x+dx,y+dy,-dx*.42,-dy*.42,HOT,14)
+   s.g(packet,'interior-ray'+str(k));s.mv('interior-ray'+str(k),{'x':0,'y':0},{'x':-dx*.43,'y':-dy*.43},.01,.99,reason='Interior light packets head farther inward; none crosses the boundary outward.')
+  s.overlay+=s.t(x,y-300,('CHÂN TRỜI SỰ KIỆN','EVENT HORIZON'),34,MUTED)
   s.note(('Sơ đồ ranh giới · không phải bề mặt rắn','Boundary schematic · not a solid surface'))
  elif i in (2,3,4,5,6,8,9,19):
   if i in (3,4,5,6):s.bg=rect(0,0,s.w,s.h,PANEL)
@@ -94,7 +97,16 @@ def draw(i,fmt,lang,variant=0):
   if i not in (4,):
    if i not in (6,8):
     s.g(disk(x,y,rr,True,22+i),'gas-disk');s.mv('gas-disk',{'rotation':0},{'rotation':48},.01,.98,pivot=[x,y])
-   elif i==8:s.action+=disk(x,y+30,rr*1.12,False,30)
+   elif i==8:
+    # Orbit the texture in the disk plane, then project that plane side-on.
+    # The horizon remains fixed and overlays the gas; never rotate the whole
+    # flattened image as if the physical disk itself were tumbling.
+    dr=rr*1.32;dy=y+30;material=disk(x,dy,dr,True,30)
+    for phase in (0,2.7):
+     pts=[(x+dr*.72*math.cos(phase+j*.06),dy+dr*.72*math.sin(phase+j*.06)) for j in range(25)]
+     material+=path('M'+'L'.join(f'{xx:.2f} {yy:.2f}' for xx,yy in pts),stroke=HOT,sw=24)
+    s.action+=f'<g transform="translate(0 {dy}) scale(1 .28) translate(0 {-dy})">'+group(material,'stellar-orbiting-gas')+'</g>'
+    s.mv('stellar-orbiting-gas',{'rotation':0},{'rotation':300},.01,.99,pivot=[x,dy],reason='Hot exterior gas lanes orbit within the projected disk plane while X-ray symbols escape; illustrative timing only.')
   if i!=6:s.action+=horizon(x,y,rr*.21)
   if i==2:
    s.overlay+=s.t(x,y-rr-(65 if p else 15),('KHÍ PHÁT SÁNG','GLOWING GAS'),34,AMBER)
@@ -133,7 +145,10 @@ def draw(i,fmt,lang,variant=0):
    s.overlay+=s.t(x,y-(290 if p else 300),('HẤP DẪN → NHIỆT → BỨC XẠ','GRAVITY → HEAT → RADIATION'),30,HOT)
    s.note(('Cận vùng khí tiêu tán năng lượng · mô hình định tính','Close view of gas dissipation · qualitative model'))
   elif i==8:
-   yy=y-220;s.g(path(f'M{x-120} {yy}q30 -42 60 0t60 0t60 0t60 0t60 0',stroke=VIOLET,sw=10),'xray-signal');s.mv('xray-signal',{'y':60,'opacity':.3},{'y':-55,'opacity':1},.04,.93)
+   for k,dx in enumerate([-170,170]):
+    xx=x+dx;yy=y+35
+    packet=path(f'M{xx-70} {yy}q23 -35 46 0t46 0t46 0',stroke=VIOLET,sw=14)
+    s.g(packet,'xray-packet'+str(k));s.mv('xray-packet'+str(k),{'x':0,'y':0,'opacity':.6},{'x':dx*.75,'y':-240,'opacity':1},.01,.99,reason='Visible X-ray symbols travel away from the hot exterior gas, never out of the interior.')
    s.overlay+=s.t(x,y+(290 if p else 300),('Hàng triệu độ · tia X','Millions of degrees · X-rays'),34,VIOLET)
    s.note(('Ví dụ hệ khối lượng sao · màu không phải nhiệt kế','Stellar-mass example · colors are not a thermometer'))
   elif i in (9,19):
@@ -158,11 +173,14 @@ def draw(i,fmt,lang,variant=0):
    if i==10:
     sx=x if p else 1500;sy=1000 if p else 470
     s.action+=rect(sx-145,sy-125,290,270,BG,16,'#786575',3)+path(f'M{x+80} {y+60}L{sx-120} {sy-140}',stroke=MUTED,sw=2)
-    s.reveal(disk(sx,sy,90 if p else 105,True),'engine-inset',.16);s.overlay+=s.t(sx,1120 if p else 680,('Tâm bồi tụ phóng đại','Accretion engine enlarged'),27,MUTED,600 if p else 450)
+    s.g(disk(sx,sy,90 if p else 105,True),'engine-inset');s.mv('engine-inset',{'rotation':0},{'rotation':145},.01,.99,pivot=[sx,sy],reason='The magnified external gas visibly orbits as the narration introduces the actively fed central engine.');s.overlay+=s.t(sx,1120 if p else 680,('Tâm bồi tụ phóng đại','Accretion engine enlarged'),28,MUTED,600 if p else 450)
    else:
-    s.g(circle(x,y,40,HOT),'luminous-nucleus');s.mv('luminous-nucleus',{'scale':.2,'opacity':.25},{'scale':1.8,'opacity':1},.05,.96,pivot=[x,y]);s.overlay+=s.t(x,y+(290 if p else 300),('Một số nhân thiên hà hoạt động','Some active galactic nuclei'),30,AMBER)
+    bloom='<defs><radialGradient id="nuclear-glare"><stop stop-color="#fff9df"/><stop offset=".13" stop-color="#ffe3a5" stop-opacity=".95"/><stop offset=".4" stop-color="#edb37a" stop-opacity=".4"/><stop offset="1" stop-color="#b98987" stop-opacity="0"/></radialGradient></defs>'+circle(x,y,340 if (p or s.en) else 300,'url(#nuclear-glare)')
+    bloom+=path(f'M{x-210} {y}H{x+210}M{x} {y-160}V{y+160}',stroke=HOT,sw=5)
+    s.g(bloom,'luminous-nucleus');s.mv('luminous-nucleus',{'scale':.7 if (p or s.en) else .3,'opacity':.4 if (p or s.en) else .10},{'scale':1,'opacity':1},.01,.99,pivot=[x,y],reason='Central-source glare becomes dominant while host stars remain unchanged; the halo is brightness symbolism, not a growing physical black hole.');s.overlay+=s.t(x,y+(290 if p else 300),('Một số nhân thiên hà hoạt động','Some active galactic nuclei'),30,AMBER)
    s.note(('Thiên hà mô hình · tỷ lệ và độ sáng chỉ định tính','Galaxy model · scale and brightness are qualitative'))
   else:
+   if (p or s.en) and i==18:s.bg=s.bg.replace(BG,'#292336')
    s.g(disk(x,y,230 if i==13 else 170,True),'fading-gas');s.mv('fading-gas',{'opacity':1,'rotation':0},{'opacity':.02,'rotation':75},.02,.98,pivot=[x,y]);s.action+=horizon(x,y,50)
    if i==13:
     s.g(path(f'M{x+330} {y-250}Q{x+360} {y+100} {x+150} {y+140}',stroke=AMBER,sw=32),'depleting-inflow');s.mv('depleting-inflow',{'opacity':1},{'opacity':0},.02,.75)
@@ -193,7 +211,7 @@ def draw(i,fmt,lang,variant=0):
   s.action+=disk(x,y+80,320 if p else 480,False)+horizon(x,y+80,75 if p else 95)
   ray=path(f'M{x-240} {y+45}C{x-90} {y-310} {x+100} {y-300} {x+350} {y-100}',stroke=HOT,sw=9)
   s.reveal(ray,'bent-light-path',.05)
-  s.g(circle(x-240,y+45,14,HOT),'far-side-light')
+  s.g(circle(x-240,y+45,38,HOT)+circle(x-240,y+45,55,'#ffe6b233'),'far-side-light')
   def ray_at(t):
    u=1-t;return (u**3*(-240)+3*u*u*t*(-90)+3*u*t*t*100+t**3*350+240,u**3*45+3*u*u*t*(-310)+3*u*t*t*(-300)+t**3*(-100)-45)
   for k in range(14):
@@ -222,7 +240,7 @@ def make_plan(project,indices):
      else:
       lo,hi=max(a,ca),min(b,cb);m.update({'from':at(lo),'to':at(hi),'start':(lo-ca)/(cb-ca),'end':(hi-ca)/(cb-ca)})
    graph=s.write(project,sid,before,after,summary['beats'][local]['narration'])
-   if i in (12,16,17):graph['camera_path']={'from':{'cx':.5,'cy':.5,'zoom':1+ca*.08},'to':{'cx':.5,'cy':.5,'zoom':1+cb*.08},'reason':'Inspect actual unresolved nucleus or radio shadow without changing pixels or pretending to resolve the interior.'}
+   if i in (12,16,17):graph['camera_path']={'from':{'cx':.5,'cy':.5,'zoom':1+ca*(.35 if i==16 else .08)},'to':{'cx':.5,'cy':.5,'zoom':1+cb*(.35 if i==16 else .08)},'reason':'Inspect actual unresolved nucleus or radio shadow without changing pixels or pretending to resolve the interior.'}
    q={'id':sid,'role':'hook' if local==0 and v==0 else 'ending' if local==len(indices)-1 else 'b-roll' if i in (7,12,16) else 'action','subject':A.HEAD[i][1],'action':after,'motivation':summary['beats'][local]['narration'],'new_information':after,'visual_family':SPACES[i]+'-original','weight':cb-ca,'set':SPACES[i],'light':'night','emotion':'curious','pose':'rest','framing':'wide' if i in (0,10,11,12,16) else 'insert','palette':'accretion-energy','scene_graph':graph,'motion':s.motions,'lighting':{'source':'ambient','side':'left','color':'#f4dfd0','intensity':.01,'reason':'Self-emitting gas and source images retain local brightness; mechanism colors are symbolic, not a global physical light simulation.'},'camera':{'view':'front','axis':'neutral','reason':'Keep radial inward/outward directions and fixed horizon legible; observation images retain orientation.'},'acting':{'intent':after,'eyeline':'Follow gas inward, angular momentum outward, or radiation from an exterior emitter to observer.','continuity':'The black hole boundary remains fixed; photons are never created inside and moved out. Source observation and model are labeled separately.','object_action':before+' → '+after},'transition':'cut','transition_reason':'Change of scale or evidence question; continue measured physical state rather than restarting its motion.'}
    if dur*(cb-ca)>7000:q['hold_reason']='Continuous '+after.lower()+'; retain one coherent causal explanation with its outcome.'
    authored.append(q)

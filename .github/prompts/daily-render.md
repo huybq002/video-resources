@@ -185,3 +185,14 @@ For stationary people use the reviewed CC0 Open Peeps library where appropriate,
 not the rejected bent-leg rig. Keep source geometry, consistent heads, upright legs
 and visible seats/floor. Use causal object inserts for actions; still art is not
 walking/lip-sync/hand acting. A technical pass does not replace encoded visual review.
+OWNER STYLE UPDATE 2026-12-09: read
+tiktok/references/aiducation-study-2026-12-09.md for the requested paper/ink direction.
+For appropriate new psychology/story illustrations, prefer original whiteboard.py
+native scenes, simple colored-shirt people, meaningful coral/yellow accents and
+authored progressive reveals; set plan.captions.theme=paper-ink. This supersedes
+the older blanket cutout preference below, not integrity/claim/native-review gates.
+Research each new scene, retain physical day/night/material colors, keep pictures
+matched to narration and do not recycle the silent fixture as an episode template.
+No caption backplates or competitor assets. Read current edition rules in AGENTS.md;
+historical portrait-parts instructions below do not override the owner's full native
+portrait default for newly commissioned episodes.

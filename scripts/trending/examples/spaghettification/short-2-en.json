@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "spaghettification-2026-12-07",
+  "language": "en",
+  "title": "Is heavier always worse?",
+  "caption": "Sourced science explainer; original schematic models and credited artist impression; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/black-holes/",
+    "https://imagine.gsfc.nasa.gov/ask_astro/black_holes.html",
+    "https://www.eso.org/public/news/eso2018/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve weightless free fall versus tidal stretching, then compare mass at specified distances.",
+    "resolution": "Differential inward acceleration stretches radially and compresses transversely; binding, distance and black hole mass determine disruption, not a solid horizon.",
+    "voice_direction": "One clear curious narrator, explanatory rather than horror; pause at the reference-frame change."
+  },
+  "beats": [
+    {
+      "narration": "Does a heavier black hole always tear objects apart more strongly? To compare tidal forces, we first have to specify how far from the center we are.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "At the same distance, more mass produces a larger gravitational difference. Moving closer increases that difference rapidly: in the Newtonian approximation, it scales as the inverse cube of distance.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "But a supermassive black hole’s horizon lies much farther from its center. For a nonrotating model, tidal effects on the same object at the horizon actually decrease as black-hole mass increases.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "A small object may therefore cross a supermassive black hole’s horizon before being torn apart, setting hot gas and radiation aside. That offers no escape: tides strengthen as it falls deeper.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "This is more than a thought experiment. Telescopes have tracked light from stars disrupted by tidal forces. This picture is an artist’s impression, not a close-up photograph of the event.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The key is not simply how strong gravity is, but how much it changes across an object. Free fall cannot remove that difference. That is why matter can be stretched into a stream.",
+      "pause_after_ms": 350
+    }
+  ]
+}

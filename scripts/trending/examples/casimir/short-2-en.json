@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "casimir-2026-12-08",
+  "language": "en",
+  "title": "Half the gap · 16× pressure",
+  "caption": "Sourced Casimir explainer. Original schematic animation, not experimental footage. AI narration.",
+  "sources": [
+    "https://dwc.knaw.nl/DL/publications/PU00018547.pdf",
+    "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.88.041804",
+    "https://arxiv.org/pdf/hep-th/0503158",
+    "https://arxiv.org/pdf/quant-ph/0203002"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain attraction without a battery through boundary-dependent interaction energy, then test the prediction against real measurement.",
+    "resolution": "Casimir attraction is a material-field quantum interaction, not invisible particle wind, a photograph of vacuum energy or a free-energy cycle.",
+    "voice_direction": "Single curious clear science narrator; pause at whole-system energy, ideal-model limit and experimental inference."
+  },
+  "beats": [
+    {
+      "narration": "How quickly does this force grow? In that ideal model, force per unit area varies inversely with the fourth power of separation. With area unchanged, halving the gap multiplies the attractive pressure by sixteen.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Real metals do not reflect perfectly at every frequency. Conductivity, temperature, roughness and geometry can change the result. The ideal formula is a reference, not an exact promise for every pair of surfaces.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "In two thousand two, Bressi and colleagues measured the interaction between parallel chromium-coated surfaces. One was a flexible silicon cantilever. As the other approached, they tracked its resonance-frequency shift, rather than photographing vacuum fluctuations.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "That experiment covered separations from half a micrometer to three micrometers. The team also measured and compensated electrostatic effects. A small attraction alone is insufficient: background forces and distance dependence must be checked.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Attraction does not mean the surfaces must keep moving. Supports or elastic restoring forces can hold them apart. Separating them again requires work; this cycle does not generate free energy.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "So does a force arise from nothing? More precisely, this is a quantum interaction of matter and the electromagnetic field, depending on separation and boundary conditions. It can be calculated without invoking absolute vacuum energy. Empty space is subtle, but it is not an unlimited fuel tank.",
+      "pause_after_ms": 400
+    }
+  ]
+}

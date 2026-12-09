@@ -1,0 +1,68 @@
+{
+  "genre": "explainer",
+  "content_id": "cosmic-web-2026-12-08",
+  "language": "vi",
+  "title": "Vì sao vũ trụ giống mạng nhện?",
+  "caption": "Giải thích có nguồn; sơ đồ nguyên bản, không phải bản đồ đo đạc; giọng AI.",
+  "sources": [
+    "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+    "https://www.illustris-project.org/about/",
+    "https://science.nasa.gov/mission/wmap/",
+    "https://www.desi.lbl.gov/mapping-the-universe/",
+    "https://www.desi.lbl.gov/redshifts-and-distance/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain the origin of the web and how redshift surveys and models test its existence.",
+    "resolution": "Gravity amplifies primordial density differences amid expansion; galaxies trace only part of the matter web. Maps are observational evidence, simulations are tests and voids are underdense rather than empty.",
+    "voice_direction": "One lucid, curious science narrator, punctuation-led pauses; no invented emotional voice tags."
+  },
+  "beats": [
+    {
+      "narration": "Nếu mỗi chấm sáng là một thiên hà, vì sao bức tranh lớn lại giống một mạng nhện, với những khoảng trống mênh mông?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Ở quy mô hàng trăm triệu năm ánh sáng, thiên hà không phân bố đều. Chúng tập trung thành những dải dài, những mảng và những nút giao đông đúc.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đó là mạng lưới vũ trụ. Từ siêu sợi gợi hình ảnh rất mạnh, nhưng các sợi này không phải dây rắn nối những thiên hà lại với nhau.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Muốn hiểu chúng xuất hiện thế nào, hãy trở về vũ trụ sơ khai. Khi ấy vật chất gần như đồng đều, nhưng vẫn có những chênh lệch mật độ rất nhỏ.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Một vùng hơi đặc hơn có lực hút hấp dẫn mạnh hơn. Vật chất xung quanh dần chuyển về đó, khiến vùng ấy càng đậm đặc và tiếp tục hút thêm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Quá trình ấy diễn ra trong một vũ trụ đang giãn nở. Vật chất vẫn có thể gom lại ở một số nơi, dù khoảng cách trên quy mô lớn đang tăng.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Vật chất không chỉ dồn về những quả cầu riêng lẻ. Hấp dẫn trong phân bố ba chiều không đều tạo ra cả những mảng, những sợi và những nút đậm đặc.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Trong mô hình vũ trụ học hiện nay, vật chất tối chiếm phần lớn khối lượng vật chất. Nó tạo nên một bộ khung hấp dẫn mà khí thông thường cũng chịu ảnh hưởng.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Khí có thể nguội đi, tập trung và tạo sao trong các quầng vật chất. Những thiên hà sáng vì vậy đánh dấu một phần cấu trúc rộng hơn, chứ không phải toàn bộ vật chất.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vậy mạng lưới không được đan từ bên ngoài. Nó lớn dần qua hàng tỷ năm, khi hấp dẫn khuếch đại những chênh lệch ban đầu trong vũ trụ giãn nở.",
+      "pause_after_ms": 380
+    }
+  ]
+}

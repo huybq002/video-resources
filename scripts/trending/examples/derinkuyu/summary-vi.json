@@ -1,0 +1,59 @@
+{
+  "genre": "explainer",
+  "content_id": "derinkuyu-2026-12-09",
+  "language": "vi",
+  "title": "Derinkuyu — Sống sót dưới lòng đá",
+  "caption": "AI narration; original illustrative architectural diagrams, not surveyed plans or historical footage. Rediscovery anecdote and total capacity not independently established.",
+  "sources": [
+    "https://www.kulturportali.gov.tr/turkiye/nevsehir/gezilecekyer/derinkuyu-yeralti-sehri"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Đức Trí",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "A refuge needs coordinated air, water, provisions, spaces and defensive passages.",
+    "resolution": "The carved spaces demonstrate an organised refuge; popular figures and rediscovery details remain distinguished from verified source evidence."
+  },
+  "beats": [
+    {
+      "narration": "Sau một bức tường hầm nhà là cả một mạng lưới dưới lòng đất. Câu chuyện phát hiện năm 1963 khiến Derinkuyu nổi tiếng. Nhưng người ta đã sống và ẩn náu ở đó bằng cách nào?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Trước hết, đừng hình dung một tòa nhà mười tám tầng bị chôn xuống đất. Đây là các phòng khoét trong đá, nối bằng hành lang, cầu thang và những đoạn hầm chỉ vừa một người đi qua.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Con số mười tám tầng và hai mươi nghìn người thường được nhắc lại. Nhưng không nên coi đó là số cư dân đã kiểm đếm. Cổng Văn hóa Thổ Nhĩ Kỳ mô tả thành phố tám tầng và chỉ một phần được tham quan.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Những căn phòng riêng lẻ chưa đủ để sống dưới đất. Các giếng thông gió nối không gian bên dưới với mặt đất. Chúng giúp trao đổi không khí; một chỗ trú kín hoàn toàn sẽ không thể nuôi sống một cộng đồng.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Nước và lương thực cũng phải có sẵn. Nguồn chính thức ghi nhận giếng nước, kho dự trữ và nơi làm rượu. Đó là hạ tầng phục vụ thời gian ẩn náu, không chỉ những hang rỗng nối nhau.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Các không gian tôn giáo và sinh hoạt cho thấy đây là nơi con người tổ chức cuộc sống. Nhà thờ, phòng hội họp và trường truyền giáo được ghi nhận, nhưng không phải mọi căn phòng đều có cùng chức năng.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Lối hầm hẹp còn có thể bị chặn bằng những khối đá tròn lớn. Trong sơ đồ này, cửa lăn từ hốc bên cạnh để bịt đường đi. Đá đóng lối hầm, không đóng toàn bộ hệ thống thông khí.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Sự đáng kinh ngạc nằm ở cách các phần phối hợp: đường đi, không khí, nước, kho và nơi sinh hoạt. Nơi trú ẩn chỉ hữu ích khi bảo vệ được con người mà vẫn duy trì những nhu cầu sống cơ bản.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Chuyện đập tường là một mở đầu hấp dẫn, nhưng chi tiết ấy chưa được nguồn chính thức đang dùng xác nhận. Điều có thể thấy rõ hơn là công sức biến lòng đá thành một hệ thống trú ẩn, chứ không phải phép màu của một thành phố bí mật.",
+      "pause_after_ms": 300
+    }
+  ]
+}

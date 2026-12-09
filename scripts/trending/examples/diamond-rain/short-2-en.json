@@ -1,0 +1,60 @@
+{
+  "genre": "explainer",
+  "content_id": "diamond-rain-2026-12-08",
+  "language": "en",
+  "title": "How do we test unseen depths?",
+  "caption": "Sourced science explainer; AI narration; NASA Voyager observations and original qualitative diagrams. Planetary diamond rain remains an inference.",
+  "sources": [
+    "https://www6.slac.stanford.edu/news/2022-09-02-diamond-rain-giant-icy-planets-could-be-more-common-previously-thought",
+    "https://science.nasa.gov/neptune/facts/",
+    "https://science.nasa.gov/uranus/facts/",
+    "https://www6.slac.stanford.edu/news/2017-08-21-scientists-create-diamond-rain-forms-interior-icy-giant-planets",
+    "https://www.nature.com/articles/s41550-023-02147-x"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain deep interior carbon separation and crystallisation, then distinguish laboratory evidence from planetary inference.",
+    "resolution": "Suitable carbon-bearing material can crystallise diamond under extreme laboratory conditions. Denser crystals may sink in ice giant interiors; real planetary composition, kinetics and transport remain uncertain.",
+    "voice_direction": "One clear, curious science narrator; deliberate question and conclusion pauses; no unsupported emotion parameters."
+  },
+  "beats": [
+    {
+      "narration": "Where is the evidence, if we cannot visit those depths? Researchers reproduce some of the conditions in a laboratory, then test whether carbon actually crystallises.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "One method uses a laser to launch shock waves through a material sample. An X-ray beam probes the hot, compressed sample and records how its structure scatters the rays.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Diffraction signatures identify the diamond structure. This is evidence from a laboratory sample, rather than a photograph of diamonds falling inside Neptune.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "A 2022 experiment used material containing oxygen as well. Oxygen promoted carbon and hydrogen separation, showing that mixture composition strongly affects the process.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Time matters too. Later research observed diamond formation under different conditions when material stayed hot and compressed longer. There is no single threshold for every mixture and experiment.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "There is still a gap between tiny laboratory grains and planetary rain. Crystal growth, sinking and survival at other depths depend on the actual environment.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "This cutaway is therefore only a schematic. Deep composition, temperature and material motion remain uncertain; it is not a directly measured map of the interior.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "What has been achieved is diamond formation from suitable materials under extreme laboratory conditions. What remains to establish is how diamond rain actually operates inside those two planets.",
+      "pause_after_ms": 400
+    }
+  ]
+}

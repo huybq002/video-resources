@@ -1,0 +1,62 @@
+{
+  "genre": "explainer",
+  "content_id": "kilonova-2026-12-09",
+  "language": "vi",
+  "title": "Kilonova — Lò rèn vàng giữa vũ trụ",
+  "caption": "AI narration. NASA artist visualisations and original explanatory diagrams; not footage of a resolved merger. Element yields and contributions are model-dependent.",
+  "sources": [
+    "https://www.eso.org/public/news/eso1733/",
+    "https://www.eso.org/public/news/eso1917/",
+    "https://svs.gsfc.nasa.gov/12740/",
+    "https://www.energy.gov/science/doe-explainsnucleosynthesis"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Rapid neutron capture and beta decay create heavy elements in neutron-rich merger ejecta.",
+    "resolution": "Mergers make heavy elements that can seed later planetary systems; no specific ring is traced to the2017 event."
+  },
+  "beats": [
+    {
+      "narration": "Vàng trên nhẫn cưới, hay lớp tiếp điểm trong điện thoại, từng là nguyên liệu của vũ trụ. Nhưng lõi sao thông thường không rèn ra vàng bằng phản ứng nhiệt hạch. Vậy lò rèn ấy ở đâu?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Ở các sao khối lượng lớn, chuỗi nhiệt hạch có thể tạo những hạt nhân gần nhóm sắt. Muốn đi xa hơn tới vàng và bạch kim, cần một con đường khác. Một nơi cung cấp điều kiện ấy là vụ sáp nhập hai sao neutron.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Đó là những tàn dư cực đặc của sao đã phát nổ. Hai sao quay quanh nhau, mất năng lượng qua sóng hấp dẫn rồi tiến sát. Khi sáp nhập, một phần vật chất giàu neutron bị hất ra ngoài; không phải toàn bộ hai sao biến thành vàng.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Trong dòng vật chất ấy, hạt nhân có thể bắt neutron liên tiếp, nhanh hơn nhiều lần phân rã beta. Đó là quá trình bắt neutron nhanh. Mỗi neutron thêm khối lượng, nhưng tự nó chưa đổi nguyên tố: số proton mới quyết định đó là nguyên tố nào.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Trong phân rã beta trừ, một neutron trong hạt nhân chuyển thành proton, đồng thời phát ra electron và phản neutrino. Qua cả một mạng phản ứng, hạt nhân nặng hình thành rồi tiếp tục phân rã. Đây là sơ đồ cơ chế, không phải một bước biến thẳng thành vàng.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Vật chất giãn nở, mật độ neutron giảm, nên giai đoạn bắt neutron nhanh không kéo dài mãi. Những hạt nhân phóng xạ tiếp tục phân rã và làm nóng đám vật chất. Ánh sáng từ đám vật chất ấy tạo nên kilonova; nó khác với tia gamma ngắn của vụ sáp nhập.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Năm 2017, sự kiện mang mã G W một bảy không tám một bảy được quan sát bằng sóng hấp dẫn và ánh sáng. Phân tích quang phổ sau đó nhận diện stronti mới tạo thành. Đó là bằng chứng về nguyên tố nặng; không phải ảnh chụp những hạt vàng hay phép đếm trực tiếp toàn bộ vàng.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Theo thời gian, vật chất bị phóng ra có thể trộn vào khí giữa các sao, rồi trở thành nguyên liệu cho những thế hệ sao và hành tinh sau. Đó là một con đường đưa nguyên tố nặng vào thế giới của chúng ta. Chiếc nhẫn có trước năm 2017 không thể đến từ vụ nổ vừa được quan sát ấy.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Vì thế, vàng không cần được rèn trong lõi một ngôi sao bình thường. Va chạm sao neutron cung cấp một lò rèn nguyên tố nặng, còn tỷ lệ đóng góp của các nguồn khác nhau vẫn được nghiên cứu. Điều phi thường nằm trong từng nguyên tử, không phải một dòng vàng nóng chảy bay qua vũ trụ.",
+      "pause_after_ms": 350
+    }
+  ]
+}

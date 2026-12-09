@@ -1,0 +1,76 @@
+{
+  "genre": "explainer",
+  "content_id": "year-without-summer-2026-12-09",
+  "language": "vi",
+  "title": "1816 — Mùa hè biến mất và sự ra đời của Frankenstein",
+  "caption": "AI narration. Original historical illustrations and qualitative atmospheric diagrams, with credited NASA modern Tambora photograph. Climate helped set the literary context; it did not mechanically cause a novel.",
+  "sources": [
+    "https://scied.ucar.edu/learning-zone/how-climate-works/how-volcanoes-influence-climate",
+    "https://doi.org/10.1088/1748-9326/ab3a10",
+    "https://www.gutenberg.org/files/42324/42324-h/42324-h.htm",
+    "https://images.nasa.gov/details/iss020e006563",
+    "https://www.gutenberg.org/files/41445/41445-h/41445-h.htm"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Trace eruption, aerosols, regional cold and literary circumstances without an overnight-origin myth.",
+    "resolution": "Weather helped create circumstances; Shelley developed the novel, published in1818, and recalled its origin in1831.",
+    "voice_direction": "One narrator; concerned for harvest losses, curious in the literary passage, restrained reflective resolution."
+  },
+  "beats": [
+    {
+      "narration": "Tháng sáu mà tuyết vẫn rơi. Năm một nghìn tám trăm mười sáu, ở miền đông bắc Bắc Mỹ, mùa hè có những đợt rét phá mùa màng. Nhưng chuyện gì nối thời tiết ấy với tiểu thuyết Frankenstein?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Muốn hiểu, phải quay lại tháng tư năm trước. Núi lửa Tambora, trên đảo Sumbawa của Indonesia, phun trào dữ dội. Thảm họa tàn phá cộng đồng quanh núi; ảnh hưởng của nó còn vượt xa hòn đảo.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Không phải một đám tro đen cứ che cả thế giới suốt năm. Phần lớn tro nặng rơi xuống khá nhanh. Khí lưu huỳnh đi lên tầng bình lưu mới là mắt xích quan trọng của sự lạnh đi kéo dài.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Ở đó, lưu huỳnh điôxít tạo thành những giọt aerosol axít sulfuric cực nhỏ. Chúng tán xạ một phần ánh nắng trở lại không gian. Ít năng lượng tới mặt đất hơn, nên bề mặt có xu hướng lạnh đi.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "Gió phát tán lớp aerosol ấy. Trong năm sau, nhiều vùng quanh Bắc Đại Tây Dương có mùa hè lạnh bất thường. Không phải ngày nào, nơi nào cũng có tuyết; mưa và rét còn phụ thuộc hoàn lưu thời tiết.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Sương giá, lạnh và mưa quá mức làm hỏng mùa vụ ở nhiều nơi. Với người sống nhờ vụ thu hoạch, đây là khủng hoảng lương thực, không phải một mùa hè lãng mạn. Tác động cũng không giống nhau ở mọi vùng.",
+      "pause_after_ms": 550
+    },
+    {
+      "narration": "Cùng mùa hè ấy, Mary Shelley ở gần hồ Geneva, cạnh nhóm bạn của nhà thơ Byron. Bà kể lại rằng mưa liên miên nhiều lần giữ họ trong nhà suốt mấy ngày. Đó là bối cảnh, chưa phải toàn bộ lời giải.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "Họ đọc truyện ma, rồi Byron đề nghị mỗi người viết một câu chuyện. Mary chưa nghĩ ra ngay. Những cuộc trò chuyện về sự sống và khả năng làm vật chất sống dậy tiếp tục nuôi trí tưởng tượng của bà.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Trong lời tựa viết nhiều năm sau, Mary nhớ lại hình ảnh ám ảnh của một người tạo ra sinh vật rồi khiếp sợ chính nó. Từ mầm ý tưởng ấy, câu chuyện được phát triển thành tiểu thuyết, không hoàn tất trong một đêm mưa.",
+      "pause_after_ms": 450
+    },
+    {
+      "narration": "Frankenstein ra mắt năm một nghìn tám trăm mười tám. Vì vậy, cần tách ba mốc: Tambora phun trào năm mười lăm, mùa hè bất thường năm mười sáu, rồi cuốn sách xuất bản năm mười tám.",
+      "pause_after_ms": 600
+    },
+    {
+      "narration": "Tambora làm tăng khả năng xảy ra mùa hè lạnh; nó không điều khiển từng cơn mưa. Còn lời kể về lúc nảy ra ý tưởng là hồi ức của tác giả năm một nghìn tám trăm ba mươi mốt, không phải ghi chép trực tiếp ngay đêm đó.",
+      "pause_after_ms": 500
+    },
+    {
+      "narration": "Một vụ phun trào có thể đổi lượng nắng, thời tiết và hoàn cảnh con người. Nhưng thời tiết không tự viết nên Frankenstein. Nó tạo một phần sân khấu; Mary Shelley mới là người biến nỗi sợ và câu hỏi về sự sống thành văn chương.",
+      "pause_after_ms": 0
+    }
+  ]
+}

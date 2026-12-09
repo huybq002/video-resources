@@ -1,0 +1,62 @@
+{
+  "genre": "explainer",
+  "content_id": "kilonova-2026-12-09",
+  "language": "en",
+  "title": "Kilonova — The Cosmic Gold Forge",
+  "caption": "AI narration. NASA artist visualisations and original explanatory diagrams; not footage of a resolved merger. Element yields and contributions are model-dependent.",
+  "sources": [
+    "https://www.eso.org/public/news/eso1733/",
+    "https://www.eso.org/public/news/eso1917/",
+    "https://svs.gsfc.nasa.gov/12740/",
+    "https://www.energy.gov/science/doe-explainsnucleosynthesis"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Rapid neutron capture and beta decay create heavy elements in neutron-rich merger ejecta.",
+    "resolution": "Mergers make heavy elements that can seed later planetary systems; no specific ring is traced to the2017 event."
+  },
+  "beats": [
+    {
+      "narration": "The gold in a wedding ring, or on a phone connector, began as cosmic material. Ordinary stellar fusion does not forge gold. So where is the furnace?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "In massive stars, successive stages of fusion can build nuclei near the iron group. Reaching gold and platinum requires another route. One environment that provides it is a neutron-star merger.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "These are extraordinarily dense remnants of exploded stars. As a pair orbits, gravitational waves carry away energy and the orbit shrinks. The merger ejects some neutron-rich matter. The stars do not simply turn into gold.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Inside that outflow, nuclei can capture neutrons in rapid succession, before many beta decays occur. This is the rapid neutron-capture process. Each capture adds mass, but does not itself change the element. The proton count determines that identity.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "In beta-minus decay, a neutron becomes a proton, releasing an electron and an antineutrino. A whole network of captures and decays builds heavy nuclei. This diagram shows the mechanism, not a single reaction that instantly makes gold.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "As the ejecta expand, the neutron density falls and rapid capture cannot continue indefinitely. Radioactive nuclei keep decaying and heat the outflow. That glowing debris produces the kilonova, distinct from the merger’s brief gamma-ray burst.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "In 2017, GW seventeen oh eight seventeen was detected in gravitational waves and light. Later spectral analysis identified newly formed strontium. That is evidence of heavy-element production, not a photograph of gold grains or a direct inventory of all the gold.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Over time, expelled material can mix into interstellar gas and become ingredients for later stars and planets. That is one route by which heavy elements enter worlds like ours. A ring made before 2017 cannot have come from that newly observed event.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Gold does not have to be forged by ordinary fusion inside a star. Neutron-star mergers provide a heavy-element forge, while the contributions of different cosmic sources remain under study. The extraordinary story is inside the atoms, not a river of molten gold flying through space.",
+      "pause_after_ms": 350
+    }
+  ]
+}

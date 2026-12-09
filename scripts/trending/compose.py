@@ -267,15 +267,18 @@ def compose(summary_path, project, plan_path, gsap_path=None):
     anim.append(f'tl.set("#s{len(edit["shots"])-1}",{{opacity:1}},{duration});')
     left,width=(280,1360) if fmt=='youtube' else (110,760)
     doc=f'''<!doctype html><html lang="{summary.get('language','vi')}"><head><meta charset="utf-8"><title>{html.escape(summary['title'])}</title>
-<script src="assets/gsap.min.js"></script><style>*{{box-sizing:border-box}}html,body{{margin:0;font-family:"DejaVu Sans",sans-serif}}#root{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}.scene{{position:absolute;inset:0;opacity:0}}.scene svg{{width:{w}px;height:{h}px}}.performance{{position:absolute;inset:0;opacity:0}}.camera{{position:absolute;inset:0}}.caption{{position:absolute;left:{left}px;width:{width}px;opacity:0;text-align:center;font-size:48px;line-height:1.3;font-weight:700;color:#fff7e4;background:#233746ed;padding:12px 18px;border-radius:14px}}</style></head><body>
+<script src="assets/gsap.min.js"></script><style>*{{box-sizing:border-box}}html,body{{margin:0;font-family:"DejaVu Sans",sans-serif}}#root{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}.scene{{position:absolute;inset:0;opacity:0}}.scene svg{{width:{w}px;height:{h}px}}.performance{{position:absolute;inset:0;opacity:0}}.camera{{position:absolute;inset:0}}.caption{{position:absolute;left:{left}px;width:{width}px;opacity:0;text-align:center;font-size:48px;line-height:1.3;font-weight:700;color:#fff7e4;background:none;padding:12px 18px;border-radius:0;text-shadow:0 2px 4px #000,0 0 2px #000}}</style></head><body>
 <div id="root" data-composition-id="trending" data-start="0" data-width="{w}" data-height="{h}" data-duration="{duration}">{''.join(scenes)}<audio id="voice" src="voiceover.wav" data-start="0" data-duration="{duration}" data-track-index="0"></audio></div>
 <script>const tl=gsap.timeline({{paused:true}});{''.join(anim)}window.__timelines={{trending:tl}};</script></body></html>'''
     for stale in ('verified.json','delivery.json','retention-review.json'):(project/stale).unlink(missing_ok=True)
     doc=bottom_captions(doc,fmt)
+    if plan.get('captions',{}).get('theme') is not None:
+        from whiteboard import caption_css
+        doc=doc.replace('</head>','<style>'+caption_css(plan['captions']['theme'])+'</style></head>',1)
     if plan.get('captions',{}).get('phrase_layout'):
         # Short phrases do not need a full-width box. Explicit measured line breaks
         # still cap narration at two lines, with the owner's bottom placement.
-        override=f'<style>.caption{{left:50%;width:max-content;max-width:{width}px;transform:translateX(-50%);border-radius:7px;background:#172e34dc}}</style>'
+        override=f'<style>.caption{{left:50%;width:max-content;max-width:{width}px;transform:translateX(-50%);border-radius:0;background:none}}</style>'
         doc=doc.replace('</head>',override+'</head>',1)
     (project/'index.html').write_text(doc)
     (project/'shot-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n')

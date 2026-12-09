@@ -68,15 +68,21 @@ def review(project, source=None):
     for i,sample in enumerate(samples):
         file=f'frame-{i+1:04d}.jpg'
         subprocess.run(['ffmpeg','-v','error','-y','-ss',str(sample['seconds']),'-i',str(source),
-                        '-frames:v','1','-vf',f'scale={tile_w}:-2',str(out/file)],check=True)
-        im=Image.open(out/file).convert('RGB');tile_h=im.height+36
+                        '-frames:v','1',str(out/file)],check=True)
+        # Keep the evidence at encoded resolution. A small sheet can hide a
+        # clipped page heading or late moving-object/text collision; only the
+        # sheet thumbnail should be downscaled, never the saved source frame.
+        im=Image.open(out/file).convert('RGB')
+        sample['dimensions']=list(im.size)
+        im=im.resize((tile_w,round(im.height*tile_w/im.width)))
+        tile_h=im.height+36
         tile=Image.new('RGB',(tile_w,tile_h),'#203040');tile.paste(im,(0,36))
         ImageDraw.Draw(tile).text((5,10),f'{sample["seconds"]:.2f}s {sample["label"]}',fill='white')
         tiles.append(tile);sample.update(file=file,sha256=digest(out/file))
         if len(tiles)==18:flush()
     flush()
     (out/'frames.json').write_text(json.dumps({'status':'extracted-not-visually-approved',
-      'sampling_version':2,'video_sha256':digest(source),'direction_sha256':digest(project/'direction-check.json'),
+      'sampling_version':2,'frame_resolution':'native','video_sha256':digest(source),'direction_sha256':digest(project/'direction-check.json'),
       'samples':samples,'sheets':sheets,'sheet_sha256':{name:digest(out/name) for name in sheets},
       'limitations':'View images and verify story/facts; frame extraction does not prove good acting or scientific accuracy.'},ensure_ascii=False,indent=2)+'\n')
     print(f'Actual directing samples: {len(samples)} frames, {len(sheets)} sheets at {out}')
@@ -100,10 +106,20 @@ def verify_review(project):
         path=(out/name).resolve()
         if not path.is_relative_to(out.resolve()) or not path.is_file() or digest(path)!=report.get('sheet_sha256',{}).get(name):
             raise ValueError('Missing or changed direction contact sheet')
+    native_size=None
+    if report.get('frame_resolution')=='native':
+        streams=json.loads(subprocess.run(['ffprobe','-v','error','-select_streams','v:0',
+            '-show_entries','stream=width,height','-of','json',str(project/'output.mp4')],
+            capture_output=True,text=True,check=True).stdout)['streams']
+        native_size=[streams[0]['width'],streams[0]['height']]
     for item in report['samples']:
         path=(out/item['file']).resolve()
         if not path.is_relative_to(out.resolve()) or not path.is_file() or digest(path)!=item['sha256']:
             raise ValueError('Missing or changed direction snapshot')
+        if report.get('frame_resolution')=='native':
+            with Image.open(path) as im:
+                if list(im.size)!=item.get('dimensions') or list(im.size)!=native_size:
+                    raise ValueError('Direction snapshot dimensions changed')
     return report
 
 

@@ -31,6 +31,11 @@ def main():
   master=root/lang/'youtube/project'
   for cut in ('youtube','shorts/part-01','shorts/part-02'):
    project=root/lang/cut/'project';summary=json.loads((project/'summary.json').read_text());timing=json.loads((project/'timeline.json').read_text());voice=json.loads((project/'voice.json').read_text())
+   text_only=json.loads((root/'review/text-only-browser.json').read_text())
+   style=next(x for x in text_only['records'] if x['language']==lang and x['edition']==cut)
+   assert text_only['status']=='passed' and style['html_sha256']==digest(project/'index.html')
+   assert style['annotation_rectangles']==0 and style['caption_count']>0
+   assert style['first_computed_style']['background']=='rgba(0, 0, 0, 0)' and style['first_computed_style']['border']=='0px'
    assert summary['language']==lang and summary['genre']=='explainer' and summary['scene_contract']==1
    verify_receipt(project)
    if cut=='youtube':verify_receipt(project,'output.mp4','review/encoded-speech')

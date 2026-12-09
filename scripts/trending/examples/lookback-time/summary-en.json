@@ -1,0 +1,76 @@
+{
+  "genre": "explainer",
+  "content_id": "lookback-time-2026-12-08",
+  "language": "en",
+  "title": "Why Looking Deep Into Space Means Looking Back in Time",
+  "caption": "Original sourced light-travel-time explainer. Licensed Webb observation and original illustrative diagrams. AI narration.",
+  "sources": [
+    "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+    "https://science.nasa.gov/sun/facts/",
+    "https://esawebb.org/news/weic2209/",
+    "https://esawebb.org/images/weic2209a/",
+    "https://arxiv.org/pdf/astro-ph/0609593"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1700,
+    "hook_payoff": "The received image carries the emission epoch because light travels at finite speed.",
+    "resolution": "We receive past light now; present distance requires cosmic expansion and one deep field samples many epochs.",
+    "voice_direction": "One calm curious narrator; clear pauses around emission versus reception and time versus distance; no horror delivery."
+  },
+  "beats": [
+    {
+      "narration": "This picture was taken in our time, but it does not show every galaxy as it exists right now. Some of its light began travelling billions of years ago. Why does looking farther mean looking into the past?",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "Start close to home. Light from the Sun’s surface takes about eight minutes and twenty seconds to reach Earth. The signal arriving now left the Sun earlier. It was not transmitted instantaneously.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "In a vacuum, light travels about three hundred thousand kilometres per second. A light-year is the distance it travels in one year, not a unit of time. Greater separation means a longer wait for the signal.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "In a simplified example, a star four light-years away sends out a flash. We receive that flash four years later. Whatever the star did next cannot yet be part of the signal arriving from that flash.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "A telescope does not make light travel faster. It collects more faint light so we can distinguish distant objects. A larger mirror helps us read the letter more clearly. It does not make the letter arrive earlier.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "So if light has travelled for ten billion years, the image carries information from when that light was emitted. This is lookback time. It is not a journey that transports the observer into the past.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "But how do astronomers work out how long distant light has travelled? They analyse spectra, identify familiar patterns of lines and measure their shift. A red dot alone does not tell us that a galaxy is ancient.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "As the universe expands, the wavelength of light travelling through space can stretch. Light emitted in the ultraviolet or visible range can reach a telescope as infrared. That is one reason Webb observes in infrared.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Combining redshift with a model of expansion history gives a lookback time. The present-day distance is not simply that time multiplied by the speed of light. Space expanded during the journey.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "In Webb’s first deep field, the cluster SMACS zero seven two three appears as it was about four point six billion years ago. There are also nearby stars and more distant galaxies. One image contains many distances and many emission times.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Comparing populations of galaxies at different epochs helps us study how galaxies form and change. This is not a time-lapse following the same galaxy across billions of years. These are different observed samples.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Looking deep means receiving old messages in the present. To learn a distant galaxy’s later state, we must wait for newer light to arrive. A telescope opens an archive made of light, not a live screen showing the whole universe.",
+      "pause_after_ms": 420
+    }
+  ]
+}

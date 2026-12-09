@@ -1,0 +1,74 @@
+{
+  "genre": "explainer",
+  "content_id": "methuselah-2026-12-09",
+  "language": "vi",
+  "title": "Methuselah — Vì sao một ngôi sao từng “già hơn vũ trụ”?",
+  "caption": "AI narration; original qualitative stellar/parallax/model illustrations, not resolved stellar imagery or reproduced measurement data. Historical 2013 age and one 2025 model result, with uncertainties.",
+  "sources": [
+    "https://science.nasa.gov/missions/hubble/hubble-finds-birth-certificate-of-oldest-known-star/",
+    "https://arxiv.org/abs/1302.3180",
+    "https://arxiv.org/abs/2510.11532"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Read the uncertainty and the model alongside the headline age.",
+    "resolution": "HD140283 is ancient, but neither historical nor cited later estimates establish a star predating the universe.",
+    "voice_direction": "One curious science narrator, deliberate numerical comparisons, calm evidence-based resolution."
+  },
+  "beats": [
+    {
+      "narration": "Một ngôi sao già hơn cả vũ trụ? Năm hai nghìn mười ba, tuổi ước tính của sao Methuselah là mười bốn phẩy năm tỷ năm. Vũ trụ thì khoảng mười ba phẩy tám tỷ. Có điều gì sai?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Đó là HD một bốn không hai tám ba, một ngôi sao gần chúng ta trong chòm Thiên Bình. Nó rất nghèo các nguyên tố nặng, dấu hiệu của một thế hệ sao cổ. Nhưng cổ đến mức nào?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Không ai đọc được ngày sinh trên bề mặt sao. Tuổi được suy ra bằng cách ghép các phép đo với mô hình tiến hóa sao. Vì thế, con số ấy luôn đi cùng những bất định.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Trước hết phải biết khoảng cách. Khi Trái Đất đi sang phía đối diện quỹ đạo, sao gần có vẻ đổi chỗ so với nền sao xa. Hiệu ứng thị sai giúp đo khoảng cách bằng hình học.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Khoảng cách giúp đổi độ sáng ta nhìn thấy thành độ sáng nội tại. Một nguồn ở xa có thể trông mờ dù tự nó phát nhiều ánh sáng. Nhầm khoảng cách sẽ làm sai dữ kiện dùng để tính tuổi.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Methuselah đang ở giai đoạn sao dưới khổng lồ. Độ sáng, nhiệt độ và thành phần hóa học được đối chiếu với các đường tiến hóa. Đây là phép so mô hình, không phải đồng hồ đếm trực tiếp.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Lượng oxy và cách vật chất chuyển động bên trong sao cũng ảnh hưởng kết quả. Đo khoảng cách chính xác hơn chưa thể xóa mọi sai số của thành phần hóa học và mô hình.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Chi tiết hay bị bỏ khỏi tiêu đề là: mười bốn phẩy năm tỷ năm, cộng trừ khoảng không phẩy tám tỷ. Đó là độ bất định được công bố, không phải lời khẳng định tuổi chính xác.",
+      "pause_after_ms": 550
+    },
+    {
+      "narration": "Trừ theo mức bất định đó, ta được khoảng mười ba phẩy bảy tỷ năm, chạm vùng tuổi vũ trụ. Khoảng bất định không phải ranh giới chắc chắn, nhưng hai kết quả không còn mâu thuẫn bắt buộc.",
+      "pause_after_ms": 450
+    },
+    {
+      "narration": "Nghiên cứu năm hai nghìn hai mươi lăm còn dùng dao động sao từ vệ tinh TESS. Một bộ mô hình cho tuổi mười bốn phẩy hai, cộng trừ không phẩy bốn tỷ năm. Chính nhóm tác giả vẫn nhấn mạnh việc cải thiện mô hình.",
+      "pause_after_ms": 500
+    },
+    {
+      "narration": "Tuổi vũ trụ lại được suy ra từ dữ liệu vũ trụ học, như bức xạ nền vi sóng và mô hình giãn nở. So hai phép tính độc lập là cách kiểm tra hiểu biết, không phải bỏ qua con số bất tiện.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Methuselah không chứng minh có ngôi sao tồn tại trước Big Bang. Nó cho thấy vì sao phải đọc cả con số, sai số và giả định đi kèm. Ngôi sao cổ vẫn còn đó, còn phép tính thì tiếp tục được kiểm tra.",
+      "pause_after_ms": 0
+    }
+  ]
+}
