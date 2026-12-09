@@ -23,8 +23,51 @@ from stagecraft import path
 from scene_graph import materialize
 from motion import compile_motion
 
-SUMMARY = json.loads((HERE / 'summary-en.json').read_text(encoding='utf-8'))
-WORDS_PER_SECOND = 2.4
+LANG = 'en'
+SUMMARY = {}
+WORDS_PER_SECOND = {'en': 2.4, 'vi': 3.6}  # vi counts syllables (space-separated), spoken faster than English words
+VI = json.loads((HERE / 'vi-labels.json').read_text(encoding='utf-8'))
+
+
+def _(text):
+    """On-screen label in the active language; an English label without a translation is a bug in vi."""
+    if LANG == 'en' or not any(ch.isalpha() for ch in text):
+        return text
+    if text not in VI:
+        raise KeyError(f'no vi label for {text!r}')
+    return VI[text]
+
+
+def set_language(lang):
+    global LANG, SUMMARY
+    LANG = lang
+    SUMMARY = json.loads((HERE / f'summary-{lang}.json').read_text(encoding='utf-8'))
+
+# Charts take their on-screen words as plain strings: translate them at the call, never inside charts.py.
+_note, _price_tag, _bars, _line_chart, _balance = note, price_tag, bars, line_chart, balance
+
+
+def note(s, name, x, y, text, *a, **k):
+    return _note(s, name, x, y, _(text), *a, **k)
+
+
+def price_tag(s, name, x, y, text, *a, **k):
+    return _price_tag(s, name, x, y, _(text), *a, **k)
+
+
+def bars(s, name, x, y, w, h, items, *a, **k):
+    return _bars(s, name, x, y, w, h, [(_(lbl), *rest) for lbl, *rest in items], *a, **k)
+
+
+def line_chart(s, name, x, y, w, h, series, *a, x_ticks=(), x_label=None, **k):
+    series = [dict(r, label=_(r['label'])) for r in series]
+    return _line_chart(s, name, x, y, w, h, series, *a, x_ticks=[(v, _(lbl)) for v, lbl in x_ticks],
+                       x_label=_(x_label) if x_label else None, **k)
+
+
+def balance(s, *a, left_text='', right_text='', **k):
+    return _balance(s, *a, left_text=_(left_text), right_text=_(right_text), **k)
+
 
 TITLES = ['Same basket, higher price?', 'It has a name', 'Inflation: prices in general', 'An example (invented numbers)',
           'Prices move unevenly', 'From basket to index', 'Force 1: demand outruns supply', 'Force 2: costs and expectations',
@@ -34,7 +77,7 @@ TITLES = ['Same basket, higher price?', 'It has a name', 'Inflation: prices in g
 
 def durations():
     beats = SUMMARY['beats']
-    out = [max(3.0, len(b['narration'].split()) / WORDS_PER_SECOND) + b.get('pause_after_ms', 0) / 1000 for b in beats]
+    out = [max(3.0, len(b['narration'].split()) / WORDS_PER_SECOND[LANG]) + b.get('pause_after_ms', 0) / 1000 for b in beats]
     out[-1] += SUMMARY['retention']['tail_ms'] / 1000
     return out
 
@@ -52,7 +95,7 @@ def basket(s, name, cx, top, width, start, end):
 
 
 def scene(i, fmt):
-    s = WhiteboardStage(fmt, TITLES[i])
+    s = WhiteboardStage(fmt, _(TITLES[i]), lang=LANG)
     L = layout(s)
     x0, y0, W, H = L['x'], L['y'], L['w'], L['h']
     cx = x0 + W / 2
@@ -183,12 +226,12 @@ def scene(i, fmt):
     return s
 
 
-def build(out, gsap):
+def build(out, gsap, formats=('youtube', 'tiktok')):
     dur = durations()
     starts = [sum(dur[:k]) for k in range(len(dur))]
     total = sum(dur)
     records = []
-    for fmt in ('youtube', 'tiktok'):
+    for fmt in formats:
         root = out / fmt
         root.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(gsap, root / 'gsap.min.js')
@@ -207,10 +250,10 @@ def build(out, gsap):
         css = (f'html,body{{margin:0}}.scene{{position:absolute;inset:0;opacity:0}}svg{{width:{w}px;height:{h}px}}'
                f'.caption{{position:absolute;bottom:{220 if s.p else 70}px;left:12%;width:76%;font:600 {40 if s.p else 42}px/1.35 "DejaVu Sans",sans-serif;text-align:center}}'
                + caption_css('paper-ink'))
-        doc = (f'<!doctype html><html lang="en"><meta charset="utf-8"><script src="gsap.min.js"></script><style>{css}</style><body>{"".join(parts)}'
+        doc = (f'<!doctype html><html lang="{LANG}"><meta charset="utf-8"><script src="gsap.min.js"></script><style>{css}</style><body>{"".join(parts)}'
                f'<script>const tl=gsap.timeline({{paused:true}});{"".join(anim)}window.__timelines={{trending:tl}};</script></body></html>')
         (root / 'index.html').write_text(doc, encoding='utf-8')
-        (root / 'proof.json').write_text(json.dumps({'status': 'silent-trial-estimated-timing-not-production', 'width': w, 'height': h,
+        (root / 'proof.json').write_text(json.dumps({'status': 'silent-trial-estimated-timing-not-production', 'language': LANG, 'width': w, 'height': h,
                                                      'duration': round(total, 2), 'shots': shots}, ensure_ascii=False, indent=2), encoding='utf-8')
         records.append({'format': fmt, 'width': w, 'height': h, 'duration': round(total, 2)})
     (out / 'index.json').write_text(json.dumps(records, indent=2), encoding='utf-8')
@@ -221,6 +264,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--gsap', type=Path, required=True)
+    parser.add_argument('--lang', choices=('en', 'vi'), default='en')
+    parser.add_argument('--formats', nargs='+', choices=('youtube', 'tiktok'),
+                        help='default: both for en, tiktok only for vi (the Vietnamese edition is published on TikTok)')
     args = parser.parse_args()
+    set_language(args.lang)
     args.out.mkdir(parents=True, exist_ok=True)
-    print(json.dumps(build(args.out, args.gsap), indent=1))
+    print(json.dumps(build(args.out, args.gsap, tuple(args.formats or (('tiktok',) if args.lang == 'vi' else ('youtube', 'tiktok')))), indent=1))
