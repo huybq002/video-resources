@@ -122,6 +122,10 @@
     "ai_disclosure": "Educational explainer, not personal money guidance. Examples use invented numbers unless a source is named. Voice and visuals in this video are AI-generated.",
     "require_ai_label": true
   },
+  "policy": {
+    "cite_institutions": ["Harvard", "Stanford", "Oxford", "Cambridge University", "NASA", "WHO", "CDC"],
+    "_note": "Institutions scripts/policy_check.py lets a video NAME when it credits them as a source ('a study at Harvard found', 'data from the CDC'). Anywhere else in the script they are still rejected, and companies, scandals, law-enforcement bodies and coins are never allowed. Each cited claim still needs its sources in the claim ledger; the check cannot verify the claim."
+  },
   "reference_channels": [],
   "_discovered_note": "Keywords the job discovers are kept in data/discovered_keywords.json, not here, so your edits and the job's never conflict.",
   "night": {
