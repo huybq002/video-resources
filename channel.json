@@ -1,109 +1,100 @@
 {
-  "_readme": "The only file you edit by hand, and the night job also appends keywords it discovers. The job researches the market, picks the next video, writes the task and builds it. Change lang/topics/seed_keywords and the whole pipeline follows.",
-  "channel_name": "Hezb Stories",
+  "_readme": "The only file you edit by hand, and the night job also appends keywords it discovers. The job researches the market, picks the next video, writes the task and builds it. Change lang/topics/seed_keywords and the whole pipeline follows. Branch claude/finance-explainer-niche: the money-mechanics niche, separate from the Hezb Stories channel on main.",
+  "channel_name": "Money Mechanics (working title)",
+  "_name_note": "Placeholder: pick the real channel name before the first upload. Nothing in the scripts depends on it.",
   "lang": "en",
-  "_lang_note": "Set to en because the three topics target the high-CPM US/UK/AU market; change to vi for a Vietnamese audience and the pipeline follows, but ad revenue per view drops several times.",
-  "audience": "Adults 20-45 who like short animated stories that explain why people do what they do",
-  "niche": "Animated short films about decisions and what they cost: money, the mind, and invented mysteries",
-  "tone": "Calm narrator, dry wit, no lecturing; stick-figure cast, lit 3D-toon backgrounds",
-  "value_promise": "Every video is one story and one idea the viewer can use the same day",
+  "_lang_note": "English for YouTube (US/UK), where finance has the higher CPM. The Vietnamese TikTok edition is not a translation: it is written again with Vietnamese money, institutions and everyday examples (VND), voiced with local VieNeu, and published from the same plan. Set lang to vi only if the Vietnamese edition becomes the primary script.",
+  "audience": "Adults 20-40 who want to understand how money works: prices, interest, credit, banks, taxes and why people spend the way they do",
+  "niche": "Whiteboard explainers on how money works: the mechanism first, then a worked example with invented numbers, then its limits",
+  "tone": "Calm, plain-spoken narrator, no hype and no lecturing; ink-on-paper diagrams, simple objects, at most one plain stick-style person per scene",
+  "value_promise": "Every video explains one money mechanism so the viewer can follow it step by step and check it against a named source",
   "topics": [
     {
-      "id": "money",
-      "name": "Money stories",
-      "share": 0.17,
-      "angle": "An invented person makes one money decision; the film follows what it costs and names the mechanism behind it",
+      "id": "money-mechanics",
+      "name": "How money works",
+      "share": 0.7,
+      "angle": "One mechanism per video (inflation, compound interest, credit scores, how banks lend, how taxes are collected). Open with the question people type, draw the mechanism step by step, run one worked example with invented round numbers, then say where the model stops being true.",
       "seed_keywords": [
-        "money mistakes",
-        "personal finance story",
-        "why people go broke",
-        "lifestyle inflation",
-        "debt trap explained",
-        "saving money psychology"
+        "how money works",
+        "financial education",
+        "how inflation works",
+        "compound interest explained",
+        "why do prices go up",
+        "how credit scores work",
+        "how banks make money",
+        "how interest rates work"
       ],
       "hard_rules": [
-        "A story with a lesson, never advice: no 'buy this', no returns promised",
-        "No real companies, tickers, products or prices",
-        "The character is invented; no real person's situation is retold"
+        "Education, never advice: no 'you should buy/sell/invest', no returns promised, no ranking of products or strategies",
+        "Worked examples use invented round numbers and say so ('example numbers'); any real statistic needs two independent official or reputable sources, is quoted exactly as published and carries its date",
+        "No company, bank, product, ticker or price named; institutions only as a role ('a central bank', 'a tax authority')",
+        "One country per rule: say 'in the US' or 'in the UK' where a rule differs by place; never blend jurisdictions in one claim",
+        "No predictions of markets, rates or prices; explain how a mechanism works, not where it goes next",
+        "No named real person and no recreation of a real person's finances",
+        "Say when economists disagree instead of stating a contested effect as settled"
       ]
     },
     {
-      "id": "psychology",
-      "name": "Behavioural psychology",
-      "share": 0.17,
-      "angle": "Name one effect, show it happening to a character, then show the viewer where it happens in their own week",
+      "id": "money-psychology",
+      "name": "The psychology of money",
+      "share": 0.25,
+      "angle": "Name one effect that shapes how people spend, save or borrow (mental accounting, loss aversion, present bias), show it with an object or a simple scene, then show where the viewer meets it in an ordinary week.",
       "seed_keywords": [
-        "cognitive bias explained",
-        "behavioral psychology",
-        "why we procrastinate",
-        "sunk cost fallacy",
-        "decision making psychology",
-        "habits psychology explained"
+        "psychology of money",
+        "why we overspend",
+        "sunk cost fallacy money",
+        "loss aversion explained",
+        "mental accounting",
+        "present bias explained",
+        "why saving money is hard"
       ],
       "hard_rules": [
-        "Describe a mechanism, never diagnose or prescribe",
-        "No claims about a named real person",
-        "Say when an effect is debated rather than stating it as settled"
+        "Describe a mechanism, never diagnose or prescribe; no 'you have' a disorder, no treatment claims",
+        "Cite the study or finding in the sources, not a person's character; say when an effect is debated or failed to replicate",
+        "Same money rules as money-mechanics: no advice, no real brands, invented example numbers",
+        "No claim about a named real person"
       ]
     },
     {
-      "id": "mystery",
-      "name": "Invented mysteries",
-      "share": 0.33,
-      "angle": "A fair-play whodunit of our own (a detective duo, three suspects, three clues in plain view, then the trick explained). The kind of trick comes from data/mystery-tricks.md; the structure from data/mystery-craft.md.",
+      "id": "everyday-physics",
+      "name": "Everyday science",
+      "share": 0.05,
+      "angle": "A 'why does X happen' question about something the viewer can see at home (ice, friction, steam, magnets), answered with one drawn mechanism. Use sparingly: a test pillar, kept only if retention matches the money videos.",
       "seed_keywords": [
-        "detective story animated",
-        "mystery story explained",
-        "unsolved mystery story",
-        "crime investigation story",
-        "how the scam worked",
-        "con artist story",
-        "locked room mystery explained",
-        "how the trick worked mystery",
-        "alibi trick explained",
-        "detective story with clues"
+        "why does ice float",
+        "why is ice slippery",
+        "why does coffee cool",
+        "how does a microwave work",
+        "everyday physics explained"
       ],
       "hard_rules": [
-        "FICTION ONLY. Invented names, places, dates and outcome. Never a real case, named or recognizable.",
-        "Never claim truth anywhere: no 'true story', 'real case', 'based on real events', in title, description, caption or thumbnail",
-        "No graphic injury or death detail; the interest is the puzzle and the motive",
-        "No real victims, suspects, police forces or companies",
-        "Why: YouTube's harassment policy covers realistic recreations of real victims of violent events (strike, not just demonetization), and a recognizable real case with invented details is defamation. See data/platform-policy.md."
-      ]
-    },
-    {
-      "id": "news",
-      "name": "The story behind the headline",
-      "share": 0.33,
-      "angle": "One current story explained in 2-3 minutes: what happened, the mechanism behind it, what is still unknown. Two independent sources for every fact; no real person shown.",
-      "seed_keywords": [],
-      "hard_rules": [
-        "Rulebook: data/news-lane.md (allowed stories, sources, dates, no advice)",
-        "Never crime, deaths, disasters, war, elections, ongoing legal cases, named private people or minors",
-        "Every fact in two independent reputable sources, numbers exactly as published, uncertainty said aloud",
-        "Real people by role only, never shown, never given invented lines"
+        "One everyday mechanism per video that a viewer can check at home",
+        "Every factual claim sourced and stated within its limits; say when an explanation is still debated",
+        "No experiment that is dangerous to repeat",
+        "No medical, safety or engineering advice"
       ]
     }
   ],
   "formats": [
     {
-      "name": "story",
-      "duration_min": 5,
-      "note": "One situation with a hook, a turn and a payoff (typical length; the idea decides)"
+      "name": "explainer",
+      "duration_min": 7,
+      "note": "One mechanism: the question, 3-4 drawn steps, one worked example, its limits, a closing line (typical length; the idea decides)"
     },
     {
-      "name": "explainer",
-      "duration_min": 6,
-      "note": "One mechanism, 3-4 short scenes that show it, then where the viewer meets it (typical length; the idea decides)"
+      "name": "worked-example",
+      "duration_min": 4,
+      "note": "One invented set of numbers followed through a mechanism, ending on what changed and what the model leaves out"
     }
   ],
-  "default_duration_min": 5,
+  "default_duration_min": 7,
   "avoid": [
-    "Real people, real brands, real cases, real logos or team kits",
-    "Advice on money, health or law; keep to stories and mechanisms",
-    "Graphic violence, shocking detail, anything aimed at children",
-    "Overblown promises in the title ('this will change your life')",
-    "Reusing a template with new nouns: every video is its own story (YouTube 'inauthentic content')"
+    "Advice on money, tax, law or health; explain mechanisms, never recommend an action",
+    "Real people, banks, companies, products, tickers, prices or logos",
+    "Predictions about markets, rates, prices or the economy",
+    "Get-rich framing and overblown titles ('the secret banks hide', 'this will change your finances')",
+    "Anything aimed at children",
+    "Reusing one chart or diagram template with new labels: every video draws its own mechanism (YouTube 'inauthentic content')"
   ],
   "research": {
     "results_per_keyword": 20,
@@ -114,8 +105,7 @@
     "min_ideas_per_run": 3,
     "enrich_per_keyword": 4,
     "enrich_budget_s": 300,
-    "_note": "Ideas are chosen by recent demand and small-channel breakouts, with search phrases from YouTube autocomplete (data/growth-playbook.md).",
-    "mystery_tricks": "data/mystery-tricks.md"
+    "_note": "Ideas are chosen by evergreen search demand first (what people type), then small-channel breakouts; trends do not decide a topic. Search phrases come from YouTube autocomplete (data/growth-playbook.md)."
   },
   "publish": {
     "platforms": [
@@ -125,67 +115,55 @@
     ],
     "youtube_category_id": "27",
     "base_hashtags": [
-      "#animatedstory",
-      "#psychology",
-      "#storytime"
+      "#moneyexplained",
+      "#financialeducation",
+      "#howitworks"
     ],
-    "ai_disclosure": "Voice and visuals in this video are AI-generated. Characters and events are fictional.",
+    "ai_disclosure": "Educational explainer, not personal money guidance. Examples use invented numbers unless a source is named. Voice and visuals in this video are AI-generated.",
     "require_ai_label": true
   },
   "reference_channels": [],
   "_discovered_note": "Keywords the job discovers are kept in data/discovered_keywords.json, not here, so your edits and the job's never conflict.",
   "night": {
-    "videos_per_night": 3,
+    "videos_per_night": 2,
     "min_ideas_per_run": 3,
     "duration_range_min": [
-      1,
-      8
+      4,
+      10
     ],
-    "duration_note": "No fixed length: each idea gets the length its story needs (a single twist ~1-2 min, a story with a turn 3-5, an explainer 4-8). formats[].duration_min is only a typical value.",
+    "duration_note": "No fixed length: each idea gets the length its mechanism needs (a worked example ~4 min, a full explainer 6-8, a layered one up to 10). formats[].duration_min is only a typical value.",
     "render_s_per_video_s": 10.0,
     "overhead_min_per_video": 30,
     "margin": 1.3,
-    "_render_note": "hezb-motion engine (2026-11-17): software GL on the runner at 1280x720, 24 fps, 3 workers; 0.36 s per frame per worker measured on a laptop, about 2x that on the runner = about 6 s per video second, measured 0.7 s per frame per worker in the full pipeline on a laptop; 10.0 keeps a margin for the slower runner",
+    "_render_note": "Kept from the main channel: about 10 s of runner time per video second. A 7-minute video is roughly 70 minutes of render at that rate; plan_night.py budget checks that a night's videos fit before the deadline.",
     "lanes": [
       {
-        "id": "news",
+        "id": "mechanics",
         "topics": [
-          "news"
-        ],
-        "duration_min": [
-          2,
-          3
-        ],
-        "research": "WebSearch the day's top stories; data/news-lane.md",
-        "style_hint": "B1 or B2 (the shortest, done first)"
-      },
-      {
-        "id": "mystery",
-        "topics": [
-          "mystery"
+          "money-mechanics"
         ],
         "duration_min": [
           6,
           8
         ],
-        "research": "data/mystery-tricks.md + demand words; data/mystery-craft.md",
-        "style_hint": "B3, then B2, B1"
+        "research": "scripts/research_youtube.py digest: what people type about money mechanisms; official statistics bodies and central-bank explainers as sources",
+        "style_hint": "paper-ink whiteboard (WhiteboardStage): diagram-led, drawn step by step"
       },
       {
-        "id": "trending",
+        "id": "mind-and-matter",
         "topics": [
-          "money",
-          "psychology"
+          "money-psychology",
+          "everyday-physics"
         ],
         "duration_min": [
-          3,
-          4
+          4,
+          6
         ],
-        "research": "scripts/research_youtube.py digest: breakouts, recent demand, what people type",
-        "style_hint": "B2 or B1"
+        "research": "scripts/research_youtube.py digest; peer-reviewed sources for every effect, named in the claim ledger",
+        "style_hint": "paper-ink whiteboard (WhiteboardStage): one object or scene, one mechanism"
       }
     ],
-    "_lanes_note": "One video per lane every night (owner decision 2026-11-15). A lane with no safe story (news) is replaced by a second trending video, said in the report."
+    "_lanes_note": "One video per lane every night. topics[].share records the intended mix (70/25/5) for the planner and for review; no script enforces it yet. This branch is a draft: the workflows are disabled in the repo settings until the tooling is ready."
   },
   "own_channel": "",
   "_own_channel_note": "The channel's public URL (https://www.youtube.com/@...). scripts/channel_stats.py reads its public view counts into data/performance.md so the job learns what works."
