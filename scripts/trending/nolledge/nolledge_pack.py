@@ -19,7 +19,7 @@ THEMES = {
     'dark': dict(BG='#000', INK='#f5f5f5', GOLD='#000', RED='#f5f5f5', GREY='#9a9a9a', BLUE='#f5f5f5', GREEN='#f5f5f5',
                  DGOLD='#f5f5f5', SOLID='#000', FLOOR='#000', SUB='#b5b5b5', COIN='#000', STROKE=6, FSTROKE=4, LABEL='#cfcfcf'),
     'light': dict(BG='#fbf1d6', INK='#2a2724', GOLD='#f2b705', RED='#e8503a', GREY='#8c8573', BLUE='#3b82c4', GREEN='#2e9e6b',
-                  DGOLD='#b97d00', SOLID='#fff8e6', FLOOR='#f1dfae', SUB='#6f695a', COIN='#ffd84a', STROKE=9, FSTROKE=11, LABEL='#6f695a'),
+                  DGOLD='#b97d00', SOLID='#fff8e6', FLOOR='#f1dfae', SUB='#6f695a', COIN='#fff8e6', STROKE=6, FSTROKE=4, LABEL='#6f695a'),
 }
 BG = INK = GOLD = RED = GREY = BLUE = GREEN = DGOLD = SOLID = FLOOR = SUB = COIN = LABEL = ''
 STROKE = FSTROKE = 6
@@ -76,26 +76,58 @@ class Scene:
 def figure(s, name='fg'):
     """Stick person with swinging legs and an arm that can gesture; rests at (0, GY)."""
     s.svg.append(
-        f"<g class='{name}-x'><g transform='translate(0 {GY}) scale(1.7)' stroke='{BLUE}' stroke-width='{FSTROKE}' stroke-linecap='round' fill='none'>"
-        f"<g class='{name}-b'><g transform='translate(0 -200)'><g class='{name}-l1'><path d='M0 0 L-8 100 L-20 200'/></g><g class='{name}-l2'><path d='M0 0 L8 100 L20 200'/></g></g>"
+        f"<g class='{name}-x'><g transform='translate(0 {GY}) scale(1.45)' stroke='{INK}' stroke-width='{FSTROKE}' stroke-linecap='round' fill='none'>"
+        f"<g class='{name}-c'><g class='{name}-b'><g transform='translate(0 -200)'><g class='{name}-l1'><path d='M0 0 L-8 100 L-20 200'/></g><g class='{name}-l2'><path d='M0 0 L8 100 L20 200'/></g></g>"
         f"<path d='M0 -200 L0 -330'/><g class='{name}-head'><circle cx='0' cy='-376' r='42' fill='{SOLID}' stroke='{INK}' stroke-width='{FSTROKE+1}'/>"
-        + ('' if DARK else f"<circle cx='-14' cy='-384' r='5' fill='{INK}' stroke='none'/><circle cx='14' cy='-384' r='5' fill='{INK}' stroke='none'/><path class='{name}-mouth' d='M-14 -362 Q0 -350 14 -362' stroke='{INK}' stroke-width='5'/>") + "</g>"
-        f"<g transform='translate(0 -310)'><g class='{name}-a1'><path d='M0 0 L-55 70'/></g><g class='{name}-a2'><path d='M0 0 L58 62'/>" + (f"<path d='M58 62 L178 6' stroke-width='3'/>" if DARK else '') + f"</g></g></g></g></g>")
-    s.tl("gsap.set(['.fg-l1','.fg-l2','.fg-a1','.fg-a2'],{transformOrigin:'0 0'});")
+        + "</g>"
+        f"<g transform='translate(0 -310)'><g class='{name}-a1'><path d='M0 0 L-55 70'/></g><g class='{name}-a2'><path d='M0 0 L58 62'/>" + f"<path d='M58 62 L178 6' stroke-width='3'/>" + f"</g></g></g></g></g></g>")
+    s.tl("gsap.set(['.fg-l1','.fg-l2','.fg-a1','.fg-a2'],{transformOrigin:'0 0'});gsap.set('.fg-head',{svgOrigin:'0 -334'});")
     s.tl("tl.to('.fg-b',{y:-6,duration:.4,yoyo:true,repeat:%d,ease:'sine.inOut'},0);" % int(DUR / .4))
 
 
-def walk(s, x0, x1, t0, t1):
-    s.tl(f"tl.fromTo('.fg-x',{{x:{x0}}},{{x:{x1},duration:{t1-t0:.3f},ease:'power1.inOut'}},{t0:.3f});")
-    n = max(2, int((t1 - t0) / .28))
-    s.tl(f"tl.fromTo('.fg-l1',{{rotation:-24}},{{rotation:24,duration:.28,yoyo:true,repeat:{n},ease:'sine.inOut'}},{t0:.3f});")
-    s.tl(f"tl.fromTo('.fg-l2',{{rotation:24}},{{rotation:-24,duration:.28,yoyo:true,repeat:{n},ease:'sine.inOut'}},{t0:.3f});")
-    s.tl(f"tl.to(['.fg-l1','.fg-l2'],{{rotation:0,duration:.2}},{t1:.3f});")
+class Actor:
+    """Acts the figure like the reference: walks with swinging arms, crouches to inspect, cheers, shrugs,
+    scratches its head, points the rod. Every pose is an explicit fromTo from tracked state, so any
+    frame can be rendered independently (parallel render segments)."""
+    REST = (0, 0)
 
+    def __init__(self, s, x=-150):
+        self.s, self.x, self.a1, self.a2, self.crouched, self.head = s, x, 0, 0, False, 0
 
-def gesture(s, t, kind='wave'):
-    a = {'wave': (-150, -20), 'point': (-95, -95), 'shrug': (-50, 40)}[kind]
-    s.tl(f"tl.to('.fg-a2',{{rotation:{a[0]},duration:.18,ease:'power2.out'}},{t:.3f}).to('.fg-a2',{{rotation:{a[1]},duration:.12,yoyo:true,repeat:3}},{t+.18:.3f}).to('.fg-a2',{{rotation:0,duration:.25}},{t+.9:.3f});")
+    def _tw(self, sel, frm, to, t, dur, ease='power2.out', extra=''):
+        self.s.tl(f"tl.fromTo('{sel}',{{{frm}}},{{{to},duration:{dur:.3f},ease:'{ease}'{extra}}},{t:.3f});")
+
+    def walk(self, x1, t0, t1):
+        n = max(2, int((t1 - t0) / .28))
+        self._tw('.fg-x', f'x:{self.x}', f'x:{x1}', t0, t1 - t0, 'power1.inOut')
+        self._tw('.fg-l1', 'rotation:-24', 'rotation:24', t0, .28, 'sine.inOut', f',yoyo:true,repeat:{n}')
+        self._tw('.fg-l2', 'rotation:24', 'rotation:-24', t0, .28, 'sine.inOut', f',yoyo:true,repeat:{n}')
+        self._tw('.fg-a1', f'rotation:{self.a1 - 22}', f'rotation:{self.a1 + 22}', t0, .28, 'sine.inOut', f',yoyo:true,repeat:{n}')
+        self.s.tl(f"tl.to(['.fg-l1','.fg-l2'],{{rotation:0,duration:.2}},{t1:.3f});tl.to('.fg-a1',{{rotation:{self.a1},duration:.2}},{t1:.3f});")
+        self.x = x1
+
+    def arms(self, t, a1=None, a2=None, dur=.25):
+        if a1 is not None:
+            self._tw('.fg-a1', f'rotation:{self.a1}', f'rotation:{a1}', t, dur); self.a1 = a1
+        if a2 is not None:
+            self._tw('.fg-a2', f'rotation:{self.a2}', f'rotation:{a2}', t, dur); self.a2 = a2
+
+    def crouch(self, t, on=True):
+        if on == self.crouched:
+            return
+        self._tw('.fg-c', f'y:{0 if on else 80}', f'y:{80 if on else 0}', t, .3)
+        self._tw('.fg-l1,.fg-l2', f'scaleY:{1 if on else .62}', f'scaleY:{.62 if on else 1}', t, .3)
+        self.crouched = on
+
+    def look(self, t, rot):
+        self._tw('.fg-head', f'rotation:{self.head}', f'rotation:{rot}', t, .3); self.head = rot
+
+    def hop(self, t):
+        self.s.tl(f"tl.fromTo('.fg-c',{{y:{80 if self.crouched else 0}}},{{y:{(80 if self.crouched else 0) - 38},duration:.16,yoyo:true,repeat:1,ease:'power2.out'}},{t:.3f});")
+
+    def shake(self, t, arm='a2', amp=14, n=5):
+        cur = self.a2 if arm == 'a2' else self.a1
+        self.s.tl(f"tl.fromTo('.fg-{arm}',{{rotation:{cur - amp}}},{{rotation:{cur + amp},duration:.09,yoyo:true,repeat:{n},ease:'sine.inOut'}},{t:.3f});tl.set('.fg-{arm}',{{rotation:{cur}}},{t + .09 * (n + 1) + .01:.3f});")
 
 
 def coin(s, x0, y0, x1, y1, t, apex=220, r=22, dur=.7):
@@ -109,7 +141,7 @@ def coin(s, x0, y0, x1, y1, t, apex=220, r=22, dur=.7):
     s.sfx.append(t + dur)
 
 
-def build(out, gsap, fmt='landscape', theme='dark'):
+def build(out, gsap, fmt='portrait', theme='light'):
     set_theme(theme, fmt)
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(gsap, out / 'gsap.min.js')
@@ -150,14 +182,17 @@ def build(out, gsap, fmt='landscape', theme='dark'):
     if not DARK:
         add(f"<g id='sun' opacity='0'><circle cx='900' cy='520' r='70' fill='#ffd84a' stroke='{INK}' stroke-width='8'/>"
             + ''.join(f"<path d='M900 {520-100} v-34' stroke='{INK}' stroke-width='8' stroke-linecap='round' transform='rotate({a} 900 520)'/>" for a in range(0, 360, 45)) + "</g>")
+        for k, (cx, cy) in enumerate(((200, 440), (560, 450))):
+            add(f"<g id='cl{k}'><ellipse cx='{cx}' cy='{cy}' rx='80' ry='30' fill='{SOLID}' stroke='{INK}' stroke-width='5'/><ellipse cx='{cx+44}' cy='{cy-24}' rx='44' ry='27' fill='{SOLID}' stroke='{INK}' stroke-width='5'/></g>")
+            s.tl(f"tl.fromTo('#cl{k}',{{x:{-20 if k==0 else 20}}},{{x:{20 if k==0 else -20},duration:{DUR},ease:'none'}},0);")
         s.tl("tl.set('#sun',{opacity:1},3.0).fromTo('#sun',{scale:.3,svgOrigin:'900 520'},{scale:1,duration:.5,ease:'back.out(2)'},3.0).to('#sun',{rotation:360,svgOrigin:'900 520',duration:20,ease:'none',repeat:3},3.5);")
 
     # ---------- bucket, coins, hole ----------
     LEVEL = 290
-    lvl_fill = SOLID if DARK else GOLD
+    lvl_fill = SOLID
     add(f"<g clip-path='url(#bk)'><rect id='lvl' x='{BX-140}' y='{GY-LEVEL}' width='280' height='{LEVEL}' fill='{lvl_fill}' opacity='0'/>"
         + ''.join(f"<circle cx='{BX-100+(k%5)*50}' cy='{GY-30-(k//5)*45}' r='18' fill='{COIN}' stroke='{INK}' stroke-width='4' opacity='.9' class='lc'/>" for k in range(30))
-        + (f"<rect id='surf' x='{BX-140}' y='{GY-LEVEL}' width='280' height='4' fill='{INK}' opacity='0'/>" if DARK else '') + "</g>")
+        + f"<rect id='surf' x='{BX-140}' y='{GY-LEVEL}' width='280' height='4' fill='{INK}' opacity='0'/>" + "</g>")
     s.draw(f"M{BX-130} {GY-330} L{BX-100} {GY-8} H{BX+100} L{BX+130} {GY-330}", 0.6, .8, INK)
     s.tl("tl.set('.lc',{opacity:0},0);")
     hole = s.id('h')
@@ -166,16 +201,40 @@ def build(out, gsap, fmt='landscape', theme='dark'):
 
     # ---------- figure ----------
     figure(s)
-    walk(s, -150, FX0, 0.0, 1.5)
+    A = Actor(s)
+    A.walk(FX0, 0.0, 1.5)
     s.tl(f"tl.set('.fg-x',{{x:{FX0}}},1.6);")
-    gesture(s, 3.5, 'wave'); gesture(s, 5.6, 'point'); gesture(s, 10.0, 'shrug'); gesture(s, 16.2, 'shrug'); gesture(s, 22.0, 'point')
-    if not DARK:
-        s.tl("tl.to('.fg-mouth',{attr:{d:'M-14 -355 Q0 -368 14 -355'},duration:.3},9.5).to('.fg-mouth',{attr:{d:'M-14 -352 Q0 -372 14 -352'},duration:.3},18.0);")
+    A.arms(1.6, a1=-10, a2=-10)
+    for k in range(5):                                    # throw coins into the bucket
+        A.arms(2.0 + k * .28, a2=-75, dur=.1); A.arms(2.0 + k * .28 + .12, a2=-10, dur=.12)
+    A.arms(3.4, a1=104, a2=-75); A.hop(3.45); A.hop(3.8)   # "SAFE?": cheers, arms up
+    A.arms(4.5, a1=0, a2=-10)
+    A.walk(430, 4.5, 5.2)                                  # walks over to see the hole
+    A.crouch(5.3); A.look(5.3, 14); A.arms(5.3, a2=-5); A.shake(5.9, 'a2', 6, 3)
+    A.crouch(7.4, False); A.look(7.4, 0)
+    A.walk(330, 7.4, 8.2)
+    A.arms(9.4, a1=40, a2=-40); A.arms(10.4, a1=0, a2=-10)                       # year 2: shrug
+    A.arms(11.4, a1=95); A.shake(11.7, 'a1', 10, 5); A.arms(12.8, a1=0)        # year 3: scratches head
+    A.look(13.2, -10); A.arms(13.3, a2=-55); A.arms(14.8, a2=-10); A.look(14.9, 0) # year 4: points at bucket
+    A.arms(15.2, a1=40, a2=-40); A.arms(16.2, a1=0, a2=-10)                      # year 5: shrug
+    A.look(17.0, 12); A.look(18.2, 0)                                           # year 6: looks down
+    A.arms(19.0, a1=95); A.shake(19.3, 'a1', 10, 5); A.arms(20.4, a1=0)        # year 7
+    A.arms(21.0, a1=40, a2=-40); A.arms(22.0, a1=0, a2=-10)                      # year 8
+    A.arms(22.9, a2=-55); A.arms(24.4, a2=-10)                                  # year 9: points
+    A.look(25.0, 16); A.arms(25.0, a1=-12)                                       # year 10: slumps
+    A.look(26.8, 0); A.arms(26.8, a1=0)
+    A.walk(470, 26.9, 28.8)
+    A.crouch(29.0); A.look(29.0, 14); A.arms(29.0, a2=0); A.shake(29.4, 'a2', 10, 4)  # patches the hole
+    A.crouch(30.8, False); A.look(30.8, 0)
+    A.arms(34.4, a1=104, a2=-75); A.hop(34.5); A.hop(34.9)                      # tree grows: cheers
+    A.arms(36.2, a1=0, a2=-55); A.arms(38.0, a2=-10)                              # points at tree
+    A.arms(41.0, a1=40, a2=-40); A.arms(42.5, a1=0, a2=-10)
+    A.hop(44.2)
     for k in range(5):
-        coin(s, FX0 + 110, GY - 520, BX, GY - 330, 2.0 + k * .28, 220)
+        coin(s, FX0 + 100, GY - 400, BX, GY - 330, 2.0 + k * .28, 230)
     s.tl(f"tl.set('#lvl',{{opacity:1}},2.55).fromTo('#lvl',{{attr:{{height:1,y:{GY-8}}}}},{{attr:{{height:{LEVEL},y:{GY-LEVEL}}},duration:.9,ease:'power2.out'}},2.0);")
     s.tl("tl.set('.lc',{opacity:.9},2.6);")
-    if DARK:
+    if True:
         s.tl(f"tl.set('#surf',{{opacity:1}},2.55).fromTo('#surf',{{attr:{{y:{GY-8}}}}},{{attr:{{y:{GY-LEVEL}}},duration:.9,ease:'power2.out'}},2.0);")
 
     # ---------- the leak ----------
@@ -193,7 +252,7 @@ def build(out, gsap, fmt='landscape', theme='dark'):
         ty = 7.6 + (y - 1) * 1.9
         lvl = LEVEL / (1 + INFL) ** y
         s.tl(f"tl.to('#lvl',{{attr:{{height:{lvl:.1f},y:{GY-lvl:.1f}}},duration:.6,ease:'power2.inOut'}},{ty:.3f});")
-        if DARK:
+        if True:
             s.tl(f"tl.to('#surf',{{attr:{{y:{GY-lvl:.1f}}},duration:.6,ease:'power2.inOut'}},{ty:.3f});")
     # tidy: coins ride the surface down by hiding rows that are above it
     for y in range(1, 11):
@@ -205,12 +264,12 @@ def build(out, gsap, fmt='landscape', theme='dark'):
 
     # ---------- fix: patch, then a tree ----------
     s.draw(f"M{HX-34} {GY-34} h68", 29.4, .5, INK, STROKE + 2)
-    s.tl("tl.to('#lvl',{opacity:0,duration:.3},31.0);tl.to('.lc',{opacity:0,duration:.3},31.0);" + ("tl.to('#surf',{opacity:0,duration:.3},31.0);" if DARK else ''))
+    s.tl("tl.to('#lvl',{opacity:0,duration:.3},31.0);tl.to('.lc',{opacity:0,duration:.3},31.0);" + "tl.to('#surf',{opacity:0,duration:.3},31.0);")
     TX = 880 if not land else 930
-    s.draw(f"M{TX} {GY} V{GY-300}", 32.2, .8, INK if DARK else '#8b5a2b', STROKE + 4)
+    s.draw(f"M{TX} {GY} V{GY-300}", 32.2, .8, INK, STROKE + 4)
     crown = s.id('cr')
-    leaves = ''.join(f"<path d='M{TX+dx} {GY-380+dy} q14 -20 30 -4' stroke='{INK}' stroke-width='4' fill='none' stroke-linecap='round'/>" for dx, dy in ((-60, -40), (10, -80), (30, 0), (-50, 30))) if DARK else ''
-    add(f"<g id='{crown}' opacity='0'><circle cx='{TX}' cy='{GY-380}' r='130' fill='{SOLID if DARK else GREEN}' stroke='{INK}' stroke-width='{STROKE}'/>{leaves}</g>")
+    leaves = ''.join(f"<path d='M{TX+dx} {GY-380+dy} q14 -20 30 -4' stroke='{INK}' stroke-width='4' fill='none' stroke-linecap='round'/>" for dx, dy in ((-60, -40), (10, -80), (30, 0), (-50, 30)))
+    add(f"<g id='{crown}' opacity='0'><circle cx='{TX}' cy='{GY-380}' r='130' fill='{SOLID}' stroke='{INK}' stroke-width='{STROKE}'/>{leaves}</g>")
     s.tl(f"tl.set('#{crown}',{{opacity:1}},33.0).fromTo('#{crown}',{{scale:0,svgOrigin:'{TX} {GY-330}'}},{{scale:1,duration:.9,ease:'power2.out'}},33.0);")
     for k in range(5):
         coin(s, BX, GY - 340, TX + rndx(k), GY - 400 - 20 * k, 31.4 + k * .35, 200, 20, .8)
@@ -225,7 +284,7 @@ def build(out, gsap, fmt='landscape', theme='dark'):
     add("</g></g>")
 
     # ---------- screen space: kicker + keyword (reference: top, right of centre), readouts ----------
-    tx, ky, wy, wsize = (int(SW * .70), int(SH * .085), int(SH * .205), int(SH * .125)) if land else (540, 250, 420, 170)
+    tx, ky, wy, wsize = (int(SW * .70), int(SH * .085), int(SH * .205), int(SH * .125)) if land else (540, 190, 345, 150)
     beats = [
         (0.2, 'IMAGINE', 'A BUCKET OF SAVINGS'), (1.9, '$1,000', 'YOUR CASH IN THE BUCKET'),
         (3.4, 'SAFE?', 'IT JUST SITS THERE'), (5.0, 'BUT', 'THE BUCKET HAS A TINY HOLE'),
@@ -305,5 +364,5 @@ def audio(path, hits, sr=44100):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--gsap', required=True)
-    ap.add_argument('--format', choices=['landscape', 'portrait'], default='landscape'); ap.add_argument('--theme', choices=['dark', 'light'], default='dark')
+    ap.add_argument('--format', choices=['landscape', 'portrait'], default='portrait'); ap.add_argument('--theme', choices=['dark', 'light'], default='light')
     a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.format, a.theme)))
