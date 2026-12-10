@@ -81,7 +81,7 @@ def figure(s, name='fg'):
         f"<path d='M0 -200 L0 -330'/><g class='{name}-head'><circle cx='0' cy='-376' r='42' fill='{SOLID}' stroke='{INK}' stroke-width='{FSTROKE+1}'/>"
         + "</g>"
         f"<g transform='translate(0 -310)'><g class='{name}-a1'><path d='M0 0 L-55 70'/></g><g class='{name}-a2'><path d='M0 0 L58 62'/>" + f"<path d='M58 62 L178 6' stroke-width='3'/>" + f"</g></g></g></g></g></g>")
-    s.tl("gsap.set(['.fg-l1','.fg-l2','.fg-a1','.fg-a2'],{transformOrigin:'0 0'});gsap.set('.fg-head',{svgOrigin:'0 -334'});")
+    s.tl("gsap.set(['.fg-l2','.fg-a2'],{transformOrigin:'0% 0%'});gsap.set(['.fg-l1','.fg-a1'],{transformOrigin:'100% 0%'});gsap.set('.fg-head',{svgOrigin:'0 -334'});")
     s.tl("tl.to('.fg-b',{y:-6,duration:.4,yoyo:true,repeat:%d,ease:'sine.inOut'},0);" % int(DUR / .4))
 
 
@@ -130,6 +130,51 @@ class Actor:
         self.s.tl(f"tl.fromTo('.fg-{arm}',{{rotation:{cur - amp}}},{{rotation:{cur + amp},duration:.09,yoyo:true,repeat:{n},ease:'sine.inOut'}},{t:.3f});tl.set('.fg-{arm}',{{rotation:{cur}}},{t + .09 * (n + 1) + .01:.3f});")
 
 
+def backdrop(s, add, x0, x1):
+    """Three parallax layers behind the action (slowest first): town skyline, rolling hills, picket fence,
+    plus birds. Outlined, low-contrast, seamless loops, so the objects in front stay the focus."""
+    rnd = random.Random(5)
+    PW = 720
+    widths, x = [], 0
+    while x < PW - 120:
+        widths.append(rnd.choice((90, 110, 130)))
+        x += widths[-1]
+    widths.append(PW - x)
+    n = int((x1 - x0) // PW) + 3
+    # skyline
+    for layer, (period, dur, op) in enumerate(((PW, 36, .30),)):
+        parts, bx = [], 0
+        for w in widths:
+            h = rnd.randint(150, 360)
+            parts.append(f"<rect x='{bx}' y='{GY-h}' width='{w}' height='{h}' fill='{SOLID}' stroke='{INK}' stroke-width='3'/>")
+            for r in range(h // 48):
+                for c in range(max(1, (w - 20) // 30)):
+                    if rnd.random() < .75:
+                        parts.append(f"<rect x='{bx+14+c*30}' y='{GY-h+16+r*48}' width='12' height='18' fill='none' stroke='{INK}' stroke-width='2'/>")
+            if rnd.random() < .5:
+                parts.append(f"<path d='M{bx+w/2} {GY-h} v-46 m-10 14 h20' stroke='{INK}' stroke-width='3' fill='none'/>")
+            bx += w
+        add(f"<g class='sky' opacity='{op}'>" + ''.join(f"<g transform='translate({x0 + k*PW} 0)'>{''.join(parts)}</g>" for k in range(n)) + "</g>")
+        s.tl(f"tl.fromTo('.sky',{{x:0}},{{x:-{PW},duration:{dur},ease:'none',repeat:{int(DUR/dur)+1}}},0);")
+    # hills
+    HP = 540
+    add(f"<g class='hill' opacity='.38' fill='none' stroke='{INK}' stroke-width='4'>" + ''.join(
+        f"<path d='M{x0 + k*HP} {GY} q{HP/4} -120 {HP/2} 0 t{HP/2} 0'/>" for k in range(n * 2)) + "</g>")
+    s.tl(f"tl.fromTo('.hill',{{x:0}},{{x:-{HP},duration:20,ease:'none',repeat:{int(DUR/20)+1}}},0);")
+    # picket fence
+    FP = 480
+    add(f"<g class='fence' opacity='.42' fill='none' stroke='{INK}' stroke-width='3'>" + ''.join(
+        f"<path d='M{x0 + k*FP} {GY-30} H{x0 + (k+1)*FP} M{x0 + k*FP} {GY-62} H{x0 + (k+1)*FP}'/>" + ''.join(
+            f"<path d='M{x0 + k*FP + i*60} {GY} v-76 l7 -11 l7 11 v76'/>" for i in range(8)) for k in range(n)) + "</g>")
+    s.tl(f"tl.fromTo('.fence',{{x:0}},{{x:-{FP},duration:12,ease:'none',repeat:{int(DUR/12)+1}}},0);")
+    # birds
+    for i in range(3):
+        y = 500 + i * 26
+        add(f"<g class='bird' id='bd{i}'><path d='M-30 0 Q-15 -22 0 0 Q15 -22 30 0' stroke='{INK}' stroke-width='4.5' fill='none' stroke-linecap='round'/></g>")
+        s.tl(f"tl.fromTo('#bd{i}',{{x:{x0 - 60 - i*160},y:{y}}},{{x:{x1 + 80},y:{y - 40 + i*20},duration:{13 + i*3},ease:'none',repeat:{int(DUR/(13+i*3))+1}}},{i*.8});")
+        s.tl(f"tl.fromTo('#bd{i} path',{{scaleY:1,transformOrigin:'50% 100%'}},{{scaleY:-.7,duration:.22,yoyo:true,repeat:{int(DUR/.22)},ease:'sine.inOut'}},0);")
+
+
 def coin(s, x0, y0, x1, y1, t, apex=220, r=22, dur=.7):
     i = s.id('c')
     s.svg.append(f"<circle id='{i}' r='{r}' fill='{COIN}' stroke='{INK}' stroke-width='5' opacity='0'/>")
@@ -168,6 +213,7 @@ def build(out, gsap, fmt='portrait', theme='light'):
         s.tl(f"tl.fromTo('.dust',{{y:0}},{{y:-30,duration:{DUR},ease:'none'}},0);")
 
     add(f"<g transform='translate({ox} {oy}) scale({K})'><g class='stage'>")
+    backdrop(s, add, -ox / K - 200, (SW - ox) / K + 200)
     # ground: full-width line that fades out on the right, pebbles and grass tufts scrolling
     add(f"<path d='M{-ox/K-200} {GY} H{(SW-ox)/K+200}' stroke='url(#fade)' stroke-width='{STROKE-1 if DARK else 8}'/>")
     if not DARK:
