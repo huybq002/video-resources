@@ -1,0 +1,178 @@
+"""One-shot "diorama" explainer (style study of a continuous two-person money scene).
+
+Original artwork and layout; the reference is only a pace/grammar study
+(data/ref-findings-v1.md): a single fixed frame, two stick people, constant
+events (a coin or arm swing every ~0.3 s), a year counter, state changes.
+
+    python3 scripts/trending/diorama/author.py --out OUT --gsap gsap.min.js
+Writes OUT/index.html, proof.json, gsap.min.js, sfx.wav (coin ticks + bed).
+Render with scripts/trending/examples/inflation/render.py --site OUT --audio OUT/sfx.wav.
+"""
+import argparse, json, random, shutil, wave
+from pathlib import Path
+import numpy as np
+
+W, H = 1080, 1920
+GROUND = 1250
+BG, INK, GOLD, RED, GREY = '#0e0d0c', '#f3efe6', '#e6c35c', '#d6453d', '#6d6a63'
+MONTHS, PAY = 96, 450
+T0, DT = 0.6, 0.58                 # first payment, seconds per month
+DURATION = round(T0 + MONTHS * DT + 4.2, 2)
+LX, RX = 340, 650                  # person x
+S = 1.5                            # person scale
+BANK_X, STASH_X0 = 520, 800
+BR_W, BR_H = 30, 26                # brick size (8 columns x 12 rows = 240x312)
+FONT = "font-family='DejaVu Sans,Arial,sans-serif' font-weight='700'"
+
+
+def fig(cx, name):
+    """Stick person (scaled): legs, body, head, one throwing arm pivoting at the shoulder."""
+    return (f"<g transform='translate({cx} {GROUND}) scale({S})' stroke='{INK}' stroke-width='11' stroke-linecap='round' fill='none'>"
+            f"<g class='{name}-b'><path d='M0 -200 L-30 0 M0 -200 L30 0'/><path d='M0 -200 L0 -330'/>"
+            f"<circle cx='0' cy='-376' r='42' fill='{BG}'/><path d='M-3 -310 L-62 -230'/>"
+            f"<g transform='translate(3 -310)'><g class='{name}-arm'><path d='M0 0 L63 60'/></g></g></g></g>")
+
+
+def text(x, y, s, size, fill=INK, cls='', anchor='middle', op=1):
+    return f"<text class='{cls}' x='{x}' y='{y}' text-anchor='{anchor}' font-size='{size}' fill='{fill}' opacity='{op}' {FONT}>{s}</text>"
+
+
+def build(out, gsap):
+    out = Path(out); out.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(gsap, out / 'gsap.min.js')
+    rnd = random.Random(7)
+    svg, js, land = [], [], []
+    add = js.append
+
+    # background: lamp cones, floor, header chips
+    svg.append(f"<rect width='{W}' height='{H}' fill='{BG}'/>")
+    for x in (LX + 20, RX + 160):
+        svg.append(f"<polygon class='cone' points='{x-40},0 {x+40},0 {x+330},{GROUND} {x-330},{GROUND}' fill='{GOLD}' opacity='.10'/>"
+                   f"<line x1='{x}' y1='0' x2='{x}' y2='170' stroke='{GREY}' stroke-width='4'/><ellipse cx='{x}' cy='180' rx='46' ry='16' fill='{GOLD}'/>")
+    svg.append(f"<rect y='{GROUND}' width='{W}' height='{H-GROUND}' fill='#161513'/><rect y='{GROUND}' width='{W}' height='4' fill='{GREY}'/>")
+    svg.append(f"<rect x='40' y='250' width='480' height='84' rx='10' fill='{INK}'/>" + text(280, 308, 'LOAN: $450 / MONTH', 38, BG))
+    svg.append(f"<rect x='560' y='250' width='480' height='84' rx='10' fill='{INK}'/>" + text(800, 308, 'SAVE: $450 / MONTH', 38, BG))
+
+    # car (left) with rust overlay, bank bucket, stash wall (right)
+    svg.append(f"<g transform='translate(0 {GROUND}) scale(1.35) translate(0 {-GROUND})'><g id='car'><rect x='24' y='{GROUND-110}' width='190' height='62' rx='14' fill='#3f6fa8'/>"
+               f"<path d='M62 {GROUND-110} L92 {GROUND-160} L158 {GROUND-160} L186 {GROUND-110}Z' fill='#4a80c0'/>"
+               f"<circle cx='64' cy='{GROUND-44}' r='24' fill='#1b1a18' stroke='{INK}' stroke-width='6'/><circle cx='172' cy='{GROUND-44}' r='24' fill='#1b1a18' stroke='{INK}' stroke-width='6'/>"
+               f"<rect id='rust' x='24' y='{GROUND-160}' width='190' height='116' rx='14' fill='{GREY}' opacity='0'/></g></g>")
+    svg.append(f"<g id='bank'><rect id='bankfill' x='{BANK_X-66}' y='{GROUND}' width='132' height='1' fill='{RED}' style='transform-box:fill-box'/>"
+               f"<path d='M{BANK_X-80} {GROUND-260} L{BANK_X-64} {GROUND} H{BANK_X+64} L{BANK_X+80} {GROUND-260}' fill='none' stroke='{INK}' stroke-width='9'/>"
+               + text(BANK_X, GROUND - 290, 'BANK', 40, INK) + "</g>")
+    for m in range(MONTHS):
+        c, r = m // 12, m % 12
+        svg.append(f"<rect class='brick' id='br{m}' x='{STASH_X0 + c*BR_W}' y='{GROUND-(r+1)*BR_H}' width='{BR_W-2}' height='{BR_H-2}' rx='3' fill='{GOLD}' opacity='0'/>")
+    top = GROUND - 12 * BR_H
+    svg.append(f"<g id='roof' fill='none' stroke='{INK}' stroke-width='10' stroke-linejoin='round' opacity='0'>"
+               f"<path id='roofp' d='M{STASH_X0-16} {top} L{STASH_X0+8*BR_W/2} {top-110} L{STASH_X0+8*BR_W+16} {top}Z' stroke-dasharray='700' stroke-dashoffset='700'/></g>"
+               f"<rect id='win' x='{STASH_X0+70}' y='{top+40}' width='36' height='46' fill='#fff1b8' opacity='0'/>")
+    svg.append(fig(LX, 'pl') + fig(RX, 'pr'))
+
+    # stat panels per year + month progress bars + captions
+    for y in range(8):
+        paid = PAY * 12 * y
+        car = [27, 24, 21, 18, 16, 14, 12, 10][y]
+        svg.append(text(290, 1390, f'PAID ${paid:,}', 54, RED, f'sl sl{y}', op=0) + text(290, 1470, f'CAR WORTH ~${car}K', 40, GREY, f'sl sl{y}', op=0))
+        svg.append(text(800, 1390, f'SAVED ${paid:,}', 54, GOLD, f'sr sr{y}', op=0) + text(800, 1470, '(BEFORE INTEREST)', 36, GREY, f'sr sr{y}', op=0))
+        svg.append(text(540, 120, f'YEAR {y+1}', 76, INK, f'yr yr{y}', op=0) + text(540, 720, f'{y+1}', 420, INK, f'bgn bgn{y}', op=0))
+    svg.append(text(290, 1390, 'PAID $43,200', 54, RED, 'sl slend', op=0) + text(290, 1470, 'CAR WORTH ~$10K', 40, GREY, 'sl slend', op=0))
+    svg.append(text(800, 1390, 'SAVED $43,200', 54, GOLD, 'sr srend', op=0) + text(800, 1470, 'A HOUSE DEPOSIT', 36, GREY, 'sr srend', op=0))
+    svg.append(f"<rect x='80' y='1540' width='920' height='10' fill='#2a2825'/><rect id='prog' x='80' y='1540' width='920' height='10' fill='{GOLD}' style='transform-origin:80px 0;transform:scaleX(0)'/>")
+    caps = [(0, 'SAME PAY. SAME $450 A MONTH.'), (7.5, 'ONE SENDS IT TO THE BANK...'), (15, '...THE OTHER STACKS IT.'),
+            (25, 'THE CAR LOSES VALUE EVERY YEAR.'), (36, 'THE STACK KEEPS GROWING.'), (46, 'AFTER 8 YEARS THE LOAN IS PAID.'),
+            (T0 + MONTHS * DT + .2, 'USED CAR VS HOUSE FUND.')]
+    for i, (t, s) in enumerate(caps):
+        svg.append(text(540, 1680, s, 46, INK, f'cap cap{i}', op=0))
+    svg.append(text(540, 1840, 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.', 28, GREY))
+
+    # ---------- timeline ----------
+    add(f"gsap.set('.cone',{{transformOrigin:'50% 0'}});")
+    add(f"tl.to('.cone',{{opacity:.16,duration:1.3,yoyo:true,repeat:{int(DURATION/1.3)},ease:'sine.inOut'}},0);")
+    add(f"tl.fromTo('#prog',{{scaleX:0}},{{scaleX:1,duration:{MONTHS*DT},ease:'none'}},{T0});")
+    add(f"tl.fromTo('#rust',{{opacity:0}},{{opacity:.85,duration:{MONTHS*DT},ease:'none'}},{T0});")
+    add(f"tl.fromTo('#car',{{y:0}},{{y:6,duration:.8,yoyo:true,repeat:{int(DURATION/.8)},ease:'sine.inOut'}},0);")
+    for n in ('pl', 'pr'):  # idle breathing keeps people alive between throws
+        add(f"tl.to('.{n}-b',{{y:-7,duration:.45,yoyo:true,repeat:{int(DURATION/.45)},ease:'sine.inOut'}},{0 if n=='pl' else .2});")
+    add("gsap.set('.pl-arm,.pr-arm',{transformOrigin:'0 0'});")
+    # camera: slow push-in + gentle drift
+    add(f"tl.fromTo('.stage',{{scale:1,x:0}},{{scale:1.03,x:-6,duration:{DURATION},ease:'none',transformOrigin:'50% 55%'}},0);")
+
+    ox, oy = 66, -250 - GROUND  # hand offset relative to person (arm tip), in world coords add person x
+    for m in range(MONTHS):
+        t = T0 + m * DT
+        c, r = m // 12, m % 12
+        for who, px, off in (('pl', LX, 0.0), ('pr', RX, 0.29)):
+            tt = t + off
+            add(f"tl.fromTo('.{who}-arm',{{rotation:-8}},{{rotation:-62,duration:.12,ease:'power2.out'}},{tt:.3f}).to('.{who}-arm',{{rotation:-8,duration:.22,ease:'power2.in'}},{tt+.12:.3f});")
+            sx, sy = px + 100, GROUND - 440
+            tx = BANK_X if who == 'pl' else STASH_X0 + c * BR_W + BR_W / 2
+            ty = (GROUND - 260) if who == 'pl' else GROUND - (r + 1) * BR_H - 8
+            apex = sy - rnd.randint(170, 300)
+            cid = f"c{who}{m}"
+            svg.append(f"<circle id='{cid}' cx='0' cy='0' r='17' fill='{GOLD}' stroke='#8a6d1c' stroke-width='4' opacity='0'/>")
+            add(f"tl.set('#{cid}',{{x:{sx},y:{sy},opacity:1,scale:1}},{tt+.1:.3f})"
+                f".to('#{cid}',{{x:{tx:.0f},duration:.5,ease:'none'}},{tt+.1:.3f})"
+                f".to('#{cid}',{{y:{apex},duration:.22,ease:'power2.out'}},{tt+.1:.3f})"
+                f".to('#{cid}',{{y:{ty:.0f},duration:.28,ease:'power2.in'}},{tt+.32:.3f})"
+                f".to('#{cid}',{{opacity:0,scale:.2,duration:.1}},{tt+.6:.3f});")
+            land.append(tt + .6)
+            lab = f"fl{who}{m}"
+            fx = LX + 60 if who == 'pl' else RX + 60
+            col = RED if who == 'pl' else GOLD
+            svg.append(text(0, 0, '-$450' if who == 'pl' else '+$450', 40, col, f'fl {lab}', op=0))
+            add(f"tl.set('.{lab}',{{x:{fx},y:{GROUND-640},opacity:1}},{tt+.55:.3f}).to('.{lab}',{{y:{GROUND-740},opacity:0,duration:.5,ease:'power1.out'}},{tt+.55:.3f});")
+            if who == 'pr':
+                add(f"tl.fromTo('#br{m}',{{opacity:0,scale:.4,transformOrigin:'50% 100%'}},{{opacity:1,scale:1,duration:.18,ease:'back.out(3)'}},{tt+.55:.3f});")
+            else:
+                add(f"tl.to('#bankfill',{{attr:{{height:{(m+1)/MONTHS*235:.1f},y:{GROUND-(m+1)/MONTHS*235:.1f}}},duration:.2,ease:'power2.out'}},{tt+.55:.3f});"
+                    f"tl.fromTo('#bank',{{scale:1,transformOrigin:'{BANK_X}px {GROUND}px'}},{{scale:1.05,duration:.08,yoyo:true,repeat:1}},{tt+.55:.3f});")
+        if r == 0:
+            y = c
+            add(f"tl.set('.sl{y},.sr{y},.yr{y}',{{opacity:1}},{t:.3f}).set('.bgn{y}',{{opacity:.1}},{t:.3f});")
+            if y:
+                add(f"tl.set('.sl{y-1},.sr{y-1},.yr{y-1},.bgn{y-1}',{{opacity:0}},{t:.3f});")
+            add(f"tl.fromTo('.yr{y}',{{scale:1.5,transformOrigin:'540px 100px'}},{{scale:1,duration:.3,ease:'back.out(2)'}},{t:.3f});")
+    end = T0 + MONTHS * DT
+    for i, (t, s) in enumerate(caps):
+        nxt = caps[i + 1][0] if i + 1 < len(caps) else DURATION
+        add(f"tl.fromTo('.cap{i}',{{opacity:0,y:30}},{{opacity:1,y:0,duration:.28,ease:'power3.out'}},{t:.3f}).set('.cap{i}',{{opacity:0}},{nxt-.02:.3f});")
+    add(f"tl.set('.sl7,.sr7',{{opacity:0}},{end:.3f}).set('.slend,.srend',{{opacity:1}},{end:.3f});")
+    add(f"tl.set('#roof',{{opacity:1}},{end:.3f}).to('#roofp',{{strokeDashoffset:0,duration:.8,ease:'power2.out'}},{end:.3f});")
+    add(f"tl.fromTo('#win',{{opacity:0}},{{opacity:1,duration:.3}},{end+.8:.3f});tl.to('#win',{{opacity:.55,duration:.4,yoyo:true,repeat:6}},{end+1.1:.3f});")
+    add(f"tl.to('.stage',{{scale:1.04,duration:3,ease:'power1.inOut'}},{end:.3f});")
+    # ending coin shower on the right keeps the last seconds moving
+    for k in range(10):
+        t = end + .3 + k * .33
+        cid = f"sh{k}"
+        svg.append(f"<circle id='{cid}' r='14' fill='{GOLD}' opacity='0'/>")
+        x = rnd.randint(STASH_X0 - 20, STASH_X0 + 200)
+        add(f"tl.set('#{cid}',{{x:{x},y:-20,opacity:1}},{t:.3f}).to('#{cid}',{{y:{GROUND-260},duration:.9,ease:'power2.in'}},{t:.3f}).to('#{cid}',{{opacity:0,duration:.1}},{t+.9:.3f});")
+
+    css = (f"html,body{{margin:0;background:{BG};overflow:hidden}}svg{{display:block}}.fl{{pointer-events:none}}")
+    doc = (f"<!doctype html><html><meta charset='utf-8'><script src='gsap.min.js'></script><style>{css}</style><body>"
+           f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'><g class='stage'>{''.join(svg)}</g></svg>"
+           f"<script>const tl=gsap.timeline({{paused:true}});{''.join(js)}window.__timelines={{trending:tl}};</script></body></html>")
+    (out / 'index.html').write_text(doc, encoding='utf-8')
+    (out / 'proof.json').write_text(json.dumps({'duration': DURATION, 'width': W, 'height': H, 'events': len(land)}))
+    audio(out / 'sfx.wav', land)
+    return {'out': str(out), 'duration': DURATION, 'coin_events': len(land)}
+
+
+def audio(path, land, sr=44100):
+    n = int(DURATION * sr)
+    sig = 0.05 * np.sin(2 * np.pi * 110 * np.arange(n) / sr) * (0.6 + 0.4 * np.sin(2 * np.pi * .125 * np.arange(n) / sr))
+    for i, t in enumerate(land):
+        k = np.arange(int(.16 * sr)); f = 1900 if i % 2 else 1500
+        tick = 0.28 * np.sin(2 * np.pi * f * k / sr) * np.exp(-k / (.035 * sr))
+        a = int(t * sr)
+        sig[a:a + len(k)] += tick[:max(0, min(len(k), n - a))]
+    with wave.open(str(path), 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(sig, -1, 1) * 32000).astype('<i2').tobytes())
+
+
+if __name__ == '__main__':
+    ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--gsap', required=True)
+    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap)))

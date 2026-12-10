@@ -59,6 +59,10 @@ def analyze(path, fps):
     cut_thr = max(12.0, med * 6)
     cuts = [i for i in range(1, len(d)) if d[i] > cut_thr]
     static_thr = 0.15
+    # visual event = a local peak of frame change clearly above noise (a thing
+    # appears, moves, changes state or the shot cuts); pace is events per second
+    ev = [i for i in range(1, len(d) - 1) if d[i] >= d[i-1] and d[i] > d[i+1] and d[i] > 0.35]
+    gaps = np.diff([0] + ev + [len(d)]) / fps
     secs = []
     for s in range(int(len(fr) / fps)):
         a, b = s * fps, (s + 1) * fps
@@ -69,6 +73,7 @@ def analyze(path, fps):
         fill = float(np.mean([np.abs(c.astype(int) - bg).mean() > 6 for c in cells]))
         secs.append(dict(t=s, motion=round(float(seg.mean()), 2),
             cuts=sum(1 for c in cuts if a <= c < b),
+            events=sum(1 for e in ev if a <= e < b),
             hold=round(runs(seg < static_thr) / fps, 2), fill=round(fill, 2)))
     dur = len(fr) / fps
     shots = np.diff([0] + cuts + [len(fr)]) / fps
@@ -79,6 +84,7 @@ def analyze(path, fps):
         pct_static=round(float((d < static_thr).mean()) * 100, 1),
         longest_hold_s=round(runs(d < static_thr) / fps, 2),
         mean_fill=round(float(np.mean([s['fill'] for s in secs])), 2),
+        events_per_s=round(len(ev) / dur, 2), longest_event_gap_s=round(float(gaps.max()), 2),
         first_3s_motion=round(float(d[:3 * fps].mean()), 2))
     return summary, secs, fr, fps
 
@@ -100,8 +106,8 @@ def main():
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     summary, secs, _, _ = analyze(a.video, a.fps)
     (out / "analysis.json").write_text(json.dumps(dict(summary=summary, seconds=secs), indent=1))
-    lines = ["# " + summary["file"], "", json.dumps(summary), "", "| s | motion | cuts | hold | fill |", "|--|--|--|--|--|"]
-    lines += [f"| {s['t']} | {s['motion']} | {s['cuts']} | {s['hold']} | {s['fill']} |" for s in secs]
+    lines = ["# " + summary["file"], "", json.dumps(summary), "", "| s | motion | cuts | events | hold | fill |", "|--|--|--|--|--|--|"]
+    lines += [f"| {s['t']} | {s['motion']} | {s['cuts']} | {s['events']} | {s['hold']} | {s['fill']} |" for s in secs]
     (out / "report.md").write_text("\n".join(lines))
     sheet(a.video, out / "sheet.jpg", a.fps)
     print(json.dumps(summary, indent=1))
