@@ -123,7 +123,15 @@
     "require_ai_label": true
   },
   "policy": {
-    "cite_institutions": ["Harvard", "Stanford", "Oxford", "Cambridge University", "NASA", "WHO", "CDC"],
+    "cite_institutions": [
+      "Harvard",
+      "Stanford",
+      "Oxford",
+      "Cambridge University",
+      "NASA",
+      "WHO",
+      "CDC"
+    ],
     "_note": "Institutions scripts/policy_check.py lets a video NAME when it credits them as a source ('a study at Harvard found', 'data from the CDC'). Anywhere else in the script they are still rejected, and companies, scandals, law-enforcement bodies and coins are never allowed. Each cited claim still needs its sources in the claim ledger; the check cannot verify the claim."
   },
   "reference_channels": [],
@@ -132,43 +140,65 @@
     "videos_per_night": 2,
     "min_ideas_per_run": 3,
     "duration_range_min": [
-      4,
-      10
+      0.75,
+      1.25
     ],
-    "duration_note": "No fixed length: each idea gets the length its mechanism needs (a worked example ~4 min, a full explainer 6-8, a layered one up to 10). formats[].duration_min is only a typical value.",
+    "duration_note": "v1 scope: 45-75 s vertical shorts in one series (see scope). Longer formats are paused.",
     "render_s_per_video_s": 10.0,
     "overhead_min_per_video": 30,
     "margin": 1.3,
     "_render_note": "Kept from the main channel: about 10 s of runner time per video second. A 7-minute video is roughly 70 minutes of render at that rate; plan_night.py budget checks that a night's videos fit before the deadline.",
     "lanes": [
       {
-        "id": "mechanics",
+        "id": "pairs",
         "topics": [
           "money-mechanics"
         ],
         "duration_min": [
-          6,
-          8
+          0.75,
+          1.25
         ],
-        "research": "scripts/research_youtube.py digest: what people type about money mechanisms; official statistics bodies and central-bank explainers as sources",
-        "style_hint": "paper-ink whiteboard (WhiteboardStage): diagram-led, drawn step by step"
-      },
-      {
-        "id": "mind-and-matter",
-        "topics": [
-          "money-psychology",
-          "everyday-physics"
-        ],
-        "duration_min": [
-          4,
-          6
-        ],
-        "research": "scripts/research_youtube.py digest; peer-reviewed sources for every effect, named in the claim ledger",
-        "style_hint": "paper-ink whiteboard (WhiteboardStage): one object or scene, one mechanism"
+        "research": "scripts/research_youtube.py digest; official statistics bodies and central-bank explainers as sources",
+        "style_hint": "paper-ink whiteboard (WhiteboardStage): two people, one chart, one numeric outcome"
       }
     ],
     "_lanes_note": "One video per lane every night. topics[].share records the intended mix (70/25/5) for the planner and for review; no script enforces it yet. This branch is a draft: the workflows are disabled in the repo settings until the tooling is ready."
   },
   "own_channel": "",
-  "_own_channel_note": "The channel's public URL (https://www.youtube.com/@...). scripts/channel_stats.py reads its public view counts into data/performance.md so the job learns what works."
+  "_own_channel_note": "The channel's public URL (https://www.youtube.com/@...). scripts/channel_stats.py reads its public view counts into data/performance.md so the job learns what works.",
+  "scope": {
+    "version": "v1",
+    "doc": "data/scope-v1.md",
+    "platforms": [
+      "tiktok-vi"
+    ],
+    "later": [
+      "youtube-en"
+    ],
+    "series": "same-income-two-choices",
+    "video_seconds": [
+      45,
+      75
+    ],
+    "ratio": "9:16",
+    "topics_allowed": [
+      "compound-interest",
+      "savings-vs-inflation",
+      "rent-vs-buy",
+      "installments-and-loan-interest",
+      "lifestyle-inflation",
+      "emergency-fund"
+    ],
+    "topics_paused": [
+      "daily-news",
+      "crypto",
+      "politics-and-tax",
+      "money-psychology",
+      "everyday-physics",
+      "long-form-youtube"
+    ],
+    "hook": "a concrete number or situation within the first 3 seconds; no definition-first openings",
+    "publish_gate": "all ten checks in data/scope-v1.md section 3 must pass; a video that fails one is not published"
+  },
+  "_scope_note": "Narrowed 2026-12-10 from the reference-channel study: only formats the current pipeline can draw at or above the references' level. The night block below predates this scope and is not used while the workflows are disabled."
 }
