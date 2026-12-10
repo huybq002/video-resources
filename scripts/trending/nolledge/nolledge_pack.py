@@ -5,7 +5,7 @@ figure acting out a metaphor, drawings that DRAW ON, one huge keyword per beat
 with a tiny kicker line, a new beat every ~1.5-2 s, constant ambient motion.
 Original story and artwork: "the savings bucket with a 3% hole".
 
-    python3 scripts/trending/nolledge/author.py --out OUT --gsap gsap.min.js
+    python3 scripts/trending/nolledge/nolledge_pack.py --out OUT --gsap gsap.min.js
 Render: scripts/trending/examples/inflation/render.py --site OUT --audio OUT/sfx.wav --out OUT/v.mp4
 """
 import argparse, json, random, shutil, wave

@@ -4,7 +4,7 @@ Original artwork and layout; the reference is only a pace/grammar study
 (data/ref-findings-v1.md): a single fixed frame, two stick people, constant
 events (a coin or arm swing every ~0.3 s), a year counter, state changes.
 
-    python3 scripts/trending/diorama/author.py --out OUT --gsap gsap.min.js
+    python3 scripts/trending/diorama/diorama_pack.py --out OUT --gsap gsap.min.js
 Writes OUT/index.html, proof.json, gsap.min.js, sfx.wav (coin ticks + bed).
 Render with scripts/trending/examples/inflation/render.py --site OUT --audio OUT/sfx.wav.
 """
