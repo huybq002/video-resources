@@ -8,7 +8,7 @@ class NolledgeTest(unittest.TestCase):
     def test_builds_and_numbers_match_inflation(self):
         with tempfile.TemporaryDirectory() as d:
             g = Path(d) / 'g.js'; g.write_text('//')
-            r = author.build(Path(d) / 'o', g)
+            r = author.build(Path(d) / 'o', g, 'portrait', 'light')
             html = (Path(d) / 'o' / 'index.html').read_text()
             self.assertIn('$744', html)  # 1000 / 1.03**10, rounded
             self.assertEqual(round(1000 / 1.03 ** 10), 744)
