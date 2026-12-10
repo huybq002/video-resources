@@ -14,7 +14,9 @@ import numpy as np
 
 W, H = 1080, 1920
 GROUND = 1250
-BG, INK, GOLD, RED, GREY = '#0e0d0c', '#f3efe6', '#e6c35c', '#d6453d', '#6d6a63'
+# bright cream theme: warm paper, ink-dark lines, saturated accents
+BG, INK, GOLD, RED, GREY = '#fbf1d6', '#2a2724', '#f2b705', '#e8503a', '#8c8573'
+TEAL, BLUE, GREEN, FLOOR, DGOLD = '#1fa39a', '#3b82c4', '#2e9e6b', '#f1dfae', '#b97d00'
 MONTHS, PAY = 96, 450
 T0, DT = 0.6, 0.58                 # first payment, seconds per month
 DURATION = round(T0 + MONTHS * DT + 4.2, 2)
@@ -25,11 +27,11 @@ BR_W, BR_H = 30, 26                # brick size (8 columns x 12 rows = 240x312)
 FONT = "font-family='DejaVu Sans,Arial,sans-serif' font-weight='700'"
 
 
-def fig(cx, name):
+def fig(cx, name, col):
     """Stick person (scaled): legs, body, head, one throwing arm pivoting at the shoulder."""
-    return (f"<g transform='translate({cx} {GROUND}) scale({S})' stroke='{INK}' stroke-width='11' stroke-linecap='round' fill='none'>"
+    return (f"<g transform='translate({cx} {GROUND}) scale({S})' stroke='{col}' stroke-width='12' stroke-linecap='round' fill='none'>"
             f"<g class='{name}-b'><path d='M0 -200 L-30 0 M0 -200 L30 0'/><path d='M0 -200 L0 -330'/>"
-            f"<circle cx='0' cy='-376' r='42' fill='{BG}'/><path d='M-3 -310 L-62 -230'/>"
+            f"<circle cx='0' cy='-376' r='42' fill='#fff8e6' stroke='{INK}' stroke-width='9'/><circle cx='-14' cy='-384' r='5' fill='{INK}' stroke='none'/><circle cx='14' cy='-384' r='5' fill='{INK}' stroke='none'/><path d='M-14 -362 Q0 -350 14 -362' stroke='{INK}' stroke-width='5'/><path d='M-3 -310 L-62 -230'/>"
             f"<g transform='translate(3 -310)'><g class='{name}-arm'><path d='M0 0 L63 60'/></g></g></g></g>")
 
 
@@ -45,51 +47,53 @@ def build(out, gsap):
     add = js.append
 
     # background: lamp cones, floor, header chips
-    svg.append(f"<rect width='{W}' height='{H}' fill='{BG}'/>")
+    svg.append(f"<defs><pattern id='grid' width='60' height='60' patternUnits='userSpaceOnUse'><path d='M60 0H0V60' fill='none' stroke='#e6d6a8' stroke-width='2'/></pattern>"
+               f"<pattern id='dots' width='60' height='60' patternUnits='userSpaceOnUse'><circle cx='0' cy='0' r='4' fill='#dcc78e'/></pattern></defs>"
+               f"<rect width='{W}' height='{H}' fill='{BG}'/><rect width='{W}' height='{H}' fill='url(#grid)'/><rect width='{W}' height='{H}' fill='url(#dots)'/>")
     for x in (LX + 20, RX + 160):
-        svg.append(f"<polygon class='cone' points='{x-40},0 {x+40},0 {x+330},{GROUND} {x-330},{GROUND}' fill='{GOLD}' opacity='.10'/>"
-                   f"<line x1='{x}' y1='0' x2='{x}' y2='170' stroke='{GREY}' stroke-width='4'/><ellipse cx='{x}' cy='180' rx='46' ry='16' fill='{GOLD}'/>")
-    svg.append(f"<rect y='{GROUND}' width='{W}' height='{H-GROUND}' fill='#161513'/><rect y='{GROUND}' width='{W}' height='4' fill='{GREY}'/>")
-    svg.append(f"<rect x='40' y='250' width='480' height='84' rx='10' fill='{INK}'/>" + text(280, 308, 'LOAN: $450 / MONTH', 38, BG))
-    svg.append(f"<rect x='560' y='250' width='480' height='84' rx='10' fill='{INK}'/>" + text(800, 308, 'SAVE: $450 / MONTH', 38, BG))
+        svg.append(f"<polygon class='cone' points='{x-40},0 {x+40},0 {x+330},{GROUND} {x-330},{GROUND}' fill='#ffd84a' opacity='.22'/>"
+                   f"<line x1='{x}' y1='0' x2='{x}' y2='170' stroke='{INK}' stroke-width='5'/><ellipse cx='{x}' cy='180' rx='50' ry='18' fill='{GOLD}' stroke='{INK}' stroke-width='5'/>")
+    svg.append(f"<rect y='{GROUND}' width='{W}' height='{H-GROUND}' fill='{FLOOR}'/><rect y='{GROUND}' width='{W}' height='8' fill='{INK}'/>")
+    svg.append(f"<rect x='40' y='250' width='480' height='84' rx='10' fill='{BLUE}'/>" + text(280, 308, 'LOAN: $450 / MONTH', 38, '#fff'))
+    svg.append(f"<rect x='560' y='250' width='480' height='84' rx='10' fill='{GREEN}'/>" + text(800, 308, 'SAVE: $450 / MONTH', 38, '#fff'))
 
     # car (left) with rust overlay, bank bucket, stash wall (right)
-    svg.append(f"<g transform='translate(0 {GROUND}) scale(1.35) translate(0 {-GROUND})'><g id='car'><rect x='24' y='{GROUND-110}' width='190' height='62' rx='14' fill='#3f6fa8'/>"
-               f"<path d='M62 {GROUND-110} L92 {GROUND-160} L158 {GROUND-160} L186 {GROUND-110}Z' fill='#4a80c0'/>"
-               f"<circle cx='64' cy='{GROUND-44}' r='24' fill='#1b1a18' stroke='{INK}' stroke-width='6'/><circle cx='172' cy='{GROUND-44}' r='24' fill='#1b1a18' stroke='{INK}' stroke-width='6'/>"
+    svg.append(f"<g transform='translate(0 {GROUND}) scale(1.35) translate(0 {-GROUND})'><g id='car'><rect x='24' y='{GROUND-110}' width='190' height='62' rx='14' fill='#e8503a' stroke='{INK}' stroke-width='6'/>"
+               f"<path d='M62 {GROUND-110} L92 {GROUND-160} L158 {GROUND-160} L186 {GROUND-110}Z' fill='#f4795f' stroke='{INK}' stroke-width='6'/>"
+               f"<circle cx='64' cy='{GROUND-44}' r='24' fill='#3a3733' stroke='{INK}' stroke-width='6'/><circle cx='172' cy='{GROUND-44}' r='24' fill='#3a3733' stroke='{INK}' stroke-width='6'/>"
                f"<rect id='rust' x='24' y='{GROUND-160}' width='190' height='116' rx='14' fill='{GREY}' opacity='0'/></g></g>")
     svg.append(f"<g id='bank'><rect id='bankfill' x='{BANK_X-66}' y='{GROUND}' width='132' height='1' fill='{RED}' style='transform-box:fill-box'/>"
                f"<path d='M{BANK_X-80} {GROUND-260} L{BANK_X-64} {GROUND} H{BANK_X+64} L{BANK_X+80} {GROUND-260}' fill='none' stroke='{INK}' stroke-width='9'/>"
                + text(BANK_X, GROUND - 290, 'BANK', 40, INK) + "</g>")
     for m in range(MONTHS):
         c, r = m // 12, m % 12
-        svg.append(f"<rect class='brick' id='br{m}' x='{STASH_X0 + c*BR_W}' y='{GROUND-(r+1)*BR_H}' width='{BR_W-2}' height='{BR_H-2}' rx='3' fill='{GOLD}' opacity='0'/>")
+        svg.append(f"<rect class='brick' id='br{m}' x='{STASH_X0 + c*BR_W}' y='{GROUND-(r+1)*BR_H}' width='{BR_W-2}' height='{BR_H-2}' rx='3' fill='{GOLD}' stroke='{INK}' stroke-width='3' opacity='0'/>")
     top = GROUND - 12 * BR_H
-    svg.append(f"<g id='roof' fill='none' stroke='{INK}' stroke-width='10' stroke-linejoin='round' opacity='0'>"
+    svg.append(f"<g id='roof' fill='none' stroke='{INK}' stroke-width='12' stroke-linejoin='round' opacity='0'>"
                f"<path id='roofp' d='M{STASH_X0-16} {top} L{STASH_X0+8*BR_W/2} {top-110} L{STASH_X0+8*BR_W+16} {top}Z' stroke-dasharray='700' stroke-dashoffset='700'/></g>"
-               f"<rect id='win' x='{STASH_X0+70}' y='{top+40}' width='36' height='46' fill='#fff1b8' opacity='0'/>")
-    svg.append(fig(LX, 'pl') + fig(RX, 'pr'))
+               f"<rect id='win' x='{STASH_X0+70}' y='{top+40}' width='36' height='46' fill='#fff6c9' stroke='{INK}' stroke-width='4' opacity='0'/>")
+    svg.append(fig(LX, 'pl', BLUE) + fig(RX, 'pr', GREEN))
 
     # stat panels per year + month progress bars + captions
     for y in range(8):
         paid = PAY * 12 * y
         car = [27, 24, 21, 18, 16, 14, 12, 10][y]
-        svg.append(text(290, 1390, f'PAID ${paid:,}', 54, RED, f'sl sl{y}', op=0) + text(290, 1470, f'CAR WORTH ~${car}K', 40, GREY, f'sl sl{y}', op=0))
-        svg.append(text(800, 1390, f'SAVED ${paid:,}', 54, GOLD, f'sr sr{y}', op=0) + text(800, 1470, '(BEFORE INTEREST)', 36, GREY, f'sr sr{y}', op=0))
+        svg.append(text(290, 1390, f'PAID ${paid:,}', 54, RED, f'sl sl{y}', op=0) + text(290, 1470, f'CAR WORTH ~${car}K', 40, '#6f695a', f'sl sl{y}', op=0))
+        svg.append(text(800, 1390, f'SAVED ${paid:,}', 54, DGOLD, f'sr sr{y}', op=0) + text(800, 1470, '(BEFORE INTEREST)', 36, '#6f695a', f'sr sr{y}', op=0))
         svg.append(text(540, 120, f'YEAR {y+1}', 76, INK, f'yr yr{y}', op=0) + text(540, 720, f'{y+1}', 420, INK, f'bgn bgn{y}', op=0))
     svg.append(text(290, 1390, 'PAID $43,200', 54, RED, 'sl slend', op=0) + text(290, 1470, 'CAR WORTH ~$10K', 40, GREY, 'sl slend', op=0))
-    svg.append(text(800, 1390, 'SAVED $43,200', 54, GOLD, 'sr srend', op=0) + text(800, 1470, 'A HOUSE DEPOSIT', 36, GREY, 'sr srend', op=0))
-    svg.append(f"<rect x='80' y='1540' width='920' height='10' fill='#2a2825'/><rect id='prog' x='80' y='1540' width='920' height='10' fill='{GOLD}' style='transform-origin:80px 0;transform:scaleX(0)'/>")
+    svg.append(text(800, 1390, 'SAVED $43,200', 54, DGOLD, 'sr srend', op=0) + text(800, 1470, 'A HOUSE DEPOSIT', 36, GREY, 'sr srend', op=0))
+    svg.append(f"<rect x='80' y='1540' width='920' height='10' fill='#e6d6a8'/><rect id='prog' x='80' y='1540' width='920' height='10' fill='{GOLD}' style='transform-origin:80px 0;transform:scaleX(0)'/>")
     caps = [(0, 'SAME PAY. SAME $450 A MONTH.'), (7.5, 'ONE SENDS IT TO THE BANK...'), (15, '...THE OTHER STACKS IT.'),
             (25, 'THE CAR LOSES VALUE EVERY YEAR.'), (36, 'THE STACK KEEPS GROWING.'), (46, 'AFTER 8 YEARS THE LOAN IS PAID.'),
             (T0 + MONTHS * DT + .2, 'USED CAR VS HOUSE FUND.')]
     for i, (t, s) in enumerate(caps):
         svg.append(text(540, 1680, s, 46, INK, f'cap cap{i}', op=0))
-    svg.append(text(540, 1840, 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.', 28, GREY))
+    svg.append(text(540, 1840, 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.', 28, '#6f695a'))
 
     # ---------- timeline ----------
     add(f"gsap.set('.cone',{{transformOrigin:'50% 0'}});")
-    add(f"tl.to('.cone',{{opacity:.16,duration:1.3,yoyo:true,repeat:{int(DURATION/1.3)},ease:'sine.inOut'}},0);")
+    add(f"tl.to('.cone',{{opacity:.36,duration:1.3,yoyo:true,repeat:{int(DURATION/1.3)},ease:'sine.inOut'}},0);")
     add(f"tl.fromTo('#prog',{{scaleX:0}},{{scaleX:1,duration:{MONTHS*DT},ease:'none'}},{T0});")
     add(f"tl.fromTo('#rust',{{opacity:0}},{{opacity:.85,duration:{MONTHS*DT},ease:'none'}},{T0});")
     add(f"tl.fromTo('#car',{{y:0}},{{y:6,duration:.8,yoyo:true,repeat:{int(DURATION/.8)},ease:'sine.inOut'}},0);")
@@ -111,7 +115,7 @@ def build(out, gsap):
             ty = (GROUND - 260) if who == 'pl' else GROUND - (r + 1) * BR_H - 8
             apex = sy - rnd.randint(170, 300)
             cid = f"c{who}{m}"
-            svg.append(f"<circle id='{cid}' cx='0' cy='0' r='17' fill='{GOLD}' stroke='#8a6d1c' stroke-width='4' opacity='0'/>")
+            svg.append(f"<circle id='{cid}' cx='0' cy='0' r='17' fill='{GOLD}' stroke='{INK}' stroke-width='4' opacity='0'/>")
             add(f"tl.set('#{cid}',{{x:{sx},y:{sy},opacity:1,scale:1}},{tt+.1:.3f})"
                 f".to('#{cid}',{{x:{tx:.0f},duration:.5,ease:'none'}},{tt+.1:.3f})"
                 f".to('#{cid}',{{y:{apex},duration:.22,ease:'power2.out'}},{tt+.1:.3f})"
@@ -120,7 +124,7 @@ def build(out, gsap):
             land.append(tt + .6)
             lab = f"fl{who}{m}"
             fx = LX + 60 if who == 'pl' else RX + 60
-            col = RED if who == 'pl' else GOLD
+            col = RED if who == 'pl' else GREEN
             svg.append(text(0, 0, '-$450' if who == 'pl' else '+$450', 40, col, f'fl {lab}', op=0))
             add(f"tl.set('.{lab}',{{x:{fx},y:{GROUND-640},opacity:1}},{tt+.55:.3f}).to('.{lab}',{{y:{GROUND-740},opacity:0,duration:.5,ease:'power1.out'}},{tt+.55:.3f});")
             if who == 'pr':
