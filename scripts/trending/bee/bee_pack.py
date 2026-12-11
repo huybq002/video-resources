@@ -108,31 +108,32 @@ def scene_phone_tag(s, b, t0, t1):
 
 def scene_slots(s, b, t0, t1):
     n = b['months']; span = (t1 - t0) - .5
+    cols, w, h, gx, gy, x0, y0, f = (2, 450, 340, 480, 370, 75, 400, 1.95) if n <= 4 else (4, 230, 210, 250, 250, 50, 560, 1.0)
     items = []
     for i in range(n):
-        c, r = i % 4, i // 4
-        x, y = 50 + c * 250, 430 + r * 232
-        g = s.raw(f"<rect x='{x}' y='{y}' width='230' height='210' rx='28' fill='{CARD}' stroke='{NAVY}' stroke-width='5'/>{coin(x+70,y+88,42)}"
-                  f"<text x='{x+152}' y='{y+104}' text-anchor='middle' font-size='54' fill='{NAVY}' {FONT}>1tr</text>"
-                  f"<text x='{x+115}' y='{y+178}' text-anchor='middle' font-size='34' fill='{GREY}' {FONT}>tháng {i+1}</text>")
-        s.pop(g, t0 + .25 + i * span / n, .22, .5)
+        c, r = i % cols, i // cols
+        x, y = x0 + c * gx, y0 + r * gy
+        g = s.raw(f"<rect x='{x}' y='{y}' width='{w}' height='{h}' rx='{int(28*f)}' fill='{CARD}' stroke='{NAVY}' stroke-width='5'/>{coin(x+int(70*f),y+int(88*f),int(42*f))}"
+                  f"<text x='{x+int(152*f)}' y='{y+int(104*f)}' text-anchor='middle' font-size='{int(54*f)}' fill='{NAVY}' {FONT}>1tr</text>"
+                  f"<text x='{x+w//2}' y='{y+h-int(30*f)}' text-anchor='middle' font-size='{int(34*f)}' fill='{GREY}' {FONT}>tháng {i+1}</text>")
+        s.pop(g, t0 + .04 + i * span / n, .22, .5)
         items.append(g)
-        tot = s.text(CX, 1235, f'Đã trả: {i+1} triệu', 76, ORANGE if i < n - 1 else RED)
-        s.tl(f"tl.set('#{tot}',{{opacity:1}},{t0+.25+i*span/n:.3f});" + (f"tl.set('#{tot}',{{opacity:0}},{t0+.25+(i+1)*span/n:.3f});" if i < n - 1 else ''))
+        tot = s.text(CX, 1180 if n > 4 else 1230, f'Đã trả: {i+1} triệu', 92 if n > 4 else 76, ORANGE if i < n - 1 else RED)
+        s.tl(f"tl.set('#{tot}',{{opacity:1}},{t0+.04+i*span/n:.3f});" + (f"tl.set('#{tot}',{{opacity:0}},{t0+.04+(i+1)*span/n:.3f});" if i < n - 1 else ''))
         items.append(tot)
     return items
 
 
 def scene_equation(s, b, t0, t1):
     d = t1 - t0
-    l = s.text(CX, 640, b['left'], 90, NAVY); s.pop(l, t0 + .2)
-    e = s.text(CX, 780, '=', 120, ORANGE); s.pop(e, t0 + d * .3)
-    mk = s.raw(f"<rect x='90' y='920' width='900' height='120' rx='18' fill='{YELLOW}'/>")
+    l = s.text(CX, 700, b['left'], 90, NAVY); s.pop(l, t0 + .2)
+    e = s.text(CX, 850, '=', 120, ORANGE); s.pop(e, t0 + d * .3)
+    mk = s.raw(f"<rect x='90' y='990' width='900' height='120' rx='18' fill='{YELLOW}'/>")
     s.tl(f"tl.set('#{mk}',{{opacity:.9}},{t0+d*.45:.3f}).fromTo('#{mk}',{{scaleX:0,transformOrigin:'0% 50%'}},{{scaleX:1,duration:.5,ease:'power2.out'}},{t0+d*.45:.3f});")
-    r = s.text(CX, 1010, b['right'], 100, NAVY); s.pop(r, t0 + d * .45)
+    r = s.text(CX, 1080, b['right'], 100, NAVY); s.pop(r, t0 + d * .45)
     items = []
     for k in range(12):
-        cn = s.raw(coin(130 + k * 74, 1200, 30))
+        cn = s.raw(coin(130 + k * 74, 1270, 30))
         s.pop(cn, t0 + .4 + k * (d * .5) / 12, .2, .3)
         items.append(cn)
     s.bob(r, 8, .7, t0 + d * .5, t1)
@@ -191,9 +192,9 @@ def scene_checklist(s, b, t0, t1):
         y = 600 + k * 220
         t = t0 + d * (.18 + .27 * k)
         row = s.raw(f"<circle cx='170' cy='{y}' r='58' fill='{ORANGE}' stroke='{NAVY}' stroke-width='5'/><text x='170' y='{y+22}' text-anchor='middle' font-size='64' fill='{CARD}' {FONT}>{k+1}</text>"
-                    f"<text x='260' y='{y+20}' font-size='54' fill='{NAVY}' {FONT}>{it}</text>")
+                    f"<text x='260' y='{y+20}' font-size='{min(54, int(620 / (len(it) * .55)))}' fill='{NAVY}' {FONT}>{it}</text>")
         s.pop(row, t, .3, .8)
-        tick = s.path(f"M{900} {y} l30 34 l70 -80", GREEN, 16)
+        tick = s.path(f"M{915} {y} l30 34 l60 -80", GREEN, 16)
         s.draw(tick, t + .45, .35)
         items += [row, tick]
     return items
@@ -203,15 +204,15 @@ def scene_outro(s, b, t0, t1):
     d = t1 - t0
     mk = s.raw(f"<rect x='70' y='640' width='940' height='110' rx='16' fill='{YELLOW}'/>")
     s.tl(f"tl.set('#{mk}',{{opacity:.95}},{t0+.5:.3f}).fromTo('#{mk}',{{scaleX:0,transformOrigin:'0% 50%'}},{{scaleX:1,duration:.5}},{t0+.5:.3f});")
-    h = s.text(CX, 722, b['headline'], 62, NAVY); s.pop(h, t0 + .2)
+    h = s.text(CX, 722, b['headline'], min(62, int(880 / (len(b['headline']) * .56))), NAVY); s.pop(h, t0 + .2)
     ph = s.raw(f"<rect x='400' y='820' width='280' height='420' rx='44' fill='{NAVY}'/><rect x='420' y='850' width='240' height='360' rx='28' fill='{CARD}'/>")
     s.pop(ph, t0 + d * .25, .3)
     ck = s.path("M470 1030 l50 56 l90 -110", GREEN, 20)
     s.draw(ck, t0 + d * .4, .4)
-    btn = s.raw(f"<rect x='300' y='1330' width='480' height='130' rx='65' fill='{ORANGE}' stroke='{NAVY}' stroke-width='6'/><text x='{CX}' y='1415' text-anchor='middle' font-size='62' fill='{CARD}' {FONT}>{b['cta']}</text>")
+    btn = s.raw(f"<rect x='300' y='1260' width='480' height='130' rx='65' fill='{ORANGE}' stroke='{NAVY}' stroke-width='6'/><text x='{CX}' y='1345' text-anchor='middle' font-size='62' fill='{CARD}' {FONT}>{b['cta']}</text>")
     s.pop(btn, t0 + d * .55, .3, .5)
     cur = s.raw(f"<path d='M0 0 L0 70 L20 54 L36 90 L54 82 L38 48 L64 46Z' fill='{CARD}' stroke='{NAVY}' stroke-width='5'/>")
-    s.tl(f"tl.set('#{cur}',{{opacity:1,x:760,y:1560}},{t0+d*.6:.3f}).to('#{cur}',{{x:560,y:1400,duration:.7,ease:'power2.inOut'}},{t0+d*.6:.3f}).to('#{cur}',{{scale:.85,duration:.1,yoyo:true,repeat:1,transformOrigin:'0 0'}},{t0+d*.6+.8:.3f});")
+    s.tl(f"tl.set('#{cur}',{{opacity:1,x:760,y:1480}},{t0+d*.6:.3f}).to('#{cur}',{{x:560,y:1330,duration:.7,ease:'power2.inOut'}},{t0+d*.6:.3f}).to('#{cur}',{{scale:.85,duration:.1,yoyo:true,repeat:1,transformOrigin:'0 0'}},{t0+d*.6+.8:.3f});")
     s.hits.append(t0 + d * .6 + .85)
     s.bob(btn, 8, .6, t0 + d * .7, t1)
     return [mk, h, ph, ck, btn, cur]
@@ -301,11 +302,13 @@ def build(script, timing, voice_wav, out, gsap):
     s.tl(f"tl.fromTo('.sp',{{y:0,opacity:.1}},{{y:-60,opacity:.4,duration:2.4,yoyo:true,repeat:{int(DUR/2.4)},ease:'sine.inOut',stagger:.09}},0);")
     s.add("<g class='stage'>")
     beats = script['beats']
+    PRE = .15   # a scene's picture leads its voice a little, so a cut never lands on an empty frame
+    eff = [0.0 if i == 0 else ln['start'] - PRE for i, ln in enumerate(timing['lines'])]
     for i, (b, ln) in enumerate(zip(beats, timing['lines'])):
-        t0, t1 = ln['start'], ln['end']
-        nxt = beats[i + 1] and timing['lines'][i + 1]['start'] if i + 1 < len(beats) else DUR
+        t0, t1 = eff[i], ln['end']   # first scene is on screen from frame 0: no blank hook
+        nxt = eff[i + 1] if i + 1 < len(beats) else DUR
         s.add(f"<g id='sc{i}' opacity='0'>")
-        ids = SCENES[b['scene']](s, b, t0, t1 if i + 1 < len(beats) else DUR)
+        ids = SCENES[b['scene']](s, b, t0, nxt)
         s.add('</g>')
         s.tl(f"tl.set('#sc{i}',{{opacity:1}},{t0-.05:.3f}).set('#sc{i}',{{opacity:0}},{nxt-.03:.3f});")
         s.tl(f"tl.fromTo('#sc{i}',{{y:0,rotation:-.35,svgOrigin:'540 900'}},{{y:-9,rotation:.35,duration:1.1,yoyo:true,repeat:{int((nxt-t0)/1.1)+1},ease:'sine.inOut'}},{t0:.3f});")
@@ -313,7 +316,7 @@ def build(script, timing, voice_wav, out, gsap):
         ti = s.text(60, 150, b['title'], 64, NAVY, 'start', 800)
         su = s.text(60, 226, b['sub'], 42, ORANGE, 'start', 700)
         for e in (ti, su):
-            s.tl(f"tl.fromTo('#{e}',{{opacity:0,x:-30}},{{opacity:1,x:0,duration:.3,ease:'power2.out'}},{t0:.3f}).set('#{e}',{{opacity:0}},{nxt-.03:.3f});")
+            s.tl(f"tl.fromTo('#{e}',{{opacity:0,x:-30}},{{opacity:1,x:0,duration:.16,ease:'power2.out'}},{t0:.3f}).set('#{e}',{{opacity:0}},{nxt-.03:.3f});")
         # karaoke word
         for w, a, bb in words_timing(b['narration'], ln['start'], ln['speech'], vdata, vsr):
             wi = s.text(CX, 1560, w.strip('.,?!'), 118, NAVY)
