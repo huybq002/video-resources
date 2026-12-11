@@ -1,0 +1,618 @@
+{
+ "type": "taichinh",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "title": "Chi phí cơ hội: 1 triệu mua ngay hay để dành",
+  "theme": "opportunity-cost",
+  "why": "Chi phí cơ hội dẫn đầu ở nhóm giải thích (1,4M, 760k, 400k views); góc riêng: chiếc cân mua - dành, tính lãi 6% trong 10 năm, cảnh viết riêng.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=pkEiHZAtoro",
+    "views": 1366170
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x-hYzRncxTc",
+    "views": 759272
+   }
+  ]
+ },
+ "scenegen": {
+  "duration": 53,
+  "palette": "taichinh",
+  "note": "Số liệu chỉ là ví dụ, không phải lời khuyên tài chính.",
+  "beats": [
+   {
+    "at": 0,
+    "caption": "1 TRIỆU: MUA NGAY HAY ĐỂ DÀNH?",
+    "items": [
+     {
+      "id": "me",
+      "kind": "figure",
+      "x": 170,
+      "y": 900,
+      "life": "all",
+      "pose": "shrug"
+     },
+     {
+      "id": "gf",
+      "kind": "gift",
+      "x": 520,
+      "y": 900,
+      "t": 0.4
+     },
+     {
+      "id": "pg",
+      "kind": "piggy",
+      "x": 800,
+      "y": 900,
+      "t": 1.0
+     }
+    ],
+    "anims": [
+     {
+      "target": "gf",
+      "t": 1.8,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 2.5,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.2,
+      "do": "pop"
+     },
+     {
+      "target": "gf",
+      "t": 3.9,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 4.6,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 5.3,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 6,
+    "caption": "CÂN HAI BÊN",
+    "items": [
+     {
+      "id": "sc",
+      "kind": "scale",
+      "x": 540,
+      "y": 900,
+      "left": "MUA",
+      "right": "DÀNH",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 1.2,
+        "do": "tilt",
+        "deg": -9,
+        "d": 0.8
+       },
+       {
+        "t": 3.2,
+        "do": "tilt",
+        "deg": 9,
+        "d": 0.8
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "sc",
+      "t": 4.6,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 5.2,
+      "do": "pop"
+     },
+     {
+      "target": "sc",
+      "t": 5.8,
+      "do": "pop"
+     },
+     {
+      "target": "sc",
+      "t": 2.1,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.0,
+      "do": "pop"
+     },
+     {
+      "target": "sc",
+      "t": 4.1,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 12,
+    "caption": "ĐỂ DÀNH 1 NĂM, LÃI 6%",
+    "items": [
+     {
+      "id": "cal",
+      "kind": "calendar",
+      "x": 450,
+      "y": 900,
+      "text": "1",
+      "t": 0.3
+     },
+     {
+      "id": "n1",
+      "kind": "counter",
+      "x": 600,
+      "y": 560,
+      "size": 80,
+      "color": "green",
+      "from": 1000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.8,
+      "anim": [
+       {
+        "t": 1.0,
+        "do": "count",
+        "to": 1060000,
+        "d": 2.5
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "cal",
+      "t": 1.8,
+      "do": "pop"
+     },
+     {
+      "target": "n1",
+      "t": 2.5,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.2,
+      "do": "pop"
+     },
+     {
+      "target": "cal",
+      "t": 3.9,
+      "do": "pop"
+     },
+     {
+      "target": "n1",
+      "t": 4.6,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 5.3,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 18,
+    "caption": "CHI PHÍ CƠ HỘI",
+    "sub": "thứ bạn bỏ lỡ khi chọn mua",
+    "items": [
+     {
+      "id": "mg",
+      "kind": "magnifier",
+      "x": 420,
+      "y": 900,
+      "text": "?",
+      "t": 0.3
+     },
+     {
+      "id": "pie",
+      "kind": "pie",
+      "x": 780,
+      "y": 900,
+      "parts": [
+       [
+        "Mua",
+        50,
+        "red"
+       ],
+       [
+        "Bỏ lỡ",
+        50,
+        "green"
+       ]
+      ],
+      "text": "60K",
+      "t": 0.9
+     }
+    ],
+    "anims": [
+     {
+      "target": "mg",
+      "t": 1.8,
+      "do": "pop"
+     },
+     {
+      "target": "pie",
+      "t": 2.5,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.2,
+      "do": "pop"
+     },
+     {
+      "target": "mg",
+      "t": 3.9,
+      "do": "pop"
+     },
+     {
+      "target": "pie",
+      "t": 4.6,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 5.3,
+      "do": "pop"
+     },
+     {
+      "target": "mg",
+      "t": 6.2,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 25,
+    "caption": "10 NĂM: GẦN 1,8 TRIỆU",
+    "items": [
+     {
+      "id": "ch",
+      "kind": "chart",
+      "x": 600,
+      "y": 900,
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0.08
+       ],
+       [
+        0.5,
+        0.2
+       ],
+       [
+        0.75,
+        0.45
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "color": "green",
+      "t": 0.2
+     },
+     {
+      "id": "n2",
+      "kind": "counter",
+      "x": 600,
+      "y": 500,
+      "size": 80,
+      "color": "green",
+      "from": 1000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 1.0,
+      "anim": [
+       {
+        "t": 1.2,
+        "do": "count",
+        "to": 1790000,
+        "d": 3.5
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "ch",
+      "t": 1.4,
+      "do": "pop"
+     },
+     {
+      "target": "n2",
+      "t": 2.1,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 2.8,
+      "do": "pop"
+     },
+     {
+      "target": "ch",
+      "t": 3.5,
+      "do": "pop"
+     },
+     {
+      "target": "n2",
+      "t": 4.2,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 4.9,
+      "do": "pop"
+     },
+     {
+      "target": "ch",
+      "t": 5.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 31,
+    "caption": "MUA KHÔNG PHẢI LÀ SAI",
+    "sub": "chỉ là mọi thứ đều có giá",
+    "items": [
+     {
+      "id": "sc2",
+      "kind": "scale",
+      "x": 540,
+      "y": 900,
+      "left": "CẦN",
+      "right": "MUỐN",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 1.0,
+        "do": "tilt",
+        "deg": -6,
+        "d": 0.7
+       },
+       {
+        "t": 2.6,
+        "do": "tilt",
+        "deg": 6,
+        "d": 0.7
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "sc2",
+      "t": 3.8,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 4.4,
+      "do": "pop"
+     },
+     {
+      "target": "sc2",
+      "t": 1.9,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.5,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 36,
+    "caption": "3 ĐIỀU NÊN NHỚ",
+    "items": [
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 640,
+      "y": 900,
+      "items": [
+       "Có thật sự cần không?",
+       "Đợi 24 giờ rồi quyết",
+       "Giá thật = tiền + cơ hội"
+      ],
+      "n": 0,
+      "size": 30,
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.8,
+        "do": "grow",
+        "to": 3,
+        "d": 1.5
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 2.8,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.5,
+      "do": "pop"
+     },
+     {
+      "target": "ck",
+      "t": 4.2,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 4.9,
+      "do": "pop"
+     },
+     {
+      "target": "ck",
+      "t": 5.6,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 6.3,
+      "do": "pop"
+     },
+     {
+      "target": "ck",
+      "t": 1.7,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 2.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 43,
+    "caption": "THEO DÕI HUY BA BIT",
+    "sub": "để học thêm nhiều điều hay",
+    "items": [
+     {
+      "id": "g1",
+      "kind": "gift",
+      "x": 420,
+      "y": 900,
+      "t": 0.3
+     },
+     {
+      "id": "g2",
+      "kind": "piggy",
+      "x": 760,
+      "y": 900,
+      "t": 0.8
+     }
+    ],
+    "anims": [
+     {
+      "target": "g1",
+      "t": 1.5,
+      "do": "pop"
+     },
+     {
+      "target": "g2",
+      "t": 2.2,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 2.9,
+      "do": "pop"
+     },
+     {
+      "target": "g1",
+      "t": 3.6,
+      "do": "pop"
+     },
+     {
+      "target": "g2",
+      "t": 4.3,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 5.0,
+      "do": "pop"
+     },
+     {
+      "target": "g1",
+      "t": 5.7,
+      "do": "pop"
+     },
+     {
+      "target": "g2",
+      "t": 6.4,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 7.1,
+      "do": "pop"
+     },
+     {
+      "target": "g1",
+      "t": 7.8,
+      "do": "pop"
+     },
+     {
+      "target": "g1",
+      "t": 8.7,
+      "do": "pop"
+     },
+     {
+      "target": "g2",
+      "t": 9.6,
+      "do": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "cues": [
+  {
+   "at": 0.4,
+   "text": "Một triệu đồng. Mua ngay, hay để dành?"
+  },
+  {
+   "at": 6.3,
+   "text": "Hãy đặt cả hai lên một chiếc cân."
+  },
+  {
+   "at": 12.3,
+   "text": "Để dành một năm, lãi sáu phần trăm."
+  },
+  {
+   "at": 18.3,
+   "text": "Phần lãi bị bỏ lỡ gọi là chi phí cơ hội."
+  },
+  {
+   "at": 25.3,
+   "text": "Mười năm sau, một triệu thành gần một phẩy tám triệu."
+  },
+  {
+   "at": 31.3,
+   "text": "Mua không sai, chỉ là mọi thứ đều có giá."
+  },
+  {
+   "at": 36.3,
+   "text": "Nhớ ba điều: cần không, đợi một ngày, tính cả cơ hội."
+  },
+  {
+   "at": 43.3,
+   "text": "Số liệu chỉ là ví dụ. Theo dõi Huy Ba Bit để học thêm nhiều điều hay."
+  }
+ ]
+}

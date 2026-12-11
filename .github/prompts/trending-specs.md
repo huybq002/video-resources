@@ -25,7 +25,7 @@ Common: `type`, `language`, `idea: {title, why, evidence: [{url, views}]}`.
 - bee / taichinh: `script` = the pack's script.json (beats with scene + fields + `narration`; the last beat is the outro).
   Examples: `scripts/trending/bee/examples/*/script.json`, `scripts/trending/taichinh/examples/*/script.json`. Scene field lists: `NEED` in `scripts/trending/job/specs.py`.
 
-## Idea-specific scenes (engine: scenegen) - use it for moneyinmono and nolledge
+## Idea-specific scenes (engine: scenegen) - use it for ALL four types (moneyinmono, nolledge in English; bee, taichinh in Vietnamese)
 The fixed packs (loan-vs-save diorama, bucket with a hole) are only for numbers-only variations. A NEW idea gets its OWN scenes:
 set `"engine": "scenegen"` and write `scenegen` (a scene script) plus `cues`, instead of `params`.
 Read the docstring of `scripts/trending/scenegen/scenegen_pack.py` for the format and `scripts/trending/scenegen/examples/coffee-vs-invest.json` for a full example.
@@ -37,3 +37,8 @@ How to do it well:
 5. Run `python3 scripts/trending/job/specs.py check specs/trending/DATE/TYPE.json`. It builds both formats, opens them in a browser and lists every problem
    (out-of-canvas or overlapping text, overlapping objects, dead stretches, unknown kinds). Fix the spec and re-run until `ok: ready to render`. Never skip a problem.
 The job marks a scenegen video `needs_review` and saves a contact sheet (`TYPE-9x16-sheet.png`) next to it for a human look.
+
+Objects: figure coin stack bar bucket bag tree house car clock tag counter box circle arrow text, plus scale (balance; `tilt` anim leans it), road (fork: `left`/`right` labels),
+ladder, piggy, gift, phone, calendar, card, chart (`pts` 0..1, draws itself), magnifier, checklist (`items`, `grow` anim reveals rows), pie (`parts`), receipt (`items`).
+Palettes: moneyinmono `cream`, nolledge `line`, bee `bee`, taichinh `taichinh`. For Vietnamese: captions in capitals, sub line lower case, brand outro
+`THEO DÕI HUY BA BIT` / `để học thêm nhiều điều hay`, narration cue on the last beat ends with `Theo dõi Huy Ba Bit để học thêm nhiều điều hay.`

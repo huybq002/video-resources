@@ -79,6 +79,20 @@ class SceneGenTest(unittest.TestCase):
         bad = copy.deepcopy(s); bad['beats'][2]['caption'] = 'X' * 60
         self.assertTrue(qa.spec_problems(bad))
 
+    def test_all_new_object_kinds_draw(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import scenegen_pack as G
+        for pal in G.PAL:
+            G.P = G.PAL[pal]
+            for k in sorted(G.KINDS):
+                it = {'kind': k, 'text': 'x', 'items': ['a', 'b'], 'parts': [['a', 1, 'red'], ['b', 2, 'blue']], 'left': 'L', 'right': 'R'}
+                self.assertIn('<', G.draw(it), k)
+
+    def test_vietnamese_specs_valid(self):
+        for t in ('bee', 'taichinh'):
+            s = json.loads((ROOT / f'specs/trending/2026-12-12/{t}.json').read_text(encoding='utf-8'))
+            self.assertEqual(specs.validate(t, CFG['types'][t], s), [], t)
+
     def test_scenegen_spec_needs_cues_per_beat(self):
         f = ROOT / 'specs/trending/2026-12-12/moneyinmono.json'
         s = json.loads(f.read_text(encoding='utf-8'))

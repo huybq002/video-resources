@@ -98,7 +98,7 @@ def run(spec, gsap, out):
                 if a['x0'] < -2 or a['y0'] < -2 or a['x1'] > W + 2 or a['y1'] > H + 2:
                     key = ('out', a['t'])
                     if key not in seen:
-                        seen.add(key); problems.append(f'{fmt} t={frame["t"]:.1f}: text "{a["t"]}" runs outside the canvas')
+                        seen.add(key); problems.append(f'{fmt} t={frame["t"]:.1f}: text "{a["t"]}" runs outside the canvas (x {a["x0"]:.0f}..{a["x1"]:.0f}, y {a["y0"]:.0f}..{a["y1"]:.0f} of {W}x{H})')
             for i, a in enumerate(tx):
                 for c in tx[i + 1:]:
                     ox, oy = min(a['x1'], c['x1']) - max(a['x0'], c['x0']), min(a['y1'], c['y1']) - max(a['y0'], c['y0'])
