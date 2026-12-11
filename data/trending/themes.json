@@ -1,0 +1,28 @@
+{
+ "cooldown_days": 30,
+ "themes": {
+  "inflation": ["inflation", "lạm phát", "trượt giá", "purchasing power", "sức mua"],
+  "installment": ["trả góp", "installment", "buy now pay later", "bnpl"],
+  "promo-pricing": ["mua 1 tặng 1", "buy one get one", "bogo", "khuyến mãi", "giảm giá"],
+  "savings-interest": ["lãi suất", "gửi tiết kiệm", "savings account", "interest rate"],
+  "car-loan": ["car loan", "vay mua xe", "car payment", "new car"],
+  "rent-vs-buy": ["rent vs", "renting vs", "thuê nhà", "buying a home", "mua nhà"],
+  "compound": ["compound", "lãi kép", "invest $", "invest €", "invest ₹", "every month"],
+  "opportunity-cost": ["opportunity cost", "chi phí cơ hội"],
+  "fuel-price": ["xăng", "giá xăng", "gas price", "fuel"],
+  "gold": ["giá vàng", "gold price", "vàng"],
+  "credit-card": ["thẻ tín dụng", "credit card"],
+  "budget-habit": ["saving money", "tiết kiệm tiền", "budget", "ngân sách", "50/30/20", "pay yourself"],
+  "side-hustle": ["side hustle", "sidehustle", "extra income", "thu nhập thêm"]
+ },
+ "history": [
+  {"theme": "car-loan", "date": "2026-11-30", "type": "moneyinmono", "note": "example loan-vs-save"},
+  {"theme": "budget-habit", "date": "2026-12-11", "type": "moneyinmono"},
+  {"theme": "inflation", "date": "2026-12-11", "type": "nolledge", "note": "bucket with a hole (also earlier example)"},
+  {"theme": "installment", "date": "2026-12-11", "type": "bee", "note": "also earlier example tra-gop-0"},
+  {"theme": "promo-pricing", "date": "2026-11-30", "type": "bee", "note": "example mua-1-tang-1"},
+  {"theme": "fuel-price", "date": "2026-11-30", "type": "taichinh", "note": "example xang-giam-to-pho"},
+  {"theme": "savings-interest", "date": "2026-11-30", "type": "taichinh", "note": "example lai-tiet-kiem"},
+  {"theme": "inflation", "date": "2026-12-11", "type": "taichinh"}
+ ]
+}

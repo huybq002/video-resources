@@ -79,5 +79,7 @@ OFF until the repository variable `TRENDING_JOB_ENABLED` is `true` (the manual "
 2. `trending-render.yml`: starts `delay_minutes` (10) after the last task update and makes, per type, a 9:16 and a 16:9 video
    (`render.py`): voice by the content rule, pack build, render, motion gate (`scripts/refs/gate.py`), `manifest.json`.
    Outputs: workflow artifact `trending-DATE` (`TYPE-9x16.mp4`, `TYPE-16x9.mp4`, `manifest.json`).
+No repeats: `data/trending/themes.json` keeps a theme taxonomy and history; a theme is blocked for `cooldown_days` (30) for every video type,
+`plan.py` ranks by how far a video beat its batch (not raw views) and `specs.py check` rejects a spec whose `idea.theme` is cooling down.
 Limits: moneyinmono and nolledge are fixed-metaphor templates (numbers, currency, wording and narration change; a new metaphor needs a new scene).
 16:9 is native for nolledge; for the other three it is the portrait video centred on a blurred copy (`layout: pillarbox` in the manifest).

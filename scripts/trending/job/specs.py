@@ -30,6 +30,8 @@ def validate(tid, tcfg, spec):
     if spec.get('language') != tcfg['language']:
         bad.append(f'language must be {tcfg["language"]!r} for {tid}')
     idea = spec.get('idea') or {}
+    if not idea.get('theme'):
+        bad.append('idea.theme missing (a theme id from data/trending/themes.json, or a new short id)')
     if not idea.get('title') or not idea.get('evidence'):
         bad.append('idea needs a title and the researched evidence it came from')
     if pack in TIMELINE:
@@ -89,9 +91,15 @@ if __name__ == '__main__':
     if not tcfg:
         sys.exit('unknown type')
     bad = validate(spec['type'], tcfg, spec)
+    import themes
+    th = (spec.get('idea') or {}).get('theme')
+    if th in themes.blocked(f.parent.name):
+        bad.append(f'theme {th!r} was made on {themes.blocked(f.parent.name)[th]}; pick a different one')
     task = ROOT / 'tasks' / 'trending' / f'{f.parent.name}-{spec["type"]}.md'
     if not bad and task.exists():
         task.write_text(task.read_text(encoding='utf-8').replace('status: needs-spec', 'status: ready', 1), encoding='utf-8')
         touch()
+        import themes
+        themes.record(spec['idea']['theme'], f.parent.name, spec['type'])
     print('\n'.join(bad) if bad else 'ok: ready to render')
     sys.exit(1 if bad else 0)

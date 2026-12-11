@@ -2,7 +2,7 @@ import copy, json, sys, unittest
 from pathlib import Path
 J = Path(__file__).resolve().parents[1] / 'job'
 sys.path.insert(0, str(J))
-import specs, plan
+import specs, plan, themes
 
 ROOT = Path(__file__).resolve().parents[3]
 CFG = specs.load_config()
@@ -39,7 +39,7 @@ class SpecTest(unittest.TestCase):
 
 class PlanTest(unittest.TestCase):
     def test_pick_skips_used_and_real_cases(self):
-        c = [{'id': 'a', 'title': 'Bitcoin crash'}, {'id': 'b', 'title': 'Saving habit'}, {'id': 'c', 'title': 'Other'}]
+        c = [{'id': 'a', 'title': 'Bitcoin crash', 'views': 9e5}, {'id': 'b', 'title': 'Saving habit', 'views': 8e5}, {'id': 'c', 'title': 'Other', 'views': 7e5}]
         self.assertEqual(plan.pick(c, set())['id'], 'b')
         self.assertEqual(plan.pick(c, {'b'})['id'], 'c')
         self.assertIsNone(plan.pick(c, {'b', 'c'}))
@@ -47,3 +47,20 @@ class PlanTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class ThemeTest(unittest.TestCase):
+    def test_classify_and_cooldown(self):
+        import themes
+        self.assertEqual(themes.classify('Trả góp 0% có thật là 0%?'), 'installment')
+        self.assertEqual(themes.classify('Lạm phát là gì'), 'inflation')
+        self.assertIsNone(themes.classify('Something unrelated'))
+        b = themes.blocked('2026-12-20')
+        self.assertIn('inflation', b); self.assertNotIn('inflation', themes.blocked('2027-02-01'))
+
+    def test_pick_avoids_cooling_and_taken_themes(self):
+        c = [{'id': 'a', 'title': 'Lạm phát là gì', 'views': 900000, 'outlier': 9}, {'id': 'b', 'title': 'Trả góp 0%', 'views': 90000, 'outlier': 5},
+             {'id': 'c', 'title': 'Cách lập ngân sách 50/30/20', 'views': 50000, 'outlier': 2}]
+        self.assertEqual(plan.pick(c, set(), {'inflation': 'x'}, set())['id'], 'b')
+        self.assertEqual(plan.pick(c, set(), {'inflation': 'x', 'installment': 'x'}, set())['id'], 'c')
+        self.assertIsNone(plan.pick(c, set(), {'inflation': 'x', 'installment': 'x', 'budget-habit': 'x'}, set()))
