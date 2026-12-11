@@ -16,11 +16,13 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--script', type=Path, required=True)
     ap.add_argument('--out', type=Path, required=True)
+    ap.add_argument('--voice', help='override script voice (owner-requested audition)')
+    ap.add_argument('--trial', action='store_true', help='skip the voices.json pool check for an owner-requested audition; output stays out of production')
     a = ap.parse_args()
     script = json.loads(a.script.read_text(encoding='utf-8'))
-    voice = script['voice']
+    voice = a.voice or script['voice']
     allowed = json.loads((ROOT / 'tiktok' / 'voices.json').read_text(encoding='utf-8'))
-    if voice not in {n for p in allowed['profiles'].values() for n in p['candidates']}:
+    if not a.trial and voice not in {n for p in allowed['profiles'].values() for n in p['candidates']}:
         raise SystemExit(f'voice {voice!r} not in tiktok/voices.json')
     from vieneu import Vieneu
     eng = Vieneu(mode='v3turbo')
