@@ -83,6 +83,30 @@ def scene_broll_pho(s, b, t0, t1, brand):
     return [bg, bowl, k1, big]
 
 
+def scene_broll_coins(s, b, t0, t1, brand):
+    """Dark b-roll: a stack of coins that grows (or, with alt, shrinks in purchasing power) under a huge headline."""
+    alt = b.get('alt')
+    bg = s.raw(f"<defs><linearGradient id='gc{int(alt or 0)}' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='{'#2a0f14' if alt else '#0b2530'}'/><stop offset='1' stop-color='{'#5a1f26' if alt else '#1f5560'}'/></linearGradient></defs>"
+               f"<rect width='{W}' height='{H}' fill='url(#gc{int(alt or 0)})'/>"
+               + ''.join(f"<circle cx='{110+k*170}' cy='-120' r='{6+k%3*3}' fill='#fff' opacity='.12' class='dust'/>" for k in range(7)))
+    s.tl(f"tl.set('#{bg}',{{opacity:1}},{t0-.05:.3f});tl.fromTo('#{bg} .dust',{{y:0}},{{y:1700,duration:2.2,ease:'none',repeat:{int((t1-t0)/2.2)+1},stagger:.3}},{t0:.3f});")
+    n = 9
+    for k in range(n):
+        y = 1330 - k * 62
+        c = s.raw(f"<ellipse cx='540' cy='{y}' rx='250' ry='52' fill='{YELLOW if not alt else '#c9a15a'}' stroke='#fff' stroke-width='6'/><rect x='290' y='{y}' width='500' height='34' fill='{YELLOW if not alt else '#c9a15a'}' stroke='#fff' stroke-width='6'/>")
+        tt = t0 + .2 + k * .12
+        s.tl(f"tl.set('#{c}',{{opacity:1}},{tt:.3f}).fromTo('#{c}',{{y:-500}},{{y:0,duration:.3,ease:'bounce.out'}},{tt:.3f});")
+        s.hits.append(tt + .2)
+        if alt:   # the same stack, but each coin buys less: dim from the top
+            s.tl(f"tl.to('#{c}',{{opacity:{.25 + .08 * (n - k) / n:.2f},duration:.4}},{t0 + (t1 - t0) * .5 + k * .08:.3f});")
+        s.bob(c, 6 + k, .7 + k * .05, t0 + 1.4, t1)
+    k1 = s.text(CX, 330, b['kicker'], 64, '#fff'); s.pop(k1, t0 + .15, .3, .8, hit=False)
+    big = s.text(CX, 600, b['big'], 230, '#ff5b57' if alt else GREEN); s.slam(big, t0 + .35)
+    s.tl(f"tl.to('#{big}',{{scale:1.06,transformOrigin:'50% 50%',duration:.5,yoyo:true,repeat:{int((t1-t0)/.5)},ease:'sine.inOut'}},{t0+.7:.3f});")
+    lower_third(s, b, brand, t0)
+    return [bg, k1, big]
+
+
 def top_logo(s, t0, t1):
     g = s.raw(logo(62, 66, 30))
     s.tl(f"tl.set('#{g}',{{opacity:1}},{t0:.3f});")
@@ -182,7 +206,7 @@ def scene_outro(s, b, t0, t1, brand):
     return []
 
 
-SC = {'broll_number': scene_broll_number, 'broll_pho': scene_broll_pho, 'donut': scene_donut, 'formula': scene_formula,
+SC = {'broll_coins': scene_broll_coins, 'broll_number': scene_broll_number, 'broll_pho': scene_broll_pho, 'donut': scene_donut, 'formula': scene_formula,
       'debate': scene_debate, 'tips': scene_tips, 'outro': scene_outro}
 
 
@@ -205,7 +229,7 @@ def build(script, timing, voice_wav, out, gsap):
         t1 = ln['end'] if i + 1 < len(beats) else DUR
         nxt = timing['lines'][i + 1]['start'] if i + 1 < len(beats) else DUR
         s.add(f"<g id='sc{i}' opacity='0'>")
-        if b['scene'] not in ('broll_number', 'broll_pho'):
+        if b['scene'] not in ('broll_number', 'broll_pho', 'broll_coins'):
             lg = top_logo(s, t0, t1)
         SC[b['scene']](s, b, t0, t1, brand)
         s.add('</g>')
