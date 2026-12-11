@@ -186,7 +186,7 @@ def coin(s, x0, y0, x1, y1, t, apex=220, r=22, dur=.7):
     s.sfx.append(t + dur)
 
 
-def build(out, gsap, fmt='portrait', theme='light'):
+def build(out, gsap, fmt='portrait', theme='light', voice=None):
     set_theme(theme, fmt)
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(gsap, out / 'gsap.min.js')
@@ -395,7 +395,7 @@ def build(out, gsap, fmt='portrait', theme='light'):
            f"<script>const tl=gsap.timeline({{paused:true}});{''.join(s.js)}window.__timelines={{trending:tl}};</script></body></html>")
     (out / 'index.html').write_text(doc, encoding='utf-8')
     (out / 'proof.json').write_text(json.dumps({'duration': DUR, 'width': SW, 'height': SH}))
-    audio(out / 'sfx.wav', s.sfx)
+    audio(out / 'sfx.wav', s.sfx, voice)
     return {'out': str(out), 'duration': DUR, 'sfx': len(s.sfx), 'format': fmt, 'theme': theme}
 
 
@@ -403,11 +403,13 @@ def rndx(k):
     return [-60, 40, 80, -30, 10][k]
 
 
-def audio(path, hits, sr=44100):
+def audio(path, hits, voice=None, sr=44100):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     import audio_bed
     n = int(DUR * sr)
     sig = audio_bed.bed(DUR, sr, 'warm', .09)[:n].copy()
+    if voice:
+        sig = voice_mix(sig, voice, sr, audio_bed)
     for i, t in enumerate(hits):
         k = np.arange(int(.14 * sr)); f = 1700 if i % 2 else 1300
         a = int(t * sr)
@@ -419,7 +421,15 @@ def audio(path, hits, sr=44100):
         w.writeframes((np.clip(sig, -1, 1) * 32000).astype('<i2').tobytes())
 
 
+def voice_mix(bed, voice_wav, sr, audio_bed):
+    with wave.open(str(voice_wav), 'rb') as w:
+        assert w.getframerate() == sr, 'voice wav must be 44.1 kHz (scripts/trending/voice_en.py)'
+        v = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32) / 32768
+    vv = np.zeros(len(bed), np.float32); vv[:min(len(v), len(bed))] = v[:len(bed)]
+    return audio_bed.duck(bed, vv, sr, .6) + vv
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--gsap', required=True)
-    ap.add_argument('--format', choices=['landscape', 'portrait'], default='portrait'); ap.add_argument('--theme', choices=['dark', 'light'], default='light')
-    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.format, a.theme)))
+    ap.add_argument('--format', choices=['landscape', 'portrait'], default='portrait'); ap.add_argument('--theme', choices=['dark', 'light'], default='light'); ap.add_argument('--voice-wav', help='English narration wav from voice_en.py (mixed over a ducked bed)')
+    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.format, a.theme, a.voice_wav)))

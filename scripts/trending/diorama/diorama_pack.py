@@ -40,7 +40,7 @@ def text(x, y, s, size, fill=INK, cls='', anchor='middle', op=1):
     return f"<text class='{cls}' x='{x}' y='{y}' text-anchor='{anchor}' font-size='{size}' fill='{fill}' opacity='{op}' {FONT}>{s}</text>"
 
 
-def build(out, gsap):
+def build(out, gsap, voice=None):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(gsap, out / 'gsap.min.js')
     rnd = random.Random(7)
@@ -174,15 +174,21 @@ def build(out, gsap):
            f"<script>const tl=gsap.timeline({{paused:true}});{''.join(js)}window.__timelines={{trending:tl}};</script></body></html>")
     (out / 'index.html').write_text(doc, encoding='utf-8')
     (out / 'proof.json').write_text(json.dumps({'duration': DURATION, 'width': W, 'height': H, 'events': len(land)}))
-    audio(out / 'sfx.wav', land)
+    audio(out / 'sfx.wav', land, voice)
     return {'out': str(out), 'duration': DURATION, 'coin_events': len(land)}
 
 
-def audio(path, land, sr=44100):
+def audio(path, land, voice=None, sr=44100):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     import audio_bed
     n = int(DURATION * sr)
     sig = audio_bed.bed(DURATION, sr, 'warm', .09)[:n].copy()
+    if voice:
+        with wave.open(str(voice), 'rb') as w:
+            assert w.getframerate() == sr, 'voice wav must be 44.1 kHz (scripts/trending/voice_en.py)'
+            v = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32) / 32768
+        vv = np.zeros(n, np.float32); vv[:min(len(v), n)] = v[:n]
+        sig = audio_bed.duck(sig, vv, sr, .6) + vv
     for i, t in enumerate(land):
         k = np.arange(int(.16 * sr)); f = 1900 if i % 2 else 1500
         tick = 0.24 * np.sin(2 * np.pi * f * k / sr) * np.exp(-k / (.035 * sr))
@@ -195,4 +201,5 @@ def audio(path, land, sr=44100):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--gsap', required=True)
-    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap)))
+    ap.add_argument('--voice-wav', help='English narration wav from voice_en.py')
+    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.voice_wav)))
