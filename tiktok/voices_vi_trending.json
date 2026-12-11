@@ -1,0 +1,30 @@
+{
+  "engine": "VieNeu",
+  "mode": "v3turbo",
+  "note": "Vietnamese pool for the trending style packs (scripts/trending). Separate from tiktok/voices.json so the book/story channels are unaffected. Chosen from the SDK's own catalog metadata (region, style); not an acoustic evaluation: owner audition decides. Thiện Minh (alias Anh Khôi) stays blacklisted.",
+  "default_profile": "explainer",
+  "pack_defaults": {"taichinh": "news", "bee": "explainer", "nolledge": "explainer", "diorama": "story"},
+  "profiles": {
+    "news": {
+      "use_for": "news-hook finance (88taichinh style): clear, brisk",
+      "candidates": ["Minh Đức", "Thùy Dung", "Mai Anh", "Minh Triết"],
+      "keywords": ["giá", "xăng", "tăng", "giảm", "lãi suất", "ngân hàng", "tin", "báo", "thị trường", "vàng", "usd", "cpi", "lạm phát"]
+    },
+    "explainer": {
+      "use_for": "step-by-step explainers (bee style): warm, natural",
+      "candidates": ["Ngọc Huyền", "Trúc Ly", "Hải Đăng", "Ngọc Linh"],
+      "keywords": ["là gì", "vì sao", "giải thích", "cách", "mẹo", "trả góp", "phí", "so sánh", "công thức", "thực ra", "tính"]
+    },
+    "casual": {
+      "use_for": "playful, jokey, myth-busting",
+      "candidates": ["Adam bựa", "Đoan Trang", "Trúc Ly"],
+      "keywords": ["bựa", "hài", "đừng", "mất tiền oan", "lầm", "trap", "bẫy", "ai đúng", "cười"]
+    },
+    "story": {
+      "use_for": "two-people stories and comparisons",
+      "candidates": ["Thanh Bình", "Quang Sơn", "Thái Sơn", "Đức Trí"],
+      "keywords": ["câu chuyện", "một người", "người kia", "năm sau", "hồi đó", "vay", "mua nhà", "nhà", "xe"]
+    }
+  },
+  "blacklist": ["Thiện Minh", "Anh Khôi"]
+}

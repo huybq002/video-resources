@@ -12,18 +12,33 @@ sys.path.insert(0, str(ROOT / 'tools' / 'code2video'))
 LEAD = .35
 
 
+TREND = json.loads((ROOT / 'tiktok' / 'voices_vi_trending.json').read_text(encoding='utf-8'))
+
+
+def pick_auto(script, pack=None):
+    """Content rule: keyword score over title + narration picks the profile, else the pack default; first candidate wins."""
+    text = (script.get('title', '') + ' ' + ' '.join(b.get('narration', '') for b in script['beats'])).lower()
+    scores = {n: sum(text.count(k) for k in p['keywords']) for n, p in TREND['profiles'].items()}
+    base = TREND['pack_defaults'].get(pack or '', TREND['default_profile'])
+    scores[base] += 2   # the pack's own style leads unless the content clearly points elsewhere
+    return TREND['profiles'][max(scores, key=scores.get)]['candidates'][0]
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--script', type=Path, required=True)
     ap.add_argument('--out', type=Path, required=True)
     ap.add_argument('--voice', help='override script voice (owner-requested audition)')
+    ap.add_argument('--pack', choices=sorted(TREND['pack_defaults']), help='style pack, sets the default voice profile for the content rule')
     ap.add_argument('--trial', action='store_true', help='skip the voices.json pool check for an owner-requested audition; output stays out of production')
     a = ap.parse_args()
     script = json.loads(a.script.read_text(encoding='utf-8'))
-    voice = a.voice or script['voice']
+    voice = a.voice or script.get('voice') or pick_auto(script, a.pack)
     allowed = json.loads((ROOT / 'tiktok' / 'voices.json').read_text(encoding='utf-8'))
-    if not a.trial and voice not in {n for p in allowed['profiles'].values() for n in p['candidates']}:
-        raise SystemExit(f'voice {voice!r} not in tiktok/voices.json')
+    pool = {n for p in allowed['profiles'].values() for n in p['candidates']} | {n for p in TREND['profiles'].values() for n in p['candidates']}
+    if voice in TREND['blacklist'] or (not a.trial and voice not in pool):
+        raise SystemExit(f'voice {voice!r} not allowed (tiktok/voices.json, tiktok/voices_vi_trending.json)')
+    print('voice:', voice, flush=True)
     from vieneu import Vieneu
     eng = Vieneu(mode='v3turbo')
     rate = int(getattr(eng, 'sample_rate', 48000))

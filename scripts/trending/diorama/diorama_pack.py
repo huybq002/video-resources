@@ -160,13 +160,22 @@ def build(out, gsap, voice=None):
     add(f"tl.to('.stage',{{scale:1.04,duration:3,ease:'power1.inOut'}},{end:.3f});")
     add(f"tl.to('.pr-off',{{rotation:107,duration:.35,ease:'back.out(2)'}},{end+.2:.3f});tl.to('.pr-b',{{y:-30,duration:.3,yoyo:true,repeat:5,ease:'power2.out'}},{end+.2:.3f});")
     add(f"tl.to('.pl-b',{{y:8,duration:.6}},{end+.2:.3f});tl.to('.pl-mouth',{{attr:{{d:'M-14 -352 Q0 -366 14 -352'}},duration:.3}},{end+.2:.3f});tl.to('.pr-mouth',{{attr:{{d:'M-18 -364 Q0 -340 18 -364'}},duration:.3}},{end+.2:.3f});")
+    # director's pass: a hook over the first seconds, and a verdict tag over each head at the end
+    svg.append("<g id='hook' opacity='0'><rect x='110' y='360' width='860' height='230' rx='40' fill='#fffaf0' stroke='#2b2a28' stroke-width='8'/>"
+               + text(540, 450, 'SAME $450 A MONTH.', 60, INK) + text(540, 545, '8 YEARS. WHO WINS?', 66, RED) + "</g>")
+    add("tl.set('#hook',{opacity:1},0.05).fromTo('#hook',{scale:.6,transformOrigin:'540px 475px'},{scale:1,duration:.35,ease:'back.out(2.5)'},0.05);"
+        "tl.to('#hook',{scale:1.04,duration:.5,yoyo:true,repeat:2,ease:'sine.inOut',transformOrigin:'540px 475px'},.5);"
+        "tl.to('#hook',{opacity:0,y:-60,duration:.3},2.6);")
+    for who, px, col, msg in (('l', LX - 60, RED, 'A CAR WORTH $10K'), ('r', RX + 60, GREEN, 'A HOUSE DEPOSIT')):
+        svg.append(f"<g id='vd{who}' opacity='0'><rect x='{px-165}' y='350' width='330' height='74' rx='20' fill='#fffaf0' stroke='{col}' stroke-width='7'/>" + text(px, 398, msg, 29, col) + "</g>")
+        add(f"tl.set('#vd{who}',{{opacity:1}},{end+.7:.3f}).fromTo('#vd{who}',{{scale:.3,transformOrigin:'{px}px 387px'}},{{scale:1,duration:.4,ease:'back.out(3)'}},{end+.7:.3f});")
     # ending coin shower on the right keeps the last seconds moving
     for k in range(10):
         t = end + .3 + k * .33
         cid = f"sh{k}"
         svg.append(f"<circle id='{cid}' r='14' fill='{GOLD}' opacity='0'/>")
         x = rnd.randint(STASH_X0 - 20, STASH_X0 + 200)
-        add(f"tl.set('#{cid}',{{x:{x},y:-20,opacity:1}},{t:.3f}).to('#{cid}',{{y:{GROUND-260},duration:.9,ease:'power2.in'}},{t:.3f}).to('#{cid}',{{opacity:0,duration:.1}},{t+.9:.3f});")
+        add(f"tl.set('#{cid}',{{x:{x},y:230,opacity:1}},{t:.3f}).to('#{cid}',{{y:{GROUND-260},duration:.9,ease:'power2.in'}},{t:.3f}).to('#{cid}',{{opacity:0,duration:.1}},{t+.9:.3f});")
 
     css = (f"html,body{{margin:0;background:{BG};overflow:hidden}}svg{{display:block}}.fl{{pointer-events:none}}")
     doc = (f"<!doctype html><html><meta charset='utf-8'><script src='gsap.min.js'></script><style>{css}</style><body>"

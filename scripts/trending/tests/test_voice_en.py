@@ -20,3 +20,17 @@ class VoiceRuleTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class VoiceViRuleTest(unittest.TestCase):
+    def test_vi_rule_and_blacklist(self):
+        import json
+        sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'bee'))
+        import voice
+        news = {'title': 'Giá xăng giảm', 'beats': [{'narration': 'Giá xăng giảm, lãi suất ngân hàng tăng'}]}
+        self.assertEqual(voice.pick_auto(news, 'taichinh'), 'Minh Đức')
+        expl = {'title': 'Trả góp là gì', 'beats': [{'narration': 'Vì sao phí trả góp khác nhau? Cách tính công thức'}]}
+        self.assertEqual(voice.pick_auto(expl, 'bee'), 'Ngọc Huyền')
+        self.assertIn('Thiện Minh', voice.TREND['blacklist'])
+        for p in voice.TREND['profiles'].values():
+            self.assertNotIn('Thiện Minh', p['candidates'])
