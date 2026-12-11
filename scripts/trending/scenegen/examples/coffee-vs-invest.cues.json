@@ -1,0 +1,37 @@
+{
+ "duration": 51,
+ "cues": [
+  {
+   "at": 0.4,
+   "text": "One coffee a day. Five dollars. Every single day."
+  },
+  {
+   "at": 6.3,
+   "text": "That is one hundred fifty dollars a month."
+  },
+  {
+   "at": 12.3,
+   "text": "Now skip it, and invest the same money."
+  },
+  {
+   "at": 18.3,
+   "text": "Same one hundred fifty dollars. Twenty years."
+  },
+  {
+   "at": 24.3,
+   "text": "Like a tree, it keeps growing, about seven percent a year, in this example."
+  },
+  {
+   "at": 30.3,
+   "text": "You only put in thirty six thousand dollars."
+  },
+  {
+   "at": 36.3,
+   "text": "The rest, forty two thousand, is just time."
+  },
+  {
+   "at": 44.3,
+   "text": "Same money. Two very different futures."
+  }
+ ]
+}

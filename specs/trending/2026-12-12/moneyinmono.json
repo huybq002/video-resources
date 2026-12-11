@@ -1,0 +1,628 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "title": "One coffee a day, or the same money invested for 20 years",
+  "theme": "compound",
+  "why": "Invest-a-fixed-monthly-sum videos lead the niche (82k-292k); own angle: the daily coffee as the monthly sum, a growing tree as the metaphor, scenes written for this idea.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=cx_FggaMIbk",
+    "views": 82142
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=YHq-uutAWf4",
+    "views": 292222
+   }
+  ]
+ },
+ "scenegen": {
+  "duration": 51,
+  "palette": "cream",
+  "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+  "beats": [
+   {
+    "at": 0,
+    "caption": "ONE COFFEE A DAY",
+    "sub": "$5, EVERY DAY",
+    "items": [
+     {
+      "id": "me",
+      "kind": "figure",
+      "x": 170,
+      "y": 900,
+      "life": "all",
+      "pose": "idle"
+     },
+     {
+      "id": "cup",
+      "kind": "circle",
+      "x": 520,
+      "y": 780,
+      "r": 70,
+      "color": "acc",
+      "text": "$5",
+      "size": 54,
+      "t": 0.6
+     },
+     {
+      "id": "c1",
+      "kind": "coin",
+      "x": 700,
+      "y": 900,
+      "t": 1.4
+     },
+     {
+      "id": "c2",
+      "kind": "coin",
+      "x": 800,
+      "y": 900,
+      "t": 1.8
+     }
+    ],
+    "anims": [
+     {
+      "target": "cup",
+      "t": 2.6,
+      "do": "pop"
+     },
+     {
+      "target": "c1",
+      "t": 3.4,
+      "do": "pop"
+     },
+     {
+      "target": "c2",
+      "t": 4.2,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 5.0,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 6,
+    "caption": "THAT IS $150 A MONTH",
+    "items": [
+     {
+      "id": "n1",
+      "kind": "counter",
+      "x": 620,
+      "y": 500,
+      "size": 150,
+      "color": "red",
+      "from": 0,
+      "fmt": "$%d",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "count",
+        "to": 150,
+        "d": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "kind": "stack",
+      "x": 640,
+      "y": 900,
+      "n": 2,
+      "cols": 3,
+      "color": "acc",
+      "t": 1.0,
+      "anim": [
+       {
+        "t": 1.6,
+        "do": "grow",
+        "to": 8,
+        "d": 2.0
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 3.2,
+      "do": "pop"
+     },
+     {
+      "target": "n1",
+      "t": 4.0,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 4.8,
+      "do": "pop"
+     },
+     {
+      "target": "n1",
+      "t": 5.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 12,
+    "caption": "SKIP IT. INVEST IT.",
+    "sub": "SAME MONEY, NEW JOB",
+    "items": [
+     {
+      "id": "you",
+      "kind": "figure",
+      "x": 910,
+      "y": 900,
+      "life": "all",
+      "pose": "cheer",
+      "color": "green"
+     },
+     {
+      "id": "bag",
+      "kind": "bag",
+      "x": 540,
+      "y": 900,
+      "t": 0.6,
+      "text": "$"
+     },
+     {
+      "id": "ar",
+      "kind": "arrow",
+      "x": 540,
+      "y": 640,
+      "dx": 0,
+      "dy": -120,
+      "t": 1.2,
+      "color": "green"
+     }
+    ],
+    "anims": [
+     {
+      "target": "bag",
+      "t": 2.2,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 2.9,
+      "do": "pop"
+     },
+     {
+      "target": "ar",
+      "t": 3.6,
+      "do": "pop"
+     },
+     {
+      "target": "bag",
+      "t": 4.3,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 5.0,
+      "do": "pop"
+     },
+     {
+      "target": "ar",
+      "t": 5.7,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 18,
+    "caption": "SAME $150. 20 YEARS.",
+    "items": [
+     {
+      "id": "clk",
+      "kind": "clock",
+      "x": 300,
+      "y": 560,
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "tilt",
+        "deg": 720,
+        "d": 4.2
+       }
+      ]
+     },
+     {
+      "id": "tr",
+      "kind": "tree",
+      "x": 640,
+      "y": 900,
+      "s": 0.7,
+      "life": "all",
+      "t": 0.7,
+      "anim": [
+       {
+        "t": 1.0,
+        "do": "scale",
+        "to": 1.0,
+        "d": 1.6
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "clk",
+      "t": 3.0,
+      "do": "pop"
+     },
+     {
+      "target": "tr",
+      "t": 3.8,
+      "do": "pop"
+     },
+     {
+      "target": "bag",
+      "t": 4.6,
+      "do": "pop"
+     },
+     {
+      "target": "clk",
+      "t": 5.4,
+      "do": "pop"
+     },
+     {
+      "target": "tr",
+      "t": 1.4,
+      "do": "pop"
+     },
+     {
+      "target": "clk",
+      "t": 2.1,
+      "do": "pop"
+     },
+     {
+      "target": "tr",
+      "t": 2.8,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 24,
+    "caption": "IT KEEPS GROWING",
+    "sub": "ABOUT 7% A YEAR, AN EXAMPLE",
+    "items": [
+     {
+      "id": "n2",
+      "kind": "counter",
+      "x": 540,
+      "y": 420,
+      "size": 150,
+      "color": "green",
+      "from": 0,
+      "fmt": "$%d",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "count",
+        "to": 78000,
+        "d": 4.5
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "tr",
+      "t": 0.3,
+      "do": "scale",
+      "to": 1.2,
+      "d": 2.2
+     },
+     {
+      "target": "tr",
+      "t": 3.0,
+      "do": "scale",
+      "to": 1.5,
+      "d": 2.4
+     },
+     {
+      "target": "n2",
+      "t": 2.6,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 3.3,
+      "do": "pop"
+     },
+     {
+      "target": "tr",
+      "t": 4.0,
+      "do": "pop"
+     },
+     {
+      "target": "n2",
+      "t": 4.7,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 5.4,
+      "do": "pop"
+     },
+     {
+      "target": "n2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "tr",
+      "t": 1.7,
+      "do": "pop"
+     },
+     {
+      "target": "n2",
+      "t": 2.5,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 30,
+    "caption": "YOU ONLY PUT IN $36,000",
+    "items": [
+     {
+      "id": "b1",
+      "kind": "bar",
+      "x": 360,
+      "y": 900,
+      "w": 160,
+      "h": 120,
+      "color": "blue",
+      "text": "$36K",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 230,
+        "d": 1.0
+       }
+      ]
+     },
+     {
+      "id": "b2",
+      "kind": "bar",
+      "x": 720,
+      "y": 900,
+      "w": 160,
+      "h": 120,
+      "color": "green",
+      "text": "$78K",
+      "t": 0.8,
+      "anim": [
+       {
+        "t": 1.3,
+        "do": "grow",
+        "to": 500,
+        "d": 1.6
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "tr",
+      "t": 0,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "b1",
+      "t": 3.0,
+      "do": "pop"
+     },
+     {
+      "target": "b2",
+      "t": 3.7,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 4.4,
+      "do": "pop"
+     },
+     {
+      "target": "b1",
+      "t": 5.1,
+      "do": "pop"
+     },
+     {
+      "target": "b1",
+      "t": 1.6,
+      "do": "pop"
+     },
+     {
+      "target": "b2",
+      "t": 2.3,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 36,
+    "caption": "THE REST IS JUST TIME",
+    "items": [
+     {
+      "id": "bx",
+      "kind": "box",
+      "x": 540,
+      "y": 620,
+      "w": 720,
+      "h": 130,
+      "color": "red",
+      "text": "$42K FROM TIME",
+      "size": 52,
+      "t": 0.2
+     },
+     {
+      "id": "ar2",
+      "kind": "arrow",
+      "x": 540,
+      "y": 900,
+      "dx": 0,
+      "dy": -130,
+      "t": 0.8,
+      "color": "green"
+     }
+    ],
+    "anims": [
+     {
+      "target": "bx",
+      "t": 1.6,
+      "do": "pop"
+     },
+     {
+      "target": "ar2",
+      "t": 2.4,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 3.2,
+      "do": "pop"
+     },
+     {
+      "target": "b2",
+      "t": 4.0,
+      "do": "pop"
+     },
+     {
+      "target": "bx",
+      "t": 4.8,
+      "do": "pop"
+     },
+     {
+      "target": "ar2",
+      "t": 5.6,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 6.4,
+      "do": "pop"
+     },
+     {
+      "target": "b2",
+      "t": 7.2,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "at": 44,
+    "caption": "SAME MONEY. TWO FUTURES.",
+    "items": [
+     {
+      "id": "t2",
+      "kind": "tag",
+      "x": 400,
+      "y": 720,
+      "text": "COFFEE",
+      "t": 0.2
+     },
+     {
+      "id": "t3",
+      "kind": "tag",
+      "x": 700,
+      "y": 720,
+      "text": "INVEST",
+      "color": "green",
+      "t": 0.8
+     }
+    ],
+    "anims": [
+     {
+      "target": "t2",
+      "t": 1.4,
+      "do": "pop"
+     },
+     {
+      "target": "t3",
+      "t": 2.2,
+      "do": "pop"
+     },
+     {
+      "target": "me",
+      "t": 3.0,
+      "do": "pop"
+     },
+     {
+      "target": "you",
+      "t": 3.8,
+      "do": "pop"
+     },
+     {
+      "target": "t2",
+      "t": 4.6,
+      "do": "pop"
+     },
+     {
+      "target": "t3",
+      "t": 5.4,
+      "do": "pop"
+     },
+     {
+      "target": "t2",
+      "t": 6.0,
+      "do": "pop"
+     },
+     {
+      "target": "t3",
+      "t": 6.6,
+      "do": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "cues": [
+  {
+   "at": 0.4,
+   "text": "One coffee a day. Five dollars. Every single day."
+  },
+  {
+   "at": 6.3,
+   "text": "That is one hundred fifty dollars a month."
+  },
+  {
+   "at": 12.3,
+   "text": "Now skip it, and invest the same money."
+  },
+  {
+   "at": 18.3,
+   "text": "Same one hundred fifty dollars. Twenty years."
+  },
+  {
+   "at": 24.3,
+   "text": "Like a tree, it keeps growing, about seven percent a year, in this example."
+  },
+  {
+   "at": 30.3,
+   "text": "You only put in thirty six thousand dollars."
+  },
+  {
+   "at": 36.3,
+   "text": "The rest, forty two thousand, is just time."
+  },
+  {
+   "at": 44.3,
+   "text": "Same money. Two very different futures."
+  }
+ ]
+}

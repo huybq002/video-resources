@@ -24,3 +24,16 @@ Common: `type`, `language`, `idea: {title, why, evidence: [{url, views}]}`.
   Example: `scripts/trending/nolledge/examples/savings-bucket/cues_en.json`.
 - bee / taichinh: `script` = the pack's script.json (beats with scene + fields + `narration`; the last beat is the outro).
   Examples: `scripts/trending/bee/examples/*/script.json`, `scripts/trending/taichinh/examples/*/script.json`. Scene field lists: `NEED` in `scripts/trending/job/specs.py`.
+
+## Idea-specific scenes (engine: scenegen) - use it for moneyinmono and nolledge
+The fixed packs (loan-vs-save diorama, bucket with a hole) are only for numbers-only variations. A NEW idea gets its OWN scenes:
+set `"engine": "scenegen"` and write `scenegen` (a scene script) plus `cues`, instead of `params`.
+Read the docstring of `scripts/trending/scenegen/scenegen_pack.py` for the format and `scripts/trending/scenegen/examples/coffee-vs-invest.json` for a full example.
+How to do it well:
+1. Pick ONE visual metaphor for the idea that a viewer understands without sound (a tree that grows, a bucket that leaks, a seesaw, two roads...). Not a reskin of an earlier video.
+2. One beat per narrated sentence, `beats[].at` within 1.5 s of its cue. Caption = the 2-5 words the viewer should remember (max 46 characters).
+3. Something new on screen at least every 1.2 s: items with `t`, `anim` and `anims` (pop, grow, count, move). Use `life: "all"` only for characters that stay.
+4. Keep objects apart (x/y in the 1080x1080 stage; figures about 200 px wide, stacks 180, trees 250) and end a persistent object (`fade`) before a later beat needs its space.
+5. Run `python3 scripts/trending/job/specs.py check specs/trending/DATE/TYPE.json`. It builds both formats, opens them in a browser and lists every problem
+   (out-of-canvas or overlapping text, overlapping objects, dead stretches, unknown kinds). Fix the spec and re-run until `ok: ready to render`. Never skip a problem.
+The job marks a scenegen video `needs_review` and saves a contact sheet (`TYPE-9x16-sheet.png`) next to it for a human look.

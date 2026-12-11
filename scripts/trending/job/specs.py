@@ -7,7 +7,7 @@ specs/trending/DATE/<type>.json
    script packs  (bee, taichinh):       "script": {the pack's script.json: id, brand, beats[...]}}
 `validate` returns a list of problems (empty = ready to render).
 """
-import datetime as dt, json
+import datetime as dt, json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -34,6 +34,20 @@ def validate(tid, tcfg, spec):
         bad.append('idea.theme missing (a theme id from data/trending/themes.json, or a new short id)')
     if not idea.get('title') or not idea.get('evidence'):
         bad.append('idea needs a title and the researched evidence it came from')
+    if spec.get('engine') == 'scenegen':
+        sg, cues = spec.get('scenegen') or {}, spec.get('cues') or []
+        beats = sg.get('beats') or []
+        if len(beats) < 5 or not cues:
+            bad.append('scenegen spec needs scenegen.beats (5+) and cues')
+        for b in beats:
+            if not any(b['at'] - .2 <= c['at'] <= b['at'] + 1.5 for c in cues):
+                bad.append(f'no narration cue starts within 1.5 s of beat at {b["at"]}')
+        for a, c in zip(cues, cues[1:]):
+            if c['at'] <= a['at']:
+                bad.append('cues out of order'); break
+        if cues and cues[-1]['at'] > sg.get('duration', 0) - 2:
+            bad.append('last cue starts too close to the end of the picture')
+        return bad
     if pack in TIMELINE:
         cues = spec.get('cues') or []
         if len(cues) < 6:
@@ -84,8 +98,8 @@ def load_config():
 
 if __name__ == '__main__':
     import sys
-    if len(sys.argv) != 3 or sys.argv[1] != 'check':
-        sys.exit('usage: specs.py check specs/trending/DATE/TYPE.json')
+    if len(sys.argv) < 3 or sys.argv[1] != 'check':
+        sys.exit('usage: specs.py check specs/trending/DATE/TYPE.json [gsap.min.js]')
     f = Path(sys.argv[2]); spec = json.loads(f.read_text(encoding='utf-8'))
     tcfg = load_config()['types'].get(spec.get('type'))
     if not tcfg:
@@ -95,6 +109,14 @@ if __name__ == '__main__':
     th = (spec.get('idea') or {}).get('theme')
     if th in themes.blocked(f.parent.name):
         bad.append(f'theme {th!r} was made on {themes.blocked(f.parent.name)[th]}; pick a different one')
+    if not bad and spec.get('engine') == 'scenegen':
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import qa, tempfile
+        gs = Path(sys.argv[3]) if len(sys.argv) > 3 else None
+        if gs is None:
+            sys.path.insert(0, str(Path(__file__).parent)); import render; gs = render.fetch_gsap(Path(tempfile.mkdtemp()))
+        rep = qa.run(spec['scenegen'], gs, Path(tempfile.mkdtemp()))
+        bad += rep['problems']
     task = ROOT / 'tasks' / 'trending' / f'{f.parent.name}-{spec["type"]}.md'
     if not bad and task.exists():
         task.write_text(task.read_text(encoding='utf-8').replace('status: needs-spec', 'status: ready', 1), encoding='utf-8')

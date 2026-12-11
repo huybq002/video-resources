@@ -81,5 +81,8 @@ OFF until the repository variable `TRENDING_JOB_ENABLED` is `true` (the manual "
    Outputs: workflow artifact `trending-DATE` (`TYPE-9x16.mp4`, `TYPE-16x9.mp4`, `manifest.json`).
 No repeats: `data/trending/themes.json` keeps a theme taxonomy and history; a theme is blocked for `cooldown_days` (30) for every video type,
 `plan.py` ranks by how far a video beat its batch (not raw views) and `specs.py check` rejects a spec whose `idea.theme` is cooling down.
+Idea-specific scenes: a spec with `engine: scenegen` carries its own scene script (`scripts/trending/scenegen/`, a small DSL of figures, coins, stacks, bars,
+trees, counters...) written for that idea; `specs.py check` builds it in both formats and reports overlaps, off-canvas text and dead stretches until it is clean.
+The video is marked `needs_review` with a contact sheet. Without it, the fixed packs below only vary numbers and wording.
 Limits: moneyinmono and nolledge are fixed-metaphor templates (numbers, currency, wording and narration change; a new metaphor needs a new scene).
 16:9 is native for nolledge; for the other three it is the portrait video centred on a blurred copy (`layout: pillarbox` in the manifest).

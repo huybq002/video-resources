@@ -64,3 +64,24 @@ class ThemeTest(unittest.TestCase):
         self.assertEqual(plan.pick(c, set(), {'inflation': 'x'}, set())['id'], 'b')
         self.assertEqual(plan.pick(c, set(), {'inflation': 'x', 'installment': 'x'}, set())['id'], 'c')
         self.assertIsNone(plan.pick(c, set(), {'inflation': 'x', 'installment': 'x', 'budget-habit': 'x'}, set()))
+
+
+class SceneGenTest(unittest.TestCase):
+    def test_example_spec_passes_dsl_checks_and_unknowns_fail(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import qa
+        s = json.loads((ROOT / 'scripts/trending/scenegen/examples/coffee-vs-invest.json').read_text())
+        self.assertEqual(qa.spec_problems(s), [])
+        bad = copy.deepcopy(s); bad['beats'][0]['items'][0]['kind'] = 'dragon'
+        self.assertTrue(qa.spec_problems(bad))
+        bad = copy.deepcopy(s); bad['beats'][1]['anims'] = [{'target': 'nobody', 't': 1, 'do': 'pop'}]
+        self.assertTrue(qa.spec_problems(bad))
+        bad = copy.deepcopy(s); bad['beats'][2]['caption'] = 'X' * 60
+        self.assertTrue(qa.spec_problems(bad))
+
+    def test_scenegen_spec_needs_cues_per_beat(self):
+        f = ROOT / 'specs/trending/2026-12-12/moneyinmono.json'
+        s = json.loads(f.read_text(encoding='utf-8'))
+        self.assertEqual(specs.validate('moneyinmono', CFG['types']['moneyinmono'], s), [])
+        bad = copy.deepcopy(s); bad['cues'] = bad['cues'][:3]
+        self.assertTrue(specs.validate('moneyinmono', CFG['types']['moneyinmono'], bad))
