@@ -8,7 +8,7 @@ events (a coin or arm swing every ~0.3 s), a year counter, state changes.
 Writes OUT/index.html, proof.json, gsap.min.js, sfx.wav (coin ticks + bed).
 Render with scripts/trending/examples/inflation/render.py --site OUT --audio OUT/sfx.wav.
 """
-import argparse, json, random, shutil, wave
+import argparse, json, random, shutil, sys, wave
 from pathlib import Path
 import numpy as np
 
@@ -31,7 +31,8 @@ def fig(cx, name, col):
     """Stick person (scaled): legs, body, head, one throwing arm pivoting at the shoulder."""
     return (f"<g transform='translate({cx} {GROUND}) scale({S})' stroke='{col}' stroke-width='12' stroke-linecap='round' fill='none'>"
             f"<g class='{name}-b'><path d='M0 -200 L-30 0 M0 -200 L30 0'/><path d='M0 -200 L0 -330'/>"
-            f"<circle cx='0' cy='-376' r='42' fill='#fff8e6' stroke='{INK}' stroke-width='9'/><circle cx='-14' cy='-384' r='5' fill='{INK}' stroke='none'/><circle cx='14' cy='-384' r='5' fill='{INK}' stroke='none'/><path d='M-14 -362 Q0 -350 14 -362' stroke='{INK}' stroke-width='5'/><path d='M-3 -310 L-62 -230'/>"
+            f"<circle cx='0' cy='-376' r='42' fill='#fff8e6' stroke='{INK}' stroke-width='9'/><circle cx='-14' cy='-384' r='5' fill='{INK}' stroke='none'/><circle cx='14' cy='-384' r='5' fill='{INK}' stroke='none'/><path class='{name}-mouth' d='M-14 -362 Q0 -350 14 -362' stroke='{INK}' stroke-width='5'/>"
+            f"<g transform='translate(-3 -310)'><g class='{name}-off'><path d='M0 0 L-59 80'/></g></g>"
             f"<g transform='translate(3 -310)'><g class='{name}-arm'><path d='M0 0 L63 60'/></g></g></g></g>")
 
 
@@ -53,6 +54,14 @@ def build(out, gsap):
     for x in (LX + 20, RX + 160):
         svg.append(f"<polygon class='cone' points='{x-40},0 {x+40},0 {x+330},{GROUND} {x-330},{GROUND}' fill='#ffd84a' opacity='.22'/>"
                    f"<line x1='{x}' y1='0' x2='{x}' y2='170' stroke='{INK}' stroke-width='5'/><ellipse cx='{x}' cy='180' rx='50' ry='18' fill='{GOLD}' stroke='{INK}' stroke-width='5'/>")
+    rb, bx, parts = random.Random(4), 0, []
+    while bx < 720:
+        bw = rb.choice((90, 110, 130)); bw = min(bw, 720 - bx) if 720 - bx < 160 else bw
+        bh = rb.randint(180, 420)
+        parts.append(f"<rect x='{bx}' y='{GROUND-bh}' width='{bw}' height='{bh}' fill='{BG}' stroke='{INK}' stroke-width='3'/>"
+                     + ''.join(f"<rect x='{bx+14+c*28}' y='{GROUND-bh+18+r*46}' width='12' height='18' fill='none' stroke='{INK}' stroke-width='2'/>" for r in range(bh // 46) for c in range(max(1, (bw - 20) // 28)) if rb.random() < .7))
+        bx += bw
+    svg.append("<g class='sky' opacity='.22'>" + ''.join(f"<g transform='translate({k*720} 0)'>{''.join(parts)}</g>" for k in range(3)) + "</g>")
     svg.append(f"<rect y='{GROUND}' width='{W}' height='{H-GROUND}' fill='{FLOOR}'/><rect y='{GROUND}' width='{W}' height='8' fill='{INK}'/>")
     svg.append(f"<rect x='40' y='250' width='480' height='84' rx='10' fill='{BLUE}'/>" + text(280, 308, 'LOAN: $450 / MONTH', 38, '#fff'))
     svg.append(f"<rect x='560' y='250' width='480' height='84' rx='10' fill='{GREEN}'/>" + text(800, 308, 'SAVE: $450 / MONTH', 38, '#fff'))
@@ -93,13 +102,16 @@ def build(out, gsap):
 
     # ---------- timeline ----------
     add(f"gsap.set('.cone',{{transformOrigin:'50% 0'}});")
+    add(f"tl.fromTo('.sky',{{x:0}},{{x:-720,duration:40,ease:'none',repeat:{int(DURATION/40)+1}}},0);")
     add(f"tl.to('.cone',{{opacity:.36,duration:1.3,yoyo:true,repeat:{int(DURATION/1.3)},ease:'sine.inOut'}},0);")
     add(f"tl.fromTo('#prog',{{scaleX:0}},{{scaleX:1,duration:{MONTHS*DT},ease:'none'}},{T0});")
     add(f"tl.fromTo('#rust',{{opacity:0}},{{opacity:.85,duration:{MONTHS*DT},ease:'none'}},{T0});")
     add(f"tl.fromTo('#car',{{y:0}},{{y:6,duration:.8,yoyo:true,repeat:{int(DURATION/.8)},ease:'sine.inOut'}},0);")
     for n in ('pl', 'pr'):  # idle breathing keeps people alive between throws
         add(f"tl.to('.{n}-b',{{y:-7,duration:.45,yoyo:true,repeat:{int(DURATION/.45)},ease:'sine.inOut'}},{0 if n=='pl' else .2});")
-    add("gsap.set('.pl-arm,.pr-arm',{transformOrigin:'0 0'});")
+    add("gsap.set('.pl-arm,.pr-arm',{transformOrigin:'0% 0%'});gsap.set('.pl-off,.pr-off',{transformOrigin:'100% 0%'});")
+    for n, ph in (('pl', 0), ('pr', .3)):   # the free arm swings against the body between throws
+        add(f"tl.fromTo('.{n}-off',{{rotation:-10}},{{rotation:12,duration:.6,yoyo:true,repeat:{int(DURATION/.6)},ease:'sine.inOut'}},{ph});")
     # camera: slow push-in + gentle drift
     add(f"tl.fromTo('.stage',{{scale:1,x:0}},{{scale:1.03,x:-6,duration:{DURATION},ease:'none',transformOrigin:'50% 55%'}},0);")
 
@@ -146,6 +158,8 @@ def build(out, gsap):
     add(f"tl.set('#roof',{{opacity:1}},{end:.3f}).to('#roofp',{{strokeDashoffset:0,duration:.8,ease:'power2.out'}},{end:.3f});")
     add(f"tl.fromTo('#win',{{opacity:0}},{{opacity:1,duration:.3}},{end+.8:.3f});tl.to('#win',{{opacity:.55,duration:.4,yoyo:true,repeat:6}},{end+1.1:.3f});")
     add(f"tl.to('.stage',{{scale:1.04,duration:3,ease:'power1.inOut'}},{end:.3f});")
+    add(f"tl.to('.pr-off',{{rotation:107,duration:.35,ease:'back.out(2)'}},{end+.2:.3f});tl.to('.pr-b',{{y:-30,duration:.3,yoyo:true,repeat:5,ease:'power2.out'}},{end+.2:.3f});")
+    add(f"tl.to('.pl-b',{{y:8,duration:.6}},{end+.2:.3f});tl.to('.pl-mouth',{{attr:{{d:'M-14 -352 Q0 -366 14 -352'}},duration:.3}},{end+.2:.3f});tl.to('.pr-mouth',{{attr:{{d:'M-18 -364 Q0 -340 18 -364'}},duration:.3}},{end+.2:.3f});")
     # ending coin shower on the right keeps the last seconds moving
     for k in range(10):
         t = end + .3 + k * .33
@@ -165,11 +179,13 @@ def build(out, gsap):
 
 
 def audio(path, land, sr=44100):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import audio_bed
     n = int(DURATION * sr)
-    sig = 0.05 * np.sin(2 * np.pi * 110 * np.arange(n) / sr) * (0.6 + 0.4 * np.sin(2 * np.pi * .125 * np.arange(n) / sr))
+    sig = audio_bed.bed(DURATION, sr, 'warm', .09)[:n].copy()
     for i, t in enumerate(land):
         k = np.arange(int(.16 * sr)); f = 1900 if i % 2 else 1500
-        tick = 0.28 * np.sin(2 * np.pi * f * k / sr) * np.exp(-k / (.035 * sr))
+        tick = 0.24 * np.sin(2 * np.pi * f * k / sr) * np.exp(-k / (.035 * sr))
         a = int(t * sr)
         sig[a:a + len(k)] += tick[:max(0, min(len(k), n - a))]
     with wave.open(str(path), 'wb') as w:

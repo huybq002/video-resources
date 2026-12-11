@@ -8,7 +8,7 @@ Original story and artwork: "the savings bucket with a 3% hole".
     python3 scripts/trending/nolledge/nolledge_pack.py --out OUT --gsap gsap.min.js [--format landscape|portrait] [--theme dark|light]
 Render: scripts/trending/examples/inflation/render.py --site OUT --audio OUT/sfx.wav --out OUT/v.mp4
 """
-import argparse, json, random, shutil, wave
+import argparse, json, random, shutil, sys, wave
 from pathlib import Path
 import numpy as np
 
@@ -212,7 +212,7 @@ def build(out, gsap, fmt='portrait', theme='light'):
         s.tl(f"tl.fromTo('.dust',{{opacity:.15}},{{opacity:.75,duration:1.1,yoyo:true,repeat:{int(DUR/1.1)},ease:'sine.inOut',stagger:.07}},0);")
         s.tl(f"tl.fromTo('.dust',{{y:0}},{{y:-30,duration:{DUR},ease:'none'}},0);")
 
-    add(f"<g transform='translate({ox} {oy}) scale({K})'><g class='stage'>")
+    add(f"<g transform='translate({ox} {oy}) scale({K})'><g class='cam'><g class='stage'>")
     backdrop(s, add, -ox / K - 200, (SW - ox) / K + 200)
     # ground: full-width line that fades out on the right, pebbles and grass tufts scrolling
     add(f"<path d='M{-ox/K-200} {GY} H{(SW-ox)/K+200}' stroke='url(#fade)' stroke-width='{STROKE-1 if DARK else 8}'/>")
@@ -327,7 +327,16 @@ def build(out, gsap, fmt='portrait', theme='light'):
     s.tl(f"tl.to('#{crown}',{{rotation:3,svgOrigin:'{TX} {GY}',duration:.9,yoyo:true,repeat:6,ease:'sine.inOut'}},34.0);")
     # camera: slow push-in on the world, nothing else
     s.tl(f"tl.fromTo('.stage',{{scale:1,svgOrigin:'{540} {GY-300}'}},{{scale:1.04,duration:{DUR},ease:'none'}},0);")
-    add("</g></g>")
+    # camera moves on its own group: punch in on the hole, on the patch and on the tree, then back out
+    s.tl("gsap.set('.cam',{svgOrigin:'0 0'});")
+    for (ti, tj, tk, tl_, k, ox_, oy_) in ((4.9, 5.6, 7.2, 7.9, 1.3, 560, GY - 120), (28.8, 29.4, 30.8, 31.4, 1.3, 560, GY - 120), (33.0, 33.8, 36.5, 37.2, 1.2, 880, GY - 150)):
+        # zoom about (ox_, oy_) without changing the transform origin: scale k plus the matching offset
+        dx, dy = ox_ * (1 - k), oy_ * (1 - k)
+        s.tl(f"tl.fromTo('.cam',{{scale:1,x:0,y:0}},{{scale:{k},x:{dx:.1f},y:{dy:.1f},duration:{tj-ti:.2f},ease:'power2.inOut'}},{ti:.2f});"
+             f"tl.fromTo('.cam',{{scale:{k},x:{dx:.1f},y:{dy:.1f}}},{{scale:1,x:0,y:0,duration:{tl_-tk:.2f},ease:'power2.inOut'}},{tk:.2f});")
+        # sky props would ride up into the headline while zoomed: fade them out for the shot
+        s.tl(f"tl.to('#cl0,#cl1,#sun,.bird',{{opacity:0,duration:.3}},{ti:.2f});tl.to('#cl0,#cl1,#sun,.bird',{{opacity:1,duration:.4}},{tl_-.2:.2f});")
+    add("</g></g></g>")
 
     # ---------- screen space: kicker + keyword (reference: top, right of centre), readouts ----------
     tx, ky, wy, wsize = (int(SW * .70), int(SH * .085), int(SH * .205), int(SH * .125)) if land else (540, 190, 345, 150)
@@ -395,13 +404,15 @@ def rndx(k):
 
 
 def audio(path, hits, sr=44100):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import audio_bed
     n = int(DUR * sr)
-    sig = 0.04 * np.sin(2 * np.pi * 98 * np.arange(n) / sr)
+    sig = audio_bed.bed(DUR, sr, 'warm', .09)[:n].copy()
     for i, t in enumerate(hits):
         k = np.arange(int(.14 * sr)); f = 1700 if i % 2 else 1300
         a = int(t * sr)
         if a >= n: continue
-        tick = (0.25 * np.sin(2 * np.pi * f * k / sr) * np.exp(-k / (.03 * sr)))[:n - a]
+        tick = (0.22 * np.sin(2 * np.pi * f * k / sr) * np.exp(-k / (.03 * sr)))[:n - a]
         sig[a:a + len(tick)] += tick
     with wave.open(str(path), 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)

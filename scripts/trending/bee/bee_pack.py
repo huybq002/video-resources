@@ -6,9 +6,11 @@ step by step, one karaoke word at the bottom). Original artwork and script.
 Render: scripts/trending/examples/inflation/render.py --site OUT --audio OUT/mix.wav --out OUT/v.mp4
 Scenes are functions keyed by the beat's "scene"; the picture follows the measured voice timing.
 """
-import argparse, json, random, shutil, wave
+import argparse, json, random, re, shutil, sys, wave
 from pathlib import Path
 import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import audio_bed
 
 W, H = 1080, 1920
 PAPER, NAVY, ORANGE, RED, YELLOW, GREEN, CARD, GREY = '#f4ecd8', '#222a78', '#e8621a', '#d63a2f', '#ffd84a', '#2e9e6b', '#fffaf0', '#8a8473'
@@ -219,20 +221,74 @@ SCENES = {k[6:]: v for k, v in globals().items() if k.startswith('scene_')}
 
 
 # ------------------------------------------------------------------ assembly
-def words_timing(text, t0, sp):
-    ws = text.replace(',', ' ,').split()
-    ws = [w for w in text.split()]
-    wts = [len(w) + 1.5 for w in ws]
-    tot, out, t = sum(wts), [], t0 + .02
-    for w, wt in zip(ws, wts):
-        dt = (sp - .04) * wt / tot
-        out.append((w, t, t + dt)); t += dt
+def read_wav(path):
+    with wave.open(str(path), 'rb') as w:
+        sr, n = w.getframerate(), w.getnframes()
+        return np.frombuffer(w.readframes(n), '<i2').astype(np.float32) / 32768, sr
+
+
+def words_timing(text, t0, sp, voice=None, sr=None):
+    """Per-word times. Phrase boundaries (, . ? !) are snapped to the pauses actually found in the voice;
+    words inside a phrase share its voiced span by length. Falls back to plain proportions."""
+    words = text.split()
+    wts = [len(w) + 1.5 for w in words]
+    phrases = [p.split() for p in re.split(r'(?<=[,.?!])\s+', text.strip()) if p.strip()]
+    spans = None
+    if voice is not None and len(phrases) > 1:
+        a, e = int(t0 * sr), int((t0 + sp) * sr)
+        seg = voice[a:e]
+        hop = int(.01 * sr)
+        env = np.array([np.sqrt(np.mean(seg[i:i + hop] ** 2)) for i in range(0, len(seg) - hop, hop)])
+        if len(env) > 20:
+            voiced = env > .03 * env.max()
+            idx = np.where(voiced)[0]
+            lo, hi = idx[0], idx[-1] + 1
+            pauses, i = [], lo
+            while i < hi:
+                if not voiced[i]:
+                    j = i
+                    while j < hi and not voiced[j]:
+                        j += 1
+                    if j - i >= 6:
+                        pauses.append((i, j))
+                    i = j
+                else:
+                    i += 1
+            # each phrase boundary snaps to the pause nearest its length-proportional position
+            tot = sum(wts)
+            cum, bounds, used = 0.0, [], set()
+            for k in range(len(phrases) - 1):
+                cum += sum(len(w) + 1.5 for w in phrases[k])
+                e = lo + (hi - lo) * cum / tot
+                cand = [(abs((pa + pb) / 2 - e), n, pa, pb) for n, (pa, pb) in enumerate(pauses) if n not in used]
+                best = min(cand) if cand else None
+                if best and best[0] < (hi - lo) * .12:
+                    used.add(best[1]); bounds.append((best[2], best[3]))
+                else:
+                    bounds.append((int(e), int(e)))
+            bounds.sort()
+            edges, cur = [], lo
+            for (pa, pb) in bounds:
+                edges.append((cur, max(cur + 1, pa))); cur = max(pb, pa)
+            edges.append((cur, hi))
+            spans = [(t0 + x * .01, t0 + y * .01) for x, y in edges]
+    if spans is None:
+        spans = [(t0 + .02 + (sp - .04) * sum(len(w) + 1.5 for ph in phrases[:k] for w in ph) / sum(wts),
+                  t0 + .02 + (sp - .04) * sum(len(w) + 1.5 for ph in phrases[:k + 1] for w in ph) / sum(wts)) for k in range(len(phrases))]
+    out = []
+    for ph, (a0, a1) in zip(phrases, spans):
+        w = [len(x) + 1.5 for x in ph]
+        tot, t = sum(w), a0
+        for x, wt in zip(ph, w):
+            dt = (a1 - a0) * wt / tot
+            out.append((x, t, t + dt)); t += dt
     return out
 
 
 def build(script, timing, voice_wav, out, gsap):
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(gsap, out / 'gsap.min.js')
+    vdata, vsr = read_wav(voice_wav)
     s = S()
     rnd = random.Random(2)
     DUR = timing['duration'] + .6
@@ -252,13 +308,14 @@ def build(script, timing, voice_wav, out, gsap):
         ids = SCENES[b['scene']](s, b, t0, t1 if i + 1 < len(beats) else DUR)
         s.add('</g>')
         s.tl(f"tl.set('#sc{i}',{{opacity:1}},{t0-.05:.3f}).set('#sc{i}',{{opacity:0}},{nxt-.03:.3f});")
+        s.tl(f"tl.fromTo('#sc{i}',{{y:0,rotation:-.35,svgOrigin:'540 900'}},{{y:-9,rotation:.35,duration:1.1,yoyo:true,repeat:{int((nxt-t0)/1.1)+1},ease:'sine.inOut'}},{t0:.3f});")
         # title + orange sub (top-left, like the reference), popping per beat
         ti = s.text(60, 150, b['title'], 64, NAVY, 'start', 800)
         su = s.text(60, 226, b['sub'], 42, ORANGE, 'start', 700)
         for e in (ti, su):
             s.tl(f"tl.fromTo('#{e}',{{opacity:0,x:-30}},{{opacity:1,x:0,duration:.3,ease:'power2.out'}},{t0:.3f}).set('#{e}',{{opacity:0}},{nxt-.03:.3f});")
         # karaoke word
-        for w, a, bb in words_timing(b['narration'], ln['start'], ln['speech']):
+        for w, a, bb in words_timing(b['narration'], ln['start'], ln['speech'], vdata, vsr):
             wi = s.text(CX, 1560, w.strip('.,?!'), 118, NAVY)
             s.tl(f"tl.set('#{wi}',{{opacity:1}},{a:.3f}).fromTo('#{wi}',{{scale:.86,transformOrigin:'50% 50%'}},{{scale:1,duration:.12,ease:'power2.out'}},{a:.3f}).set('#{wi}',{{opacity:0}},{bb:.3f});")
     s.add("</g>")
@@ -274,14 +331,12 @@ def build(script, timing, voice_wav, out, gsap):
 
 
 def mix(path, voice_wav, hits, dur):
-    with wave.open(str(voice_wav), 'rb') as w:
-        sr, n = w.getframerate(), w.getnframes()
-        v = np.frombuffer(w.readframes(n), '<i2').astype(np.float32) / 32768
+    v, sr = read_wav(voice_wav)
     total = int(dur * sr)
     sig = np.zeros(total, np.float32)
     sig[:min(len(v), total)] += v[:total]
-    t = np.arange(total) / sr
-    sig += .02 * np.sin(2 * np.pi * 110 * t) * (.6 + .4 * np.sin(2 * np.pi * .1 * t))   # quiet bed
+    vv = np.zeros(total, np.float32); vv[:min(len(v), total)] = v[:total]
+    sig += audio_bed.duck(audio_bed.bed(dur, sr, 'bright', .085), vv, sr, .6)[:total]
     for h in hits:
         k = np.arange(int(.12 * sr)); a = int(h * sr)
         if a >= total: continue
