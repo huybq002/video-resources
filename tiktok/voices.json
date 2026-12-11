@@ -136,6 +136,18 @@
         "Anh Khôi"
       ],
       "reason": "Owner rejected the Vietnamese breakup narration as unpleasant on 2026-12-01. Block future automatic and explicit selection; do not rewrite historical audio."
+    },
+    {
+      "voice": "Minh Đức",
+      "engine": "v3turbo",
+      "aliases": [],
+      "reason": "Owner rejected this voice after the 2026-12-11 trending style-pack audition (88taichinh). Block future automatic and explicit selection; do not rewrite historical audio."
+    },
+    {
+      "voice": "Thùy Dung",
+      "engine": "v3turbo",
+      "aliases": [],
+      "reason": "Owner rejected this voice after the 2026-12-11 trending style-pack audition (88taichinh). Block future automatic and explicit selection; do not rewrite historical audio."
     }
   ],
   "allowed_voices": [
