@@ -36,11 +36,37 @@ def fig(cx, name, col):
             f"<g transform='translate(3 -310)'><g class='{name}-arm'><path d='M0 0 L63 60'/></g></g></g></g>")
 
 
+CUR = '$'
+TEXT = {
+    'chip_l': 'LOAN: {pay} / MONTH', 'chip_r': 'SAVE: {pay} / MONTH', 'bank': 'BANK',
+    'paid': 'PAID {v}', 'saved': 'SAVED {v}', 'car': 'CAR WORTH ~{v}', 'before': '(BEFORE INTEREST)', 'year': 'YEAR {n}',
+    'car_values': ['$27K', '$24K', '$21K', '$18K', '$16K', '$14K', '$12K', '$10K'], 'end_save': 'A HOUSE DEPOSIT',
+    'caps': [[0, 'SAME PAY. SAME {pay} A MONTH.'], [7.5, 'ONE SENDS IT TO THE BANK...'], [15, '...THE OTHER STACKS IT.'],
+             [25, 'THE CAR LOSES VALUE EVERY YEAR.'], [36, 'THE STACK KEEPS GROWING.'], [46, 'AFTER 8 YEARS THE LOAN IS PAID.'],
+             [-1, 'USED CAR VS HOUSE FUND.']],
+    'hook': ['SAME {pay} A MONTH.', '8 YEARS. WHO WINS?'], 'verdict': ['A CAR WORTH {car_end}', 'A HOUSE DEPOSIT'],
+    'note': 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.',
+}
+
+
+def money(v):
+    return f"{CUR}{v:,}" if CUR in ('$', '€', '£') else f"{v:,}".replace(',', '.') + CUR
+
+
+def fit(s, w=440, size=38):
+    """largest font size (<= size) at which s fits a chip of width w (bold sans: ~.64 em per capital)"""
+    return min(size, int(w / (len(s) * .64)))
+
+
 def text(x, y, s, size, fill=INK, cls='', anchor='middle', op=1):
     return f"<text class='{cls}' x='{x}' y='{y}' text-anchor='{anchor}' font-size='{size}' fill='{fill}' opacity='{op}' {FONT}>{s}</text>"
 
 
-def build(out, gsap, voice=None):
+def build(out, gsap, voice=None, spec=None):
+    global PAY, CUR, TEXT
+    if spec:
+        PAY, CUR, TEXT = spec.get('monthly', PAY), spec.get('currency', CUR), {**TEXT, **spec.get('text', {})}
+    fm = lambda s, **k: s.format(pay=money(PAY), car_end=TEXT['car_values'][-1], **k)
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(gsap, out / 'gsap.min.js')
     rnd = random.Random(7)
@@ -63,8 +89,8 @@ def build(out, gsap, voice=None):
         bx += bw
     svg.append("<g class='sky' opacity='.22'>" + ''.join(f"<g transform='translate({k*720} 0)'>{''.join(parts)}</g>" for k in range(3)) + "</g>")
     svg.append(f"<rect y='{GROUND}' width='{W}' height='{H-GROUND}' fill='{FLOOR}'/><rect y='{GROUND}' width='{W}' height='8' fill='{INK}'/>")
-    svg.append(f"<rect x='40' y='250' width='480' height='84' rx='10' fill='{BLUE}'/>" + text(280, 308, 'LOAN: $450 / MONTH', 38, '#fff'))
-    svg.append(f"<rect x='560' y='250' width='480' height='84' rx='10' fill='{GREEN}'/>" + text(800, 308, 'SAVE: $450 / MONTH', 38, '#fff'))
+    svg.append(f"<rect x='40' y='250' width='480' height='84' rx='10' fill='{BLUE}'/>" + text(280, 308, fm(TEXT['chip_l']), fit(fm(TEXT['chip_l'])), '#fff'))
+    svg.append(f"<rect x='560' y='250' width='480' height='84' rx='10' fill='{GREEN}'/>" + text(800, 308, fm(TEXT['chip_r']), fit(fm(TEXT['chip_r'])), '#fff'))
 
     # car (left) with rust overlay, bank bucket, stash wall (right)
     svg.append(f"<g transform='translate(0 {GROUND}) scale(1.35) translate(0 {-GROUND})'><g id='car'><rect x='24' y='{GROUND-110}' width='190' height='62' rx='14' fill='#e8503a' stroke='{INK}' stroke-width='6'/>"
@@ -73,7 +99,7 @@ def build(out, gsap, voice=None):
                f"<rect id='rust' x='24' y='{GROUND-160}' width='190' height='116' rx='14' fill='{GREY}' opacity='0'/></g></g>")
     svg.append(f"<g id='bank'><rect id='bankfill' x='{BANK_X-66}' y='{GROUND}' width='132' height='1' fill='{RED}' style='transform-box:fill-box'/>"
                f"<path d='M{BANK_X-80} {GROUND-260} L{BANK_X-64} {GROUND} H{BANK_X+64} L{BANK_X+80} {GROUND-260}' fill='none' stroke='{INK}' stroke-width='9'/>"
-               + text(BANK_X, GROUND - 290, 'BANK', 40, INK) + "</g>")
+               + text(BANK_X, GROUND - 290, TEXT['bank'], 40, INK) + "</g>")
     for m in range(MONTHS):
         c, r = m // 12, m % 12
         svg.append(f"<rect class='brick' id='br{m}' x='{STASH_X0 + c*BR_W}' y='{GROUND-(r+1)*BR_H}' width='{BR_W-2}' height='{BR_H-2}' rx='3' fill='{GOLD}' stroke='{INK}' stroke-width='3' opacity='0'/>")
@@ -86,19 +112,17 @@ def build(out, gsap, voice=None):
     # stat panels per year + month progress bars + captions
     for y in range(8):
         paid = PAY * 12 * y
-        car = [27, 24, 21, 18, 16, 14, 12, 10][y]
-        svg.append(text(290, 1390, f'PAID ${paid:,}', 54, RED, f'sl sl{y}', op=0) + text(290, 1470, f'CAR WORTH ~${car}K', 40, '#6f695a', f'sl sl{y}', op=0))
-        svg.append(text(800, 1390, f'SAVED ${paid:,}', 54, DGOLD, f'sr sr{y}', op=0) + text(800, 1470, '(BEFORE INTEREST)', 36, '#6f695a', f'sr sr{y}', op=0))
-        svg.append(text(540, 120, f'YEAR {y+1}', 76, INK, f'yr yr{y}', op=0) + text(540, 720, f'{y+1}', 420, INK, f'bgn bgn{y}', op=0))
-    svg.append(text(290, 1390, 'PAID $43,200', 54, RED, 'sl slend', op=0) + text(290, 1470, 'CAR WORTH ~$10K', 40, GREY, 'sl slend', op=0))
-    svg.append(text(800, 1390, 'SAVED $43,200', 54, DGOLD, 'sr srend', op=0) + text(800, 1470, 'A HOUSE DEPOSIT', 36, GREY, 'sr srend', op=0))
+        svg.append(text(290, 1390, fm(TEXT['paid'], v=money(paid)), 54, RED, f'sl sl{y}', op=0) + text(290, 1470, fm(TEXT['car'], v=TEXT['car_values'][y]), 40, '#6f695a', f'sl sl{y}', op=0))
+        svg.append(text(800, 1390, fm(TEXT['saved'], v=money(paid)), 54, DGOLD, f'sr sr{y}', op=0) + text(800, 1470, TEXT['before'], 36, '#6f695a', f'sr sr{y}', op=0))
+        svg.append(text(540, 120, fm(TEXT['year'], n=y + 1), 76, INK, f'yr yr{y}', op=0) + text(540, 720, f'{y+1}', 420, INK, f'bgn bgn{y}', op=0))
+    total = money(PAY * 96)
+    svg.append(text(290, 1390, fm(TEXT['paid'], v=total), 54, RED, 'sl slend', op=0) + text(290, 1470, fm(TEXT['car'], v=TEXT['car_values'][-1]), 40, GREY, 'sl slend', op=0))
+    svg.append(text(800, 1390, fm(TEXT['saved'], v=total), 54, DGOLD, 'sr srend', op=0) + text(800, 1470, TEXT['end_save'], 36, GREY, 'sr srend', op=0))
     svg.append(f"<rect x='80' y='1540' width='920' height='10' fill='#e6d6a8'/><rect id='prog' x='80' y='1540' width='920' height='10' fill='{GOLD}' style='transform-origin:80px 0;transform:scaleX(0)'/>")
-    caps = [(0, 'SAME PAY. SAME $450 A MONTH.'), (7.5, 'ONE SENDS IT TO THE BANK...'), (15, '...THE OTHER STACKS IT.'),
-            (25, 'THE CAR LOSES VALUE EVERY YEAR.'), (36, 'THE STACK KEEPS GROWING.'), (46, 'AFTER 8 YEARS THE LOAN IS PAID.'),
-            (T0 + MONTHS * DT + .2, 'USED CAR VS HOUSE FUND.')]
+    caps = [((T0 + MONTHS * DT + .2) if c[0] < 0 else c[0], fm(c[1])) for c in TEXT['caps']]
     for i, (t, s) in enumerate(caps):
         svg.append(text(540, 1680, s, 46, INK, f'cap cap{i}', op=0))
-    svg.append(text(540, 1840, 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.', 28, '#6f695a'))
+    svg.append(text(540, 1840, TEXT['note'], 28, '#6f695a'))
 
     # ---------- timeline ----------
     add(f"gsap.set('.cone',{{transformOrigin:'50% 0'}});")
@@ -137,7 +161,7 @@ def build(out, gsap, voice=None):
             lab = f"fl{who}{m}"
             fx = LX + 60 if who == 'pl' else RX + 60
             col = RED if who == 'pl' else GREEN
-            svg.append(text(0, 0, '-$450' if who == 'pl' else '+$450', 40, col, f'fl {lab}', op=0))
+            svg.append(text(0, 0, ('-' if who == 'pl' else '+') + money(PAY), 40, col, f'fl {lab}', op=0))
             add(f"tl.set('.{lab}',{{x:{fx},y:{GROUND-640},opacity:1}},{tt+.55:.3f}).to('.{lab}',{{y:{GROUND-740},opacity:0,duration:.5,ease:'power1.out'}},{tt+.55:.3f});")
             if who == 'pr':
                 add(f"tl.fromTo('#br{m}',{{opacity:0,scale:.4,transformOrigin:'50% 100%'}},{{opacity:1,scale:1,duration:.18,ease:'back.out(3)'}},{tt+.55:.3f});")
@@ -162,12 +186,12 @@ def build(out, gsap, voice=None):
     add(f"tl.to('.pl-b',{{y:8,duration:.6}},{end+.2:.3f});tl.to('.pl-mouth',{{attr:{{d:'M-14 -352 Q0 -366 14 -352'}},duration:.3}},{end+.2:.3f});tl.to('.pr-mouth',{{attr:{{d:'M-18 -364 Q0 -340 18 -364'}},duration:.3}},{end+.2:.3f});")
     # director's pass: a hook over the first seconds, and a verdict tag over each head at the end
     svg.append("<g id='hook' opacity='0'><rect x='110' y='360' width='860' height='230' rx='40' fill='#fffaf0' stroke='#2b2a28' stroke-width='8'/>"
-               + text(540, 450, 'SAME $450 A MONTH.', 60, INK) + text(540, 545, '8 YEARS. WHO WINS?', 66, RED) + "</g>")
+               + text(540, 450, fm(TEXT['hook'][0]), min(60, int(800 / (len(fm(TEXT['hook'][0])) * .62))), INK) + text(540, 545, fm(TEXT['hook'][1]), min(66, int(800 / (len(fm(TEXT['hook'][1])) * .62))), RED) + "</g>")
     add("tl.set('#hook',{opacity:1},0.05).fromTo('#hook',{scale:.6,transformOrigin:'540px 475px'},{scale:1,duration:.35,ease:'back.out(2.5)'},0.05);"
         "tl.to('#hook',{scale:1.04,duration:.5,yoyo:true,repeat:2,ease:'sine.inOut',transformOrigin:'540px 475px'},.5);"
         "tl.to('#hook',{opacity:0,y:-60,duration:.3},2.6);")
-    for who, px, col, msg in (('l', LX - 60, RED, 'A CAR WORTH $10K'), ('r', RX + 60, GREEN, 'A HOUSE DEPOSIT')):
-        svg.append(f"<g id='vd{who}' opacity='0'><rect x='{px-165}' y='350' width='330' height='74' rx='20' fill='#fffaf0' stroke='{col}' stroke-width='7'/>" + text(px, 398, msg, 29, col) + "</g>")
+    for who, px, col, msg in (('l', LX - 60, RED, fm(TEXT['verdict'][0])), ('r', RX + 60, GREEN, fm(TEXT['verdict'][1]))):
+        svg.append(f"<g id='vd{who}' opacity='0'><rect x='{px-165}' y='350' width='330' height='74' rx='20' fill='#fffaf0' stroke='{col}' stroke-width='7'/>" + text(px, 398, msg, min(29, int(300 / (len(msg) * .62))), col) + "</g>")
         add(f"tl.set('#vd{who}',{{opacity:1}},{end+.7:.3f}).fromTo('#vd{who}',{{scale:.3,transformOrigin:'{px}px 387px'}},{{scale:1,duration:.4,ease:'back.out(3)'}},{end+.7:.3f});")
     # ending coin shower on the right keeps the last seconds moving
     for k in range(10):
@@ -210,5 +234,6 @@ def audio(path, land, voice=None, sr=44100):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--gsap', required=True)
-    ap.add_argument('--voice-wav', help='English narration wav from voice_en.py')
-    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.voice_wav)))
+    ap.add_argument('--voice-wav', help='narration wav (44.1 kHz) from voice_en.py or the vi voice tool')
+    ap.add_argument('--spec', help='JSON spec: monthly, currency, text overrides')
+    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.voice_wav, json.loads(Path(a.spec).read_text(encoding='utf-8')) if a.spec else None)))

@@ -1,0 +1,34 @@
+{
+  "_readme": "The four video types the trending job makes every night. One idea per type, researched from what is actually getting views, then built into a 9:16 and a 16:9 video. Edit keywords/language here to steer the job.",
+  "delay_minutes": 10,
+  "types": {
+    "moneyinmono": {
+      "pack": "diorama",
+      "language": "en",
+      "style": "one continuous diorama: two stick people, the same money, two choices, years pass",
+      "tiktok_refs": ["moneyinmono"],
+      "keywords": ["two people same salary different choices", "loan vs saving money comparison", "what happens if you invest 500 a month", "renting vs buying explained"]
+    },
+    "nolledge": {
+      "pack": "nolledge",
+      "language": "en",
+      "style": "one metaphor drawn in thin lines: a figure with a pointer rod, one huge keyword per beat",
+      "tiktok_refs": ["nolledge"],
+      "keywords": ["inflation explained simply", "how compound interest works", "why money loses value", "opportunity cost explained"]
+    },
+    "bee": {
+      "pack": "bee",
+      "language": "vi",
+      "style": "cream paper explainer: one card built step by step, karaoke word at the bottom",
+      "tiktok_refs": ["bee.bo176"],
+      "keywords": ["trả góp 0% có thật là 0%", "mẹo chi tiêu thông minh", "khuyến mãi có thật sự lời", "thẻ tín dụng trả tối thiểu"]
+    },
+    "taichinh": {
+      "pack": "taichinh",
+      "language": "vi",
+      "style": "news hook: dark b-roll with a huge number, then infographic cards, a debate card and 3 tips",
+      "tiktok_refs": ["88taichinh"],
+      "keywords": ["giá xăng giảm", "lãi suất tiết kiệm", "lạm phát là gì", "giá vàng hôm nay vì sao"]
+    }
+  }
+}

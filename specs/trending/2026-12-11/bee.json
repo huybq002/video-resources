@@ -1,0 +1,90 @@
+{
+ "type": "bee",
+ "language": "vi",
+ "idea": {
+  "title": "Trả góp 0% có thật là 0%? Giá trả góp cao hơn giá trả thẳng",
+  "why": "Chủ đề trả góp 0% đứng đầu (412k, 375k, 215k); góc riêng: so giá trả thẳng với tổng trả góp để ra lãi thực.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=8eUL85r5gII",
+    "views": 411891
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Bdu9qDjqWt8",
+    "views": 13292
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=CQwJrgF-YfE",
+    "views": 374789
+   }
+  ]
+ },
+ "script": {
+  "id": "tra-gop-0-gia-cao-hon",
+  "language": "vi",
+  "brand": "Huy Ba Bit",
+  "note": "Số liệu là ví dụ minh hoạ, không phải của cửa hàng nào.",
+  "beats": [
+   {
+    "scene": "phone_tag",
+    "title": "Trả góp 0%",
+    "sub": "có thật là 0%?",
+    "price": "20.000.000đ",
+    "stamp": "TRẢ GÓP 0%",
+    "narration": "Điện thoại hai mươi triệu, trả góp không phần trăm. Nghe như không mất thêm đồng nào, đúng không?",
+    "pause_ms": 250
+   },
+   {
+    "scene": "equation",
+    "title": "Nhìn giá niêm yết",
+    "sub": "trả thẳng và trả góp",
+    "left": "Trả thẳng",
+    "right": "20 triệu",
+    "narration": "Nhưng hỏi giá trả thẳng thì chỉ hai mươi triệu. Còn giá trả góp được niêm yết là hai mươi hai triệu.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "discount",
+    "title": "Phần chênh",
+    "sub": "âm thầm cộng thêm",
+    "badge": "+2tr",
+    "old": "20.000.000đ",
+    "new": "22.000.000đ",
+    "narration": "Hai triệu chênh lệch đó chính là lãi, chỉ là người ta không gọi tên nó.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "scale",
+    "title": "Lãi thực mỗi năm",
+    "sub": "trả đều 12 tháng",
+    "left": "Quảng cáo 0%",
+    "right": "Thực tế ~19%",
+    "stamp": "LÃI THỰC ~19%/NĂM",
+    "narration": "Trả đều mười hai tháng, lãi thực mỗi năm khoảng mười chín phần trăm, chứ không phải không phần trăm.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "checklist",
+    "title": "Cách kiểm tra",
+    "sub": "ba câu hỏi nhanh",
+    "items": [
+     "Giá trả thẳng bao nhiêu?",
+     "Tổng trả góp bao nhiêu?",
+     "Có phí hồ sơ không?"
+    ],
+    "narration": "Cách kiểm tra rất đơn giản. Một, hỏi giá trả thẳng. Hai, cộng tổng số tiền trả góp. Ba, hỏi thêm phí hồ sơ.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "outro",
+    "title": "Tóm lại",
+    "sub": "hỏi giá trả thẳng",
+    "headline": "HỎI GIÁ TRẢ THẲNG TRƯỚC",
+    "cta": "Theo dõi Huy Ba Bit",
+    "foot": "để học thêm nhiều điều hay",
+    "narration": "Hãy hỏi giá trả thẳng trước khi chọn trả góp. Số liệu chỉ là ví dụ, không phải lời khuyên tài chính. Theo dõi Huy Ba Bit để học thêm nhiều điều hay.",
+    "pause_ms": 400
+   }
+  ]
+ }
+}

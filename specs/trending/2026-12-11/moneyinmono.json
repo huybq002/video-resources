@@ -1,0 +1,113 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "idea": {
+  "title": "Pay yourself first: same pay, one stacks it, one finances a car",
+  "why": "Top source: saving-habit explainer, 2.9M views; own angle, pay-yourself-first as a stack vs a car loan, round example numbers.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=ms1nTeFO7ps",
+    "views": 2913949
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7713371626745744679",
+    "views": 475500
+   }
+  ]
+ },
+ "params": {
+  "monthly": 300,
+  "currency": "$",
+  "text": {
+   "chip_l": "CAR LOAN {pay}/MO",
+   "chip_r": "PAY FIRST {pay}/MO",
+   "car_values": [
+    "$20K",
+    "$18K",
+    "$16K",
+    "$14K",
+    "$12K",
+    "$10K",
+    "$9K",
+    "$8K"
+   ],
+   "end_save": "A SAFETY NET",
+   "hook": [
+    "PAY YOURSELF FIRST.",
+    "{pay} A MONTH. 8 YEARS."
+   ],
+   "verdict": [
+    "A CAR WORTH {car_end}",
+    "A STACK OF {pay} x 96"
+   ],
+   "caps": [
+    [
+     0,
+     "SAME PAY. SAME {pay} A MONTH."
+    ],
+    [
+     7.5,
+     "ONE SENDS IT TO THE BANK..."
+    ],
+    [
+     15,
+     "...ONE PAYS HERSELF FIRST."
+    ],
+    [
+     25,
+     "THE CAR LOSES VALUE EVERY YEAR."
+    ],
+    [
+     36,
+     "THE STACK ONLY GROWS."
+    ],
+    [
+     46,
+     "AFTER 8 YEARS THE LOAN IS PAID."
+    ],
+    [
+     -1,
+     "A CAR, OR A SAFETY NET?"
+    ]
+   ]
+  }
+ },
+ "cues": [
+  {
+   "at": 0.6,
+   "text": "Same pay. Same three hundred dollars a month."
+  },
+  {
+   "at": 7.5,
+   "text": "One sends it to the bank, for a car loan."
+  },
+  {
+   "at": 15.0,
+   "text": "The other pays herself first, brick by brick."
+  },
+  {
+   "at": 21.0,
+   "text": "Ninety six months. Same effort."
+  },
+  {
+   "at": 25.0,
+   "text": "The car loses value every single year."
+  },
+  {
+   "at": 36.0,
+   "text": "Meanwhile, the stack never loses a brick."
+  },
+  {
+   "at": 41.0,
+   "text": "No secret. Just paying yourself first."
+  },
+  {
+   "at": 46.0,
+   "text": "After eight years the loan is paid. And one stack is still standing."
+  },
+  {
+   "at": 56.5,
+   "text": "A used car, or a safety net."
+  }
+ ]
+}

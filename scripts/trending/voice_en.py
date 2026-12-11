@@ -7,7 +7,7 @@ The voice is chosen by tiktok/voices_en.json: keyword score over all cue text ->
 Each cue must end before the next one starts; a long cue is re-read faster (up to +25%) and reported if it still overflows.
 Writes DIR/narration.wav (44.1 kHz mono, full timeline) and DIR/timing.json.
 """
-import argparse, asyncio, json, os, re, ssl, subprocess, tempfile, wave
+import argparse, asyncio, json, os, re, ssl, subprocess, tempfile, time, wave
 from pathlib import Path
 import numpy as np
 
@@ -47,19 +47,43 @@ async def _edge(text, voice, rate, path):
 def tts(text, voice, rate=0):
     with tempfile.TemporaryDirectory() as d:
         mp3 = Path(d) / 'a.mp3'
-        asyncio.run(_edge(text, voice, rate, mp3))
+        for attempt in range(5):   # the service drops a connection now and then (1006 / rate limit): back off and retry
+            try:
+                asyncio.run(_edge(text, voice, rate, mp3)); break
+            except Exception:
+                if attempt == 4:
+                    raise
+                time.sleep(2 * (attempt + 1))
         raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', str(mp3), '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).copy()
 
 
-def render(cues, duration, voice):
+_VIENEU = None
+
+
+def tts_vi(text, voice, rate=0):
+    """Vietnamese cue via local VieNeu v3turbo (rate is applied as an atempo speed-up), returned at 44.1 kHz"""
+    global _VIENEU
+    if _VIENEU is None:
+        from vieneu import Vieneu
+        _VIENEU = Vieneu(mode='v3turbo')
+    a = np.asarray(_VIENEU.infer(text, voice=voice), np.float32).reshape(-1)
+    sr = int(getattr(_VIENEU, 'sample_rate', 48000))
+    flt = ['-af', f'atempo={1 + rate / 100:.2f}'] if rate else []
+    raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', *flt, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
+                         input=a.tobytes(), capture_output=True, check=True).stdout
+    return np.frombuffer(raw, np.float32).copy()
+
+
+def render(cues, duration, voice, speak=None):
+    speak = speak or tts
     sig = np.zeros(int(duration * SR), np.float32)
     lines = []
     for i, c in enumerate(cues):
         end = cues[i + 1]['at'] if i + 1 < len(cues) else duration
-        rate, a = 0, tts(c['text'], voice, 0)
+        rate, a = 0, speak(c['text'], voice, 0)
         while len(a) / SR > end - c['at'] - .1 and rate < 25:
-            rate += 5; a = tts(c['text'], voice, rate)
+            rate += 5; a = speak(c['text'], voice, rate)
         s = int(c['at'] * SR)
         sig[s:s + len(a)] += a[:len(sig) - s]
         lines.append({'at': c['at'], 'speech': round(len(a) / SR, 2), 'window': round(end - c['at'], 2), 'rate': rate,

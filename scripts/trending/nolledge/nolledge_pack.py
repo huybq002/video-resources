@@ -36,6 +36,29 @@ def set_theme(theme, fmt):
 FX0, BX, HX = 250, 690, 640            # figure rest x, bucket x, hole x
 INFL = 0.03
 DUR = 47.0
+AMOUNT, CUR = 1000, '$'
+# every on-screen word of the story; a spec (specs/trending/.../nolledge.json) replaces any of these keys.
+# Placeholders: {amt} start amount, {rate} percent, {buys} what it buys after 10 years, {cur} currency.
+TEXT = {
+    'intro': [['IMAGINE', 'A BUCKET OF SAVINGS'], ['{amt}', 'YOUR CASH IN THE BUCKET'], ['SAFE?', 'IT JUST SITS THERE'],
+              ['BUT', 'THE BUCKET HAS A TINY HOLE'], ['{rate}%', 'INFLATION, EVERY YEAR']],
+    'years': ['SLOWLY', 'QUIETLY', 'NO ALARM', 'STILL {amt}', 'BUT BUYS LESS', 'EVERY DAY', 'EVERY YEAR', 'NOBODY SEES', 'KEEPS LEAKING', '10 YEARS'],
+    'year_label': 'YEAR {n}',
+    'outro': [['{buys}', 'WHAT {amt} BUYS NOW'], ['PATCH?', 'THE HOLE NEVER CLOSES'], ['MOVE IT', 'INTO SOMETHING THAT GROWS'],
+              ['GROW', 'REAL RETURNS BEAT {rate}%'], ['RISK', 'RETURNS ARE NOT GUARANTEED'], ['CHECK', 'REAL = RETURN - INFLATION'],
+              ['BEAT {rate}%', 'OR YOU LOSE SLOWLY']],
+    'have': 'YOU HAVE', 'buys': 'IT BUYS', 'grows': 'GROWS',
+    'bar': 'PURCHASING POWER OF {amt} AT {rate}% INFLATION', 'note': 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.',
+}
+
+
+def money(v):
+    return f"{CUR}{v:,}" if CUR in ('$', '€', '£') else f"{v:,}".replace(',', '.') + CUR
+
+
+def fill(s, **kw):
+    return s.format(amt=money(AMOUNT), rate=int(INFL * 100) if abs(INFL * 100 - round(INFL * 100)) < 1e-9 else round(INFL * 100, 1),
+                    buys=money(round(AMOUNT / (1 + INFL) ** 10)), cur=CUR, **kw)
 
 
 class Scene:
@@ -186,7 +209,11 @@ def coin(s, x0, y0, x1, y1, t, apex=220, r=22, dur=.7):
     s.sfx.append(t + dur)
 
 
-def build(out, gsap, fmt='portrait', theme='light', voice=None):
+def build(out, gsap, fmt='portrait', theme='light', voice=None, spec=None):
+    global INFL, AMOUNT, CUR, TEXT
+    if spec:
+        INFL, AMOUNT, CUR = spec.get('rate', 3) / 100, spec.get('amount', 1000), spec.get('currency', '$')
+        TEXT = {**TEXT, **spec.get('text', {})}
     set_theme(theme, fmt)
     out = Path(out); out.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(gsap, out / 'gsap.min.js')
@@ -340,18 +367,12 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
 
     # ---------- screen space: kicker + keyword (reference: top, right of centre), readouts ----------
     tx, ky, wy, wsize = (int(SW * .70), int(SH * .085), int(SH * .205), int(SH * .125)) if land else (540, 190, 345, 150)
-    beats = [
-        (0.2, 'IMAGINE', 'A BUCKET OF SAVINGS'), (1.9, '$1,000', 'YOUR CASH IN THE BUCKET'),
-        (3.4, 'SAFE?', 'IT JUST SITS THERE'), (5.0, 'BUT', 'THE BUCKET HAS A TINY HOLE'),
-        (6.4, '3%', 'INFLATION, EVERY YEAR'),
-    ]
-    yr_words = ['SLOWLY', 'QUIETLY', 'NO ALARM', 'STILL $1,000', 'BUT BUYS LESS', 'EVERY DAY', 'EVERY YEAR', 'NOBODY SEES', 'KEEPS LEAKING', '10 YEARS']
+    T0 = [0.2, 1.9, 3.4, 5.0, 6.4]
+    beats = [(T0[i], fill(w), fill(sub)) for i, (w, sub) in enumerate(TEXT['intro'])]
     for y in range(1, 11):
-        beats.append((7.6 + (y - 1) * 1.9, yr_words[y - 1], f'YEAR {y}'))
-    beats += [(26.8, '$744', 'WHAT $1,000 BUYS NOW'), (29.2, 'PATCH?', 'THE HOLE NEVER CLOSES'),
-              (31.2, 'MOVE IT', 'INTO SOMETHING THAT GROWS'), (34.0, 'GROW', 'REAL RETURNS BEAT 3%'),
-              (37.5, 'RISK', 'RETURNS ARE NOT GUARANTEED'), (41.0, 'CHECK', 'REAL = RETURN - INFLATION'),
-              (44.0, 'BEAT 3%', 'OR YOU LOSE SLOWLY')]
+        beats.append((7.6 + (y - 1) * 1.9, fill(TEXT['years'][y - 1]), fill(TEXT['year_label'], n=y)))
+    T1 = [26.8, 29.2, 31.2, 34.0, 37.5, 41.0, 44.0]
+    beats += [(T1[i], fill(w), fill(sub)) for i, (w, sub) in enumerate(TEXT['outro'])]
     for k, (t, w, sub) in enumerate(beats):
         nxt = beats[k + 1][0] if k + 1 < len(beats) else DUR
         size = wsize if len(w) < 9 else int(wsize * .72) if len(w) < 14 else int(wsize * .55)
@@ -365,15 +386,16 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
     lx, rx = (700, 1220) if land else (280, 800)
     ly, ny = (930, 1010) if land else (1450, 1560)
     nsz = 72 if land else 96
-    add(f"<text x='{lx}' y='{ly}' text-anchor='middle' font-size='{26 if land else 42}' letter-spacing='4' fill='{SUB}' {FONT}>YOU HAVE</text>"
-        f"<text x='{rx}' y='{ly}' text-anchor='middle' font-size='{26 if land else 42}' letter-spacing='4' fill='{SUB}' {FONT}>IT BUYS</text>")
-    add(f"<text id='have' x='{lx}' y='{ny}' text-anchor='middle' font-size='{nsz}' fill='{DGOLD}' opacity='0' {FONT}>$1,000</text>")
+    nsz = min(nsz, int((470 if land else 400) / (max(len(money(AMOUNT)), len(money(round(AMOUNT / (1 + INFL) ** 10)))) * .64)))   # long currencies (VND) still fit the panel
+    add(f"<text x='{lx}' y='{ly}' text-anchor='middle' font-size='{26 if land else 42}' letter-spacing='4' fill='{SUB}' {FONT}>{TEXT['have']}</text>"
+        f"<text x='{rx}' y='{ly}' text-anchor='middle' font-size='{26 if land else 42}' letter-spacing='4' fill='{SUB}' {FONT}>{TEXT['buys']}</text>")
+    add(f"<text id='have' x='{lx}' y='{ny}' text-anchor='middle' font-size='{nsz}' fill='{DGOLD}' opacity='0' {FONT}>{money(AMOUNT)}</text>")
     s.tl(f"tl.set('#have',{{opacity:1}},2.9).fromTo('#have',{{y:14}},{{y:0,duration:.3,ease:'power2.out'}},2.9);")
     bx0, by0, BARW = (610, 1046, 700) if land else (140, 1650, 800)
     for y in range(1, 11):
         ty = 7.6 + (y - 1) * 1.9
-        buys = round(1000 / (1 + INFL) ** y)
-        ri = s.text(rx, ny, f'${buys:,}', nsz, RED)
+        buys = round(AMOUNT / (1 + INFL) ** y)
+        ri = s.text(rx, ny, money(buys), nsz, RED)
         s.show(ri, ty, ty + 1.9 if y < 10 else 31.4, pop=False)
         s.tl(f"tl.fromTo('#{ri}',{{y:14}},{{y:0,duration:.3,ease:'power2.out'}},{ty:.3f});")
         s.tl(f"tl.to('#bar',{{attr:{{width:{BARW/(1+INFL)**y:.1f}}},duration:.6,ease:'power2.inOut'}},{ty:.3f});")
@@ -382,13 +404,13 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
         f"<rect id='bar' x='{bx0}' y='{by0}' width='0' height='{bh}' rx='{bh//2}' fill='{INK if DARK else RED}' opacity='0'/>")
     s.tl(f"tl.set('#bar',{{opacity:1}},7.6).fromTo('#bar',{{attr:{{width:0}}}},{{attr:{{width:{BARW}}},duration:.4}},7.2);")
     s.tl(f"tl.to('#bar',{{attr:{{width:{BARW}}},duration:2,ease:'power2.inOut'}},34.0);")
-    add(f"<text id='grow' x='{rx}' y='{ny}' text-anchor='middle' font-size='{nsz}' fill='{GREEN}' opacity='0' {FONT}>GROWS</text>")
+    add(f"<text id='grow' x='{rx}' y='{ny}' text-anchor='middle' font-size='{nsz}' fill='{GREEN}' opacity='0' {FONT}>{TEXT['grows']}</text>")
     s.tl(f"tl.set('#grow',{{opacity:1}},31.4).fromTo('#grow',{{y:14}},{{y:0,duration:.3,ease:'power2.out'}},31.4);")
     if land:
-        add(f"<text x='{SW-30}' y='{SH-18}' text-anchor='end' font-size='20' fill='{SUB}' {FONT}>EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.</text>")
+        add(f"<text x='{SW-30}' y='{SH-18}' text-anchor='end' font-size='20' fill='{SUB}' {FONT}>{TEXT['note']}</text>")
     else:
-        add(f"<text x='540' y='1735' text-anchor='middle' font-size='30' fill='{SUB}' {FONT}>PURCHASING POWER OF $1,000 AT 3% INFLATION</text>"
-            f"<text x='540' y='1860' text-anchor='middle' font-size='28' fill='{SUB}' {FONT}>EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.</text>")
+        add(f"<text x='540' y='1735' text-anchor='middle' font-size='30' fill='{SUB}' {FONT}>{fill(TEXT['bar'])}</text>"
+            f"<text x='540' y='1860' text-anchor='middle' font-size='28' fill='{SUB}' {FONT}>{TEXT['note']}</text>")
 
     doc = (f"<!doctype html><html><meta charset='utf-8'><script src='gsap.min.js'></script><style>html,body{{margin:0;background:{BG};overflow:hidden}}svg{{display:block}}</style><body>"
            f"<svg xmlns='http://www.w3.org/2000/svg' width='{SW}' height='{SH}' viewBox='0 0 {SW} {SH}'>{''.join(s.svg)}</svg>"
@@ -431,5 +453,5 @@ def voice_mix(bed, voice_wav, sr, audio_bed):
 
 if __name__ == '__main__':
     ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--gsap', required=True)
-    ap.add_argument('--format', choices=['landscape', 'portrait'], default='portrait'); ap.add_argument('--theme', choices=['dark', 'light'], default='light'); ap.add_argument('--voice-wav', help='English narration wav from voice_en.py (mixed over a ducked bed)')
-    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.format, a.theme, a.voice_wav)))
+    ap.add_argument('--format', choices=['landscape', 'portrait'], default='portrait'); ap.add_argument('--theme', choices=['dark', 'light'], default='light'); ap.add_argument('--voice-wav', help='English narration wav from voice_en.py (mixed over a ducked bed)'); ap.add_argument('--spec', help='JSON spec: amount, rate, currency, text overrides')
+    a = ap.parse_args(); print(json.dumps(build(a.out, a.gsap, a.format, a.theme, a.voice_wav, json.loads(Path(a.spec).read_text(encoding='utf-8')) if a.spec else None)))

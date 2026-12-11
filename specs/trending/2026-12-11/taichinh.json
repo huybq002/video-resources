@@ -1,0 +1,123 @@
+{
+ "type": "taichinh",
+ "language": "vi",
+ "idea": {
+  "title": "Lạm phát bào mòn 100 triệu thế nào sau 10 năm",
+  "why": "Lạm phát là chủ đề lớn nhất ở kênh tiếng Việt (871k, 440k, 317k); góc riêng: tô phở và 100 triệu sau 10 năm, số giả định.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=kDdwY-iPmxY",
+    "views": 870959
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=RRzQZuxPzlY",
+    "views": 439763
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=ay07GixCog4",
+    "views": 316876
+   }
+  ]
+ },
+ "script": {
+  "id": "lam-phat-100-trieu",
+  "language": "vi",
+  "brand": "Huy Ba Bit",
+  "note": "Số liệu là giả định minh hoạ, không phải số liệu thống kê.",
+  "beats": [
+   {
+    "scene": "broll_number",
+    "kicker": "Lạm phát",
+    "big": "+5%",
+    "banner": "GIÁ TĂNG 5% MỖI NĂM, 100 TRIỆU CÒN MUA ĐƯỢC BAO NHIÊU?",
+    "tag": "VÍ DỤ MINH HOẠ",
+    "narration": "Giả sử giá cả tăng năm phần trăm mỗi năm. Một trăm triệu của bạn còn mua được bao nhiêu?",
+    "pause_ms": 150
+   },
+   {
+    "scene": "broll_pho",
+    "kicker": "tô phở hôm nay",
+    "big": "50K → 81K",
+    "banner": "TÔ PHỞ 50.000đ SAU 10 NĂM THÀNH KHOẢNG 81.000đ",
+    "tag": "VÍ DỤ MINH HOẠ",
+    "narration": "Tô phở năm mươi nghìn hôm nay, mười năm sau thành khoảng tám mươi mốt nghìn.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "donut",
+    "title": "100 triệu sau 10 năm",
+    "center": "61 triệu",
+    "parts": [
+     [
+      "Sức mua còn lại",
+      61,
+      "#17c964"
+     ],
+     [
+      "Sức mua mất đi",
+      39,
+      "#f0642a"
+     ]
+    ],
+    "narration": "Một trăm triệu nằm yên mười năm, sức mua chỉ còn khoảng sáu mươi mốt triệu. Mất gần bốn mươi phần trăm.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "formula",
+    "title": "Sức mua sau 10 năm",
+    "before": "100 triệu",
+    "after": "≈ 61 triệu",
+    "formula": "100 ÷ 1,05^10",
+    "result": "≈ -39%",
+    "narration": "Cách tính là lấy một trăm triệu chia một phẩy không năm mũ mười, ra khoảng sáu mươi mốt triệu.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "debate",
+    "title": "AI ĐÚNG?",
+    "left": [
+     "GIỮ TIỀN MẶT",
+     "“Không mất đồng nào”"
+    ],
+    "right": [
+     "GIÁ CẢ",
+     "“Tôi tăng đều mỗi năm”"
+    ],
+    "narration": "Vậy ai đúng? Người giữ tiền nói không mất đồng nào. Giá cả nói tôi tăng đều mỗi năm.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "tips",
+    "title": "Lạm phát, nhớ 3 điều",
+    "items": [
+     [
+      "1",
+      "Tiền nằm yên vẫn mất giá",
+      "Dù con số không đổi"
+     ],
+     [
+      "2",
+      "So lãi với lạm phát",
+      "Lãi thật = lãi trừ lạm phát"
+     ],
+     [
+      "3",
+      "Chia tiền theo mục tiêu",
+      "Đừng để hết một chỗ"
+     ]
+    ],
+    "narration": "Lạm phát, nhớ ba điều. Một, tiền nằm yên vẫn mất giá. Hai, so lãi với lạm phát. Ba, chia tiền theo mục tiêu.",
+    "pause_ms": 250
+   },
+   {
+    "scene": "outro",
+    "title": "Theo dõi",
+    "cta": "+ THEO DÕI",
+    "foot": "Số liệu trong video là giả định minh hoạ, không phải lời khuyên tài chính.",
+    "sub": "để học thêm nhiều điều hay",
+    "narration": "Số liệu trong video chỉ là ví dụ minh hoạ. Theo dõi Huy Ba Bit để học thêm nhiều điều hay.",
+    "pause_ms": 400
+   }
+  ]
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "type": "nolledge",
+ "language": "en",
+ "idea": {
+  "title": "Inflation: the quiet leak in your savings, with a bigger hole",
+  "why": "Inflation explainers hold the top spots (3.4M, 2.3M, 1.8M); own metaphor, a bucket with a hole, new example numbers.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=oImxcKc0qak",
+    "views": 3393430
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zIbNJCSCEjk",
+    "views": 2307619
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MAvHgmewRDM",
+    "views": 1809329
+   }
+  ]
+ },
+ "params": {
+  "amount": 2000,
+  "rate": 5,
+  "currency": "$",
+  "text": {
+   "year_label": "YEAR {n}"
+  }
+ },
+ "cues": [
+  {
+   "at": 0.2,
+   "text": "Imagine a bucket of savings. Two thousand dollars."
+  },
+  {
+   "at": 3.3,
+   "text": "Safe? Sitting."
+  },
+  {
+   "at": 5.0,
+   "text": "But the bucket has a hole. Five percent inflation, every year."
+  },
+  {
+   "at": 10.0,
+   "text": "Year after year, quietly, with no alarm. Still two thousand."
+  },
+  {
+   "at": 16.0,
+   "text": "Nobody sees it leak. Every day, every year."
+  },
+  {
+   "at": 21.0,
+   "text": "Ten years pass. The bucket still says two thousand dollars."
+  },
+  {
+   "at": 27.6,
+   "text": "But it only buys what twelve hundred did. Patching won't help."
+  },
+  {
+   "at": 31.2,
+   "text": "So move it into something that grows."
+  },
+  {
+   "at": 34.0,
+   "text": "Real returns beat five percent inflation."
+  },
+  {
+   "at": 37.5,
+   "text": "But returns are never guaranteed, so risk is real."
+  },
+  {
+   "at": 41.0,
+   "text": "Real return equals return minus inflation."
+  },
+  {
+   "at": 44.0,
+   "text": "Beat five percent, or lose slowly."
+  }
+ ]
+}
