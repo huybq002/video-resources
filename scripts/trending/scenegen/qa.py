@@ -13,6 +13,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import scenegen_pack as G
+DUR = 0
 
 CHECK = r"""
 (async()=>{
@@ -33,14 +34,15 @@ console.log(JSON.stringify(out));await b.close();})().catch(e=>{console.error(e)
 
 def spec_problems(spec):
     bad, beats = [], spec.get('beats') or []
-    dur = float(spec.get('duration', 0))
-    if not 20 <= dur <= 75:
-        bad.append(f'duration {dur} must be 20-75 s')
-    last, ids = -1, set()
+    if len(beats) < 8:
+        bad.append('need at least 8 beats (one per spoken phrase of 2-4 s; the references change the picture every 1-3 s)')
+    ids, words = set(), 0
     for i, b in enumerate(beats):
-        if not (b['at'] > last and b['at'] < dur - 1):
-            bad.append(f'beat {i}: at={b["at"]} must increase and stay inside the duration'); break
-        last = b['at']
+        if not b.get('say'):
+            bad.append(f'beat {i}: `say` (the sentence spoken while this beat is on screen) missing'); continue
+        n = len(b['say'].split()); words += n
+        if n > 22:
+            bad.append(f'beat {i}: `say` has {n} words; keep a beat to one short phrase (<= 22 words) so the picture changes with the voice')
         if not b.get('caption'):
             bad.append(f'beat {i}: caption missing')
         if len(b.get('caption', '')) > 46:
@@ -53,11 +55,14 @@ def spec_problems(spec):
             if it.get('id'):
                 ids.add(it['id'])
             for a in it.get('anim', []):
-                if a.get('do') not in G.DOS:
-                    bad.append(f'beat {i}: unknown anim {a.get("do")!r}')
+                if a.get('do') not in G.DOS or not 0 <= a.get('t', -1) <= 1:
+                    bad.append(f'beat {i}: anim {a.get("do")!r} needs a known name and t as a fraction 0..1')
         for a in b.get('anims', []):
-            if a.get('do') not in G.DOS or a.get('target') not in ids:
-                bad.append(f'beat {i}: anim {a.get("do")!r} on unknown target {a.get("target")!r}')
+            if a.get('do') not in G.DOS or a.get('target') not in ids or not 0 <= a.get('t', -1) <= 1:
+                bad.append(f'beat {i}: anim {a.get("do")!r} on target {a.get("target")!r} (unknown name/target, or t not a fraction 0..1)')
+    _, dur = G.nominal(spec) if not bad else (0, 30)
+    if not bad and not 20 <= dur <= 90:
+        bad.append(f'narration would run {dur:.0f} s; make it 20-90 s')
     return bad
 
 
@@ -67,23 +72,29 @@ def run(spec, gsap, out):
     if problems:
         return {'ok': False, 'problems': problems}
     (out / 'qa-worker.cjs').write_text(CHECK)
+    DUR = G.nominal(spec)[1]
     for fmt in ('portrait', 'landscape'):
         try:
             G.build(out / fmt, gsap, fmt, None, spec)
         except Exception as e:
             return {'ok': False, 'problems': [f'{fmt}: build failed: {e}']}
         ev = json.loads((out / fmt / 'events.json').read_text())
-        gaps = [(a, b - a) for a, b in zip([0] + ev, ev + [spec['duration']]) if b - a > 1.2]
+        gaps = [(a, b - a) for a, b in zip([0] + ev, ev + [DUR]) if b - a > 1.2]
         if gaps:
             problems.append('no new event for too long (add an item or anim at least every 1.2 s): ' + ', '.join(f'{g:.1f} s after t={a:.1f}' for a, g in gaps[:6]))
             break
         W, H = (1080, 1920) if fmt == 'portrait' else (1920, 1080)
-        r = subprocess.run(['node', str(out / 'qa-worker.cjs'), f"file://{out / fmt / 'index.html'}", str(W), str(H), str(spec['duration'])],
+        r = subprocess.run(['node', str(out / 'qa-worker.cjs'), f"file://{out / fmt / 'index.html'}", str(W), str(H), str(DUR)],
                            capture_output=True, text=True, cwd=str(HERE))
         if r.returncode:
             return {'ok': False, 'problems': [f'{fmt}: browser check failed: {r.stderr[-300:]}']}
         seen = set()
         for frame in json.loads(r.stdout):
+            for a in frame['r']['items']:
+                if a['x0'] < -6 or a['x1'] > W + 6:
+                    key = ('side', a['n'])
+                    if key not in seen:
+                        seen.add(key); problems.append(f'{fmt} t={frame["t"]:.1f}: object "{a["n"]}" is cut off at the side of the canvas (x {a["x0"]:.0f}..{a["x1"]:.0f} of {W}); move it toward the middle')
             tx = frame['r']['txt']
             its = frame['r']['items']
             for i, a in enumerate(its):
@@ -109,15 +120,17 @@ def run(spec, gsap, out):
     return {'ok': not problems, 'problems': problems[:12]}
 
 
-def sheet(spec, gsap, out):
+def sheet(spec, gsap, out, timing=None):
     """one frame per beat (portrait + landscape) as sheet.png, for the human review flag"""
     shots = []
     for fmt in ('portrait', 'landscape'):
+        G.build(out / fmt, gsap, fmt, None, spec, timing)
         site = out / fmt
         W, H = (1080, 1920) if fmt == 'portrait' else (1920, 1080)
-        ends = [b['at'] for b in spec['beats'][1:]] + [spec['duration']]
-        for i, b in enumerate(spec['beats']):
-            t = b['at'] + min(2.4, (ends[i] - b['at']) * .8)
+        wins = json.loads((site / 'beats.json').read_text())
+        step = max(1, len(wins) // 10)
+        for i in range(0, len(wins), step):
+            t = wins[i][0] + (wins[i][1] - wins[i][0]) * .7
             png = out / f'{fmt}-{i}.png'
             code = (f"const {{chromium}}=require('playwright');(async()=>{{const b=await chromium.launch();const p=await b.newPage({{viewport:{{width:{W},height:{H}}}}});"
                     f"await p.goto('file://{site}/index.html');await p.waitForTimeout(300);await p.evaluate(()=>{{window.__timelines.trending.time({t:.2f},false)}});"
@@ -127,10 +140,10 @@ def sheet(spec, gsap, out):
     for fmt in ('portrait', 'landscape'):
         files = [str(p) for f, p in shots if f == fmt]
         cols = min(len(files), 5 if fmt == 'portrait' else 3)
+        sw, sh = (216, 384) if fmt == 'portrait' else (480, 270)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', *sum([['-i', f] for f in files], []), '-filter_complex',
-                        ''.join(f'[{i}:v]scale={216 if fmt == "portrait" else 480}:-1[s{i}];' for i in range(len(files)))
-                        + ''.join(f'[s{i}]' for i in range(len(files))) + f'xstack=inputs={len(files)}:layout=' + '|'.join(
-                            f'{(i % cols) * (216 if fmt == "portrait" else 480)}_{(i // cols) * (384 if fmt == "portrait" else 270)}' for i in range(len(files))),
+                        ''.join(f'[{i}:v]scale={sw}:-1[s{i}];' for i in range(len(files))) + ''.join(f'[s{i}]' for i in range(len(files)))
+                        + f'xstack=inputs={len(files)}:layout=' + '|'.join(f'{(i % cols) * sw}_{(i // cols) * sh}' for i in range(len(files))),
                         '-frames:v', '1', str(out / f'sheet-{fmt}.png')], check=True)
 
 

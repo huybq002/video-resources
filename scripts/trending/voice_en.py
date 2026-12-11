@@ -91,6 +91,34 @@ def render(cues, duration, voice, speak=None):
     return sig, lines
 
 
+def trim(a, pad=.04, thr=.012):
+    """cut the silence the TTS puts before and after a sentence, so clips can be placed back to back"""
+    m = float(np.max(np.abs(a))) or 1.0
+    idx = np.where(np.abs(a) > thr * m)[0]
+    if len(idx) == 0:
+        return a
+    return a[max(0, idx[0] - int(pad * SR)):idx[-1] + int(pad * SR)]
+
+
+def sequence(texts, voice, speak=None, gap=.12, lead=.25, tail=1.2):
+    """Narration-driven timeline: the sentences are spoken back to back (a short natural gap between them) and the PICTURE follows the voice.
+    Returns (signal, [(start, end)] per text, total duration). Replaces fixed cue times, which left the narrator waiting for the picture."""
+    speak = speak or tts
+    parts, spans, pos = [], [], lead
+    for i, s in enumerate(texts):
+        a = trim(speak(s, voice, 0))
+        n = len(a) / SR
+        spans.append((round(pos, 3), round(pos + n, 3)))
+        parts.append((pos, a))
+        pos += n + gap + (.10 if s.rstrip()[-1:] in '.!?' else 0)
+    dur = round(spans[-1][1] + tail, 2)
+    sig = np.zeros(int(dur * SR), np.float32)
+    for st, a in parts:
+        s0 = int(st * SR)
+        sig[s0:s0 + len(a)] += a[:len(sig) - s0]
+    return sig, spans, dur
+
+
 def write(path, sig):
     pcm = (sig / max(float(np.max(np.abs(sig))), 1.0) * .92 * 32767).astype('<i2')
     with wave.open(str(path), 'wb') as w:

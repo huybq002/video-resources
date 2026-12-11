@@ -93,9 +93,14 @@ class SceneGenTest(unittest.TestCase):
             s = json.loads((ROOT / f'specs/trending/2026-12-12/{t}.json').read_text(encoding='utf-8'))
             self.assertEqual(specs.validate(t, CFG['types'][t], s), [], t)
 
-    def test_scenegen_spec_needs_cues_per_beat(self):
-        f = ROOT / 'specs/trending/2026-12-12/moneyinmono.json'
-        s = json.loads(f.read_text(encoding='utf-8'))
+    def test_scenegen_beats_need_say_and_enough_beats(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import qa, scenegen_pack as G
+        s = json.loads((ROOT / 'specs/trending/2026-12-12/moneyinmono.json').read_text(encoding='utf-8'))
         self.assertEqual(specs.validate('moneyinmono', CFG['types']['moneyinmono'], s), [])
-        bad = copy.deepcopy(s); bad['cues'] = bad['cues'][:3]
-        self.assertTrue(specs.validate('moneyinmono', CFG['types']['moneyinmono'], bad))
+        self.assertEqual(qa.spec_problems(s['scenegen']), [])
+        bad = copy.deepcopy(s['scenegen']); bad['beats'] = bad['beats'][:3]
+        self.assertTrue(qa.spec_problems(bad))
+        bad = copy.deepcopy(s['scenegen']); bad['beats'][0]['say'] = 'word ' * 40
+        self.assertTrue(qa.spec_problems(bad))
+        spans, dur = G.nominal(s['scenegen']); self.assertEqual(len(spans), len(s['scenegen']['beats'])); self.assertTrue(20 <= dur <= 90)

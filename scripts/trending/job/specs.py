@@ -35,19 +35,12 @@ def validate(tid, tcfg, spec):
     if not idea.get('title') or not idea.get('evidence'):
         bad.append('idea needs a title and the researched evidence it came from')
     if spec.get('engine') == 'scenegen':
-        sg, cues = spec.get('scenegen') or {}, spec.get('cues') or []
-        beats = sg.get('beats') or []
-        if len(beats) < 5 or not cues:
-            bad.append('scenegen spec needs scenegen.beats (5+) and cues')
-        for b in beats:
-            if not any(b['at'] - .2 <= c['at'] <= b['at'] + 1.5 for c in cues):
-                bad.append(f'no narration cue starts within 1.5 s of beat at {b["at"]}')
-        for a, c in zip(cues, cues[1:]):
-            if c['at'] <= a['at']:
-                bad.append('cues out of order'); break
-        if cues and cues[-1]['at'] > sg.get('duration', 0) - 2:
-            bad.append('last cue starts too close to the end of the picture')
-        return bad
+        sg = spec.get('scenegen') or {}
+        if sg.get('lang') != tcfg['language']:
+            bad.append(f'scenegen.lang must be {tcfg["language"]!r}')
+        if tcfg['language'] == 'vi' and 'Huy Ba Bit' not in (sg.get('beats') or [{}])[-1].get('say', ''):
+            bad.append('Vietnamese videos end with: Theo dõi Huy Ba Bit để học thêm nhiều điều hay.')
+        return bad            # beats, captions, objects and pacing are checked by scenegen/qa.py (the CLI runs it)
     if pack in TIMELINE:
         cues = spec.get('cues') or []
         if len(cues) < 6:

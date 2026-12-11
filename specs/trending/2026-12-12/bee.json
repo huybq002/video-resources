@@ -18,79 +18,51 @@
   ]
  },
  "scenegen": {
-  "duration": 53,
   "palette": "bee",
+  "lang": "vi",
   "note": "Số liệu chỉ là ví dụ, không phải lời khuyên tài chính.",
   "beats": [
    {
-    "at": 0,
+    "say": "Thẻ tín dụng, nợ mười triệu đồng.",
     "caption": "THẺ TÍN DỤNG NỢ 10 TRIỆU",
-    "sub": "VÍ DỤ MINH HOẠ",
     "items": [
      {
       "id": "me",
       "kind": "figure",
-      "x": 170,
+      "x": 240,
       "y": 900,
       "life": "all",
+      "t": 0.02,
       "pose": "shrug"
      },
      {
       "id": "cd",
       "kind": "card",
-      "x": 600,
+      "x": 580,
+      "s": 1.2,
       "y": 900,
       "text": "10.000.000đ",
-      "t": 0.5,
-      "color": "blue"
+      "size": 26,
+      "t": 0.3
      }
     ],
     "anims": [
      {
       "target": "cd",
-      "t": 1.5,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 2.2,
-      "do": "pop"
-     },
-     {
-      "target": "cd",
-      "t": 2.9,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 3.6,
-      "do": "pop"
-     },
-     {
-      "target": "cd",
-      "t": 4.3,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 5.0,
-      "do": "pop"
-     },
-     {
-      "target": "cd",
-      "t": 5.7,
-      "do": "pop"
+      "t": 0.7,
+      "do": "burst"
      }
-    ]
+    ],
+    "sub": "VÍ DỤ MINH HOẠ"
    },
    {
-    "at": 6,
+    "say": "Mỗi tháng, bạn chỉ trả mức tối thiểu.",
     "caption": "CHỈ TRẢ TỐI THIỂU",
     "items": [
      {
       "id": "rc",
       "kind": "receipt",
-      "x": 520,
+      "x": 580,
       "y": 900,
       "items": [
        "TỐI THIỂU",
@@ -98,139 +70,126 @@
        "",
        "XONG!"
       ],
-      "t": 0.3
-     },
-     {
-      "id": "ar",
-      "kind": "arrow",
-      "x": 820,
-      "y": 800,
-      "dx": 0,
-      "dy": -160,
-      "color": "green",
-      "t": 1.0
+      "t": 0.2
      }
     ],
     "anims": [
      {
-      "target": "rc",
-      "t": 1.6,
-      "do": "pop"
-     },
-     {
-      "target": "ar",
-      "t": 2.3,
-      "do": "pop"
-     },
-     {
       "target": "me",
-      "t": 3.0,
-      "do": "pop"
-     },
-     {
-      "target": "rc",
-      "t": 3.7,
-      "do": "pop"
-     },
-     {
-      "target": "ar",
-      "t": 4.4,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 5.1,
-      "do": "pop"
+      "t": 0.3,
+      "do": "pose",
+      "to": "idle"
      }
     ]
    },
    {
-    "at": 12,
+    "say": "Năm trăm nghìn đồng, nghe cũng nhẹ nhàng.",
+    "caption": "500.000đ MỖI THÁNG",
+    "items": [
+     {
+      "id": "n1",
+      "kind": "counter",
+      "x": 620,
+      "y": 520,
+      "size": 100,
+      "color": "green",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 500000,
+        "d": 1.6
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "kind": "stack",
+      "x": 620,
+      "y": 900,
+      "n": 2,
+      "cols": 3,
+      "color": "acc",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "grow",
+        "to": 9,
+        "d": 1.6
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Nhưng lãi tháng đầu đã là hai trăm nghìn.",
     "caption": "LÃI THÁNG ĐẦU 200.000đ",
     "items": [
      {
       "id": "cal",
       "kind": "calendar",
-      "x": 450,
+      "x": 500,
       "y": 900,
       "text": "1",
-      "t": 0.3
+      "t": 0.1
      },
      {
-      "id": "n1",
+      "id": "n2",
       "kind": "counter",
-      "x": 600,
-      "y": 560,
-      "size": 80,
+      "x": 660,
+      "y": 480,
+      "size": 96,
       "color": "red",
       "from": 0,
       "fmt": "%dđ",
       "sep": ".",
-      "t": 0.8,
+      "t": 0.3,
       "anim": [
        {
-        "t": 1.0,
+        "t": 0.35,
         "do": "count",
         "to": 200000,
-        "d": 2.0
+        "d": 1.6
        }
       ]
      }
     ],
     "anims": [
      {
-      "target": "cal",
-      "t": 1.8,
-      "do": "pop"
-     },
-     {
-      "target": "n1",
-      "t": 2.5,
-      "do": "pop"
-     },
-     {
       "target": "me",
-      "t": 3.2,
-      "do": "pop"
-     },
-     {
-      "target": "cal",
-      "t": 3.9,
-      "do": "pop"
-     },
-     {
-      "target": "n1",
-      "t": 4.6,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 5.3,
-      "do": "pop"
+      "t": 0.4,
+      "do": "pose",
+      "to": "sad"
      }
     ]
    },
    {
-    "at": 18,
+    "say": "Vì vậy, nợ gốc chỉ giảm ba trăm nghìn.",
     "caption": "NỢ GỐC CHỈ GIẢM 300.000đ",
     "items": [
      {
       "id": "b1",
       "kind": "bar",
-      "x": 480,
+      "x": 520,
       "y": 900,
       "w": 150,
       "h": 100,
       "color": "blue",
       "text": "TRẢ 500K",
-      "size": 32,
-      "t": 0.2,
+      "size": 30,
+      "t": 0.15,
       "anim": [
        {
-        "t": 0.5,
+        "t": 0.25,
         "do": "grow",
         "to": 260,
-        "d": 1.0
+        "d": 0.9
        }
       ]
      },
@@ -243,90 +202,47 @@
       "h": 100,
       "color": "red",
       "text": "LÃI 200K",
-      "size": 32,
-      "t": 0.9,
+      "size": 30,
+      "t": 0.45,
       "anim": [
        {
-        "t": 1.3,
+        "t": 0.55,
         "do": "grow",
         "to": 110,
-        "d": 1.0
+        "d": 0.9
        }
       ]
      }
     ],
-    "anims": [
-     {
-      "target": "b1",
-      "t": 2.4,
-      "do": "pop"
-     },
-     {
-      "target": "b2",
-      "t": 3.1,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 3.8,
-      "do": "pop"
-     },
-     {
-      "target": "b1",
-      "t": 4.5,
-      "do": "pop"
-     },
-     {
-      "target": "b2",
-      "t": 5.2,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 5.9,
-      "do": "pop"
-     },
-     {
-      "target": "b1",
-      "t": 2.2,
-      "do": "pop"
-     },
-     {
-      "target": "b2",
-      "t": 6.8,
-      "do": "pop"
-     }
-    ]
+    "anims": []
    },
    {
-    "at": 25,
-    "caption": "LÃI LẠI ĐẺ RA LÃI",
+    "say": "Tháng sau, lãi lại tính tiếp trên số nợ còn lại.",
+    "caption": "LÃI TÍNH TIẾP TRÊN NỢ CÒN LẠI",
     "items": [
      {
       "id": "ch",
       "kind": "chart",
       "x": 620,
       "y": 900,
+      "w": 380,
+      "h": 260,
       "pts": [
        [
         0,
-        0
+        0.1
        ],
        [
-        0.25,
-        0.05
+        0.3,
+        0.2
        ],
        [
-        0.5,
-        0.18
-       ],
-       [
-        0.75,
-        0.45
+        0.6,
+        0.4
        ],
        [
         1,
-        1
+        0.8
        ]
       ],
       "color": "red",
@@ -335,51 +251,42 @@
     ],
     "anims": [
      {
-      "target": "ch",
-      "t": 1.4,
-      "do": "pop"
-     },
-     {
       "target": "me",
-      "t": 2.1,
-      "do": "pop"
-     },
-     {
-      "target": "ch",
-      "t": 2.8,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 3.5,
-      "do": "pop"
-     },
-     {
-      "target": "ch",
-      "t": 4.2,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 4.9,
-      "do": "pop"
-     },
-     {
-      "target": "ch",
-      "t": 5.6,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 1.1,
-      "do": "pop"
+      "t": 0.5,
+      "do": "pose",
+      "to": "think"
      }
     ]
    },
    {
-    "at": 31,
+    "say": "Lãi đẻ ra lãi, nợ cứ kéo dài mãi.",
+    "caption": "LÃI ĐẺ RA LÃI",
+    "items": [
+     {
+      "id": "rc2",
+      "kind": "receipt",
+      "x": 600,
+      "y": 900,
+      "items": [
+       "LÃI",
+       "+ LÃI",
+       "+ LÃI",
+       "..."
+      ],
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "rc2",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Vì vậy, hãy nhìn vào lãi mỗi tháng.",
     "caption": "HÃY NHÌN VÀO LÃI",
-    "sub": "LÃI 2% MỖI THÁNG",
     "items": [
      {
       "id": "mg",
@@ -387,229 +294,154 @@
       "x": 620,
       "y": 900,
       "text": "%",
-      "t": 0.3
+      "t": 0.2
      }
     ],
     "anims": [
      {
-      "target": "mg",
-      "t": 1.2,
-      "do": "pop"
-     },
-     {
       "target": "me",
-      "t": 1.8,
-      "do": "pop"
-     },
-     {
-      "target": "mg",
-      "t": 2.4,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 3.0,
-      "do": "pop"
-     },
-     {
-      "target": "mg",
-      "t": 3.6,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 4.2,
-      "do": "pop"
+      "t": 0.5,
+      "do": "pose",
+      "to": "point"
      }
-    ]
+    ],
+    "sub": "LÃI 2% MỖI THÁNG"
    },
    {
-    "at": 36,
-    "caption": "3 ĐIỀU NÊN NHỚ",
+    "say": "Điều thứ nhất, trả nhiều hơn mức tối thiểu.",
+    "caption": "1. TRẢ HƠN MỨC TỐI THIỂU",
     "items": [
      {
       "id": "ck",
       "kind": "checklist",
-      "x": 620,
+      "x": 650,
       "y": 900,
+      "s": 0.92,
       "items": [
        "Trả hơn mức tối thiểu",
        "Biết lãi mỗi tháng",
        "Trả sớm, đừng để dồn"
       ],
       "n": 0,
-      "size": 30,
-      "t": 0.2,
+      "size": 28,
+      "life": "all",
+      "t": 0.1,
       "anim": [
        {
-        "t": 0.8,
+        "t": 0.3,
         "do": "grow",
-        "to": 3,
-        "d": 1.5
+        "to": 1,
+        "d": 0.5
        }
       ]
      }
     ],
     "anims": [
      {
-      "target": "ck",
-      "t": 2.8,
-      "do": "pop"
-     },
-     {
       "target": "me",
-      "t": 3.5,
-      "do": "pop"
-     },
-     {
-      "target": "ck",
-      "t": 4.2,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 4.9,
-      "do": "pop"
-     },
-     {
-      "target": "ck",
-      "t": 5.6,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 6.3,
-      "do": "pop"
-     },
-     {
-      "target": "ck",
-      "t": 1.7,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 2.6,
-      "do": "pop"
+      "t": 0.4,
+      "do": "pose",
+      "to": "cheer"
      }
     ]
    },
    {
-    "at": 43,
-    "caption": "THEO DÕI HUY BA BIT",
-    "sub": "để học thêm nhiều điều hay",
+    "say": "Điều thứ hai, biết lãi mỗi tháng.",
+    "caption": "2. BIẾT LÃI MỖI THÁNG",
+    "items": [],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "ck",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Điều thứ ba, trả sớm, đừng để dồn.",
+    "caption": "3. TRẢ SỚM, ĐỪNG ĐỂ DỒN",
+    "items": [],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 3,
+      "d": 0.5
+     },
+     {
+      "target": "ck",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Số liệu chỉ là ví dụ.",
+    "caption": "SỐ LIỆU CHỈ LÀ VÍ DỤ",
     "items": [
      {
       "id": "g1",
       "kind": "gift",
-      "x": 420,
+      "x": 620,
       "y": 900,
-      "t": 0.3
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0,
+      "do": "fade",
+      "d": 0.3
      },
      {
-      "id": "g2",
+      "target": "g1",
+      "t": 0.5,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Theo dõi Huy Ba Bit để học thêm nhiều điều hay.",
+    "caption": "THEO DÕI HUY BA BIT",
+    "items": [
+     {
+      "id": "pg",
       "kind": "piggy",
-      "x": 760,
+      "x": 640,
       "y": 900,
-      "t": 0.8
+      "t": 0.2
      }
     ],
     "anims": [
      {
       "target": "g1",
-      "t": 1.5,
-      "do": "pop"
-     },
-     {
-      "target": "g2",
-      "t": 2.2,
-      "do": "pop"
+      "t": 0.0,
+      "do": "fade",
+      "d": 0.2
      },
      {
       "target": "me",
-      "t": 2.9,
-      "do": "pop"
+      "t": 0.2,
+      "do": "pose",
+      "to": "cheer"
      },
      {
-      "target": "g1",
-      "t": 3.6,
-      "do": "pop"
-     },
-     {
-      "target": "g2",
-      "t": 4.3,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 5.0,
-      "do": "pop"
-     },
-     {
-      "target": "g1",
-      "t": 5.7,
-      "do": "pop"
-     },
-     {
-      "target": "g2",
-      "t": 6.4,
-      "do": "pop"
-     },
-     {
-      "target": "me",
-      "t": 7.1,
-      "do": "pop"
-     },
-     {
-      "target": "g1",
-      "t": 7.8,
-      "do": "pop"
-     },
-     {
-      "target": "g1",
-      "t": 8.7,
-      "do": "pop"
-     },
-     {
-      "target": "g2",
-      "t": 9.6,
-      "do": "pop"
+      "target": "pg",
+      "t": 0.5,
+      "do": "burst"
      }
-    ]
+    ],
+    "sub": "để học thêm nhiều điều hay"
    }
   ]
- },
- "cues": [
-  {
-   "at": 0.4,
-   "text": "Thẻ tín dụng, nợ mười triệu đồng."
-  },
-  {
-   "at": 6.3,
-   "text": "Bạn chỉ trả mức tối thiểu, năm trăm nghìn."
-  },
-  {
-   "at": 12.3,
-   "text": "Nhưng tháng đầu, lãi đã hai trăm nghìn."
-  },
-  {
-   "at": 18.3,
-   "text": "Nên nợ gốc chỉ giảm ba trăm nghìn."
-  },
-  {
-   "at": 25.3,
-   "text": "Lãi lại đẻ thêm lãi, nợ cứ kéo dài mãi."
-  },
-  {
-   "at": 31.3,
-   "text": "Vì vậy hãy nhìn vào lãi mỗi tháng."
-  },
-  {
-   "at": 36.3,
-   "text": "Nhớ ba điều: trả hơn mức tối thiểu, biết lãi, và trả sớm."
-  },
-  {
-   "at": 43.3,
-   "text": "Số liệu chỉ là ví dụ. Theo dõi Huy Ba Bit để học thêm nhiều điều hay."
-  }
- ]
+ }
 }

@@ -27,14 +27,16 @@ Common: `type`, `language`, `idea: {title, why, evidence: [{url, views}]}`.
 
 ## Idea-specific scenes (engine: scenegen) - use it for ALL four types (moneyinmono, nolledge in English; bee, taichinh in Vietnamese)
 The fixed packs (loan-vs-save diorama, bucket with a hole) are only for numbers-only variations. A NEW idea gets its OWN scenes:
-set `"engine": "scenegen"` and write `scenegen` (a scene script) plus `cues`, instead of `params`.
-Read the docstring of `scripts/trending/scenegen/scenegen_pack.py` for the format and `scripts/trending/scenegen/examples/coffee-vs-invest.json` for a full example.
+set `"engine": "scenegen"` and write `scenegen` (a scene script: `palette`, `lang` = the type's language, `note`, `beats`) instead of `params`. NO `cues` and no times.
+Read the docstring of `scripts/trending/scenegen/scenegen_pack.py` and the full examples `scripts/trending/scenegen/examples/{coffee-vs-invest,bee-demo,taichinh-demo}.json`.
+The video is NARRATION-DRIVEN: the voice is made first, sentences back to back, and each beat lasts exactly as long as its sentence. The narrator never waits for the picture.
 How to do it well:
-1. Pick ONE visual metaphor for the idea that a viewer understands without sound (a tree that grows, a bucket that leaks, a seesaw, two roads...). Not a reskin of an earlier video.
-2. One beat per narrated sentence, `beats[].at` within 1.5 s of its cue. Caption = the 2-5 words the viewer should remember (max 46 characters).
-3. Something new on screen at least every 1.2 s: items with `t`, `anim` and `anims` (pop, grow, count, move). Use `life: "all"` only for characters that stay.
-4. Keep objects apart (x/y in the 1080x1080 stage; figures about 200 px wide, stacks 180, trees 250) and end a persistent object (`fade`) before a later beat needs its space.
-5. Run `python3 scripts/trending/job/specs.py check specs/trending/DATE/TYPE.json`. It builds both formats, opens them in a browser and lists every problem
+1. Pick ONE visual metaphor the viewer understands without sound (a tree that grows, a bucket that leaks, a seesaw, two roads...). Not a reskin of an earlier video.
+2. 8-16 beats; each beat has `say` = ONE short sentence (<= 22 words, a spoken phrase, no filler), `caption` = the 2-5 words to remember (<= 46 characters). Vietnamese: last beat `say` ends with "Theo dõi Huy Ba Bit để học thêm nhiều điều hay."
+3. `t` in items/anims/anim is a FRACTION 0..1 of the beat (0.3 = 30% into the sentence); `d` is seconds. Put the new object on the word it illustrates. Total spoken length 20-90 s.
+4. Several things happen in each beat (item pops, `pose` changes of the figure, `count`, `grow`, `move`, `burst`); the engine adds camera push, clouds, dots, karaoke subtitles, whooshes and a pop at least every ~0.85 s, so you never need to fill silence.
+5. Keep objects apart (x/y in the 1080x1080 stage, y = the foot line; figures about 200 px wide, stacks 180, trees 250; bars: keep `grow` height <= 330) and `fade` a persistent object before a later beat needs its space.
+6. Run `python3 scripts/trending/job/specs.py check specs/trending/DATE/TYPE.json`. It builds both formats, opens them in a browser and lists every problem
    (out-of-canvas or overlapping text, overlapping objects, dead stretches, unknown kinds). Fix the spec and re-run until `ok: ready to render`. Never skip a problem.
 The job marks a scenegen video `needs_review` and saves a contact sheet (`TYPE-9x16-sheet.png`) next to it for a human look.
 

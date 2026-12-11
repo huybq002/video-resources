@@ -1,0 +1,395 @@
+{
+ "palette": "taichinh",
+ "lang": "vi",
+ "note": "Số liệu chỉ là ví dụ, không phải lời khuyên tài chính.",
+ "beats": [
+  {
+   "say": "Một triệu đồng. Mua ngay, hay để dành?",
+   "caption": "1 TRIỆU: MUA HAY ĐỂ DÀNH?",
+   "items": [
+    {
+     "id": "me",
+     "kind": "figure",
+     "x": 240,
+     "y": 900,
+     "life": "all",
+     "t": 0.02,
+     "pose": "shrug"
+    },
+    {
+     "id": "gf",
+     "kind": "gift",
+     "x": 560,
+     "y": 900,
+     "t": 0.3
+    },
+    {
+     "id": "pg",
+     "kind": "piggy",
+     "x": 800,
+     "y": 900,
+     "s": 1.0,
+     "t": 0.55
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.5,
+     "do": "pose",
+     "to": "think"
+    }
+   ],
+   "sub": "VÍ DỤ MINH HOẠ"
+  },
+  {
+   "say": "Hãy đặt cả hai lên một chiếc cân.",
+   "caption": "CÂN HAI BÊN",
+   "items": [
+    {
+     "id": "sc",
+     "kind": "scale",
+     "x": 580,
+     "y": 900,
+     "s": 1.05,
+     "left": "MUA",
+     "right": "DÀNH",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.3,
+       "do": "tilt",
+       "deg": -9,
+       "d": 0.7
+      },
+      {
+       "t": 0.75,
+       "do": "tilt",
+       "deg": 9,
+       "d": 0.7
+      }
+     ]
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "Để dành một năm, lãi sáu phần trăm.",
+   "caption": "ĐỂ DÀNH 1 NĂM, LÃI 6%",
+   "items": [
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "x": 500,
+     "y": 900,
+     "text": "1",
+     "t": 0.1
+    },
+    {
+     "id": "n1",
+     "kind": "counter",
+     "x": 660,
+     "y": 500,
+     "size": 84,
+     "color": "green",
+     "from": 1000000,
+     "fmt": "%dđ",
+     "sep": ".",
+     "t": 0.3,
+     "anim": [
+      {
+       "t": 0.35,
+       "do": "count",
+       "to": 1060000,
+       "d": 1.6
+      }
+     ]
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.4,
+     "do": "pose",
+     "to": "idle"
+    }
+   ]
+  },
+  {
+   "say": "Phần lãi bị bỏ lỡ gọi là chi phí cơ hội.",
+   "caption": "CHI PHÍ CƠ HỘI",
+   "items": [
+    {
+     "id": "mg",
+     "kind": "magnifier",
+     "x": 520,
+     "y": 900,
+     "text": "?",
+     "t": 0.1
+    },
+    {
+     "id": "pie",
+     "kind": "pie",
+     "x": 780,
+     "y": 900,
+     "r": 110,
+     "parts": [
+      [
+       "Mua",
+       50,
+       "red"
+      ],
+      [
+       "Bỏ lỡ",
+       50,
+       "green"
+      ]
+     ],
+     "text": "60K",
+     "t": 0.4
+    }
+   ],
+   "anims": [
+    {
+     "target": "pie",
+     "t": 0.8,
+     "do": "burst"
+    }
+   ],
+   "sub": "thứ bạn bỏ lỡ khi chọn mua"
+  },
+  {
+   "say": "Mười năm sau, một triệu thành gần một phẩy tám triệu.",
+   "caption": "10 NĂM: GẦN 1,8 TRIỆU",
+   "items": [
+    {
+     "id": "ch",
+     "kind": "chart",
+     "x": 620,
+     "y": 900,
+     "w": 380,
+     "h": 260,
+     "pts": [
+      [
+       0,
+       0
+      ],
+      [
+       0.25,
+       0.08
+      ],
+      [
+       0.5,
+       0.2
+      ],
+      [
+       0.75,
+       0.45
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "color": "green",
+     "t": 0.1
+    },
+    {
+     "id": "n2",
+     "kind": "counter",
+     "x": 640,
+     "y": 440,
+     "size": 84,
+     "color": "green",
+     "from": 1000000,
+     "fmt": "%dđ",
+     "sep": ".",
+     "t": 0.2,
+     "anim": [
+      {
+       "t": 0.25,
+       "do": "count",
+       "to": 1790000,
+       "d": 2.4
+      }
+     ]
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.4,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "Mua không sai, chỉ là mọi thứ đều có giá.",
+   "caption": "MUA KHÔNG SAI",
+   "items": [
+    {
+     "id": "sc2",
+     "kind": "scale",
+     "x": 580,
+     "y": 900,
+     "s": 1.05,
+     "left": "CẦN",
+     "right": "MUỐN",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.3,
+       "do": "tilt",
+       "deg": -6,
+       "d": 0.6
+      },
+      {
+       "t": 0.7,
+       "do": "tilt",
+       "deg": 6,
+       "d": 0.6
+      }
+     ]
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.2,
+     "do": "pose",
+     "to": "shrug"
+    }
+   ],
+   "sub": "mọi thứ đều có giá"
+  },
+  {
+   "say": "Nhớ ba điều. Một, hỏi mình có thật sự cần không.",
+   "caption": "1. CÓ THẬT SỰ CẦN KHÔNG?",
+   "items": [
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "x": 650,
+     "y": 900,
+     "s": 0.92,
+     "items": [
+      "Có thật sự cần không?",
+      "Đợi 24 giờ rồi quyết",
+      "Giá thật = tiền + cơ hội"
+     ],
+     "n": 0,
+     "size": 28,
+     "life": "all",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.3,
+       "do": "grow",
+       "to": 1,
+       "d": 0.5
+      }
+     ]
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "Hai, đợi hai mươi bốn giờ rồi hãy quyết.",
+   "caption": "2. ĐỢI 24 GIỜ RỒI QUYẾT",
+   "items": [],
+   "anims": [
+    {
+     "target": "ck",
+     "t": 0.2,
+     "do": "grow",
+     "to": 2,
+     "d": 0.5
+    },
+    {
+     "target": "ck",
+     "t": 0.7,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "Ba, giá thật bằng tiền cộng cơ hội.",
+   "caption": "3. GIÁ THẬT = TIỀN + CƠ HỘI",
+   "items": [],
+   "anims": [
+    {
+     "target": "ck",
+     "t": 0.2,
+     "do": "grow",
+     "to": 3,
+     "d": 0.5
+    },
+    {
+     "target": "ck",
+     "t": 0.7,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "Số liệu chỉ là ví dụ.",
+   "caption": "SỐ LIỆU CHỈ LÀ VÍ DỤ",
+   "items": [
+    {
+     "id": "g1",
+     "kind": "gift",
+     "x": 620,
+     "y": 900,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "ck",
+     "t": 0,
+     "do": "fade",
+     "d": 0.3
+    },
+    {
+     "target": "g1",
+     "t": 0.5,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "Theo dõi Huy Ba Bit để học thêm nhiều điều hay.",
+   "caption": "THEO DÕI HUY BA BIT",
+   "items": [
+    {
+     "id": "pg2",
+     "kind": "piggy",
+     "x": 580,
+     "y": 900,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "g1",
+     "t": 0,
+     "do": "fade",
+     "d": 0.2
+    },
+    {
+     "target": "me",
+     "t": 0.2,
+     "do": "pose",
+     "to": "cheer"
+    },
+    {
+     "target": "pg2",
+     "t": 0.5,
+     "do": "burst"
+    }
+   ],
+   "sub": "để học thêm nhiều điều hay"
+  }
+ ]
+}

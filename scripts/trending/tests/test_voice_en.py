@@ -37,3 +37,17 @@ class VoiceViRuleTest(unittest.TestCase):
         self.assertTrue({'Thiện Minh', 'Minh Đức', 'Thùy Dung', 'Mai Anh', 'Minh Triết', 'Quang Sơn', 'Thái Sơn'} <= set(voice.TREND['blacklist']))
         for p in voice.TREND['profiles'].values():
             self.assertNotIn('Thiện Minh', p['candidates'])
+
+
+class SequenceTest(unittest.TestCase):
+    def test_trim_and_sequence_back_to_back(self):
+        import numpy as np
+        sr = voice_en.SR
+        clip = np.concatenate([np.zeros(sr), .5 * np.ones(sr // 2, np.float32), np.zeros(sr)]).astype(np.float32)
+        self.assertAlmostEqual(len(voice_en.trim(clip)) / sr, .5 + .08, delta=.02)
+        sig, spans, dur = voice_en.sequence(['One.', 'Two', 'Three.'], 'x', speak=lambda s, v, r: clip)
+        self.assertEqual(len(spans), 3)
+        for (a0, a1), (b0, b1) in zip(spans, spans[1:]):
+            self.assertLess(b0 - a1, .3)  # no waiting for the picture
+        self.assertAlmostEqual(dur, spans[-1][1] + 1.2, places=1)
+        self.assertGreaterEqual(len(sig) / sr, dur - .01)
