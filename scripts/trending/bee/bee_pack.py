@@ -239,7 +239,7 @@ def words_timing(text, t0, sp, voice=None, sr=None):
         seg = voice[a:e]
         hop = int(.01 * sr)
         env = np.array([np.sqrt(np.mean(seg[i:i + hop] ** 2)) for i in range(0, len(seg) - hop, hop)])
-        if len(env) > 20:
+        if len(env) > 20 and env.max() > 0:
             voiced = env > .03 * env.max()
             idx = np.where(voiced)[0]
             lo, hi = idx[0], idx[-1] + 1
