@@ -209,7 +209,10 @@ def scene_outro(s, b, t0, t1):
     s.pop(ph, t0 + d * .25, .3)
     ck = s.path("M470 1030 l50 56 l90 -110", GREEN, 20)
     s.draw(ck, t0 + d * .4, .4)
-    btn = s.raw(f"<rect x='300' y='1260' width='480' height='130' rx='65' fill='{ORANGE}' stroke='{NAVY}' stroke-width='6'/><text x='{CX}' y='1345' text-anchor='middle' font-size='62' fill='{CARD}' {FONT}>{b['cta']}</text>")
+    bw = min(940, max(480, len(b['cta']) * 36 + 100)); bx = (W - bw) // 2; fs = 62 if len(b['cta']) < 12 else 52
+    btn = s.raw(f"<rect x='{bx}' y='1260' width='{bw}' height='130' rx='65' fill='{ORANGE}' stroke='{NAVY}' stroke-width='6'/><text x='{CX}' y='{1345 if fs == 62 else 1340}' text-anchor='middle' font-size='{fs}' fill='{CARD}' {FONT}>{b['cta']}</text>")
+    if b.get('foot'):
+        ft = s.text(CX, 1440, b['foot'], 36, GREY); s.pop(ft, t0 + d * .6, .3, .6, hit=False)
     s.pop(btn, t0 + d * .55, .3, .5)
     cur = s.raw(f"<path d='M0 0 L0 70 L20 54 L36 90 L54 82 L38 48 L64 46Z' fill='{CARD}' stroke='{NAVY}' stroke-width='5'/>")
     s.tl(f"tl.set('#{cur}',{{opacity:1,x:760,y:1480}},{t0+d*.6:.3f}).to('#{cur}',{{x:560,y:1330,duration:.7,ease:'power2.inOut'}},{t0+d*.6:.3f}).to('#{cur}',{{scale:.85,duration:.1,yoyo:true,repeat:1,transformOrigin:'0 0'}},{t0+d*.6+.8:.3f});")

@@ -1,24 +1,102 @@
 {
   "id": "lai-tiet-kiem-6-phan-tram",
   "language": "vi",
-  "brand": "Tiền Dễ Hiểu",
+  "brand": "Huy Ba Bit",
   "note": "Số liệu là giả định minh hoạ, không phải số liệu thống kê. Giọng chọn bằng quy tắc nội dung (--pack taichinh). Chưa có người bản xứ duyệt giọng.",
   "beats": [
-    {"scene": "broll_coins", "kicker": "Gửi tiết kiệm", "big": "LÃI 6%", "banner": "GỬI 100 TRIỆU, LÃI 6% — LÃI THẬT CÒN BAO NHIÊU?", "tag": "VÍ DỤ MINH HOẠ",
-     "narration": "Gửi tiết kiệm, lãi sáu phần trăm một năm.", "pause_ms": 150},
-    {"scene": "broll_coins", "kicker": "nhưng giá cả cũng tăng", "big": "+4%", "banner": "LÃI 6% NHƯNG GIÁ CẢ TĂNG 4% MỖI NĂM", "tag": "VÍ DỤ MINH HOẠ", "alt": true,
-     "narration": "Nhưng giá cả cũng tăng bốn phần trăm một năm.", "pause_ms": 250},
-    {"scene": "donut", "title": "Lãi 6 triệu đi đâu?", "center": "6 triệu",
-     "parts": [["Bù giá cả tăng", 67, "#f0642a"], ["Lãi thật còn lại", 33, "#17c964"]],
-     "narration": "Gửi một trăm triệu, một năm lãi sáu triệu. Trong đó bốn triệu chỉ để bù giá cả tăng, lãi thật còn lại khoảng hai triệu.", "pause_ms": 250},
-    {"scene": "formula", "title": "Lãi thật = lãi trừ trượt giá", "before": "100 triệu", "after": "≈ 101,9 triệu", "formula": "(1 + 6%) ÷ (1 + 4%) − 1", "result": "≈ 1,9%",
-     "narration": "Tính chính xác, một phẩy sáu phần trăm trên một phẩy bốn, sức mua của bạn chỉ tăng khoảng một phẩy chín phần trăm.", "pause_ms": 250},
-    {"scene": "debate", "title": "AI ĐÚNG?", "left": ["NGƯỜI GỬI", "“Lãi 6% là lời to rồi”"], "right": ["GIÁ CẢ", "“Tăng 4% ăn mất phần lớn”"],
-     "narration": "Vậy ai đúng? Người gửi nói lãi sáu phần trăm là lời to. Giá cả nói tăng bốn phần trăm đã ăn mất phần lớn.", "pause_ms": 250},
-    {"scene": "tips", "title": "Gửi tiết kiệm, nhớ 3 điều",
-     "items": [["1", "Lãi thật = lãi trừ lạm phát", "Đừng chỉ nhìn con số lãi"], ["2", "So lãi với mức giá tăng", "Cùng một kỳ hạn"], ["3", "Đừng dồn hết một chỗ", "Chia theo mục tiêu"]],
-     "narration": "Gửi tiết kiệm, nhớ ba điều. Một, lãi thật bằng lãi trừ lạm phát. Hai, hãy so lãi với mức giá tăng cùng kỳ hạn. Ba, đừng dồn hết tiền vào một chỗ.", "pause_ms": 250},
-    {"scene": "outro", "title": "Theo dõi", "cta": "+ THEO DÕI", "foot": "Số liệu trong video là giả định minh hoạ, không phải lời khuyên tài chính.",
-     "narration": "Số liệu trong video chỉ là ví dụ minh hoạ. Theo dõi để hiểu tiền bạc dễ hơn.", "pause_ms": 400}
+    {
+      "scene": "broll_coins",
+      "kicker": "Gửi tiết kiệm",
+      "big": "LÃI 6%",
+      "banner": "GỬI 100 TRIỆU, LÃI 6% — LÃI THẬT CÒN BAO NHIÊU?",
+      "tag": "VÍ DỤ MINH HOẠ",
+      "narration": "Gửi tiết kiệm, lãi sáu phần trăm một năm.",
+      "pause_ms": 150
+    },
+    {
+      "scene": "broll_coins",
+      "kicker": "nhưng giá cả cũng tăng",
+      "big": "+4%",
+      "banner": "LÃI 6% NHƯNG GIÁ CẢ TĂNG 4% MỖI NĂM",
+      "tag": "VÍ DỤ MINH HOẠ",
+      "alt": true,
+      "narration": "Nhưng giá cả cũng tăng bốn phần trăm một năm.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "donut",
+      "title": "Lãi 6 triệu đi đâu?",
+      "center": "6 triệu",
+      "parts": [
+        [
+          "Bù giá cả tăng",
+          67,
+          "#f0642a"
+        ],
+        [
+          "Lãi thật còn lại",
+          33,
+          "#17c964"
+        ]
+      ],
+      "narration": "Gửi một trăm triệu, một năm lãi sáu triệu. Trong đó bốn triệu chỉ để bù giá cả tăng, lãi thật còn lại khoảng hai triệu.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "formula",
+      "title": "Lãi thật = lãi trừ trượt giá",
+      "before": "100 triệu",
+      "after": "≈ 101,9 triệu",
+      "formula": "(1 + 6%) ÷ (1 + 4%) − 1",
+      "result": "≈ 1,9%",
+      "narration": "Tính chính xác, một phẩy sáu phần trăm trên một phẩy bốn, sức mua của bạn chỉ tăng khoảng một phẩy chín phần trăm.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "debate",
+      "title": "AI ĐÚNG?",
+      "left": [
+        "NGƯỜI GỬI",
+        "“Lãi 6% là lời to rồi”"
+      ],
+      "right": [
+        "GIÁ CẢ",
+        "“Tăng 4% ăn mất phần lớn”"
+      ],
+      "narration": "Vậy ai đúng? Người gửi nói lãi sáu phần trăm là lời to. Giá cả nói tăng bốn phần trăm đã ăn mất phần lớn.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "tips",
+      "title": "Gửi tiết kiệm, nhớ 3 điều",
+      "items": [
+        [
+          "1",
+          "Lãi thật = lãi trừ lạm phát",
+          "Đừng chỉ nhìn con số lãi"
+        ],
+        [
+          "2",
+          "So lãi với mức giá tăng",
+          "Cùng một kỳ hạn"
+        ],
+        [
+          "3",
+          "Đừng dồn hết một chỗ",
+          "Chia theo mục tiêu"
+        ]
+      ],
+      "narration": "Gửi tiết kiệm, nhớ ba điều. Một, lãi thật bằng lãi trừ lạm phát. Hai, hãy so lãi với mức giá tăng cùng kỳ hạn. Ba, đừng dồn hết tiền vào một chỗ.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "outro",
+      "title": "Theo dõi",
+      "cta": "+ THEO DÕI",
+      "foot": "Số liệu trong video là giả định minh hoạ, không phải lời khuyên tài chính.",
+      "narration": "Số liệu trong video chỉ là ví dụ minh hoạ. Theo dõi Huy Ba Bit để học thêm nhiều điều hay.",
+      "pause_ms": 400,
+      "sub": "để học thêm nhiều điều hay"
+    }
   ]
 }

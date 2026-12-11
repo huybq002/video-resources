@@ -4,20 +4,74 @@
   "voice": "Ngọc Linh",
   "note": "Số liệu là ví dụ minh hoạ. Chưa kiểm chứng nguồn, chưa có người bản xứ duyệt giọng.",
   "beats": [
-    {"scene": "phone_tag", "title": "Trả góp 0%", "sub": "có thật là 0%?", "price": "12.000.000đ", "stamp": "TRẢ GÓP 0%",
-     "narration": "Điện thoại mười hai triệu, trả góp không phần trăm. Nghe như được cho không, đúng không?", "pause_ms": 250},
-    {"scene": "slots", "title": "Trả góp 0%", "sub": "mỗi tháng 1 triệu", "months": 12,
-     "narration": "Mỗi tháng bạn trả một triệu, trong mười hai tháng.", "pause_ms": 200},
-    {"scene": "equation", "title": "Tổng phải trả", "sub": "vẫn là giá gốc", "left": "12 × 1.000.000đ", "right": "12.000.000đ",
-     "narration": "Cộng lại, vẫn là mười hai triệu đồng. Bằng đúng giá gốc.", "pause_ms": 250},
-    {"scene": "discount", "title": "Nếu trả thẳng", "sub": "nhiều nơi giảm giá", "badge": "-10%", "old": "12.000.000đ", "new": "10.800.000đ",
-     "narration": "Nhưng nếu cửa hàng giảm mười phần trăm khi bạn trả thẳng, thì giá chỉ còn mười triệu tám.", "pause_ms": 250},
-    {"scene": "scale", "title": "So hai cách", "sub": "trả góp và trả thẳng", "left": "12.000.000đ", "right": "10.800.000đ", "stamp": "CHÊNH 1.200.000đ",
-     "narration": "Chênh nhau một triệu hai. Đó chính là chi phí ẩn của gói không phần trăm.", "pause_ms": 250},
-    {"scene": "checklist", "title": "Cách kiểm tra", "sub": "ba câu hỏi nhanh",
-     "items": ["Hỏi giá trả thẳng", "Hỏi phí hồ sơ, bảo hiểm", "Số tháng × tiền mỗi tháng"],
-     "narration": "Cách kiểm tra rất đơn giản. Một, hỏi giá trả thẳng. Hai, hỏi phí hồ sơ và bảo hiểm. Ba, lấy số tháng nhân với tiền trả mỗi tháng.", "pause_ms": 250},
-    {"scene": "outro", "title": "Tóm lại", "sub": "so sánh rồi hãy quyết định", "headline": "SO SÁNH RỒI MỚI QUYẾT ĐỊNH", "cta": "Theo dõi",
-     "narration": "So sánh rồi mới quyết định. Số liệu trong video chỉ là ví dụ, không phải lời khuyên tài chính.", "pause_ms": 400}
-  ]
+    {
+      "scene": "phone_tag",
+      "title": "Trả góp 0%",
+      "sub": "có thật là 0%?",
+      "price": "12.000.000đ",
+      "stamp": "TRẢ GÓP 0%",
+      "narration": "Điện thoại mười hai triệu, trả góp không phần trăm. Nghe như được cho không, đúng không?",
+      "pause_ms": 250
+    },
+    {
+      "scene": "slots",
+      "title": "Trả góp 0%",
+      "sub": "mỗi tháng 1 triệu",
+      "months": 12,
+      "narration": "Mỗi tháng bạn trả một triệu, trong mười hai tháng.",
+      "pause_ms": 200
+    },
+    {
+      "scene": "equation",
+      "title": "Tổng phải trả",
+      "sub": "vẫn là giá gốc",
+      "left": "12 × 1.000.000đ",
+      "right": "12.000.000đ",
+      "narration": "Cộng lại, vẫn là mười hai triệu đồng. Bằng đúng giá gốc.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "discount",
+      "title": "Nếu trả thẳng",
+      "sub": "nhiều nơi giảm giá",
+      "badge": "-10%",
+      "old": "12.000.000đ",
+      "new": "10.800.000đ",
+      "narration": "Nhưng nếu cửa hàng giảm mười phần trăm khi bạn trả thẳng, thì giá chỉ còn mười triệu tám.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "scale",
+      "title": "So hai cách",
+      "sub": "trả góp và trả thẳng",
+      "left": "12.000.000đ",
+      "right": "10.800.000đ",
+      "stamp": "CHÊNH 1.200.000đ",
+      "narration": "Chênh nhau một triệu hai. Đó chính là chi phí ẩn của gói không phần trăm.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "checklist",
+      "title": "Cách kiểm tra",
+      "sub": "ba câu hỏi nhanh",
+      "items": [
+        "Hỏi giá trả thẳng",
+        "Hỏi phí hồ sơ, bảo hiểm",
+        "Số tháng × tiền mỗi tháng"
+      ],
+      "narration": "Cách kiểm tra rất đơn giản. Một, hỏi giá trả thẳng. Hai, hỏi phí hồ sơ và bảo hiểm. Ba, lấy số tháng nhân với tiền trả mỗi tháng.",
+      "pause_ms": 250
+    },
+    {
+      "scene": "outro",
+      "title": "Tóm lại",
+      "sub": "so sánh rồi hãy quyết định",
+      "headline": "SO SÁNH RỒI MỚI QUYẾT ĐỊNH",
+      "cta": "Theo dõi Huy Ba Bit",
+      "narration": "So sánh rồi mới quyết định. Số liệu chỉ là ví dụ, không phải lời khuyên tài chính. Theo dõi Huy Ba Bit để học thêm nhiều điều hay.",
+      "pause_ms": 400,
+      "foot": "để học thêm nhiều điều hay"
+    }
+  ],
+  "brand": "Huy Ba Bit"
 }

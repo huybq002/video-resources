@@ -199,6 +199,8 @@ def scene_outro(s, b, t0, t1, brand):
     s.bob(lg, 26, .55, t0 + .6, t1)
     s.tl(f"tl.to('#{lg}',{{rotation:6,transformOrigin:'50% 50%',duration:.5,yoyo:true,repeat:{int((t1-t0)/.5)},ease:'sine.inOut'}},{t0+.6:.3f});")
     h = s.text(CX, 1000, f"{b['title']} <tspan fill='{ORANGE}'>{brand}</tspan>", 64, INK); s.pop(h, t0 + .5, .3, .8, hit=False)
+    if b.get('sub'):
+        h2 = s.text(CX, 1070, b['sub'], 42, GREY, weight=600); s.pop(h2, t0 + .7, .3, .8, hit=False)
     btn = s.raw(f"<rect x='260' y='1120' width='560' height='130' rx='65' fill='{RED}' stroke='{INK}' stroke-width='6'/><text x='{CX}' y='1205' text-anchor='middle' font-size='62' fill='#fff' {FONT}>{b['cta']}</text>")
     s.pop(btn, t0 + d * .45, .3, .5)
     s.bob(btn, 18, .4, t0 + d * .6, t1)
