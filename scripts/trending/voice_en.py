@@ -25,8 +25,10 @@ def pick_profile(text, cfg=None):
 
 def pick_voice(text, requested=None):
     name, scores, cfg = pick_profile(text)
-    cand = cfg['profiles'][name]['candidates']
+    cand = cfg['profiles'][name]['candidates'] or cfg['profiles'][cfg['default_profile']]['candidates']
     if requested:
+        if requested in cfg.get('blacklist', []):
+            raise SystemExit(f'voice {requested!r} is blacklisted (tiktok/voices_en.json)')
         allowed = {v for p in cfg['profiles'].values() for v in p['candidates']}
         if requested not in allowed:
             raise SystemExit(f'voice {requested!r} not in tiktok/voices_en.json')

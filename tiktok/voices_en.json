@@ -1,22 +1,69 @@
 {
   "engine": "edge-tts",
-  "note": "English narration pool for the trending style packs. The rule picks a profile from the video's own text (keyword score), then the first candidate unless one is requested. Metadata is a starting point, not an acoustic evaluation: owner audition decides.",
+  "note": "English narration pool for the trending style packs. The rule picks a profile from the video's own text (keyword score), then the first candidate unless one is requested. Metadata is a starting point, not an acoustic evaluation: owner audition decides. Owner rejected Guy and Jenny on 2026-12-11: blocked for automatic and explicit selection.",
   "default_profile": "explainer",
   "profiles": {
     "explainer": {
       "use_for": "punchy money-metaphor explainers (nolledge style)",
-      "candidates": ["en-US-AndrewNeural", "en-US-BrianNeural", "en-GB-RyanNeural"],
-      "keywords": ["inflation", "savings", "interest", "invest", "return", "risk", "purchasing", "bucket", "rate", "compound", "price"]
+      "candidates": [
+        "en-US-AndrewNeural",
+        "en-US-BrianNeural",
+        "en-GB-RyanNeural"
+      ],
+      "keywords": [
+        "inflation",
+        "savings",
+        "interest",
+        "invest",
+        "return",
+        "risk",
+        "purchasing",
+        "bucket",
+        "rate",
+        "compound",
+        "price"
+      ]
     },
     "story": {
       "use_for": "two-people comparison stories (diorama style)",
-      "candidates": ["en-US-GuyNeural", "en-US-BrianNeural", "en-US-ChristopherNeural"],
-      "keywords": ["loan", "car", "house", "debt", "payment", "monthly", "bank", "years", "stack", "borrow", "versus"]
+      "candidates": [
+        "en-US-BrianNeural",
+        "en-US-ChristopherNeural"
+      ],
+      "keywords": [
+        "loan",
+        "car",
+        "house",
+        "debt",
+        "payment",
+        "monthly",
+        "bank",
+        "years",
+        "stack",
+        "borrow",
+        "versus"
+      ]
     },
     "friendly": {
       "use_for": "soft how-to and tips",
-      "candidates": ["en-US-AvaNeural", "en-US-EmmaNeural", "en-US-JennyNeural"],
-      "keywords": ["tip", "habit", "beginner", "easy", "start", "budget", "simple", "guide"]
+      "candidates": [
+        "en-US-AvaNeural",
+        "en-US-EmmaNeural"
+      ],
+      "keywords": [
+        "tip",
+        "habit",
+        "beginner",
+        "easy",
+        "start",
+        "budget",
+        "simple",
+        "guide"
+      ]
     }
-  }
+  },
+  "blacklist": [
+    "en-US-GuyNeural",
+    "en-US-JennyNeural"
+  ]
 }

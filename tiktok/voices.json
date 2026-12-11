@@ -148,6 +148,24 @@
       "engine": "v3turbo",
       "aliases": [],
       "reason": "Owner rejected this voice after the 2026-12-11 trending style-pack audition (88taichinh). Block future automatic and explicit selection; do not rewrite historical audio."
+    },
+    {
+      "voice": "Minh Triết",
+      "engine": "v3turbo",
+      "aliases": [],
+      "reason": "Owner rejected this voice on 2026-12-11 (trending style packs). Block future automatic and explicit selection; do not rewrite historical audio."
+    },
+    {
+      "voice": "Quang Sơn",
+      "engine": "v3turbo",
+      "aliases": [],
+      "reason": "Owner rejected this voice on 2026-12-11 (trending style packs). Block future automatic and explicit selection; do not rewrite historical audio."
+    },
+    {
+      "voice": "Thái Sơn",
+      "engine": "v3turbo",
+      "aliases": [],
+      "reason": "Owner rejected this voice on 2026-12-11 (trending style packs). Block future automatic and explicit selection; do not rewrite historical audio."
     }
   ],
   "allowed_voices": [

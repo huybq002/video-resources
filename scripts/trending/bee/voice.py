@@ -21,7 +21,11 @@ def pick_auto(script, pack=None):
     scores = {n: sum(text.count(k) for k in p['keywords']) for n, p in TREND['profiles'].items()}
     base = TREND['pack_defaults'].get(pack or '', TREND['default_profile'])
     scores[base] += 2   # the pack's own style leads unless the content clearly points elsewhere
-    return TREND['profiles'][max(scores, key=scores.get)]['candidates'][0]
+    best = max(scores, key=scores.get)
+    for name in (best, TREND.get('fallback', {}).get(best), TREND['default_profile']):   # a profile with every voice blacklisted falls back
+        if name and TREND['profiles'][name]['candidates']:
+            return TREND['profiles'][name]['candidates'][0]
+    raise SystemExit('no allowed Vietnamese voice left in tiktok/voices_vi_trending.json')
 
 
 def main():

@@ -1,7 +1,7 @@
 {
   "engine": "VieNeu",
   "mode": "v3turbo",
-  "note": "Vietnamese pool for the trending style packs (scripts/trending). Separate from tiktok/voices.json so the book/story channels are unaffected. Chosen from the SDK's own catalog metadata (region, style); not an acoustic evaluation: owner audition decides. Thiện Minh (alias Anh Khôi) stays blacklisted. Owner rejected Minh Đức and Thùy Dung after the 2026-12-11 audition: blocked for automatic and explicit selection; historical audio is not rewritten. Mai Anh blocked too (owner, after the 88taichinh savings-interest video).",
+  "note": "Vietnamese pool for the trending style packs (scripts/trending). Separate from tiktok/voices.json so the book/story channels are unaffected. Chosen from the SDK's own catalog metadata (region, style); not an acoustic evaluation: owner audition decides. Thiện Minh (alias Anh Khôi) stays blacklisted. Owner rejected Minh Đức and Thùy Dung after the 2026-12-11 audition: blocked for automatic and explicit selection; historical audio is not rewritten. Mai Anh blocked too (owner, after the 88taichinh savings-interest video). Owner also rejected Minh Triết, Quang Sơn, Thái Sơn (2026-12-11). fallback maps a profile with no allowed voice left to another profile.",
   "default_profile": "explainer",
   "pack_defaults": {
     "taichinh": "news",
@@ -12,9 +12,7 @@
   "profiles": {
     "news": {
       "use_for": "news-hook finance (88taichinh style): clear, brisk",
-      "candidates": [
-        "Minh Triết"
-      ],
+      "candidates": [],
       "keywords": [
         "xăng",
         "lãi suất",
@@ -73,8 +71,6 @@
       "use_for": "two-people stories and comparisons",
       "candidates": [
         "Thanh Bình",
-        "Quang Sơn",
-        "Thái Sơn",
         "Đức Trí"
       ],
       "keywords": [
@@ -95,6 +91,12 @@
     "Anh Khôi",
     "Minh Đức",
     "Thùy Dung",
-    "Mai Anh"
-  ]
+    "Mai Anh",
+    "Minh Triết",
+    "Quang Sơn",
+    "Thái Sơn"
+  ],
+  "fallback": {
+    "news": "explainer"
+  }
 }
