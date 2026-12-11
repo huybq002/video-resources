@@ -1,0 +1,25 @@
+{
+  "id": "xang-giam-to-pho-van-60k",
+  "language": "vi",
+  "voice": "Ngọc Linh",
+  "brand": "Tiền Dễ Hiểu",
+  "note": "Số liệu là giả định minh hoạ, không phải số liệu thống kê. Chưa có người bản xứ duyệt giọng.",
+  "beats": [
+    {"scene": "broll_number", "kicker": "Giá xăng vừa giảm", "big": "-8%", "banner": "XĂNG GIẢM 8% — NHƯNG GIÁ PHỞ VẪN ĐỨNG YÊN?", "tag": "VÍ DỤ MINH HOẠ",
+     "narration": "Giá xăng vừa giảm tám phần trăm.", "pause_ms": 150},
+    {"scene": "broll_pho", "kicker": "nhưng vì sao vẫn mất", "big": "60K TÔ PHỞ?", "banner": "XĂNG GIẢM, GIÁ TÔ PHỞ KHÔNG GIẢM", "tag": "VÍ DỤ MINH HOẠ",
+     "narration": "Nhưng vì sao tô phở vẫn sáu mươi nghìn?", "pause_ms": 250},
+    {"scene": "donut", "title": "Một tô phở 60.000đ gồm những gì?", "center": "60.000đ",
+     "parts": [["Nguyên liệu", 40, "#f0642a"], ["Mặt bằng", 25, "#3b82c4"], ["Nhân công", 20, "#17c964"], ["Vận chuyển, năng lượng", 8, "#ffd23f"], ["Khác", 7, "#9a8f7e"]],
+     "narration": "Một tô phở sáu mươi nghìn, chi phí chia ra như sau. Nguyên liệu bốn mươi phần trăm, mặt bằng hai mươi lăm, nhân công hai mươi, vận chuyển và năng lượng tám, còn lại bảy phần trăm.", "pause_ms": 250},
+    {"scene": "formula", "title": "Xăng chỉ nằm trong phần 8%", "before": "60.000đ", "after": "59.616đ", "formula": "60.000 × 8% × 8%", "result": "≈ 384đ",
+     "narration": "Xăng chỉ nằm trong phần tám phần trăm đó. Sáu mươi nghìn nhân tám phần trăm nhân tám phần trăm, chỉ khoảng ba trăm tám mươi bốn đồng.", "pause_ms": 250},
+    {"scene": "debate", "title": "AI ĐÚNG?", "left": ["QUÁN PHỞ", "“Chi phí khác vẫn tăng”"], "right": ["KHÁCH", "“Xăng giảm thì giá phải giảm”"],
+     "narration": "Vậy ai đúng? Quán nói chi phí khác vẫn tăng. Khách nói xăng giảm thì giá phải giảm.", "pause_ms": 250},
+    {"scene": "tips", "title": "Xăng giảm, nhớ 3 điều",
+     "items": [["1", "Xăng chỉ là một phần chi phí", "Không phải toàn bộ giá"], ["2", "Hiếm khi giảm vài trăm đồng", "Giá thường làm tròn"], ["3", "Nhìn cả cơ cấu chi phí", "Đừng chỉ nhìn một món"]],
+     "narration": "Xăng giảm, nhớ ba điều. Một, xăng chỉ là một phần chi phí. Hai, quán hiếm khi giảm giá vài trăm đồng. Ba, hãy nhìn cả cơ cấu chi phí, đừng chỉ nhìn một món.", "pause_ms": 250},
+    {"scene": "outro", "title": "Theo dõi", "cta": "+ THEO DÕI", "foot": "Số liệu trong video là giả định minh hoạ, không phải lời khuyên tài chính.",
+     "narration": "Số liệu trong video chỉ là ví dụ minh hoạ. Theo dõi để hiểu tiền bạc dễ hơn.", "pause_ms": 400}
+  ]
+}
