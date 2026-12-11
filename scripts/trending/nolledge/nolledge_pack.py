@@ -123,7 +123,7 @@ class Actor:
         self._tw('.fg-head', f'rotation:{self.head}', f'rotation:{rot}', t, .3); self.head = rot
 
     def hop(self, t):
-        self.s.tl(f"tl.fromTo('.fg-c',{{y:{80 if self.crouched else 0}}},{{y:{(80 if self.crouched else 0) - 38},duration:.16,yoyo:true,repeat:1,ease:'power2.out'}},{t:.3f});")
+        self.s.tl(f"tl.fromTo('.fg-c',{{y:{80 if self.crouched else 0}}},{{y:{(80 if self.crouched else 0) - 22},duration:.16,yoyo:true,repeat:1,ease:'power2.out'}},{t:.3f});")
 
     def shake(self, t, arm='a2', amp=14, n=5):
         cur = self.a2 if arm == 'a2' else self.a1
@@ -228,7 +228,7 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
     if not DARK:
         add(f"<g id='sun' opacity='0'><circle cx='900' cy='520' r='70' fill='#ffd84a' stroke='{INK}' stroke-width='8'/>"
             + ''.join(f"<path d='M900 {520-100} v-34' stroke='{INK}' stroke-width='8' stroke-linecap='round' transform='rotate({a} 900 520)'/>" for a in range(0, 360, 45)) + "</g>")
-        for k, (cx, cy) in enumerate(((200, 440), (560, 450))):
+        for k, (cx, cy) in enumerate(((540, 600), (800, 770))):
             add(f"<g id='cl{k}'><ellipse cx='{cx}' cy='{cy}' rx='80' ry='30' fill='{SOLID}' stroke='{INK}' stroke-width='5'/><ellipse cx='{cx+44}' cy='{cy-24}' rx='44' ry='27' fill='{SOLID}' stroke='{INK}' stroke-width='5'/></g>")
             s.tl(f"tl.fromTo('#cl{k}',{{x:{-20 if k==0 else 20}}},{{x:{20 if k==0 else -20},duration:{DUR},ease:'none'}},0);")
         s.tl("tl.set('#sun',{opacity:1},3.0).fromTo('#sun',{scale:.3,svgOrigin:'900 520'},{scale:1,duration:.5,ease:'back.out(2)'},3.0).to('#sun',{rotation:360,svgOrigin:'900 520',duration:20,ease:'none',repeat:3},3.5);")
@@ -247,7 +247,7 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
 
     # ---------- figure ----------
     figure(s)
-    A = Actor(s)
+    A = Actor(s, x=10)
     A.walk(FX0, 0.0, 1.5)
     s.tl(f"tl.set('.fg-x',{{x:{FX0}}},1.6);")
     A.arms(1.6, a1=-10, a2=-10)
@@ -272,7 +272,7 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
     A.walk(470, 26.9, 28.8)
     A.crouch(29.0); A.look(29.0, 14); A.arms(29.0, a2=0); A.shake(29.4, 'a2', 10, 4)  # patches the hole
     A.crouch(30.8, False); A.look(30.8, 0)
-    A.arms(34.4, a1=104, a2=-75); A.hop(34.5); A.hop(34.9)                      # tree grows: cheers
+    A.arms(34.4, a1=72, a2=-75); A.hop(34.5); A.hop(34.9)                      # tree grows: cheers
     A.arms(36.2, a1=0, a2=-55); A.arms(38.0, a2=-10)                              # points at tree
     A.arms(41.0, a1=40, a2=-40); A.arms(42.5, a1=0, a2=-10)
     A.hop(44.2)
@@ -316,7 +316,7 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
     crown = s.id('cr')
     leaves = ''.join(f"<path d='M{TX+dx} {GY-380+dy} q14 -20 30 -4' stroke='{INK}' stroke-width='4' fill='none' stroke-linecap='round'/>" for dx, dy in ((-60, -40), (10, -80), (30, 0), (-50, 30)))
     add(f"<g id='{crown}' opacity='0'><circle cx='{TX}' cy='{GY-380}' r='130' fill='{SOLID}' stroke='{INK}' stroke-width='{STROKE}'/>{leaves}</g>")
-    s.tl(f"tl.set('#{crown}',{{opacity:1}},33.0).fromTo('#{crown}',{{scale:0,svgOrigin:'{TX} {GY-330}'}},{{scale:1,duration:.9,ease:'power2.out'}},33.0);")
+    s.tl(f"tl.set('#{crown}',{{opacity:1}},33.0).fromTo('#{crown}',{{scale:0,svgOrigin:'{TX} {GY-330}'}},{{scale:.82,duration:.9,ease:'power2.out'}},33.0);")
     for k in range(5):
         coin(s, BX, GY - 340, TX + rndx(k), GY - 400 - 20 * k, 31.4 + k * .35, 200, 20, .8)
     for k in range(7):
@@ -335,7 +335,7 @@ def build(out, gsap, fmt='portrait', theme='light', voice=None):
         s.tl(f"tl.fromTo('.cam',{{scale:1,x:0,y:0}},{{scale:{k},x:{dx:.1f},y:{dy:.1f},duration:{tj-ti:.2f},ease:'power2.inOut'}},{ti:.2f});"
              f"tl.fromTo('.cam',{{scale:{k},x:{dx:.1f},y:{dy:.1f}}},{{scale:1,x:0,y:0,duration:{tl_-tk:.2f},ease:'power2.inOut'}},{tk:.2f});")
         # sky props would ride up into the headline while zoomed: fade them out for the shot
-        s.tl(f"tl.to('#cl0,#cl1,#sun,.bird',{{opacity:0,duration:.3}},{ti:.2f});tl.to('#cl0,#cl1,#sun,.bird',{{opacity:1,duration:.4}},{tl_-.2:.2f});")
+        s.tl(f"tl.to('#cl0,#cl1,#sun,.bird',{{opacity:0,duration:.3}},{ti:.2f});tl.to('{'#sun,.bird' if tl_ > 30 else '#cl0,#cl1,#sun,.bird'}',{{opacity:1,duration:.4}},{tl_-.2:.2f});")  # clouds stay gone once the tree is up: they would sit on it
     add("</g></g></g>")
 
     # ---------- screen space: kicker + keyword (reference: top, right of centre), readouts ----------
