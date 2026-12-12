@@ -28,11 +28,26 @@ PAL = {
     'bee': dict(BG='#fdf1dc', INK='#1f2370', ACC='#ffd23f', RED='#f0642a', BLUE='#3b82c4', GREEN='#17c964', PAPER='#fffaf0', SUB='#8a8473', FLOOR='#f3e1bd', SW=8),
     'taichinh': dict(BG='#fdf0dc', INK='#241c15', ACC='#ffd23f', RED='#f0642a', BLUE='#3b82c4', GREEN='#17c964', PAPER='#fffaf0', SUB='#8a8473', FLOOR='#f1dfae', SW=8),
     'line': dict(BG='#f4f1ea', INK='#1d1d1b', ACC='#1d1d1b', RED='#d9412b', BLUE='#2f6fb3', GREEN='#2a8a5c', PAPER='#ffffff', SUB='#6a6a64', FLOOR='#e5e0d3', SW=5),
+    # moneyinmono: dark diorama under warm lamps, white stick people, cream plaques
+    'dio': dict(BG='#0b0b0d', INK='#f1ece0', ACC='#f4c542', RED='#ec5b44', BLUE='#6fb1e8', GREEN='#4fcf8a', PAPER='#2a2926', SUB='#8d887a', FLOOR='#1d1c1e', SW=6, FIG='#f1ece0', HEAD='#f1ece0', EYE='#111111'),
+    # nolledge: black, white line drawing, one horizon, one huge keyword
+    'nol': dict(BG='#000000', INK='#ffffff', ACC='#ffffff', RED='#ff6b57', BLUE='#9ec9ff', GREEN='#8be6b0', PAPER='#000000', SUB='#9a9a9a', FLOOR='#222222', SW=5, FIG='#ffffff', HEAD='#000000', EYE='#ffffff'),
+}
+for _p in PAL.values():
+    _p.setdefault('FIG', _p['BLUE']); _p.setdefault('HEAD', _p['PAPER']); _p.setdefault('EYE', _p['INK'])
+# how each video type looks: bg, floor, deco, caption, karaoke, progress, zoom (portrait, landscape), dots
+LOOKS = {
+    'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
+    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=.15),
+    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=.3),
+    'dio': dict(bg='dark', floor='reflect', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0),
+    'nol': dict(bg='black', floor='line', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0),
+    'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
 }
 DEFS = {'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4}
 KINDS = {'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock'}
 DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt'}
-COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub'}
+COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub', 'fig'}
 P = PAL['cream']
 
 
@@ -69,13 +84,13 @@ def draw(it):
         return (f"<rect class='bar' x='{-w / 2}' y='{-h}' width='{w}' height='{h}' rx='10' fill='{col(it.get('color'), 'blue')}' stroke='{INK}' stroke-width='{sw - 2}'/>"
                 + (f"<text class='barlab' x='0' y='{-h - 16}' text-anchor='middle' font-size='{it.get('size', 38)}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else ''))
     if k == 'figure':
-        pose, c = it.get('pose', 'idle'), col(it.get('color'), 'blue')
+        pose, c = it.get('pose', 'idle'), col(it.get('color'), 'fig')
         ARMS = {'idle': ('M0 -150 L45 -95', 'M0 -150 L-45 -95', 'M-10 -196 Q0 -186 10 -196'), 'cheer': ('M0 -150 L55 -215', 'M0 -150 L-55 -215', 'M-12 -198 Q0 -176 12 -198 Z'),
                 'shrug': ('M0 -150 L55 -130', 'M0 -150 L-55 -130', 'M-9 -192 L9 -192'), 'sad': ('M0 -150 L35 -80', 'M0 -150 L-35 -80', 'M-10 -190 Q0 -199 10 -190'),
                 'point': ('M0 -150 L90 -150', 'M0 -150 L-45 -95', 'M-10 -196 Q0 -186 10 -196'), 'think': ('M0 -150 L30 -190', 'M0 -150 L-45 -95', 'M-8 -192 Q0 -196 8 -192')}
         poses = ''.join(f"<g class='ps ps-{n}' opacity='{1 if n == pose else 0}'><path d='{a1}'/><path d='{a2}'/><path d='{m}' stroke='{INK}' stroke-width='4' fill='{P['RED'] if n == 'cheer' else 'none'}'/></g>" for n, (a1, a2, m) in ARMS.items())
         return (f"<g stroke='{c}' stroke-width='9' stroke-linecap='round' fill='none'><path d='M0 -100 L-22 0 M0 -100 L22 0 M0 -100 L0 -170'/>{poses}"
-                f"<circle cx='0' cy='-205' r='30' fill='{PAPER}' stroke='{INK}' stroke-width='6'/><circle cx='-10' cy='-211' r='4' fill='{INK}' stroke='none'/><circle cx='10' cy='-211' r='4' fill='{INK}' stroke='none'/></g>")
+                f"<circle cx='0' cy='-205' r='30' fill='{P['HEAD']}' stroke='{c}' stroke-width='6'/><circle cx='-10' cy='-211' r='4' fill='{P['EYE']}' stroke='none'/><circle cx='10' cy='-211' r='4' fill='{P['EYE']}' stroke='none'/></g>")
     if k == 'house':
         c = col(it.get('color'), 'red')
         return (f"<g stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'><rect x='-90' y='-130' width='180' height='130' fill='{PAPER}'/><path d='M-110 -130 L0 -220 L110 -130 Z' fill='{c}'/>"
@@ -196,10 +211,13 @@ def nominal(spec):
 class Build:
     def __init__(self, spec, fmt, timing):
         global P
-        P = PAL[spec.get('palette', 'cream')]
+        self.pal = spec.get('palette', 'cream')
+        P = PAL[self.pal]
+        self.lk = LOOKS.get(self.pal, LOOKS['cream'])
         self.land = fmt == 'landscape'
         self.CW, self.CH = (1920, 1080) if self.land else (1080, 1920)
-        self.OX, self.OY = (0, 0) if self.land else (0, 340)
+        self.LS = 1.15 if self.land else 1.0            # item scale on the wide frame
+        self.FY = int(round(self.my(900)))                          # floor line (canvas y)
         self.spec, self.beats = spec, spec['beats']
         spans, dur = timing if timing else nominal(spec)
         self.spans, self.dur = spans, dur
@@ -208,42 +226,184 @@ class Build:
         self.cap, self.stg, self.js, self.hits, self.whoosh = [], [], [], [], []
         self.info, self.ids, self.nb = {}, {}, 0
 
+    def mx(self, x):            # stage x (0..1080) -> canvas x. The wide frame spreads the scene over the whole width, no side panel
+        return 130 + x * 1.5 if self.land else x
+
+    def my(self, y):
+        return 70 + y * .85 if self.land else 340 + y
+
     def tl(self, s):
         self.js.append(s)
 
-    def run(self):
-        P_, OX, OY, land, dur = P, self.OX, self.OY, self.land, self.dur
-        tl = self.tl
-        svg0 = (f"<defs><pattern id='g' width='60' height='60' patternUnits='userSpaceOnUse'><path d='M60 0H0V60' fill='none' stroke='{P_['FLOOR']}' stroke-width='2'/></pattern></defs>"
-                f"<rect width='{self.CW}' height='{self.CH}' fill='{P_['BG']}'/><rect width='{self.CW}' height='{self.CH}' fill='url(#g)'/>")
+    def backdrop(self):
+        """background, floor and decor of this video type"""
         import random
-        rnd = random.Random(5)
+        P_, lk, land, dur, CW, CH, FY = P, self.lk, self.land, self.dur, self.CW, self.CH, self.FY
+        tl, rnd, bg = self.tl, random.Random(5), self.lk['bg']
+        svg = ''
+        if bg == 'grid':
+            step = 48 if self.pal == 'bee' else 60
+            svg += (f"<defs><pattern id='g' width='{step}' height='{step}' patternUnits='userSpaceOnUse'><path d='M{step} 0H0V{step}' fill='none' stroke='{P_['FLOOR']}' stroke-width='2'/></pattern></defs>"
+                    f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/><rect width='{CW}' height='{CH}' fill='url(#g)'/>")
+        elif bg == 'dark':
+            svg += (f"<defs><radialGradient id='vg' cx='50%' cy='45%' r='75%'><stop offset='0' stop-color='#26221b'/><stop offset='1' stop-color='{P_['BG']}'/></radialGradient>"
+                    f"<linearGradient id='cone' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd98a' stop-opacity='.34'/><stop offset='1' stop-color='#ffd98a' stop-opacity='0'/></linearGradient></defs>"
+                    f"<rect width='{CW}' height='{CH}' fill='url(#vg)'/>")
+            for i, lx in enumerate((CW * .27, CW * .73)):       # two hanging lamps, each with its pool of light
+                top, half = (150 if not land else 90), (330 if not land else 360)
+                svg += (f"<g id='lamp{i}'><line x1='{lx}' y1='0' x2='{lx}' y2='{top}' stroke='{P_['SUB']}' stroke-width='4'/>"
+                        f"<path d='M{lx - 38} {top + 30} L{lx - 22} {top} L{lx + 22} {top} L{lx + 38} {top + 30} Z' fill='#e9b44c' stroke='{P_['INK']}' stroke-width='3'/>"
+                        f"<path d='M{lx - 22} {top + 30} L{lx - half} {FY} L{lx + half} {FY} L{lx + 22} {top + 30} Z' fill='url(#cone)'/></g>")
+                tl(f"tl.to('#lamp{i}',{{opacity:.8,duration:{2.2 + i * .7},repeat:{int(dur / 2) + 1},yoyo:true,ease:'sine.inOut'}},0);")
+        elif bg == 'black':
+            svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
+            for i in range(70 if land else 40):
+                svg += f"<circle cx='{rnd.randint(10, CW - 10)}' cy='{rnd.randint(10, CH - 10)}' r='{rnd.choice((1.5, 2, 2.5))}' fill='#fff' opacity='{rnd.choice((.25, .45, .7))}'/>"
+        else:
+            svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
         dots = []
-        for i in range(56 if land else 26):
-            r, x0, y0 = rnd.choice((18, 26, 36, 48) if land else (14, 22, 32, 42)), rnd.randint(30, self.CW - 30), rnd.randint(0, self.CH)
+        nd = int((56 if land else 26) * lk['dots'])
+        for i in range(nd):
+            r, x0, y0 = rnd.choice((18, 26, 36, 48) if land else (14, 22, 32, 42)), rnd.randint(30, CW - 30), rnd.randint(0, CH)
             dots.append(f"<circle id='d{i}' cx='{x0}' cy='{y0}' r='{r}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.28'/>")
             tl(f"tl.to('#d{i}',{{y:{-rnd.randint(260, 520)},x:{rnd.randint(-70, 70)},duration:{rnd.uniform(5, 9):.1f},repeat:{int(dur / 5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
-        # clouds drifting behind the stage
-        clouds = []
-        for i, (cx, cy, sc) in enumerate(((220, 170, 1.0), (700, 300, .8), (940, 120, 1.2))):
-            clouds.append(f"<g id='cl{i}' opacity='.8' transform='translate({OX + cx} {OY + cy}) scale({sc})'><ellipse cx='0' cy='0' rx='90' ry='34' fill='{P_['PAPER']}'/><ellipse cx='-40' cy='-22' rx='50' ry='34' fill='{P_['PAPER']}'/><ellipse cx='36' cy='-28' rx='56' ry='38' fill='{P_['PAPER']}'/></g>")
-            tl(f"tl.to('#cl{i}',{{x:{(160 if i % 2 else -160)},duration:{dur / 2:.1f},repeat:1,yoyo:true,ease:'sine.inOut'}},0);")
-        # two skyline layers (parallax) behind the stage objects
-        for li, (op, hmin, hmax, drift) in enumerate(((.07, 200, 560, 50), (.12, 120, 380, -90))):
-            x, parts = -260, []
-            while x < 1340:
-                bw, bh = rnd.choice((90, 110, 140, 170)), rnd.randint(hmin, hmax)
-                parts.append(f"<rect x='{OX + x}' y='{OY + 900 - bh}' width='{bw}' height='{bh}' fill='{P_['INK']}' opacity='{op}'/>")
-                for wy in range(60, bh - 20, 52):
-                    for wx in range(18, bw - 20, 36):
-                        parts.append(f"<rect x='{OX + x + wx}' y='{OY + 900 - bh + wy}' width='14' height='20' fill='{P_['PAPER']}' opacity='{op * 4:.2f}'/>")
-                x += bw + rnd.randint(4, 24)
-            self.stg.append(f"<g id='sky{li}'>{''.join(parts)}</g>")
-            tl(f"tl.to('#sky{li}',{{x:{drift},duration:{dur:.1f},ease:'none'}},0);")
-        self.stg.append(''.join(clouds))
-        self.stg.append(f"<rect x='{OX}' y='{OY + 900}' width='{STAGE}' height='{STAGE - 900}' fill='{P_['FLOOR']}' opacity='.7'/><line x1='{OX}' y1='{OY + 900}' x2='{OX + STAGE}' y2='{OY + 900}' stroke='{P_['INK']}' stroke-width='{P_['SW']}'/>")
-        tl(f"const cam={{z:1}};function camApply(){{document.querySelector('#stg').setAttribute('transform','matrix('+cam.z+',0,0,'+cam.z+','+({OX + 540}*(1-cam.z))+','+({OY + 900}*(1-cam.z))+')')}};")
-        capx, capw = (1500, 700) if land else (540, 960)
+        if bg == 'dark':        # dust floating in the lamp light
+            for i in range(22):
+                dots.append(f"<circle id='d{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(200, FY)}' r='{rnd.choice((2, 3, 4))}' fill='#ffe9b8' opacity='.35'/>")
+                tl(f"tl.to('#d{i}',{{y:{-rnd.randint(60, 200)},x:{rnd.randint(-40, 40)},duration:{rnd.uniform(4, 8):.1f},repeat:{int(dur / 4) + 1},yoyo:true,ease:'sine.inOut'}},0);")
+        if lk['deco']:      # clouds and a two-layer skyline (parallax) behind the stage
+            clouds = []
+            for i, (cx, cy, sc) in enumerate(((260, 190, 1.0), (900, 300, .8), (1500, 150, 1.2))) if land else enumerate(((220, 510, 1.0), (700, 640, .8), (940, 460, 1.2))):
+                clouds.append(f"<g id='cl{i}' opacity='.8' transform='translate({cx} {cy}) scale({sc})'><ellipse cx='0' cy='0' rx='90' ry='34' fill='{P_['PAPER']}'/><ellipse cx='-40' cy='-22' rx='50' ry='34' fill='{P_['PAPER']}'/><ellipse cx='36' cy='-28' rx='56' ry='38' fill='{P_['PAPER']}'/></g>")
+                tl(f"tl.to('#cl{i}',{{x:{(160 if i % 2 else -160)},duration:{dur / 2:.1f},repeat:1,yoyo:true,ease:'sine.inOut'}},0);")
+            for li, (op, hmin, hmax, drift) in enumerate(((.07, 200, 560, 50), (.12, 120, 380, -90))):
+                x, parts = -260, []
+                while x < CW + 260:
+                    bw, bh = rnd.choice((90, 110, 140, 170)), rnd.randint(hmin, hmax)
+                    parts.append(f"<rect x='{x}' y='{FY - bh}' width='{bw}' height='{bh}' fill='{P_['INK']}' opacity='{op}'/>")
+                    for wy in range(60, bh - 20, 52):
+                        for wx in range(18, bw - 20, 36):
+                            parts.append(f"<rect x='{x + wx}' y='{FY - bh + wy}' width='14' height='20' fill='{P_['PAPER']}' opacity='{op * 4:.2f}'/>")
+                    x += bw + rnd.randint(4, 24)
+                self.stg.append(f"<g id='sky{li}'>{''.join(parts)}</g>")
+                tl(f"tl.to('#sky{li}',{{x:{drift},duration:{dur:.1f},ease:'none'}},0);")
+            self.stg.append(''.join(clouds))
+        fl = lk['floor']
+        if fl == 'solid':
+            self.stg.append(f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='{P_['FLOOR']}' opacity='.7'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW']}'/>")
+        elif fl == 'reflect':
+            self.stg.append(f"<defs><linearGradient id='fl' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#3a342a'/><stop offset='1' stop-color='{P_['BG']}'/></linearGradient></defs>"
+                            f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='url(#fl)' opacity='.9'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='3' opacity='.55'/>")
+        elif fl == 'line':
+            self.stg.append(f"<line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW']}'/>")
+        return svg, ''.join(dots)
+
+    def caption(self, bi, b, w0, w1):
+        P_, land, cap = P, self.land, self.lk['cap']
+        ink, sub = P_['INK'], b.get('sub')
+        lg = 1.25 if b['caption'].isascii() else 1.42
+        W = self.CW
+        if cap == 'plaque':                 # a cream plaque hanging from two strings, like the signs over the lamps
+            size = 54 if land else 56
+            lines = wrap(b['caption'].upper(), size, 900 if land else 900)
+            pw = max(len(l) for l in lines) * size * .72 + 80
+            ph = len(lines) * size * lg + 36
+            cx, top = W / 2, (30 if land else 70)
+            body = (f"<line x1='{cx - pw / 2 + 30}' y1='0' x2='{cx - pw / 2 + 30}' y2='{top}' stroke='{P_['SUB']}' stroke-width='3'/><line x1='{cx + pw / 2 - 30}' y1='0' x2='{cx + pw / 2 - 30}' y2='{top}' stroke='{P_['SUB']}' stroke-width='3'/>"
+                    f"<rect x='{cx - pw / 2}' y='{top}' width='{pw}' height='{ph}' rx='10' fill='#efe6d2' stroke='{ink}' stroke-width='3'/>")
+            body += ''.join(f"<text x='{cx}' y='{top + 18 + size * .8 + i * size * lg:.0f}' text-anchor='middle' font-size='{size}' letter-spacing='3' fill='#1b1a1c' {FONT}>{ln}</text>" for i, ln in enumerate(lines))
+            if sub:
+                body += f"<text x='{cx}' y='{top + ph + 50}' text-anchor='middle' font-size='36' letter-spacing='4' fill='{P_['ACC']}' {FONT}>{sub}</text>"
+        elif cap == 'huge':                 # one huge keyword, a tiny spaced kicker above it
+            size = 120 if land else 130
+            x, anc, wd = (W - 90, 'end', 1000) if land else (W / 2, 'middle', 960)
+            lines = wrap(b['caption'].upper(), size, wd)
+            while len(lines) > 2 and size > 70:
+                size -= 8; lines = wrap(b['caption'].upper(), size, wd)
+            y0 = 270 if land else 330
+            body = (f"<text x='{x}' y='{y0 - size * 1.2:.0f}' text-anchor='{anc}' font-size='34' letter-spacing='9' fill='{P_['SUB']}' {FONT}>{(sub or '').upper()}</text>" if sub else '')
+            body += ''.join(f"<text x='{x}' y='{y0 + i * size * lg:.0f}' text-anchor='{anc}' font-size='{size}' fill='{ink}' {FONT}>{ln}</text>" for i, ln in enumerate(lines))
+        elif cap == 'left':                 # navy title top-left, the key line on a yellow marker stroke
+            size = 80 if land else 66
+            x, wd = (110, 1500) if land else (70, 940)
+            lines = wrap(b['caption'], size, wd)
+            while len(lines) > 3 and size > 46:
+                size -= 6; lines = wrap(b['caption'], size, wd)
+            y0 = 190 if land else 200
+            body = ''
+            for i, ln in enumerate(lines):
+                yy = y0 + i * size * lg
+                if i == len(lines) - 1:
+                    body += f"<rect x='{x - 10}' y='{yy - size * .75:.0f}' width='{len(ln) * size * .56 + 20:.0f}' height='{size * .95:.0f}' rx='6' fill='{P_['ACC']}' opacity='.75'/>"
+                body += f"<text x='{x}' y='{yy:.0f}' font-size='{size}' fill='{ink}' {FONT}>{ln}</text>"
+            if sub:
+                body += f"<text x='{x}' y='{y0 + len(lines) * size * lg + 6:.0f}' font-size='38' fill='{P_['RED']}' {FONT}>{sub}</text>"
+        elif cap == 'head':                 # news-style big coloured headline
+            size = 96 if land else 88
+            wd = 1500 if land else 960
+            lines = wrap(b['caption'], size, wd)
+            while len(lines) > (2 if land else 3) and size > 52:
+                size -= 6; lines = wrap(b['caption'], size, wd)
+            y0 = 160 if land else 220
+            body = ''
+            for i, ln in enumerate(lines):
+                yy = y0 + i * size * lg
+                last = i == len(lines) - 1
+                if last:
+                    body += f"<rect x='{W / 2 - len(ln) * size * .29 - 14:.0f}' y='{yy - size * .76:.0f}' width='{len(ln) * size * .58 + 28:.0f}' height='{size * .95:.0f}' rx='8' fill='{P_['ACC']}' opacity='.8'/>"
+                body += f"<text x='{W / 2}' y='{yy:.0f}' text-anchor='middle' font-size='{size}' fill='{P_['RED'] if last else ink}' {FONT}>{ln}</text>"
+            if sub:
+                body += f"<text x='{W / 2}' y='{y0 + len(lines) * size * lg + 10:.0f}' text-anchor='middle' font-size='42' fill='{P_['SUB']}' {FONT}>{sub}</text>"
+        else:                               # 'center'
+            capx, capw = (W / 2, 1500) if land else (540, 960)
+            size = 84 if land else 92
+            lines = wrap(b['caption'], size, capw)
+            while len(lines) > (2 if land else 2) and size > 46:
+                size -= 6; lines = wrap(b['caption'], size, capw)
+            cy = 150 if land else (170 if len(lines) == 2 else 230)
+            body = ''.join(f"<text x='{capx}' y='{cy + i * size * lg:.0f}' text-anchor='middle' font-size='{size}' fill='{ink}' {FONT}>{ln}</text>" for i, ln in enumerate(lines))
+            if sub:
+                body += f"<text x='{capx}' y='{cy + len(lines) * size * lg + 20:.0f}' text-anchor='middle' font-size='{46 if land else 44}' fill='{P_['RED']}' {FONT}>{sub}</text>"
+        self.cap.append(f"<g id='cap{bi}' opacity='0'>{body}</g>")
+        self.tl(f"tl.set('#cap{bi}',{{opacity:1}},{w0:.3f}).fromTo('#cap{bi}',{{y:30}},{{y:0,duration:.35,ease:'back.out(2)'}},{w0:.3f}).set('#cap{bi}',{{opacity:0}},{w1:.3f});")
+
+    def karaoke(self, bi, b, s0, s1):
+        P_, land, kar = P, self.land, self.lk['kar']
+        if kar == 'none':
+            return
+        words = b['say'].split()
+        per = 1 if kar == 'word' else 3
+        chunks, cur = [], []
+        for w in words:
+            cur.append(w)
+            if len(cur) >= per or len(' '.join(cur)) > 18:
+                chunks.append(' '.join(cur)); cur = []
+        if cur:
+            chunks.append(' '.join(cur))
+        tot = sum(len(c) for c in chunks) or 1
+        tt = s0
+        kx = self.CW / 2
+        ky = {'chunks': 1620, 'word': 1640, 'pill': 1640, 'small': 1640}[kar] if not land else {'chunks': 950, 'word': 960, 'pill': 950, 'small': 980}[kar]
+        kw = 1500 if land else 980
+        for ci, c in enumerate(chunks):
+            dd = (s1 - s0) * len(c) / tot
+            ks = min(80 if kar == 'word' else (46 if kar == 'small' else 66), int(kw / (len(c) * .6)))
+            eid = f'k{bi}_{ci}'
+            pill = ''
+            if kar == 'pill':
+                pw = len(c) * ks * .58 + 90
+                pill = f"<rect x='{kx - pw / 2:.0f}' y='{ky - ks * .95:.0f}' width='{pw:.0f}' height='{ks * 1.45:.0f}' rx='{ks * .72:.0f}' fill='{P_['RED']}' stroke='{P_['INK']}' stroke-width='4'/>"
+            fill = '#ffffff' if kar == 'pill' else (P_['INK'] if kar in ('small', 'word') or ci % 2 == 0 else P_['RED'])
+            stroke = '' if kar == 'pill' else f" stroke='{P_['BG']}' stroke-width='10' paint-order='stroke'"
+            self.cap.append(f"<g id='{eid}' opacity='0'>{pill}<text x='{kx}' y='{ky}' text-anchor='middle' font-size='{ks}' fill='{fill}'{stroke} {FONT}>{c}</text></g>")
+            self.tl(f"tl.set('#{eid}',{{opacity:1}},{tt:.3f}).fromTo('#{eid}',{{scale:.85,svgOrigin:'{kx} {ky}'}},{{scale:1,duration:.15}},{tt:.3f}).set('#{eid}',{{opacity:0}},{tt + dd:.3f});")
+            tt += dd
+
+    def run(self):
+        P_, land, dur, tl, lk = P, self.land, self.dur, self.tl, self.lk
+        svg0, dots = self.backdrop()
+        zb = lk['zoom'][1 if land else 0]
+        tl(f"const cam={{z:1}};function camApply(){{document.querySelector('#stg').setAttribute('transform','matrix('+cam.z+',0,0,'+cam.z+','+({self.CW / 2}*(1-cam.z))+','+({self.FY}*(1-cam.z))+')')}};")
         pers = []     # persistent item element ids
         for bi, b in enumerate(self.beats):
             w0, w1, (s0, s1) = self.w0[bi], self.w1[bi], self.spans[bi]
@@ -252,43 +412,12 @@ class Build:
             ev = [w0]
             self.whoosh.append(w0)
             # camera: slow push in on even beats, push out on odd beats (never a jump)
-            zb = 1.15 if land else 1.24          # the whole stage is drawn a little larger so objects fill it
-            z0, z1 = (zb, zb * 1.05) if bi % 2 == 0 else (zb * 1.05, zb)
+            z0, z1 = (zb, zb * 1.04) if bi % 2 == 0 else (zb * 1.04, zb)
             tl(f"tl.fromTo(cam,{{z:{z0:.3f}}},{{z:{z1:.3f},duration:{L:.3f},ease:'none',onUpdate:camApply}},{w0:.3f});")
-            # caption
-            size = 84 if land else 92
-            lines = wrap(b['caption'], size, capw)
-            while len(lines) > (4 if land else 2) and size > 46:
-                size -= 6; lines = wrap(b['caption'], size, capw)
-            cy = (430 - len(lines) * size * .6) if land else (170 if len(lines) == 2 else 230)
-            lg = 1.25 if b['caption'].isascii() else 1.42
-            body = ''.join(f"<text x='{capx}' y='{cy + i * size * lg:.0f}' text-anchor='middle' font-size='{size}' fill='{P_['INK']}' {FONT}>{ln}</text>" for i, ln in enumerate(lines))
-            if b.get('sub'):
-                body += f"<text x='{capx}' y='{cy + len(lines) * size * lg + 20:.0f}' text-anchor='middle' font-size='{46 if land else 44}' fill='{P_['RED']}' {FONT}>{b['sub']}</text>"
-            self.cap.append(f"<g id='cap{bi}' opacity='0'>{body}</g>")
-            tl(f"tl.set('#cap{bi}',{{opacity:1}},{w0:.3f}).fromTo('#cap{bi}',{{y:30}},{{y:0,duration:.35,ease:'back.out(2)'}},{w0:.3f}).set('#cap{bi}',{{opacity:0}},{w1:.3f});")
-            # karaoke chunks over the real speech span
-            words = b['say'].split()
-            chunks, cur = [], []
-            for w in words:
-                cur.append(w)
-                if len(cur) >= 3 or len(' '.join(cur)) > 18:
-                    chunks.append(' '.join(cur)); cur = []
-            if cur:
-                chunks.append(' '.join(cur))
-            tot = sum(len(c) for c in chunks) or 1
-            tt = s0
-            kx, ky, kw = (1500, 800, 700) if land else (540, 1620, 980)
-            for ci, c in enumerate(chunks):
-                dd = (s1 - s0) * len(c) / tot
-                ks = min(66, int(kw / (len(c) * .6)))
-                eid = f'k{bi}_{ci}'
-                self.cap.append(f"<text id='{eid}' x='{kx}' y='{ky}' text-anchor='middle' font-size='{ks}' fill='{P_['RED'] if ci % 2 else P_['INK']}' stroke='{P_['PAPER']}' stroke-width='12' paint-order='stroke' opacity='0' {FONT}>{c}</text>")
-                tl(f"tl.set('#{eid}',{{opacity:1}},{tt:.3f}).fromTo('#{eid}',{{scale:.85,svgOrigin:'{kx} {ky}'}},{{scale:1,duration:.15}},{tt:.3f}).set('#{eid}',{{opacity:0}},{tt + dd:.3f});")
-                tt += dd
+            self.caption(bi, b, w0, w1)
+            self.karaoke(bi, b, s0, s1)
             # items
             local = []
-            prev_t = 0.0
             for ii, it in enumerate(b.get('items', [])):
                 eid = f"i{bi}_{ii}"
                 key = it.get('id', eid)
@@ -296,8 +425,8 @@ class Build:
                 frac = it.get('t', min(.8, .04 + .14 * ii))
                 ts = w0 + frac * span
                 te = dur if it.get('life') == 'all' else w1
-                x, y, s = OX + it['x'], OY + it['y'], it.get('s', DEFS.get(it['kind'], 1))
-                self.info[eid] = dict(it, x=x, y=y, s=s, ts=ts, te=te, ox=OX, oy=OY, bi=bi)
+                x, y, s = self.mx(it['x']), self.my(it['y']), it.get('s', DEFS.get(it['kind'], 1)) * self.LS
+                self.info[eid] = dict(it, x=x, y=y, s=s, ts=ts, te=te, bi=bi)
                 # outer g: plain translate (moved/shaken/faded by GSAP as x,y,opacity); .sc: scale about the anchor; .in: idle bob
                 self.stg.append(f"<g id='{eid}' data-n='{key}' opacity='0' transform='translate({x} {y})'><g class='sc' data-svg-origin='0 0'><g class='in'>{draw(it)}</g></g></g>")
                 tl(f"tl.set('#{eid} .sc',{{scale:{s}}},0).set('#{eid}',{{opacity:0}},0)")
@@ -323,7 +452,7 @@ class Build:
                     raise ValueError(f"anim target {a['target']!r} is not an item id")
                 ev.append(self.anim(eid, w0 + a['t'] * span, a))
             # a viewer should see something change at least every ~0.9 s: fill the gaps with pops on this beat's objects
-            pool = [e for e in local + pers if e in self.info and self.info[e]['kind'] not in ('text', 'counter', 'checklist')]
+            pool = [e for e in local + pers if e in self.info and self.info[e]['kind'] not in ('checklist',)]
             ev = sorted(set(round(e, 2) for e in ev if e <= w1)) + [w1]
             k = 0
             for a_, c_ in zip(ev, ev[1:]):
@@ -331,13 +460,18 @@ class Build:
                 while x < c_ - .15 and pool:
                     self.anim(pool[k % len(pool)], x, {'do': 'pop'}); k += 1; x += .85
         # progress + note
-        px, py, pw = (1150, 1020, 700) if land else (60, 1720, 960)
-        self.cap.append(f"<rect x='{px}' y='{py}' width='{pw}' height='14' rx='7' fill='none' stroke='{P_['INK']}' stroke-width='3' opacity='.5'/><rect id='prog' x='{px}' y='{py}' width='0' height='14' rx='7' fill='{P_['ACC']}'/>")
-        tl(f"tl.to('#prog',{{attr:{{width:{pw}}},duration:{dur},ease:'none'}},0);")
-        nx, ny = (1500, 1066) if land else (540, 1850)
+        if lk['prog'] == 'bar':
+            px, py, pw = (610, 1010, 700) if land else (60, 1720, 960)
+            self.cap.append(f"<rect x='{px}' y='{py}' width='{pw}' height='14' rx='7' fill='none' stroke='{P_['INK']}' stroke-width='3' opacity='.5'/><rect id='prog' x='{px}' y='{py}' width='0' height='14' rx='7' fill='{P_['ACC']}'/>")
+            tl(f"tl.to('#prog',{{attr:{{width:{pw}}},duration:{dur},ease:'none'}},0);")
+        elif lk['prog'] == 'top':     # thin line with a round icon, like the reference's top-left progress
+            px, py, pw = (110, 56, 1700) if land else (120, 64, 880)
+            self.cap.append(f"<circle cx='{px - 40}' cy='{py}' r='18' fill='none' stroke='{P_['INK']}' stroke-width='4'/><circle cx='{px - 40}' cy='{py}' r='6' fill='{P_['INK']}'/><rect x='{px}' y='{py - 3}' width='{pw}' height='6' rx='3' fill='{P_['SUB']}' opacity='.35'/><rect id='prog' x='{px}' y='{py - 3}' width='0' height='6' rx='3' fill='{P_['INK']}'/>")
+            tl(f"tl.to('#prog',{{attr:{{width:{pw}}},duration:{dur},ease:'none'}},0);")
+        nx, ny = (self.CW / 2, 1058) if land else (540, 1850)
         self.cap.append(f"<text x='{nx}' y='{ny}' text-anchor='middle' font-size='26' fill='{P_['SUB']}' {FONT}>{self.spec.get('note', 'EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.')}</text>")
         doc = (f"<!doctype html><html><meta charset='utf-8'><script src='gsap.min.js'></script><style>html,body{{margin:0;background:{P_['BG']};overflow:hidden}}svg{{display:block}}</style><body>"
-               f"<svg xmlns='http://www.w3.org/2000/svg' width='{self.CW}' height='{self.CH}' viewBox='0 0 {self.CW} {self.CH}'>{svg0}{''.join(dots)}<g id='stg'>{''.join(self.stg)}</g>{''.join(self.cap)}</svg>"
+               f"<svg xmlns='http://www.w3.org/2000/svg' width='{self.CW}' height='{self.CH}' viewBox='0 0 {self.CW} {self.CH}'>{svg0}{dots}<g id='stg'>{''.join(self.stg)}</g>{''.join(self.cap)}</svg>"
                f"<script>const tl=gsap.timeline({{paused:true}});{''.join(self.js)}window.__timelines={{trending:tl}};</script></body></html>")
         return doc
 
@@ -352,11 +486,11 @@ class Build:
         elif do == 'shake':
             tl(f"tl.to('#{eid}',{{x:'+=14',duration:.06,repeat:7,yoyo:true}},{base});")
         elif do == 'move':
-            nx, ny = it['ox'] + a.get('x', it['x'] - it['ox']), it['oy'] + a.get('y', it['y'] - it['oy'])
+            nx, ny = (self.mx(a['x']) if 'x' in a else it['x']), (self.my(a['y']) if 'y' in a else it['y'])
             tl(f"tl.to('#{eid}',{{x:{nx},y:{ny},duration:{d},ease:'power2.inOut'}},{base});")
             it['x'], it['y'] = nx, ny
         elif do == 'scale':
-            tl(f"tl.to('#{eid} .sc',{{scale:{a['to']},duration:{d},ease:'back.out(2)'}},{base});"); it['s'] = a['to']
+            it['s'] = a['to'] * self.LS; tl(f"tl.to('#{eid} .sc',{{scale:{it['s']},duration:{d},ease:'back.out(2)'}},{base});")
         elif do == 'fade':
             tl(f"tl.to('#{eid}',{{opacity:0,duration:{d}}},{base});")
         elif do == 'pose':
@@ -378,7 +512,7 @@ class Build:
             if k == 'bar':
                 h0, h1 = it.get('h', 200), a['to']
                 tl(f"tl.fromTo('#{eid} .bar',{{attr:{{height:{h0},y:{-h0}}}}},{{attr:{{height:{h1},y:{-h1}}},duration:{d},ease:'power2.out'}},{base});")
-                tl(f"tl.fromTo('#{eid} .barlab',{{y:{-h0 - 16}}},{{y:{-h1 - 16},duration:{d},ease:'power2.out'}},{base});")
+                tl(f"tl.fromTo('#{eid} .barlab',{{y:0}},{{y:{-(h1 - h0)},duration:{d},ease:'power2.out'}},{base});")
                 it['h'] = h1
             elif k == 'stack':
                 n0, n1 = it.get('n', 8), a['to']

@@ -36,6 +36,8 @@ def validate(tid, tcfg, spec):
         bad.append('idea needs a title and the researched evidence it came from')
     if spec.get('engine') == 'scenegen':
         sg = spec.get('scenegen') or {}
+        if tcfg.get('palette') and sg.get('palette') != tcfg['palette']:
+            bad.append(f'scenegen.palette must be {tcfg["palette"]!r} for {tid} (each video type has its own look)')
         if sg.get('lang') != tcfg['language']:
             bad.append(f'scenegen.lang must be {tcfg["language"]!r}')
         if tcfg['language'] == 'vi' and 'Huy Ba Bit' not in (sg.get('beats') or [{}])[-1].get('say', ''):

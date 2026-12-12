@@ -27,20 +27,12 @@
     "caption": "1 TRIỆU: MUA HAY ĐỂ DÀNH?",
     "items": [
      {
-      "id": "me",
-      "kind": "figure",
-      "x": 240,
-      "y": 900,
-      "life": "all",
-      "t": 0.02,
-      "pose": "shrug"
-     },
-     {
       "id": "gf",
       "kind": "gift",
       "x": 560,
       "y": 900,
-      "t": 0.3
+      "t": 0.3,
+      "anim": []
      },
      {
       "id": "pg",
@@ -48,17 +40,11 @@
       "x": 800,
       "y": 900,
       "s": 1.0,
-      "t": 0.55
+      "t": 0.55,
+      "anim": []
      }
     ],
-    "anims": [
-     {
-      "target": "me",
-      "t": 0.5,
-      "do": "pose",
-      "to": "think"
-     }
-    ],
+    "anims": [],
     "sub": "VÍ DỤ MINH HOẠ"
    },
    {
@@ -102,7 +88,8 @@
       "x": 500,
       "y": 900,
       "text": "1",
-      "t": 0.1
+      "t": 0.1,
+      "anim": []
      },
      {
       "id": "n1",
@@ -125,14 +112,7 @@
       ]
      }
     ],
-    "anims": [
-     {
-      "target": "me",
-      "t": 0.4,
-      "do": "pose",
-      "to": "idle"
-     }
-    ]
+    "anims": []
    },
    {
     "say": "Phần lãi bị bỏ lỡ gọi là chi phí cơ hội.",
@@ -144,7 +124,8 @@
       "x": 520,
       "y": 900,
       "text": "?",
-      "t": 0.1
+      "t": 0.1,
+      "anim": []
      },
      {
       "id": "pie",
@@ -165,7 +146,8 @@
        ]
       ],
       "text": "60K",
-      "t": 0.4
+      "t": 0.4,
+      "anim": []
      }
     ],
     "anims": [
@@ -173,6 +155,11 @@
       "target": "pie",
       "t": 0.8,
       "do": "burst"
+     },
+     {
+      "target": "pie",
+      "t": 0.9,
+      "do": "pop"
      }
     ],
     "sub": "thứ bạn bỏ lỡ khi chọn mua"
@@ -211,7 +198,8 @@
        ]
       ],
       "color": "green",
-      "t": 0.1
+      "t": 0.1,
+      "anim": []
      },
      {
       "id": "n2",
@@ -236,10 +224,14 @@
     ],
     "anims": [
      {
-      "target": "me",
-      "t": 0.4,
-      "do": "pose",
-      "to": "cheer"
+      "target": "ch",
+      "t": 0.92,
+      "do": "pop"
+     },
+     {
+      "target": "ch",
+      "t": 0.5,
+      "do": "pop"
      }
     ]
    },
@@ -272,14 +264,7 @@
       ]
      }
     ],
-    "anims": [
-     {
-      "target": "me",
-      "t": 0.2,
-      "do": "pose",
-      "to": "shrug"
-     }
-    ],
+    "anims": [],
     "sub": "mọi thứ đều có giá"
    },
    {
@@ -289,9 +274,9 @@
      {
       "id": "ck",
       "kind": "checklist",
-      "x": 650,
+      "x": 720,
       "y": 900,
-      "s": 0.92,
+      "s": 0.85,
       "items": [
        "Có thật sự cần không?",
        "Đợi 24 giờ rồi quyết",
@@ -309,6 +294,14 @@
         "d": 0.5
        }
       ]
+     },
+     {
+      "id": "ph6",
+      "kind": "phone",
+      "x": 250,
+      "y": 900,
+      "text": "CẦN?",
+      "t": 0.25
      }
     ],
     "anims": []
@@ -316,7 +309,21 @@
    {
     "say": "Hai, đợi hai mươi bốn giờ rồi hãy quyết.",
     "caption": "2. ĐỢI 24 GIỜ RỒI QUYẾT",
-    "items": [],
+    "items": [
+     {
+      "id": "cl7",
+      "kind": "clock",
+      "x": 250,
+      "y": 900,
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
     "anims": [
      {
       "target": "ck",
@@ -335,7 +342,22 @@
    {
     "say": "Ba, giá thật bằng tiền cộng cơ hội.",
     "caption": "3. GIÁ THẬT = TIỀN + CƠ HỘI",
-    "items": [],
+    "items": [
+     {
+      "id": "bg8",
+      "kind": "bag",
+      "x": 250,
+      "y": 900,
+      "text": "$",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.65,
+        "do": "burst"
+       }
+      ]
+     }
+    ],
     "anims": [
      {
       "target": "ck",
@@ -360,7 +382,8 @@
       "kind": "gift",
       "x": 620,
       "y": 900,
-      "t": 0.2
+      "t": 0.2,
+      "anim": []
      }
     ],
     "anims": [
@@ -386,7 +409,8 @@
       "kind": "piggy",
       "x": 580,
       "y": 900,
-      "t": 0.2
+      "t": 0.2,
+      "anim": []
      }
     ],
     "anims": [
@@ -395,12 +419,6 @@
       "t": 0,
       "do": "fade",
       "d": 0.2
-     },
-     {
-      "target": "me",
-      "t": 0.2,
-      "do": "pose",
-      "to": "cheer"
      },
      {
       "target": "pg2",

@@ -18,7 +18,7 @@
   ]
  },
  "scenegen": {
-  "palette": "cream",
+  "palette": "dio",
   "lang": "en",
   "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
   "beats": [
@@ -184,7 +184,7 @@
       "id": "ar",
       "kind": "arrow",
       "x": 540,
-      "y": 640,
+      "y": 560,
       "dx": 0,
       "dy": -120,
       "color": "green",

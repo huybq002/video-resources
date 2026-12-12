@@ -28,6 +28,12 @@ Common: `type`, `language`, `idea: {title, why, evidence: [{url, views}]}`.
 ## Idea-specific scenes (engine: scenegen) - use it for ALL four types (moneyinmono, nolledge in English; bee, taichinh in Vietnamese)
 The fixed packs (loan-vs-save diorama, bucket with a hole) are only for numbers-only variations. A NEW idea gets its OWN scenes:
 set `"engine": "scenegen"` and write `scenegen` (a scene script: `palette`, `lang` = the type's language, `note`, `beats`) instead of `params`. NO `cues` and no times.
+EACH TYPE HAS ITS OWN LOOK, set by `scenegen.palette` (must equal `palette` of the type in `data/trending-types.json`; `specs.py check` rejects another). The four types are NOT one style:
+- moneyinmono = `dio`: dark diorama under two warm lamps, white stick people, the caption is a cream plaque hanging from strings. Compose TWO people (e.g. figure `color` default white and one `green`) with the same money and two choices; objects between them; year/amount counters.
+- nolledge = `nol`: black screen, white line drawing, ONE horizon line, a lone figure acting out ONE metaphor. The caption is ONE huge keyword (1-2 words) with a tiny kicker in `sub` (letter-spaced). No subtitles, no colour fills except a single accent.
+- bee = `bee`: cream squared notebook paper, navy title top-left with a yellow marker on its last line, one hand-drawn diagram that builds step by step (receipt, calendar, bars, checklist, chart), ONE karaoke word at the bottom. Vietnamese.
+- taichinh = `taichinh`: cream news-hook infographic, big coloured headline with marker, big illustrated cards/objects (gift, piggy, bag, scale, pie, calendar, phone, receipt) and NO stick figures, karaoke in an orange pill banner at the bottom. Vietnamese.
+The 16:9 video is NOT the 9:16 one with a side panel: the engine lays the same scene out across the wide frame (x is spread, caption on top or top-right), so write x in 150..930 and keep objects at least 250 apart.
 Read the docstring of `scripts/trending/scenegen/scenegen_pack.py` and the full examples `scripts/trending/scenegen/examples/{coffee-vs-invest,bee-demo,taichinh-demo}.json`.
 The video is NARRATION-DRIVEN: the voice is made first, sentences back to back, and each beat lasts exactly as long as its sentence. The narrator never waits for the picture.
 How to do it well:

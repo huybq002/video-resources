@@ -36,6 +36,8 @@ def spec_problems(spec):
     bad, beats = [], spec.get('beats') or []
     if len(beats) < 8:
         bad.append('need at least 8 beats (one per spoken phrase of 2-4 s; the references change the picture every 1-3 s)')
+    if spec.get('palette', 'cream') not in G.LOOKS:
+        bad.append(f"unknown palette {spec.get('palette')!r}: use one of {sorted(G.LOOKS)}")
     ids, words = set(), 0
     for i, b in enumerate(beats):
         if not b.get('say'):

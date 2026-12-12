@@ -93,6 +93,18 @@ class SceneGenTest(unittest.TestCase):
             s = json.loads((ROOT / f'specs/trending/2026-12-12/{t}.json').read_text(encoding='utf-8'))
             self.assertEqual(specs.validate(t, CFG['types'][t], s), [], t)
 
+    def test_each_type_has_its_own_look(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import scenegen_pack as G
+        pals = {tid: c['palette'] for tid, c in CFG['types'].items()}
+        self.assertEqual(len(set(pals.values())), 4)
+        for tid, pal in pals.items():
+            self.assertIn(pal, G.LOOKS)
+            s = json.loads((ROOT / f'specs/trending/2026-12-12/{tid}.json').read_text(encoding='utf-8'))
+            self.assertEqual(specs.validate(tid, CFG['types'][tid], s), [], tid)
+            bad = copy.deepcopy(s); bad['scenegen']['palette'] = 'cream'
+            self.assertTrue(specs.validate(tid, CFG['types'][tid], bad), tid)
+
     def test_scenegen_beats_need_say_and_enough_beats(self):
         sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
         import qa, scenegen_pack as G
