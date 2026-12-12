@@ -38,8 +38,8 @@ for _p in PAL.values():
 # how each video type looks: bg, floor, deco, caption, karaoke, progress, zoom (portrait, landscape), dots
 LOOKS = {
     'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
-    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=.15),
-    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=.3),
+    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=.8, card=True),
+    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=.9, card=True),
     'dio': dict(bg='dark', floor='reflect', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0),
     'nol': dict(bg='black', floor='line', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0),
     'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
@@ -230,7 +230,7 @@ class Build:
         return 130 + x * 1.5 if self.land else x
 
     def my(self, y):
-        return 70 + y * .85 if self.land else 340 + y
+        return 70 + y * .85 if self.land else self.lk.get('oy', 340) + y
 
     def tl(self, s):
         self.js.append(s)
@@ -256,11 +256,14 @@ class Build:
                         f"<path d='M{lx - 22} {top + 30} L{lx - half} {FY} L{lx + half} {FY} L{lx + 22} {top + 30} Z' fill='url(#cone)'/></g>")
                 tl(f"tl.to('#lamp{i}',{{opacity:.8,duration:{2.2 + i * .7},repeat:{int(dur / 2) + 1},yoyo:true,ease:'sine.inOut'}},0);")
         elif bg == 'black':
-            svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
+            svg += (f"<defs><radialGradient id='gl' cx='50%' cy='55%' r='75%'><stop offset='0' stop-color='#242424'/><stop offset='.7' stop-color='#0c0c0c'/><stop offset='1' stop-color='#000'/></radialGradient></defs>"
+                    f"<rect width='{CW}' height='{CH}' fill='url(#gl)'/>")
             for i in range(70 if land else 40):
                 svg += f"<circle cx='{rnd.randint(10, CW - 10)}' cy='{rnd.randint(10, CH - 10)}' r='{rnd.choice((1.5, 2, 2.5))}' fill='#fff' opacity='{rnd.choice((.25, .45, .7))}'/>"
         else:
             svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
+        if lk.get('card') and not land:     # a paper card behind the picture, like the infographic cards of the references
+            svg += (f"<rect x='36' y='400' width='1008' height='1060' rx='44' fill='{P_['PAPER']}' stroke='{P_['FLOOR']}' stroke-width='6'/>")
         dots = []
         nd = int((56 if land else 26) * lk['dots'])
         for i in range(nd):
