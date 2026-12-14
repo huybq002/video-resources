@@ -16,13 +16,13 @@ CHANGES=[('A rotating black hole sits beside a faint non-rotating reference grid
 def line(x,y,xx,yy,c=INK,sw=3):return path(f'M{x} {y}L{xx} {yy}',stroke=c,sw=sw)
 class Scene:
  def __init__(s,i,fmt,lang):
-  s.i=i;s.p=fmt=='tiktok';s.w,s.h=(1080,1920) if s.p else (1920,1080);s.x=s.w*.5;s.y=900 if s.p else 480;s.action='';s.overlay='';s.motions=[];s.bg=rect(0,0,s.w,s.h,BG);rng=random.Random(5+i)
+  s.i=i;s.p=fmt=='tiktok';s.w,s.h=(1080,1920) if s.p else (1920,1080);s.x=s.w*.5;s.y=900 if s.p else 410;s.action='';s.overlay='';s.motions=[];s.bg=rect(0,0,s.w,s.h,BG);rng=random.Random(5+i)
   for j in range(120):s.bg+=circle(rng.uniform(30,s.w-30),rng.uniform(30,s.h-30),rng.uniform(.5,1.8),'#6f7e9c')
-  s.fg=''
+  s.fg=rect(s.w*.3,s.h*.5-1,s.w*.4,2,'#2c3550')+''.join(rect(s.w*.3+k*(s.w*.4)/8-1,s.h*.5-7,2,14,'#2c3550') for k in range(9)) if False else rect(0,s.h-10,s.w,10,'#141a2e')
  def t(s,x,y,t,size=34,c=INK,width=None):return label(x,y,t,size,c,width or (900 if s.p else 1500))
  def g(s,body,name):s.action+=group(body,name)
  def mv(s,name,a,b,start=.03,end=.97,why='The narrated quantity changes in a schematic illustration.'):s.motions.append({'target':'.'+name,'start':start,'end':end,'from':a,'to':b,'origin':'50% 50%','ease':'none','reason':why})
- def note(s,t):s.overlay+=s.t(s.x,(s.h-330) if s.p else 905,t,28,'#aab6cc',900 if s.p else 1500)
+ def note(s,t):s.overlay+=s.t(s.x,(s.h-330) if s.p else 835,t,28,'#aab6cc',900 if s.p else 1500)
  def write(s,p,sid,narr):
   s.overlay+=s.t(s.x,330 if s.p else 90,A.HEAD[s.i],40 if s.p else 46)
   d=p/'resources'/sid;d.mkdir(parents=True,exist_ok=True);layers=[]
@@ -33,35 +33,33 @@ def hole(s,r=70):
  s.action+='<defs><radialGradient id="bh"><stop stop-color="#000"/><stop offset=".8" stop-color="#05060c"/><stop offset="1" stop-color="#2a1e3a"/></radialGradient></defs>'
  return circle(s.x,s.y,r,'url(#bh)')+f'<circle cx="{s.x}" cy="{s.y}" r="{r+6}" fill="none" stroke="{AMB}" stroke-width="5" opacity=".9"/>'
 def swirl(s,v):
- R0=[140,230,320,410] if not s.p else [110,180,250,320]
+ R0=[90,150,210,270] if not s.p else [110,180,250,320]
  ref=''.join(f'<circle cx="{s.x}" cy="{s.y}" r="{r}" fill="none" stroke="#4b5878" stroke-width="2" stroke-dasharray="3 9"/>' for r in R0)
  s.action+=ref
  for k,r in enumerate(R0):
   body=f'<circle cx="{s.x}" cy="{s.y}" r="{r}" fill="none" stroke="{VIO}" stroke-width="4" opacity="{.95-k*.15:.2f}"/>'+''.join(line(s.x+r*math.cos(a),s.y+r*math.sin(a),s.x+(r-30)*math.cos(a),s.y+(r-30)*math.sin(a),AMB if k==0 else CY,5) for a in [0,math.pi/2,math.pi,3*math.pi/2])
   s.g(body,f'ring{k}');spin=[260,150,80,35][k]*(1 if v==0 else 1.4);s.mv(f'ring{k}',{'rotation':0},{'rotation':spin},why='Differential rotation: rings nearer the rotating hole are dragged through a larger angle than distant rings; schematic angular rates, not metric values.')
  s.action+=hole(s,62)
- s.overlay+=s.t(s.x,s.y+(445 if not s.p else 395),'Vòng gần hố đen quay nhanh hơn · lưới chấm: không-thời gian không kéo',30,INK)
+ s.overlay+=s.t(s.x,s.y+(335 if not s.p else 395),'Vòng gần hố đen quay nhanh hơn · lưới chấm: không-thời gian không kéo',30,INK)
  s.note('Sơ đồ khái niệm · tốc độ quay không đúng tỷ lệ')
 def node(s,v):
  s.action+='<defs><radialGradient id="pl"><stop stop-color="#9fd7e8"/><stop offset="1" stop-color="#2b6f93"/></radialGradient></defs>'
  s.action+=circle(s.x,s.y,92,'url(#pl)')+f'<ellipse cx="{s.x}" cy="{s.y}" rx="330" ry="95" fill="none" stroke="#7184a6" stroke-width="3" stroke-dasharray="6 8"/>'
  s.action+=path(f'M{s.x-130} {s.y-60}Q{s.x-170} {s.y} {s.x-130} {s.y+60}',stroke=AMB,sw=7)+path(f'M{s.x-130} {s.y+60}l-4-26M{s.x-130} {s.y+60}l24-12',stroke=AMB,sw=7)
- orbit=f'<ellipse cx="{s.x}" cy="{s.y}" rx="300" ry="190" fill="none" stroke="{VIO}" stroke-width="5"/><circle cx="{s.x+300}" cy="{s.y}" r="13" fill="{AMB}"/><circle cx="{s.x-300}" cy="{s.y}" r="13" fill="{INK}"/>'+line(s.x-300,s.y,s.x+300,s.y,'#9d8ae0',2)+circle(s.x,s.y-190,16,CY)
+ orbit=f'<ellipse cx="{s.x}" cy="{s.y}" rx="260" ry="165" fill="none" stroke="{VIO}" stroke-width="5"/><circle cx="{s.x+260}" cy="{s.y}" r="13" fill="{AMB}"/><circle cx="{s.x-260}" cy="{s.y}" r="13" fill="{INK}"/>'+line(s.x-260,s.y,s.x+260,s.y,'#9d8ae0',2)+circle(s.x,s.y-165,16,CY)
  s.g(orbit,'orbit');s.mv('orbit',{'rotation':0},{'rotation':38 if v==0 else 72},why='The line of nodes (where the orbit crosses the equator) turns slowly in the spin direction: the Lense-Thirring effect, exaggerated for visibility.')
- s.overlay+=s.t(s.x+400,s.y-250,'nút quỹ đạo',30,AMB,360)+s.t(s.x,s.y+270,'Vật quay → đường nút trôi theo chiều quay (đã phóng đại)',30,INK)
+ s.overlay+=s.t(s.x+400,s.y-250,'nút quỹ đạo',30,AMB,360)+s.t(s.x,s.y+318,'Vật quay → đường nút trôi theo chiều quay (đã phóng đại)',30,INK)
  s.note('Sơ đồ khái niệm · độ trôi thật nhỏ hơn rất nhiều')
 def ergo(s,v):
- rx,ry=330,300;hr=190
- s.action+=f'<ellipse cx="{s.x}" cy="{s.y}" rx="{rx}" ry="{ry*0.62}" fill="{VIO}" opacity=".28" stroke="{VIO}" stroke-width="4"/>'
- s.action+=f'<ellipse cx="{s.x}" cy="{s.y}" rx="{rx}" ry="{rx}" fill="none" stroke="#4b5878" stroke-width="2" stroke-dasharray="3 9" opacity="0"/>'
- s.action+=hole(s,125)
- # static marker outside the ergosphere stays put
- s.action+=circle(s.x+470,s.y-20,14,CY)+path(f'M{s.x+470} {s.y-55}l0-60',stroke=CY,sw=4)
- sw=f'<circle cx="{s.x+210}" cy="{s.y}" r="15" fill="{AMB}"/>'+f'<circle cx="{s.x}" cy="{s.y}" r="210" fill="none" stroke="none"/>'
+ er,hr=235,110
+ s.action+=f'<circle cx="{s.x}" cy="{s.y}" r="{er}" fill="{VIO}" opacity=".28" stroke="{VIO}" stroke-width="4"/>'
+ s.action+=hole(s,hr)
+ s.action+=circle(s.x+420,s.y-20,14,CY)+path(f'M{s.x+420} {s.y-55}l0-60',stroke=CY,sw=4)
+ sw=f'<circle cx="{s.x+175}" cy="{s.y}" r="15" fill="{AMB}"/><circle cx="{s.x}" cy="{s.y}" r="175" fill="none" stroke="none"/>'
  s.g(sw,'swept');s.mv('swept',{'rotation':0},{'rotation':300 if v==0 else 560},why='Inside the ergosphere no observer can stay at rest relative to distant stars; the marker is swept around with the hole. Schematic angular rate.')
- s.g(circle(s.x+200,s.y,7,INK)+'<circle cx="%s" cy="%s" r="205" fill="none" stroke="none"/>'%(s.x,s.y),'photon');s.mv('photon',{'rotation':40},{'rotation':420},why='Even a light ray is carried around inside this region; the co-rotation is schematic.')
- s.overlay+=s.t(s.x-470,s.y-190,'ergosphere',34,VIO,300)+s.t(s.x+470,s.y+60,'đứng yên được',28,CY,300)+s.t(s.x,s.y+(300 if not s.p else 280),'Bên trong: mọi vật và ánh sáng bị cuốn quay theo',30,INK)
- s.note('Mặt cắt xích đạo khái niệm · hình dạng ergosphere minh họa')
+ s.g(circle(s.x+205,s.y,7,INK)+'<circle cx="%s" cy="%s" r="205" fill="none" stroke="none"/>'%(s.x,s.y),'photon');s.mv('photon',{'rotation':40},{'rotation':420},why='Even a light ray is carried around inside this region; the co-rotation is schematic.')
+ s.overlay+=s.t(s.x-420,s.y-170,'ergosphere',34,VIO,300)+s.t(s.x+420,s.y+60,'đứng yên được',28,CY,300)+s.t(s.x,s.y+300,'Bên trong: mọi vật và ánh sáng bị cuốn quay theo',30,INK)
+ s.note('Mặt cắt xích đạo khái niệm · hố đen quay gần cực đại')
 def gpb(s,v):
  x,y=s.x,s.y
  if v==0:
@@ -70,13 +68,13 @@ def gpb(s,v):
   s.g(gy,'gyro');s.mv('gyro',{'rotation':0,'x':0,'y':0},{'rotation':8,'x':0,'y':0},why='A gyroscope axis in polar orbit drifts by a tiny angle; exaggerated schematic of the narrated drift.')
   s.overlay+=s.t(x,y+330,'Con quay trong quỹ đạo cực · trục lệch cực nhỏ',30,INK)
  else:
-  bx=x-300;base=y+170;sc=3.0
+  bx=x-300;base=y+250;sc=5.5
   s.action+=line(bx-80,base,bx+700,base,'#68789c',3)
   m=37.2*sc;e=7.2*sc;pr=39.2*sc
   s.g(rect(bx+40,base-m,120,m,AMB,6),'bar-meas');s.mv('bar-meas',{'scale':.01},{'scale':1})
   s.action+=line(bx+100,base-m-e,bx+100,base-m+e,INK,5)+line(bx+80,base-m-e,bx+120,base-m-e,INK,5)+line(bx+80,base-m+e,bx+120,base-m+e,INK,5)
-  s.action+=line(bx+240,base-pr,bx+520,base-pr,CY,5)
-  s.overlay+=s.t(bx+100,base+50,'Đo được',30,AMB,200)+s.t(bx+380,base+50,'Dự đoán',30,CY,200)+s.t(bx+100,base-m-e-40,'37,2 ± 7,2',34,INK,300)+s.t(bx+380,base-pr-30,'39,2',34,CY,200)+s.t(x,y-250,'mili-giây cung mỗi năm',30,INK,800)
+  s.action+=line(bx-20,base-pr,bx+520,base-pr,CY,5)
+  s.overlay+=s.t(bx+100,base+50,'Đo được',30,AMB,200)+s.t(bx+100,base-m-e-40,'37,2 ± 7,2',34,INK,300)+s.t(bx+420,base-pr-20,'dự đoán 39,2',34,CY,300)+s.t(x,y-250,'mili-giây cung mỗi năm',30,INK,800)
  s.note('Số liệu: Everitt và cộng sự 2011 · sơ đồ nguyên bản')
 def draw(i,fmt,v):
  s=Scene(i,fmt,'vi');[swirl,node,ergo,gpb][i](s,v);return s
