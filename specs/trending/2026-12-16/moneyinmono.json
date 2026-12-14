@@ -1038,9 +1038,9 @@
      {
       "id": "tag51",
       "kind": "tag",
-      "x": 740,
+      "x": 700,
       "y": 520,
-      "text": "LOCAL RATES VARY",
+      "text": "IT VARIES",
       "color": "red",
       "t": 0.45
      }
