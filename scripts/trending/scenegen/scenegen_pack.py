@@ -25,8 +25,8 @@ STAGE = 1080
 FONT = "font-family='Inter,Helvetica,DejaVu Sans,Arial,sans-serif' font-weight='800'"
 PAL = {
     'cream': dict(BG='#fbf1d6', INK='#2a2724', ACC='#f2b705', RED='#e8503a', BLUE='#3b82c4', GREEN='#2e9e6b', PAPER='#fff8e6', SUB='#6f695a', FLOOR='#f1dfae', SW=8),
-    'bee': dict(BG='#fdf1dc', INK='#1f2370', ACC='#ffd23f', RED='#f0642a', BLUE='#3b82c4', GREEN='#17c964', PAPER='#fffaf0', SUB='#8a8473', FLOOR='#f3e1bd', SW=8),
-    'taichinh': dict(BG='#fdf0dc', INK='#241c15', ACC='#ffd23f', RED='#f0642a', BLUE='#3b82c4', GREEN='#17c964', PAPER='#fffaf0', SUB='#8a8473', FLOOR='#f1dfae', SW=8),
+    'bee': dict(BG='#ffe9a8', INK='#14196b', ACC='#ffc400', RED='#ff5a1f', BLUE='#1e6fff', GREEN='#00c853', PAPER='#fffdf5', SUB='#6b5f3a', FLOOR='#ffd66b', SW=8),
+    'taichinh': dict(BG='#ffe2a0', INK='#2b1a10', ACC='#ffc400', RED='#ff4b1f', BLUE='#1e6fff', GREEN='#00c853', PAPER='#fffdf5', SUB='#7a5a30', FLOOR='#ffc94d', SW=8),
     'line': dict(BG='#f4f1ea', INK='#1d1d1b', ACC='#1d1d1b', RED='#d9412b', BLUE='#2f6fb3', GREEN='#2a8a5c', PAPER='#ffffff', SUB='#6a6a64', FLOOR='#e5e0d3', SW=5),
     # moneyinmono: a bright toy-like room, two warm lamps, coloured stick people, white plaques
     'dio': dict(BG='#cfeaff', INK='#1c2b5a', ACC='#ffc933', RED='#ff5a4a', BLUE='#2f7bff', GREEN='#1fc16b', PAPER='#ffffff', SUB='#54628f', FLOOR='#f2b66d', SW=6),
@@ -38,8 +38,8 @@ for _p in PAL.values():
 # how each video type looks: bg, floor, deco, caption, karaoke, progress, zoom (portrait, landscape), dots
 LOOKS = {
     'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
-    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=.8, card=True),
-    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=.9, card=True),
+    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=1.0, dotop=.55, card=True),
+    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=1.1, dotop=.55, card=True),
     'dio': dict(bg='room', floor='planks', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0),
     'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520),
     'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
@@ -311,16 +311,22 @@ class Build:
                 svg += f"<g id='cl{i}' transform='translate({cx} {cy})'><ellipse rx='80' ry='28' fill='#fff' stroke='{P_['INK']}' stroke-width='5'/><ellipse cx='-30' cy='-22' rx='42' ry='28' fill='#fff' stroke='{P_['INK']}' stroke-width='5'/><ellipse cx='28' cy='-26' rx='46' ry='30' fill='#fff' stroke='{P_['INK']}' stroke-width='5'/><ellipse rx='78' ry='24' fill='#fff'/></g>"
                 tl(f"tl.to('#cl{i}',{{x:{160 if i % 2 else -160},duration:{dur / 2:.1f},repeat:1,yoyo:true,ease:'sine.inOut'}},0);")
         else:
-            svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
+            svg += (f"<defs><linearGradient id='pg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='{P_['BG']}'/><stop offset='1' stop-color='#ffb99a'/></linearGradient></defs>"
+                    f"<rect width='{CW}' height='{CH}' fill='url(#pg)'/>")
+        cardsvg = ''
         if lk.get('card') and land:
-            svg += f"<rect x='90' y='250' width='1740' height='640' rx='44' fill='{P_['PAPER']}' stroke='{P_['FLOOR']}' stroke-width='6'/>"
+            ec = P_['INK'] if self.pal == 'bee' else P_['RED']
+            cardsvg += (f"<rect x='104' y='266' width='1740' height='640' rx='44' fill='{P_['ACC']}'/>"
+                    f"<rect x='90' y='250' width='1740' height='640' rx='44' fill='{P_['PAPER']}' stroke='{ec}' stroke-width='8'/>")
         if lk.get('card') and not land:     # a paper card behind the picture, like the infographic cards of the references
-            svg += (f"<rect x='36' y='400' width='1008' height='1060' rx='44' fill='{P_['PAPER']}' stroke='{P_['FLOOR']}' stroke-width='6'/>")
+            ec = P_['INK'] if self.pal == 'bee' else P_['RED']
+            cardsvg += (f"<rect x='52' y='416' width='1008' height='1060' rx='44' fill='{P_['ACC']}'/>"
+                    f"<rect x='36' y='400' width='1008' height='1060' rx='44' fill='{P_['PAPER']}' stroke='{ec}' stroke-width='8'/>")
         dots = []
         nd = int((56 if land else 26) * lk['dots'])
         for i in range(nd):
             r, x0, y0 = rnd.choice((18, 26, 36, 48) if land else (14, 22, 32, 42)), rnd.randint(30, CW - 30), rnd.randint(0, CH)
-            dots.append(f"<circle id='d{i}' cx='{x0}' cy='{y0}' r='{r}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.28'/>")
+            dots.append(f"<circle id='d{i}' cx='{x0}' cy='{y0}' r='{r}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='{lk.get('dotop', .28)}'/>")
             tl(f"tl.to('#d{i}',{{y:{-rnd.randint(260, 520)},x:{rnd.randint(-70, 70)},duration:{rnd.uniform(5, 9):.1f},repeat:{int(dur / 5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
         if bg == 'paper':       # slow coloured motes drifting up through the dark, so a drawing-only beat is never frozen
             for i in range(16):
@@ -360,7 +366,7 @@ class Build:
             self.stg.append(f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='{P_['FLOOR']}'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW'] + 2}'/>"
                             + ''.join(f"<path d='M{k} {FY + 4} l-8 -22 M{k} {FY + 4} l8 -22' stroke='{P_['INK']}' stroke-width='4' stroke-linecap='round'/>" for k in range(40, CW, 90))
                             + ''.join(f"<g transform='translate({rnd.randint(40, CW - 40)} {rnd.randint(FY + 60, CH - 40)})'><circle r='11' fill='{rnd.choice((P_['RED'], P_['ACC'], '#ff8fc0', '#ffffff'))}' stroke='{P_['INK']}' stroke-width='3'/><circle r='4' fill='{P_['INK']}'/></g>" for _ in range(14 if land else 20)))
-        return svg, ''.join(dots)
+        return svg, ''.join(dots) + cardsvg
 
     def caption(self, bi, b, w0, w1):
         P_, land, cap = P, self.land, self.lk['cap']
@@ -447,7 +453,7 @@ class Build:
         tot = sum(len(c) for c in chunks) or 1
         tt = s0
         kx = self.CW / 2
-        ky = {'chunks': 1620, 'word': 1640, 'pill': 1640, 'small': 1640}[kar] if not land else {'chunks': 950, 'word': 960, 'pill': 950, 'small': 980}[kar]
+        ky = {'chunks': 1620, 'word': 1640, 'pill': 1640, 'small': 1640}[kar] if not land else {'chunks': 950, 'word': 995, 'pill': 995, 'small': 980}[kar]
         kw = 1500 if land else 980
         for ci, c in enumerate(chunks):
             dd = (s1 - s0) * len(c) / tot
