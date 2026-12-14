@@ -55,18 +55,21 @@ def ergo(s,v):
  s.action+=f'<circle cx="{s.x}" cy="{s.y}" r="{er}" fill="{VIO}" opacity=".28" stroke="{VIO}" stroke-width="4"/>'
  s.action+=hole(s,hr)
  s.action+=circle(s.x+420,s.y-20,14,CY)+path(f'M{s.x+420} {s.y-55}l0-60',stroke=CY,sw=4)
- sw=f'<circle cx="{s.x+175}" cy="{s.y}" r="15" fill="{AMB}"/><circle cx="{s.x}" cy="{s.y}" r="175" fill="none" stroke="none"/>'
+ sw=f'<circle cx="{s.x+175}" cy="{s.y}" r="20" fill="{AMB}"/><circle cx="{s.x}" cy="{s.y}" r="175" fill="none" stroke="none"/>'
  s.g(sw,'swept');s.mv('swept',{'rotation':0},{'rotation':300 if v==0 else 560},why='Inside the ergosphere no observer can stay at rest relative to distant stars; the marker is swept around with the hole. Schematic angular rate.')
+ for k,(rr,spin) in enumerate([(70,520),(150,300),(215,180)]):
+  arcs=''.join(f'<path d="M{s.x+rr*math.cos(a)} {s.y+rr*math.sin(a)}A{rr} {rr} 0 0 1 {s.x+rr*math.cos(a+.9)} {s.y+rr*math.sin(a+.9)}" fill="none" stroke="#c9b6f5" stroke-width="5" stroke-linecap="round" opacity=".75"/>' for a in (0,2.1,4.2))
+  s.g(arcs+f'<circle cx="{s.x}" cy="{s.y}" r="{rr}" fill="none" stroke="none"/>',f'drag{k}');s.mv(f'drag{k}',{'rotation':0},{'rotation':spin*(1 if v==0 else 1.6)},why='Spacetime streaks inside the ergosphere are carried around the hole, faster nearer the horizon; schematic angular rates, not metric values.')
  s.g(circle(s.x+205,s.y,7,INK)+'<circle cx="%s" cy="%s" r="205" fill="none" stroke="none"/>'%(s.x,s.y),'photon');s.mv('photon',{'rotation':40},{'rotation':420},why='Even a light ray is carried around inside this region; the co-rotation is schematic.')
  s.overlay+=s.t(s.x-420,s.y-170,'ergosphere',34,VIO,300)+s.t(s.x+420,s.y+60,'đứng yên được',28,CY,300)+s.t(s.x,s.y+300,'Bên trong: mọi vật và ánh sáng bị cuốn quay theo',30,INK)
  s.note('Mặt cắt xích đạo khái niệm · hố đen quay gần cực đại')
 def gpb(s,v):
  x,y=s.x,s.y
  if v==0:
-  s.action+='<defs><radialGradient id="pl"><stop stop-color="#9fd7e8"/><stop offset="1" stop-color="#2b6f93"/></radialGradient></defs>'+circle(x,y,120,'url(#pl)')+f'<ellipse cx="{x}" cy="{y}" rx="190" ry="250" fill="none" stroke="#7184a6" stroke-width="3" stroke-dasharray="6 8"/>'
-  gy=circle(x,y-250,10,AMB)+path(f'M{x} {y-250}l50-30',stroke=AMB,sw=6)
-  s.g(gy,'gyro');s.mv('gyro',{'rotation':0,'x':0,'y':0},{'rotation':8,'x':0,'y':0},why='A gyroscope axis in polar orbit drifts by a tiny angle; exaggerated schematic of the narrated drift.')
-  s.overlay+=s.t(x,y+330,'Con quay trong quỹ đạo cực · trục lệch cực nhỏ',30,INK)
+  s.action+='<defs><radialGradient id="pl"><stop stop-color="#9fd7e8"/><stop offset="1" stop-color="#2b6f93"/></radialGradient></defs>'+circle(x,y,105,'url(#pl)')+f'<circle cx="{x}" cy="{y}" r="235" fill="none" stroke="#7184a6" stroke-width="3" stroke-dasharray="6 8"/>'
+  s.g(f'<circle cx="{x}" cy="{y-235}" r="16" fill="{AMB}"/>'+f'<circle cx="{x}" cy="{y}" r="235" fill="none" stroke="none"/>','probe');s.mv('probe',{'rotation':0},{'rotation':330},why='The probe travels along a polar orbit; schematic, one orbit is about 97 minutes in reality.')
+  s.g(path(f'M{x} {y-60}L{x+50} {y-95}',stroke=AMB,sw=7)+circle(x,y-60,8,AMB),'gyro');s.mv('gyro',{'rotation':0},{'rotation':35},why='The gyroscope axis stays near fixed against distant stars while the planet beneath turns; the tiny drift is exaggerated.')
+  s.overlay+=s.t(x+420,y-60,'Con quay giữ hướng, lệch cực nhỏ',28,AMB,420)+s.t(x,y+300,'Vệ tinh quay quanh Trái Đất qua hai cực',30,INK)
  else:
   bx=x-300;base=y+250;sc=5.5
   s.action+=line(bx-80,base,bx+700,base,'#68789c',3)
