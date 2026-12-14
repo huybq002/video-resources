@@ -43,6 +43,6 @@ def apply(p):
  # 5) resolution: open fifth under the last beat
  a=int(starts[3]*sr);k=min(int(7*sr),n-a);tr=np.arange(k)/sr;res=(np.sin(2*np.pi*D3*tr)+.8*np.sin(2*np.pi*A3*tr))*np.minimum(tr/1.2,1)*np.minimum((k/sr-tr)/2.5,1)*.1
  put(res,0,a)
- vrms=np.sqrt(np.mean(voice**2));music*=vrms*.12/max(np.sqrt(np.mean(music**2)),1e-9)
+ vrms=np.sqrt(np.mean(voice**2));music*=vrms*.30/max(np.sqrt(np.mean(music**2)),1e-9)
  mix(p,music,sr,{'style':STYLE,'composition':'Circulating-pan low drone, hook shimmer, sparse inharmonic bells, ergosphere swirl, open-fifth resolution; no piano, no drums, no samples','sections':sections,'events':events,'generator_sha256':digest(Path(__file__)),'provenance':'Original additive synthesis written for this episode; no external samples, song or paid service.'})
 if __name__=='__main__':apply(Path(sys.argv[1]))

@@ -34,7 +34,7 @@ def build(project,lang='vi',fmt='youtube'):
     props={'width':w,'height':h,'fps':30,'durationMs':t['durationMs'],'beats':beats,'phrases':phrases(t),'labels':LABELS[lang],'transitions':trans}
     pp=project/'remotion-props.json';pp.write_text(json.dumps(props,ensure_ascii=False,indent=2)+'\n');return pp,props
 def render(project,lang='vi',fmt='youtube',frames=None):
-    project=Path(project);pp,props=build(project,lang,fmt);silent=project/'picture-remotion.mp4'
+    project=Path(project).resolve();pp,props=build(project,lang,fmt);silent=project/'picture-remotion.mp4'
     env={**os.environ,'NODE_EXTRA_CA_CERTS':'/root/.ccr/ca-bundle.crt'}
     cmd=['npx','remotion','render','src/index.ts','Explainer',str(silent),f'--props={Path(pp).resolve()}','--codec=h264','--crf=18','--concurrency=4','--log=warn']
     if BROWSER:cmd+=[f'--browser-executable={BROWSER}']

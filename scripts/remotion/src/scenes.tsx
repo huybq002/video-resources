@@ -50,7 +50,7 @@ export const Node: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
   const spinOn = prog(f, fps * 1.6, fps * 2.4);
   const spin = ((f - fps * 1.6) * 2.6 * spinOn) % 360;
-  const drift = prog(f, fps * 2.0, durF - 10, (x) => x) * 78;
+  const drift = prog(f, fps * 2.0, durF - 10, (x) => x) * 62;
   const rx = 330 * s, ry = 175 * s;
   const sat = (f / fps) * 2.0;
   const tilt = 0;
@@ -72,7 +72,7 @@ export const Node: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <path d={`M${cx - 135 * s} ${cy - 70 * s}Q${cx - 185 * s} ${cy} ${cx - 135 * s} ${cy + 70 * s}`} fill="none" stroke={C.amber} strokeWidth={7} opacity={spinOn} strokeLinecap="round"/>
       <Label x={cx} y={portrait ? h * 0.15 : h * 0.12} size={54 * s} opacity={label}>{L.nodeTitle}</Label>
       <Label x={cx + rx * 0.86} y={cy - 60 * s} size={28 * s} color={C.amber} opacity={prog(f, fps * 2.4, fps * 3.2)} anchor="start">{L.nodeMarker}</Label>
-      <Label x={cx} y={cy + 270 * s} size={32 * s} opacity={prog(f, fps * 1.6, fps * 2.6)}>{L.nodeNote}</Label>
+      <Label x={cx} y={cy + 345 * s} size={32 * s} opacity={prog(f, fps * 1.6, fps * 2.6)}>{L.nodeNote}</Label>
     </svg>
   );
 };
