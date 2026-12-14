@@ -11,7 +11,7 @@ def bottom_captions(document, video_format='tiktok'):
         raise ValueError('Unknown caption format')
     position=('left:110px;width:760px;bottom:220px;' if video_format=='tiktok'
               else 'bottom:70px;')
-    css='<style data-caption-placement="bottom">.caption{top:auto;'+position+'min-height:0}</style>'
+    css='<style data-caption-placement="bottom">.caption{top:auto;'+position+'min-height:0;background:none;border:0;border-radius:0;box-shadow:none;text-shadow:0 2px 4px #000,0 0 2px #000}</style>'
     document=document.replace('</head>',css+'</head>',1)
     # This exception is narrowly limited to owner-requested narration subtitles.
     return re.sub(r'(<div\b[^>]*\bclass="caption"[^>]*)(>)',

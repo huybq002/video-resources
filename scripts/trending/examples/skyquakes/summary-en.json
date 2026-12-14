@@ -1,0 +1,159 @@
+{
+  "genre": "explainer",
+  "content_id": "skyquakes-2026-12-03",
+  "language": "en",
+  "title": "Skyquakes: Following an Invisible Sound",
+  "caption": "Original schematic visuals and illustrative sound, AI narration; sources and limits in description.",
+  "sources": [
+    "https://www.acs.psu.edu/drussell/Demos/refract/refract.html",
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-supersonic-flight/",
+    "https://www.nasa.gov/news-release/nasa-and-international-researchers-obtain-crucial-data-from-meteoroid-impact/",
+    "https://pubs.usgs.gov/publication/70035994",
+    "https://pubs.usgs.gov/publication/70177855",
+    "https://pubs.usgs.gov/publication/70249249",
+    "https://pubs.usgs.gov/publication/70048204",
+    "https://pubs.usgs.gov/publication/70188863"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Separate an unseen source from the atmospheric path that carries its sound.",
+    "resolution": "Multiple physical mechanisms exist; source attribution requires event-specific synchronized evidence, and some booms remain unresolved.",
+    "voice_direction": "One calm investigative narrator; no character dialogue, horror shouting or redundant thesis recap."
+  },
+  "beats": [
+    {
+      "narration": "Nothing is visible overhead. So where did that boom come from?",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Imagine an evening: a window trembles, and a low rumble rolls over the rooftops. You step outside, but cannot see its source.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Such unexplained booms are often called skyquakes. The label describes an experience; it does not establish one shared cause.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "To investigate, separate two questions: what produced the sound, and how did it reach you?",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Sound travels through air as changing pressure. Your ears can receive that disturbance even when the vibrating source is hidden.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "A low-pitched sound can still be audible. Infrasound lies below the usual hearing range. Those two descriptions are not interchangeable.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Nor is the atmosphere uniform. When temperature changes with height, the path taken by sound can bend.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "On some calm nights, the ground cools, leaving colder air beneath warmer air. That arrangement is a temperature inversion.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Sound travels faster in warmer air. In that temperature structure, its path can curve downward and return sound toward the ground.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "A distant source can therefore become unexpectedly audible while remaining out of sight. A sound that seems overhead is not necessarily produced there.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "But an inversion does not manufacture a trumpet blast. It changes propagation; an actual sound source must still exist somewhere.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "As temperature and wind conditions change, so can the received sound. Becoming audible, then fading, does not mean its source appeared and vanished.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "One well-established source is supersonic flight. Pressure disturbances form shock waves that sweep past a listener as a sonic boom.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "By the time a shock wave reaches the ground, the aircraft has moved forward. Looking toward the boom need not reveal the aircraft.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "A rock from space can also produce a boom: a fast-moving body enters the atmosphere, breaks apart, and releases energy at altitude.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "The 2013 Chelyabinsk event provides a documented example: camera recordings, field observations, and shock-wave analysis were brought together.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "That does not make every tiny shooting star a culprit. A real mechanism explains a particular event only when the evidence fits.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "So far, the firm lesson is to test the source and its propagation separately. Hearing a boom alone does not tell us where it began.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "What about the ocean and the ground? They also generate unseen waves, but do those explain a trumpet in the sky?",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "At sea, interacting wave systems can generate atmospheric pressure fluctuations. These infrasonic signals are known as microbaroms.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Specialized instruments can detect them at a distance. This is a studied mechanism, not proof that a particular trumpet video originated at sea.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Oceanic infrasound is generally not directly audible to us. If a recording is sped up to hear it, playback differs from the original experience.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Some small, shallow earthquakes can also accompany audible booms. Research on a Spokane earthquake swarm documented such an association.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Ground waves and atmospheric waves can exchange energy across the surface. That is why both seismic and acoustic observations matter.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Yet a low rumble alone cannot establish an underground earthquake. An unidentified sound remains a question that needs data.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Tracing a source starts with an original recording, a reliable time, and a location, rather than an isolated edited clip.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Recorders at different locations let investigators compare arrival times. Those differences can help narrow the direction and source region.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Then compare atmospheric profiles, meteor observations, flight activity, and seismic data. The clues must refer to the same event.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "An impressive waveform or a frightening sound cannot replace those comparisons. The same propagation conditions can carry many different sources.",
+      "pause_after_ms": 150
+    },
+    {
+      "narration": "Some historical booms remain unidentified. An unresolved cause is not evidence for a supernatural explanation.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Is there one apocalyptic trumpet behind every case? There is no such evidence. Multiple physical sources exist, and each event needs its own investigation.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Next time the windows rattle beneath an empty sky, the useful question is: what have we recorded that lets us follow the sound back?",
+      "pause_after_ms": 250
+    }
+  ]
+}

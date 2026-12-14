@@ -1,18 +1,6 @@
 # AGENTS.md — project context for AI agents
 
-Read this file instead of exploring the repo. The overview below dates from 2026-11-15; the current-source corrections immediately below take precedence. If code contradicts it, trust the code and fix this file.
-
-## Current-source corrections (2026-11-25)
-- 2026-11-26 gait/contact update: `engine/gait.js` fixes stance feet in world space; skeleton solves fixed-length legs and distance/scale-driven landings. Use `worlds.add_support` + `Film.rest` for drawn chair/mattress contact, not bare sit/lie on physical furniture. Seats anchor hip/soles/lap hands; skirts fold. Preflight rejects impossible supports and travel/rest overlap. `make_film.py --stills-only --motion-review` adds continuous 24 fps full-body clips around starts/stops/mid-gait/contact; inspect them for every topic with those actions. `motion/examples/motion-contact/direct.py` is now a 24-second silent fixture, including complete stand/sit/lie/rise/stand at 15–24 s. `engine/bed.js` stages entry over 2.4 s and release until t1+2.4; Film.rest/preflight enforce enough time and prevent premature travel. Review all phases, not just the settled pose.
-- 2026-11-26 interaction/acting update: `engine/staging.js` evaluates fresh actor/prop states per frame, grip anchors and owner visibility. Use `Film.handoff` for an exchange (two hands meet via fixed-length IK; no prop resizing/teleport), and `Film.gaze` for authored eye targets. Preflight rejects impossible reaches and invalid ownership. Emotion transitions ease, reaction_delay/hold control timing, and tears are explicit. Body review includes contact ±0.02 s. These are shared engine features, not demo-only patches; see the visual-quality reference before directing any topic.
-- Shared visual fixes and prevention: `motion/engine/skeleton.js`/`figure.js` own bones, calf/foot silhouettes, clothing and layered hair. Floor marks mean the shoe sole, and breathing never lifts planted feet. `motion/tools/visual-check.mjs` runs before every render and from final-video verification when a film.json is present; it checks actual pose samples, supported wardrobe, identity overrides and minimum scenic structure. `make_film.py` writes both the story contact sheet and a caption-free full-body sheet. Read `.claude/skills/hezb-story/references/visual-quality.md` for every topic. Improved `worlds.room()`, `street(modern=True)` and `courtyard()` are shared starting points; customise them for the story. Numeric checks do not replace rendered visual review.
-- The active night workflow uses our `motion/` hezb-motion engine (owner decision 2026-11-17), replacing stickman-video-director for picture production. `scripts/stickman/narrate.py` remains the voice entry point; `motion/align.py` adds word timings, an authored `direct.py` uses `motion/director.py` and `motion/worlds.py` to write `film.json`, and `motion/make_film.py` produces review stills, score, video and the final mix. The older `assemble.py` adapter remains in the repository.
-- Nightly production is currently **three videos**, one per news, mystery and trending lane (`channel.json`), with **16:9 only** in the workflow because native portrait direction is not implemented. News has its own source and content rules in `data/news-lane.md`; `policy_check.py` permits real organisation names for that lane.
-- `motion/make_film.py` defaults to 1280x720, 24 fps, three workers. `motion/mix.py` upscales that intermediate render to 1920x1080, matching `scripts/verify_bundle.py video --aspect 16:9`; the render defaults do not cause a final-video resolution mismatch. The `bundle` check still targets the older stickman `project/project.json` layout and validate log.
-- `scripts/skill_hash.py` includes `motion/` in the approval fingerprint. The broader `tools/code2video/src/code2video` Studio application still includes HyperFrames and whiteboard support; removal of the old nightly generator did not remove those app features.
-- Late scheduled runs can catch up with a five-hour budget; the older layout-table statement that late runs do nothing is obsolete.
-
-The remaining sections describe the older pipeline where they differ from these corrections.
+Read this file instead of exploring the repo. It is accurate as of 2026-11-15. If code contradicts it, trust the code and fix this file.
 
 ## Book-summary workflow (2026-11-27)
 The same workflow now offers `genre=book-summary` (default, including schedule) or
@@ -285,12 +273,514 @@ approval. `episodes/after_breakup.py` is bespoke, not a universal topic template
 Final encoded review and remaining limitations belong in the dated director report;
 no schedule/workflow changes. Prior approved narration remains separate.
 
+
+### Breakup episode and reusable ensemble review (2026-12-01)
+
+Original commissioned psychology fiction lives in scripts/trending/examples/after-breakup/
+and episodes/after_breakup.py; it is not market-selected trending evidence. Separate vi/en
+masters and two native portrait parts per language follow measured narration. Read the
+dated breakup director report for completed render checks and artistic limits. The
+reusable ensemble.py scopes each actor independently; performance.py supports authored
+elbow bend, held cups/letters and visible surface contacts. Short actions bake at least
+120 intervals without relaxing geometry tolerances. verify_ensemble.py checks each
+browser wrist against its own actor and reverse-seek pixels, using existing motion
+Playwright dependencies. Encoded direction review v2 samples 40 ms before cut/EOF;
+old v1 receipts retain their original verifier. Renaming actors/intents cannot hide
+repeated physical performances in editorial audit. No auto artistic approval, walking,
+finger articulation, view turns or phoneme sync. Keep in-story portrait text clear of
+right-side controls; caption-only bottom placement remains the owner's preference.
+
+
+### Owner voice rejection and costume revision (2026-12-01)
+
+Thiện Minh / Anh Khôi is blacklisted in tiktok/voices.json for future book/trending
+local narration, overriding explicit-first selection including normalized aliases.
+Historical approved audio is retained. Breakup revision uses Ngọc Linh as an unapproved
+listening candidate, not a guaranteed acoustic match. performance costume options
+cardigan/collared-shirt retain a single animated torso and independent skinned hands;
+gender is authored cast identity metadata, not inferred from appearance. New rapid
+VI timing exposed bone error at 120 intervals; baking now uses >=240 intervals /60Hz
+without relaxing the 0.15 browser tolerance. Read the dated style/voice report for
+actual rendered results and remaining limits. No schedule or posting changes.
+
+### Single storyteller / emotional revision loop (2026-12-01)
+
+Owner wants one third-person narrator per language and simple distinguishable adult
+woman/man illustrations, with pictures matching each narrated sentence. No multi-voice
+character exchanges. Current canonical breakup scripts have 26 beats and exact-PCM
+portrait halves; duration follows content. The empty chair, unreturned scarf, closed
+door/pause and returned scarf form an authored emotional arc, not a topic template.
+YouTube research: tiktok/references/psychology-youtube-study-2026-12-01.md records
+actual public-page swipe comparisons and 72 inspected frames from three references;
+rounded lifetime views do not prove current trends, and no competitor audio/transcript
+was reviewed. criteria.md and daily prompts now require writer/screenwriter/director
+passes with concrete rejection/fix evidence, not three self-awarded scores.
+Intermediate v4/v5/v6 exports were rejected after encoded review. See the style/voice
+revision report for final production paths, checks, reviewed samples and limitations.
+No listening or automatic artistic approval, schedule restoration, commit or posting.
+
+Adjacent custom SVG byte identity is now reported by editorial-audit, including
+renamed files. It is a review warning: motion/state can differ, while different
+bytes still do not prove novelty. Continuous emotional/object holds need a reason
+and remain bounded to 11s by retention checks; do not reset the action just to cut.
+
+Latest owner duration preference supersedes the historical 8–12 minute target:
+the trending master follows complete content, without padding to eight minutes.
+batch.py checks finite measured duration >=30s for a series master; individual
+portrait parts and book dual-short editions retain 30–180s checks. The native-picture,
+claim, exact-PCM excerpt and direction-review requirements remain mandatory.
+
+
+### Commissioned Voynich documentary (2026-12-02)
+
+`scripts/trending/examples/voynich/` and `episodes/voynich.py` author a sourced
+scientific-mystery documentary with real public-domain manuscript scans and original
+explanatory diagrams, one narrator per language (VI Ngọc Linh, EN Emma). Six native
+editions exist locally under outputs/voynich: two content-led masters and four
+exact-PCM portrait excerpts. Final independent verify.py reruns production verification,
+full audio/video decoding, direction-frame hashes and delivery checks; 923 encoded
+direction samples were viewed. Read reports/2026-12-02-voynich-director-review.md
+for rejected iterations, remaining reading-speed warnings and limits. Sample review
+is not continuous listening or acoustic/artistic approval. captions.py rebalances
+wrapped sentence tails without changing words or deliberate short-sentence boundaries;
+three regression tests passed. No market-demand, schedule, commit or posting claim.
+
+
+### Commissioned Bermuda explainer and piano revision (2026-12-02)
+
+`scripts/trending/examples/bermuda/` and `episodes/bermuda.py` create six local native
+scientific-maritime editions under outputs/bermuda, one narrator per language, with
+exact-PCM portrait halves. Sources distinguish magnetic declination from malfunction,
+conditional methane experiments from case evidence, and rogue waves from a universal
+Bermuda cause. Original schematic maps/models are not measurements or reconstructions.
+The owner requested piano: episodes/bermuda_piano.py replaces the default score with
+an original cue-directed acoustic-piano arrangement using Alexander Holm's Salamander
+Grand Piano (CC BY 3.0; cached source hashes/credits). Apply AFTER picture renders,
+then regenerate delivery/review; ordinary video.py render restores its default score.
+Final independent verification passed all six, full decoding, source/audio/picture
+hashes and exact excerpts; 730 encoded direction samples were viewed. ZIP entry CRC
+and SHA256 passed. Read reports/2026-12-02-bermuda-director-review.md for actual rejected
+iterations and remaining reading-speed warnings (VI 64/57/54, EN 0/0/0). No continuous
+listening, acoustic/artistic approval, current-trend evidence, schedule or posting claim.
+
+
+### Owner final Vietnamese voice selection (2026-12-02)
+
+Future local VI narration uses ONLY Đức Trí, Ngọc Linh, Hải Đăng, Thanh Bình and
+Mai Anh (tiktok/voices.json allowlist). Books/stories prefer Đức Trí or Ngọc Linh;
+mystery decoding Đức Trí; science Hải Đăng; behavioral psychology Thanh Bình.
+Mai Anh is flexible; infer other topics within this pool, one narrator per video.
+voices.py and direct TTS enforce allowed names/aliases before synthesis; automatic
+character voice pools also filter policy. narrative is the book/story default.
+Historical approved audio is retained; no new production was requested with this
+selection. This supersedes older Adam/other-voice recommendations for future work;
+English Edge and local v3turbo engine choice are unchanged.
+
+### Reusable commissioned-video prompt (2026-12-02)
+
+`.github/prompts/create-reviewed-video.md` is the owner's copyable Vietnamese
+handoff prompt for an AI without conversation history. It covers request/idea,
+source verification, writer/screenwriter/director revisions, narration-to-picture
+mapping, topic voice policy, native editions, actual encoded review, scoped fixes,
+independent final verification and checked ZIP delivery. Its gates describe work
+to perform; the prompt itself is not evidence of a rendered or approved video.
+
+
+### Commissioned supercooling explainer (2026-12-02)
+
+`scripts/trending/examples/supercooling/` and `episodes/supercooling.py` author
+six native scientific editions under outputs/supercooling (VI Hải Đăng / EN Emma).
+Supercooling is distinguished from inverse Mpemba; the idealized ~6% mass estimate
+is not bottle data, and the ending explains the latent-heat limit. Original topic
+art and five-section piano preserve measured speech and exact PCM portrait halves.
+All six independently passed full audio/video decoding, source/picture/voice/review/
+delivery hashes, zero frozen/black and zero layout/contrast warnings. 894 final encoded
+samples were viewed; reading-speed warnings remain VI 96/69/76, EN 0/0/1. ZIP CRC and
+entry SHA256 passed. Read reports/2026-12-02-supercooling-director-review.md for rejected
+iterations, actual paths and limits. HF preflight can return ok/exit 0 with layout
+warnings: inspect structured findings before render. No continuous listening,
+artistic/perfect-quality, trend/retention, posting or schedule claim.
+
+### Commissioned Pharaoh documentary (2026-12-03) — OWNER REJECTED
+
+The owner subsequently rejected this v1 despite technical checks: repetitive scenes
+and generated speech repetition. Retain it as rejection evidence, not an approved
+example. Actual ASR found a Vietnamese clause repeated around 31–41s although the
+script contained it once. The new tool/revision work is documented below.
+
+`scripts/trending/examples/pharaoh/` and `episodes/pharaoh.py` author six native
+editions under outputs/pharaoh, VI Đức Trí / EN Emma, with preserved narration and
+exact-PCM portrait halves. BMJ's 44 recorded Westerners are not the whole excavation
+workforce: exposure/comparison pools are 25/19, known death dates 25/11; mean ages
+70/75 are not years since excavation. Non-significance does not prove equivalence.
+CDC establishes general Aspergillus risk, not a confirmed 1923 diagnosis or the
+millennia-long survival of implicated spores. All original art is schematic.
+`episodes/pharaoh_piano.py` applies five new piano sections after picture rendering;
+the checked Salamander sample ledger includes Fs2 for the low register. Final
+independent verification passed all six, full audio/video decoding, source/audio/
+picture/review/delivery hashes, zero frozen/black and zero layout/contrast/lint
+warnings. 724 encoded direction samples were viewed (723 unique frame hashes across
+the six editions). Two reading-time warnings remain in EN portrait part 2; all other
+editions have none. ZIP CRC and entry SHA256 passed. See the dated Pharaoh director
+report for rejected iterations, final paths and limits. Sample review is not
+continuous listening or acoustic/artistic approval; no trend/retention, posting,
+commit or schedule claim.
+
+### Owner rejected stock backgrounds; reusable scenic contract (2026-12-03)
+
+New trending work opts into summary.scene_contract=1 (master and every part), as
+required by daily/manual handoff prompts. scene_graph.py compiles original native
+background/action/foreground SVG geometry plus fixed readable overlays, with exact
+local narration_link, before/after states and source-layer hashes. stagecraft.py
+supplies optional scenic construction primitives and eleven starting spaces, plus
+authored floor_at/surface_at contact heights. Extend the geometry for each actual
+story; these are not universal topic templates. motion.py supports native wrist
+pivots; camera_path uses narrated viewports and SVG attribute interpolation, fixing
+a real reverse-seek origin shift with negative geometry bounds.
+
+editorial_audit compares actual background/action geometry without names/text/simple
+recolors; --compare-project compares isolated action geometry against explicit other
+topics and reports legacy flat drawings as uncomparable, never a novelty pass.
+review_audio.py checks real timestamped ASR for generated repeated phrases absent
+from the script; marked video.py render/verify requires current WAV/summary/transcript
+hashes and no flagged repeats. ASR is not word-accuracy, listening or prosody approval.
+Existing approved legacy contracts stay intact. Local trial/revision is authored in
+examples/pharaoh-revision and episodes/pharaoh_revision.py; the rejected v1 remains
+in outputs/pharaoh. No workflow activation, posting or automatic commit.
+
+Final v2 proof: all six local editions in outputs/pharaoh-v2 independently verified,
+81 unit/regression tests passed, browser pivot/support/negative-control/seek checks
+passed, and 616 final encoded direction samples were viewed. Three portrait editions
+retain 1/1/4 reading-time warnings; no final layout/contrast/lint warning or detected
+frozen/black interval. Two encoded revisions were rejected before final correction.
+ZIP entry CRC/SHA256 passed. See reports/2026-12-03-scene-tool-pharaoh-revision.md for
+actual checks, rejected frames, remaining simple/text-led illustration limits and
+the absence of continuous playback/listening or automatic artistic approval.
+
+### Commissioned Skyquakes explainer (2026-12-03)
+
+`scripts/trending/examples/skyquakes/` and `episodes/skyquakes.py` author six native
+editions under outputs/skyquakes: VI Hải Đăng / EN Emma masters and two exact-PCM
+portrait parts per language. Eight cached primary pages support source/propagation
+separation, inversion, sonic shocks, documented airbursts, ocean microbaroms and
+some shallow quakes; USGS access is deposited abstracts, not full-text reading.
+No universal cause or current market-demand claim. Waveforms/rays are schematic;
+the labelled opening rumble is original audible synthesis, not field infrasound.
+`skyquakes_piano.py` applies an original five-section Salamander piano arrangement
+AFTER ordinary render; reapply after re-render, then regenerate delivery/review.
+First encoded master was rejected for nine near-static intervals; subsequent native
+portrait review rejected floating shoreline/sensor positions. Both rejected exports
+and reasons remain under outputs/skyquakes/rejected. Final independent verify passed
+all six, full decoding, native sizes, direction/delivery and source/audio hashes;
+814 encoded direction samples were viewed. Reading-time warnings remain VI 68/53/47,
+EN 0/2/0; no final lint/layout/contrast warnings or detected frozen/black intervals.
+65 selected tests passed in the appropriate venv. ZIP CRC/SHA256 passed. Read
+reports/2026-12-03-skyquakes-director-review.md for sources, failed iterations, simple
+illustration/caption limits and absence of continuous playback/listening approval.
+No schedule change, posting or commit.
+
+
+### Owner: every improvement must update the tool (2026-12-04)
+
+Do not keep owner-requested fixes only in a commissioned episode. Update the
+applicable reusable helpers/gates, meaningful regressions for logic fixes and
+production instructions. Music-video Cairo tools are documented in
+scripts/musicvideo/README.md: characters.py supplies restrained curved figures,
+scene_camera includes supports, and shot_audit.py/studio.py compare actual
+pictures excluding lyrics in preflight and encoded review, bound to helper hashes.
+New Finding My Own Beat v7 uses these modules. Its new shot plan is specific to
+that song, not a generic topic template. v6 is rejected for repeated scenes;
+61 near-duplicate image pairs are not 61 distinct semantic issues. Historical
+audio/video remain intact. Actual render/review status belongs in its report;
+no schedule, posting, continuous-listening or automatic artistic-approval claim.
+
+### Owner palette rejection / Seed investigation (2026-12-04)
+
+Read tiktok/references/color-direction-2026-12-04.md. Owner's TikTok link resolves
+one @minhhai.property2 OCR explainer; 23 actual frames from that clip were viewed,
+not a channel-wide sample (profile listing inaccessible). Stage.write now supports
+opt-in stage.color_direction via color_direction.py: authored per-layer exact color
+maps, reason/continuity, protected semantic colors; no automatic palette cycling.
+Legacy without opt-in remains intact. Future criteria/handoff require narrative color
+scripts and real contrast review. Silent before/after study uses 24 native browser
+PNGs, six scenes in each ratio; rejected pale label/wave contrast was corrected.
+Three focused tests pass. No old MP4/voice/ZIP regenerated or new video claimed.
+Seed English support was verified from official research/evaluation and commercial
+Volcengine voice catalogue. No configured Seed service credentials or synthesis test;
+EN remains Edge. Original seed-tts-eval is evaluation, not local inference weights.
+Confirm service generation/endpoint/voice/account availability before integration.
+See reports/2026-12-04-color-direction.md; no commit or schedule change.
+Owner clarification: color variety must obey day/night and light continuity.
+color_direction.context declares physical/diagram, time, source and sky colors;
+unexplained bright night skies are rejected. Neutral diagrams do not change the
+exterior time. Five focused tests pass after the two light/time regressions.
+
+### Scene/object visual research before drawing (owner rule 2026-12-04)
+
+Commissioned-video prompt and trending criteria now require script → scene/object
+inventory → research actual appearance/structure/material/contact/action using viewed
+primary visual references → original geometry → native snapshot and encoded review.
+Keep scene-research.md/JSON with per-beat references, observed features, simplifications,
+uncertainty and concrete rejection/fix evidence. Bare URLs/labels/hash checks do not
+prove visual research or correctness. Blood Falls' first triangular scarlet fan was
+rejected for reading as a volcano/lava; compare real glacier-face/deposit geometry
+before replacement. This is an editorial requirement, not automatic semantic approval.
+
+
+### Commissioned time-perception explainer (2026-12-04)
+
+`scripts/trending/examples/time-compression/` and episodes/time_compression.py create
+six native VI/EN editions under outputs/time-compression (Thanh Bình/Emma, original
+reflective piano). Sources distinguish experienced passage, retrospective event
+duration and decade-passage judgments; the 120-person study did not support the
+shortcut that fewer autobiographical memories explains faster perceived decades.
+Actual final verification/package both exited 0; 810 final encoded direction samples
+were reviewed, with an archived label-occlusion/phone-ownership rejection and picture
+revision preserving narration. See reports/2026-12-04-time-compression-director-review.md
+for retained reading warnings and limitations: simplified character motion, no
+continuous listening/acoustic approval, supplementary visual references added late
+rather than falsely claimed as pre-drawing research. ZIP CRC/per-entry hashes passed.
+No schedule, posting, commit or audience-retention claim.
+
+### Gate chất lượng hình và phối màu — owner correction 2026-12-04
+
+Không bàn giao hoặc báo video hoàn thành khi chất lượng hình chưa đạt. Sau mỗi lần render phải mở hình từ MP4 thực và đánh giá lại: tách vật thể khỏi nền, tương phản màu/sáng tối, cỡ chữ ở kích thước xem thực, phân cấp điểm nhìn, màu vật liệu đúng nguồn, chuyển động và ý nghĩa khớp câu kể. Kiểm thêm bản thu nhỏ như trên điện thoại; chữ phụ hoặc màu nhạt không được làm mất cơ chế chính. Trạng thái đầu/giữa/cuối phải rõ; không kéo opacity thấp suốt câu khiến vật thể khó thấy. Không tăng bão hòa tùy tiện làm sai màu tự nhiên.
+
+Nếu còn khó nhìn, hình sai nghĩa hoặc chất lượng chưa đạt: ghi trạng thái nội bộ **rejected / đang sửa**, sửa và render lại rồi xem lại. Không lấy pass kỹ thuật, số ảnh đã xem, hash hay báo cáo làm thay thế chất lượng thị giác. Chỉ xuất gói bàn giao sau khi không còn lỗi hình đã nhận diện; báo cáo cuối phải nêu bằng chứng trước/sau và giới hạn thật. Nhận xét chất lượng của chủ dự án có ưu tiên hơn self-review trước đó.
+
+### Research phải quyết định hình dựng — owner rejection 2026-12-04
+
+Có file nguồn hoặc đã xem một figure chưa đủ. Trước khi tạo **mỗi vật thể quan trọng**, nghiên cứu riêng hình dáng ngoài, tỷ lệ, chất liệu/bề mặt, màu và ánh sáng thực, cấu tạo/quan hệ không gian và cơ chế cần minh họa. Ghi rõ nét nào trong tài nguyên tạo ra tương ứng với đặc điểm nào quan sát ở nguồn; mở đối chiếu ảnh nguồn và hình dựng cạnh nhau. Nếu chưa đủ căn cứ để tạo vật thể thì nghiên cứu thêm, không lấp bằng hình học sơ sài rồi thêm nhãn đúng.
+
+Đối với hiện tượng có thật, không được coi khối tam giác, tường trắng, nét ống gấp khúc hay các chấm màu là ngoại hình chân thực của địa điểm/vật thể. Sơ đồ có thể giản lược cơ chế nhưng không thay thế toàn bộ trải nghiệm thị giác và cảnh quan quan sát được. Nhãn “minh họa” không cứu được hình kém, sai đặc trưng hoặc không có sức hấp dẫn thị giác. Màu sinh động phải đến từ chất liệu, ánh sáng và phân lớp có chủ đích, không chỉ tăng saturation hoặc tô màu mạnh lên hình sai.
+
+Trước khi chạy toàn bộ sáu bản, dựng thử **một cảnh thực địa chủ đạo và một cảnh cơ chế khó nhất**, xem ở kích thước thật và kích thước điện thoại, đối chiếu nguồn. Bác thử nghiệm nếu địa điểm không nhận ra được, vật thể thiếu cấu tạo/chất liệu, bố cục giống slide sơ sài hoặc không truyền đạt điều đáng xem. Chỉ nhân rộng hướng thiết kế sau khi tự giải quyết các lỗi này. Không tự xóa trạng thái owner-rejected chỉ nhờ sửa palette, đủ số ảnh kiểm hoặc pass kỹ thuật. Bản bị chủ dự án bác phải được đánh dấu lịch sử, tách khỏi gói bàn giao hiện hành.
+
+Research correction after second visual rejection (2026-12-04): a real Blood Falls deposit may have cone/fan relief (2022 study introduction and Fig1). Earlier instructions against a cone mean **no volcanic/lava interpretation**, not flattening genuine terrain into a carpet. Preserve observed relief, fissures, irregular channels, crust, debris, scale and light. A source must determine those visible features before replacement object creation; do not keep the rejected geometry and only repaint it. Research evidence and rule updates are not a deliverable-quality video.
+
+### Stationary character replacement (owner correction, 2026-12-04)
+
+Owner rejected the profile rig's appearance even after mechanical knee/sole fixes.
+Standing people must look upright. For still scenes use a reviewed, properly licensed
+Internet illustration instead of deforming that rig. `licensed_people.py` supplies
+Open Peeps (Pablo Stanley, CC0), with original source/derivative hashes, mirror commit
+and credits under `scripts/trending/assets/people/open-peeps/`. Same head across
+standing/seated variants; separate authored seats/supports, aspect-preserving placement
+and explicit foot anchors. No walking or articulated acting is claimed for still art.
+Use causal hand/object inserts for narrated actions. The render/verify gate checks
+source and actual scene bindings; `review_licensed_people.cjs` checks browser floor
+bounds, uniform scale and a deliberately floating negative control. These do not
+approve aesthetics. `time_compression_v2.py` opts into the new art; new narration and
+accepted v1 remain separate. Final encoded status belongs in the dated revision report;
+source changes/browser checks alone are not proof of six completed replacement videos.
+
+Owner follow-up 2026-12-04: **every newly authored video containing characters must
+research/view suitable Internet character references before selecting/drawing them**,
+including books, fiction, explainers, still and animated people. The shared static
+Open Peeps library is installed above. Read scripts/trending/character-research.md;
+write per-project cached-source/license observations and cast decisions in
+character-research.json, then actual native-preview observations before render.
+New summaries/plans opt into character_research_version=1; historical approved audio
+is not resynthesized to add it. compose.py gates opted plans and licensed people;
+normal video.py render/verify gates opted summaries/receipts and licensed people.
+The gate validates evidence/hashes/declared decisions, not that an author read sources
+or artistic quality; unmarked legacy hand drawings are not automatically identified.
+Never drop a required marker/receipt to bypass the owner's research rule.
+
+Time-compression replacement completion (2026-12-04): six native editions now exist
+under outputs/time-compression-v2 with reviewed licensed static people and new
+phrase-directed narration (VI Thanh Bình, EN Emma). Independent verification/full
+decoding and 14-entry ZIP CRC/hashes passed; 1,146 encoded direction samples on 97
+boards were viewed. Eight rejected picture rounds remain separate. Read
+reports/2026-12-04-time-compression-rhythm-character-revision.md for actual changes,
+reading-speed warnings, small secondary annotation limits and evidence. Static art
+is not articulated acting; no continuous listening or retention result is claimed.
+
+
+### Blood Falls documentary remake after visual rejection (2026-12-04)
+
+New outputs/blood-falls-remake replaces the rejected illustrated delivery with credited
+CC BY 4.0 Sklute et al. 2022 field/TEM crops and original qualitative shaded sections;
+source scale bars/colors are retained. Per-object research precedes replacement art.
+Author: episodes/blood_falls_remake.py; shared scene_graph/compose now validate and
+hash-bind declared local raster assets with source/creator/license/adaptation metadata.
+Fifteen scene-graph/raster tests passed. Six native VI/EN editions preserve narration
+and piano, including four exact-PCM portrait excerpts. Actual final encoded review
+viewed 426 frames on 38 boards; two internal failed revisions remain archived.
+Independent verification/full decoding and ZIP CRC/entry hashes passed. Read
+reports/2026-12-04-blood-falls-remake.md for reading-speed warnings and limits.
+Original outputs/blood-falls remains rejected. Sample review does not establish
+continuous listening, owner artistic approval or audience results. No posting/commit.
+
+### Colored character availability (owner follow-up, 2026-12-07)
+
+`licensed_people.py` now supports six `*-color` standing/seated Open Peeps variants
+in assets/people/open-peeps-color, with independent manifest/source hashes. Neutral
+aliases adult-woman/adult-man/older-adult accept the suffix. Prefer a suitable color
+palette for future character videos; research sources first, maintain each cast's
+skin/hair/costume colors and review light/dark background separation in native and
+phone-size previews. Do not treat color as new articulated acting. The original
+monochrome catalogue, existing videos/audio and their receipts remain unchanged.
+See reports/2026-12-07-colored-characters.md for actual preview/test evidence;
+this change produces a library/preview, not a newly rendered production video.
+
+### Time compression color picture revision (2026-12-07)
+
+Owner subsequently requested applying the colored figures to the existing video.
+`episodes/time_compression_color.py` now produces six native editions locally under
+`outputs/time-compression-color`, preserving approved v2 narration, piano score/mix,
+summary and timeline byte-for-byte. Teal Linh, terracotta friend and muted-blue older
+adult replace the monochrome figures at their existing anchors; only person-bearing
+concept backgrounds are lightened for separation. An overly broad initial background
+change failed freeze detection and was rejected, then corrected without threshold
+overrides. Actual encoded review covered 1,146 samples on 97 viewed boards; independent
+verification/full decoding and the 14-entry ZIP CRC/SHA checks passed. See
+`reports/2026-12-07-time-compression-color.md` for paths, hashes, retained reading-speed
+warnings, small labels/shoe-level caption overlaps and static-pose limits. No continuous
+listening, new articulated acting, posting, schedule or commit claimed.
+
+
+### Commissioned magnetar documentary (2026-12-07)
+
+`scripts/trending/examples/magnetar/` and `episodes/magnetar.py` author an independent
+NASA-sourced science explainer, with licensed credited NASA/JPL-Caltech and Goddard
+artist concepts, a Blue Marble photographic composite and original causal diagrams.
+Six native VI Hải Đăng/EN Emma editions under outputs/magnetar passed independent
+verification; four portrait cuts preserve exact master PCM. Original four-section
+piano uses credited Salamander samples, including low C2/D-sharp2 notes. Actual final
+420 encoded direction samples across 38 boards were viewed; rejected label overlaps
+and native receiver stillness were repaired without changing detector thresholds.
+Read reports/2026-12-07-magnetar-director-review.md for rejected iterations, caption
+reading warnings, actual checks and scientific/artistic limits. Artist close-ups are
+not observations of a resolved surface; field curves and receivers are schematic,
+flare energy is estimated and universal FRB origins remain open. Checked six-video ZIP
+is local; no continuous listening, owner artistic approval, audience result, schedule,
+commit or posting is claimed.
+
+### Text-only captions and annotations (owner correction 2026-12-07)
+
+New video narration captions and explanatory annotations must not have filled
+background boxes or enclosing panels that obscure the picture. Use text with a
+restrained outline/shadow where useful; preserve bottom narration placement.
+caption_layout.py and trending compose.py implement the caption default. Episode
+annotation backgrounds must also be removed by their author. Recheck actual native
+and encoded typography because removing a panel can expose overlaps underneath.
+Historical approved media are not automatically regenerated.
+
+
+### Commissioned black-hole causal-boundary video (2026-12-08)
+
+scripts/trending/examples/black-hole/ and episodes/black_hole.py produce six native local VI/EN editions under outputs/black-hole. NASA GSFC/Jeremy Schnittman simulation is credited and distinguished from telescope data; original local PG-inspired cones restrict inward-future claims to classical nonrotating uncharged Schwarzschild geometry. All captions/source annotations are text only, without backplates; semantic diagram shading remains. Independent verification passed all six; 637 encoded direction samples on 57 boards were actually viewed. Reading warnings remain VI 30/21/24 and EN 0/1/1. Original four-section licensed-sample piano, exact-PCM portrait halves and preserved narration are checked. See reports/2026-12-07-black-hole-director-review.md for rejected iterations and limits. No continuous listening, audience approval, commit, posting or schedule change.
+
+### Optional fixed picture viewport (2026-12-08)
+Scene graphs may opt into `picture_viewport: [x,y,width,height]` (native pixels).
+The compiler clips the moving world inside a fixed parent while reading overlays stay
+outside; no filled background/border is added. Bounds are validated. The default path
+is unchanged. Authored camera inserts still require viewing for cropped objects and
+labels; a correct clip does not establish editorial quality. The lensing commission
+uses this to separate picture inspection from fixed text-only annotations/captions.
+See scripts/trending/README.md and the scene-graph regression tests. No old approved
+outputs or narration are regenerated by adding this optional capability.
+
+
+### Commissioned superfluid helium film-flow video (2026-12-08)
+
+scripts/trending/examples/superfluid/ and episodes/superfluid.py author six native VI/EN editions under outputs/superfluid, with Hải Đăng/Emma narration, original glass/dewar/film diagrams and cue-directed Salamander piano. Primary film-flow methods and public small reference thumbnails informed objects before drawing; no external pixels reused. All captions/annotations are text only; lower panel/rules were removed. Rejected tiny motion, an opaque liquid-level mask and resetting levels between cuts; later views now retain the drained level. Independent final verification passed all six;317 final encoded samples on29 boards were actually viewed. Remaining VI reading warnings35/24/24, EN0/0/0. See reports/2026-12-08-superfluid-director-review.md for sources, rejected iterations and limitations. Zero viscosity is component-specific; film thickness/color and particles are schematic, not imaged measurements. No continuous listening, artistic/audience approval, posting, schedule change or commit claim.
+
+
+### Superfluid soundtrack rejection and ambient revision (2026-12-08)
+
+Owner rejected piano as unsuitable for this episode. Current post-render soundtrack is scripts/trending/episodes/superfluid_ambient.py: original low-intensity additive pads and sparse soft glass-like accents, no external samples, drums or lead tune. Apply after ordinary render, which otherwise restores its own default score. The prior superfluid_piano.py and rejected-piano-owner ZIP are historical. Audio-only revision preserves original speech, encoded picture payload and every video packet timing/size/flag; explicit per-edition music-v2-lineage receipts transfer previously viewed picture evidence without claiming a new viewing. Updated independent verifier checks the ambient generator provenance, lineage and regenerated audio/delivery; new package path is outputs/superfluid/final-ambient-v2/. Scope is this commission; no universal piano ban or subjective listening approval is inferred.
+
+
+### Commissioned Rogue Planets heat/detection video (2026-12-08)
+
+scripts/trending/examples/rogue-planets/ and episodes/rogue_planets.py author six native VI/EN editions under outputs/rogue-planets with Hải Đăng/Emma and preserved exact-PCM portrait halves. Cached primary ESO, Stevenson1999 publisher abstract and Mróz2020 paper distinguish formation routes, conditional thick hydrogen, unresolved IR, microlensing and possible wide hosts. Original artist exteriors and rocky/thermal/detection diagrams are researched illustrations, not resolved rogue surfaces; no external pixels reused. Captions and annotations are text only. New rogue_planets_music.py provides four cue sections of original sparse additive ambient, applied after normal render. Actual encoded review rejected layout/material errors, subtle detection motion and small heat arrows exposed by portrait/longer English timing; fixes retain narration and thresholds. Independent final verification passed all six;298 planned encoded samples on27 boards were actually viewed. VI reading warnings34/23/26 remain, EN0/0/0. ZIP CRC and every entry SHA256 checked. See reports/2026-12-08-rogue-planets-director-review.md for sources, revisions and limits. No continuous playback/listening, acoustic/artistic approval, audience result, posting, schedule or commit claim.
+
+
+### Full portrait editions and bespoke music (owner correction 2026-12-09)
+
+For newly commissioned videos, create-reviewed-video.md now defaults to FOUR outputs:
+VI/EN, each one full 1920×1080 landscape and one full native 1080×1920 portrait.
+Do not split portrait into parts unless explicitly requested. Both aspects of each
+language retain the complete identical narration PCM/timeline, with native staging.
+Duration follows content; the historical 30–180s short-part limit does not apply to
+these full portrait editions. This supersedes older default six-edition/split rules;
+historical productions and explicit short-part workflows remain historical/opt-in.
+Each new episode must also create its own original background music, chosen for the
+actual topic, emotional progression and edit rhythm, with cue/quiet-section planning.
+Do not reuse an earlier episode score or default universally to piano/ambient.
+Aspect/language alternatives of the same episode may share its new musical material,
+arranged against their measured timelines. Review suitability as well as technical
+levels; when listening is unavailable, disclose that and provide actual listening
+previews without claiming acoustic/artistic approval. Full details in the prompt.
+
+
+### Commissioned Derinkuyu documentary (2026-12-09)
+
+`scripts/trending/examples/derinkuyu/` and `episodes/derinkuyu.py` produce four full
+VI/EN native editions under `outputs/derinkuyu/final/`, following the current prompt,
+not portrait excerpts. Đức Trí/Emma; same whole narration PCM/timeline across each
+language’s ratios. Ministry source describes eight levels; popular18/20000 and1963
+wall anecdote are distinguished from verified primary-source claims. Modern field
+photographs by astique (actual Flickr CC BY-SA2.0 pages checked) supplement original
+functional diagrams; final audiovisual adaptations are CC BY-SA4.0 with credits.
+The generic vault, low-change export and overcropped/mistimed door-photo variants
+were rejected; final266 encoded samples on24 boards were actually viewed. Full
+decode/delivery/direction/browser/source/audio integrity and ZIP CRC/entry hashes
+passed. See reports/2026-12-09-derinkuyu-director-review.md for evidence and limits:
+phrase timings estimated, no continuous listening/playback or audience approval.
+`derinkuyu_music.py` authors a new damped-pluck/wood-like56bpm cue; listening previews
+provided, no acoustic approval claimed. A validated credited local raster image now
+counts as scene geometry without adding dummy shapes; five raster regression tests
+passed, source/creator/license/adaptation/hash requirements remain intact. No schedule,
+posting or commit change.
+### Owner TikTok reference / original paper-ink tool (2026-12-09)
+
+Owner requested colors and visual grammar of @tm.l.hc.aiducatio (Tâm lý học
+Aiducation). Read tiktok/references/aiducation-study-2026-12-09.md: official creator
+embed supplied 11 IDs; three matching MP4s were sampled into 89 viewed frames,
+plus six covers. This is visual research, not current-demand/retention evidence,
+continuous playback, listening, factual endorsement or knowledge of their tools.
+For appropriate NEW psychology/story illustrations, prefer original warm-paper/
+black-ink composition, sparse meaningful coral/yellow, simple colored-shirt people
+and narration-led progressive reveals. This supersedes a blanket shaded-cutout
+preference, not physical day/night/material accuracy or mandatory production gates.
+whiteboard.py exports native scene_graph layers and motion; its stroke method
+uses real normalized SVG path reveals, and plan.captions.theme=paper-ink provides
+dark text-only bottom narration. Patrick Hand is an explicitly chosen OFL font
+with bundled source/license/hashes, not identified as the channel's exact font.
+Static rest/open/point people have short/bob hair and neutral/concerned/warm faces;
+no automatic acting/walking or simulated drawing hand is claimed. Author new
+geometry/actions per script; do not treat a repeated paper canvas as diverse scenes.
+The paper-ink example is a 24s silent fictional style fixture in two native ratios,
+not new production narration or a finished psychology episode. Keep approved
+outputs/audio, voice policy, schedules and unrelated work intact. Tests/actual
+export review and limitations are recorded in the dated director report.
+
+### Commissioned kilonova explainer (2026-12-09)
+
+`scripts/trending/examples/kilonova/` and `episodes/kilonova.py` author four complete
+native VI/EN × landscape/portrait editions under outputs/kilonova/final/ (115.133s VI,
+131.333s EN), using Hải Đăng / Emma. Original scientific diagrams separate capture,
+beta-minus and radioactive heating; NASA artist artwork and actual ESO spectral/
+Orion imagery retain credits and evidence limits. `kilonova_music.py` writes a new
+cue-directed harmonic/metallic score, applied AFTER rendering; default render would
+replace it. All captions/annotations are text only. Independent verify.py passed
+full decoding, delivery, source/audio/picture hashes and 368 actually viewed encoded
+samples on 32 boards. Final detection found no black/frozen intervals. The checked ZIP
+contains four MP4s and real voice/music/mix listening previews. See
+reports/2026-12-09-kilonova-director-review.md for rejected encoded iterations and
+remaining VI reading warnings (27 wide/54 portrait; EN zero), estimated caption timing
+and no direct listening/continuous playback/artistic-approval claim. The shared raster
+guard rejects opaque all-near-black extracted images; six focused tests passed, not
+semantic approval. No schedule, posting or commit changes.
+
 ### Space-science voice rule (owner 2026-12-14)
 
 Every cosmos / space-science / astrophysics topic (black holes, spacetime, stars, planets, gravity, missions)
 uses ONLY Đức Trí or Thanh Bình, preferring Đức Trí; Thanh Bình when the script needs a lighter Bắc voice or
-a shorter running time (Đức Trí reads about 45% slower, so the same text runs much longer). Encoded as
-`tiktok/voices.json` profile `cosmic` (keyword auto-selection; `voice_profile: "cosmic"` forces it) and
-checked in `scripts/books/tests/test_voices.py`. This supersedes the older science→Hải Đăng mapping for
-space topics; non-space science may still use Hải Đăng. Frame-dragging demo samples compared Hải Đăng 29.3s,
-Thanh Bình 29.8s, Đức Trí 43.5s on the same text; no acoustic approval is claimed.
+a shorter running time (Đức Trí reads about 45% slower). Encoded as `tiktok/voices.json` profile `cosmic`
+(keyword auto-selection; `voice_profile: "cosmic"` forces it) and tested in `scripts/books/tests/test_voices.py`.
+This supersedes the older science->Hải Đăng mapping for space topics; non-space science may still use Hải Đăng.
+Frame-dragging demo samples on the same text: Hải Đăng 29.3s, Thanh Bình 29.8s, Đức Trí 43.5s; no acoustic approval claimed.

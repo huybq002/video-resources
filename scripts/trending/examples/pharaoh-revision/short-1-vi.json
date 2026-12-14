@@ -1,0 +1,90 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-revision-2026-12-03",
+  "language": "vi",
+  "title": "Ai đã đếm những người sống sót?",
+  "caption": "Minh họa gốc và giọng AI; nguồn và giới hạn khoa học trong mô tả.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Đức Trí",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Count the living and test a clinical explanation against case evidence.",
+    "resolution": "No significant association in a limited historical cohort; real fungal hazards do not establish the historical cause.",
+    "voice_direction": "One restrained storyteller. Short spoken sentences; no character dialogue or repeated recap."
+  },
+  "beats": [
+    {
+      "narration": "Lời nguyền Pharaoh có thật?",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Tháng mười một năm một nghìn chín trăm hai mươi hai, đoàn của Howard Carter phát hiện lăng Tutankhamun tại Ai Cập.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Cánh cửa hé mở, ánh đèn rọi vào bóng tối; một khám phá khảo cổ sắp biến thành câu chuyện gieo sợ hãi.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Vài tháng sau, nhà tài trợ Carnarvon qua đời; cái chết của ông nhanh chóng bị gắn với việc mở mộ.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Trên mặt báo, hai sự kiện được nối thành lời nguyền: bước vào nơi an nghỉ của nhà vua, rồi phải trả giá.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Nhưng bệnh sử được thuật lại trong nghiên cứu BMJ bắt đầu từ nhiễm trùng ở vết muỗi đốt.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Sau đó là nhiễm trùng huyết và viêm phổi; những ghi chép ấy không xác nhận ông mắc bệnh do nấm cổ đại.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Muốn kiểm tra lời nguyền, cần mở rộng danh sách: ngoài người chết, những người còn lại đã sống bao lâu?",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Năm hai nghìn không trăm linh hai, Mark Nelson tìm được hồ sơ của bốn mươi bốn người phương Tây trong các ghi chép liên quan.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Hai mươi lăm người được xếp là có khả năng phơi nhiễm; mười chín người thuộc nhóm so sánh.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Ở những người có ngày mất, tuổi mất trung bình là khoảng bảy mươi trong nhóm phơi nhiễm và bảy mươi lăm trong nhóm so sánh.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Tuy nhiên, nhóm so sánh thiếu tám ngày mất; nghiên cứu cũng không bao gồm toàn bộ lực lượng khai quật, đặc biệt nhiều người Ai Cập.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Phân tích không phát hiện liên hệ có ý nghĩa thống kê giữa phơi nhiễm và sống còn; mẫu nhỏ không cho phép kết luận hai nhóm hoàn toàn giống nhau.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Chỉ giữ lại các cái chết rồi bỏ người sống khỏi câu chuyện, một danh sách bình thường cũng có thể trở nên đáng sợ.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Đó là điểm yếu của lời nguyền: một cái chết xảy ra sau khi mở mộ chưa chứng minh nó xảy ra vì mở mộ.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Dữ liệu lịch sử này không ủng hộ lời nguyền gây chết sớm; còn nguy cơ thật trong không khí thì sao?",
+      "pause_after_ms": 230
+    }
+  ],
+  "scene_contract": 1
+}

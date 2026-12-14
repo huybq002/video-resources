@@ -13,8 +13,8 @@
   "video_format": "youtube",
   "visual_style": "layered-cutout-explainer-v1",
   "scene_contract": 1,
-  "voice": "Hải Đăng",
-  "voice_profile": "science",
+  "voice": "Đức Trí",
+  "voice_profile": "cosmic",
   "retention": {
     "version": 1,
     "tail_ms": 1200,

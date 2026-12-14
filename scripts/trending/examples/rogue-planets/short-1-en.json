@@ -1,0 +1,52 @@
+{
+  "genre": "explainer",
+  "content_id": "rogue-planets-2026-12-08",
+  "language": "en",
+  "title": "No sun, yet still warm inside?",
+  "caption": "AI narration; original illustrations and simplified models, not real planetary footage.",
+  "sources": [
+    "https://www.eso.org/public/news/eso2120/",
+    "https://www.eso.org/public/archives/releases/sciencepapers/eso2120/eso2120a_en.pdf",
+    "https://www.nature.com/articles/21811",
+    "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+    "https://arxiv.org/abs/2009.12377"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Finite internal heat and conditional atmospheric insulation explain a warm interior without a host star.",
+    "resolution": "Internal heat can persist; atmospheric insulation is conditional and only slows losses. Detection does not image a surface, ocean or life.",
+    "voice_direction": "One curious narrator; wonder at darkness, clarity through energy budget, cautious evidence, calm finite-heat ending."
+  },
+  "beats": [
+    {
+      "narration": "Imagine a planet drifting without a host star. No sunrise, no sunlight to warm its surface. Why might its interior still be hot?",
+      "pause_after_ms": 360
+    },
+    {
+      "narration": "A gravitational encounter can eject a planet from its system. But not every wanderer was thrown out. Some may form directly from collapsing gas clouds.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Without a host star does not mean without stars in the sky. Distant stars remain, but they do not provide the strong heating of a nearby sun.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Internal heat is a reserve left from formation. In a rocky planet, radioactive decay can add more. Losing sunlight does not empty that thermal reserve instantly.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "If a planet retains a sufficiently thick hydrogen atmosphere, it can lose heat more slowly. The gas absorbs infrared radiation, restricting heat escape. It does not create energy.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Darkness outside need not mean a frozen interior. Yet a thick atmosphere is not universal, and a warm interior does not guarantee a warm surface.",
+      "pause_after_ms": 360
+    }
+  ]
+}

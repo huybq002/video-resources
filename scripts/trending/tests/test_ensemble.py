@@ -47,6 +47,26 @@ class EnsembleTests(unittest.TestCase):
         self.assertIn('fill="#fff4df"',drawing(cup,'#486777'))
         for at in (.4,.55,.72,1):self.assertEqual(geometry(cup,at)['pose']['right'],[175,-235])
         self.assertNotEqual(geometry(listener,.4)['pose']['right'],geometry(listener,.72)['pose']['right'])
+    def test_editorial_audit_catches_ensemble_reuse_after_actor_and_intent_renaming(self):
+        from editorial_audit import audit
+        shots=[]
+        for i in range(4):
+            actors=self.actors()
+            for a in actors:
+                a['id']+='-'+str(i)
+                for key in a['performance']['keys']:key['intent']='Renamed editorial direction '+str(i)
+            shots.append({'id':'new-'+str(i),'set':'cafe','framing':'medium','svg_asset':'different-'+str(i)+'.svg','ensemble':actors,'new_information':'Claimed novelty'})
+        report=audit({'shots':shots})
+        self.assertTrue(any('same authored performance' in finding for finding in report['findings']))
+        self.assertEqual(report['articulated_shot_count'],4)
+        self.assertEqual(report['articulated_actor_count'],8)
+    def test_second_performance_cannot_animate_the_ensemble_again(self):
+        from test_compose import fixture
+        from compose import compile_shots
+        summary,timing,plan=fixture();shot=plan['editions']['youtube'][0][0]
+        plan['cast']=CAST;shot.update(ensemble=self.actors(),performance=actor('nhi',15,mode='self'),svg_asset='native.svg')
+        shot['camera']['view']='profile'
+        with self.assertRaisesRegex(ValueError,'without a second performance'):compile_shots(summary,timing,plan)
     def test_empty_ensemble_cannot_bypass_direction_preflight(self):
         from test_compose import fixture
         from compose import compile_shots
@@ -68,5 +88,19 @@ class EnsembleTests(unittest.TestCase):
         labels=[s['label'] for s in samples]
         self.assertTrue(any('actor nhi Own the feeling' in s for s in labels))
         self.assertIn('meeting actor an pinned right',labels)
+
+    def test_costume_details_stay_inside_the_unique_animated_torso(self):
+        for outfit in ('cardigan','collared-shirt'):
+            svg=drawing(actor('nhi',15,mode='self'),'#bd6b62',{'outfit':outfit})
+            tree=ET.fromstring('<svg>'+svg+'</svg>')
+            torso=[e for e in tree.iter() if e.get('class')=='rig-torso']
+            self.assertEqual(len(torso),1)
+            self.assertTrue(any(e.tag=='g' for e in torso[0]))
+            for side in ('left','right'):
+                arm=next(e for e in tree.iter() if e.get('class')=='rig-arm-'+side)
+                self.assertEqual(arm.get('stroke'),'#bd6b62')
+            self.assertTrue(any(e.get('class')=='rig-hand-right' for e in tree.iter()))
+        with self.assertRaisesRegex(ValueError,'outfit'):
+            drawing(actor('nhi',15),'#bd6b62',{'outfit':'invented'})
 
 if __name__=='__main__':unittest.main()

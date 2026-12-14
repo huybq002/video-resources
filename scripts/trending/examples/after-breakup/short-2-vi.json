@@ -21,7 +21,7 @@
   },
   "beats": [
     {
-      "narration": "Quay lại, hay lặp lại?",
+      "narration": "Vậy đây sẽ là một lần quay lại, hay chỉ là bắt đầu lại chính vòng lặp cũ? Câu hỏi ấy đi cùng họ đến chiếc bàn quen.",
       "pause_after_ms": 180,
       "stage": "hook",
       "shot": {
@@ -31,7 +31,7 @@
       }
     },
     {
-      "narration": "Trong cuộc hẹn sau chia tay, Nhi và An ngồi xuống. Giữa họ là chiếc khăn chưa được trả.",
+      "narration": "Chiếc khăn nằm giữa hai người. Không ai vội chạm vào. Nhi từng nghĩ gặp lại sẽ khiến khoảng cách biến mất. Hóa ra, họ vẫn phải học cách ngồi cùng khoảng cách ấy.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -41,7 +41,7 @@
       }
     },
     {
-      "narration": "Nhi nói: Em đã từng im lặng, rồi mong anh tự hiểu. Em không muốn gọi điều đó là duyên nữa.",
+      "narration": "Nhi thừa nhận trước đây cô thường im lặng, rồi chờ An tự hiểu. Cô nhìn xuống một lúc mới ngẩng lại. Lần này, cô không muốn gọi sự im lặng ấy là duyên.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -51,7 +51,7 @@
       }
     },
     {
-      "narration": "An không vội nắm tay cô. Anh đặt cốc xuống: Nếu gặp chuyện cũ, lần này mình sẽ làm gì khác?",
+      "narration": "An đặt cốc xuống. Anh chưa nói đến chuyện quay lại. Anh muốn biết, nếu một ngày vấn đề cũ trở về, lần này hai người sẽ làm gì khác.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -61,7 +61,7 @@
       }
     },
     {
-      "narration": "Họ nhắc lại điều từng chia cắt mình: một người né tránh, người kia hỏi dồn, rồi cả hai đóng cửa.",
+      "narration": "Họ nhớ lại cánh cửa đã khép. Một người càng sợ mất nhau càng hỏi dồn. Người kia càng bị hỏi càng tránh đi. Cuối cùng, cả hai đều đứng ngoài điều người kia thật sự cần.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -71,7 +71,7 @@
       }
     },
     {
-      "narration": "Một nghiên cứu khác ghi nhận mối liên hệ giữa việc chia tay rồi tái hợp nhiều lần và sự căng thẳng tâm lý.",
+      "narration": "Một nghiên cứu ghi nhận mối liên hệ giữa những lần chia tay rồi tái hợp và căng thẳng tâm lý. Đó là một liên hệ được quan sát, không phải bằng chứng về nguyên nhân.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -81,7 +81,7 @@
       }
     },
     {
-      "narration": "Đó là mối liên hệ trong dữ liệu, không phải lời tiên đoán rằng mọi cuộc tái hợp đều thất bại.",
+      "narration": "Và càng không phải lời tiên đoán về mọi cặp đôi. Nhi và An không thể lấy một kết quả nghiên cứu làm câu trả lời sẵn. Họ vẫn phải nhìn vào cách mình đối xử với nhau.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -91,7 +91,7 @@
       }
     },
     {
-      "narration": "Nhi xin một khoảng dừng để suy nghĩ, rồi chủ động nói tiếp. An chờ cô nói hết, thay vì đoán hộ.",
+      "narration": "Giữa cuộc nói chuyện, Nhi xin một khoảng dừng. Cô nhìn xuống, rồi chủ động nhìn lại An. Anh chờ cô nói tiếp. Một việc rất nhỏ, nhưng khác với ngày cánh cửa còn khép.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -101,7 +101,7 @@
       }
     },
     {
-      "narration": "Vài tuần sau, họ vẫn gặp nhau. Không ai lấy một buổi chiều dịu dàng để xóa những điều chưa giải quyết.",
+      "narration": "Vài tuần sau, họ vẫn gặp nhau. Không ai lấy một buổi chiều dịu dàng để xóa những lần làm nhau tổn thương. Điều họ nhìn vào là những thay đổi còn ở lại qua nhiều cuộc gặp.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -111,7 +111,7 @@
       }
     },
     {
-      "narration": "Nhi trả lại chiếc khăn. Cô không cần giữ một món đồ để giữ người kia ở lại.",
+      "narration": "Rồi Nhi trả chiếc khăn. Cô không còn cần giữ một món đồ để níu một người. Trả lại không có nghĩa là hết yêu. Chỉ là chiếc khăn không phải giữ hộ cô câu trả lời nữa.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -121,7 +121,7 @@
       }
     },
     {
-      "narration": "Hai người chưa hứa một cái kết. Họ chọn tìm hiểu lại, và vẫn để nhau quyền nói không.",
+      "narration": "Họ chọn tiếp tục tìm hiểu nhau, chậm hơn. Cả hai vẫn có quyền đổi ý. Lần này, một lời đồng ý không biến thành món nợ buộc người kia phải ở lại.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -131,7 +131,7 @@
       }
     },
     {
-      "narration": "Nếu gọi đó là còn duyên, thì duyên mở ra một cơ hội gặp lại.",
+      "narration": "Nếu gọi đó là còn duyên, thì duyên đã cho họ một mái hiên để gặp lại. Nhưng đứng gần nhau dưới mưa vẫn chưa trả lời được họ sẽ sống cùng nhau ra sao.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -141,7 +141,7 @@
       }
     },
     {
-      "narration": "Còn có ở lại bên nhau hay không, phụ thuộc vào lựa chọn của cả hai và cách họ đối xử với nhau từ đây.",
+      "narration": "Có quay lại hay không, họ chưa thể biết hết. Nhưng lần này, Nhi không phải im lặng để thử xem An có hiểu. Và An không phải đoán. Câu chuyện còn mở, còn cách họ bắt đầu đã khác.",
       "pause_after_ms": 180,
       "stage": "closing",
       "shot": {
@@ -150,5 +150,8 @@
         "emotion": "reflective"
       }
     }
-  ]
+  ],
+  "voice": "Ngọc Linh",
+  "narration_mode": "single-third-person-storyteller",
+  "editorial_revision": "narrator-emotional-arc-v4"
 }

@@ -1,0 +1,68 @@
+{
+  "genre": "explainer",
+  "content_id": "gravitational-lensing-2026-12-08",
+  "language": "en",
+  "title": "Why does one galaxy become an arc?",
+  "caption": "Sourced science explainer; AI narration; credited observations and original qualitative diagrams.",
+  "sources": [
+    "https://science.nasa.gov/universe/how-gravity-warps-light/",
+    "https://esahubble.org/wordbank/gravitational-lensing/",
+    "https://esawebb.org/images/weic2209a/",
+    "https://esahubble.org/images/potw2050a/",
+    "https://esahubble.org/news/heic1525/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve apparent arcs and multiple images, then reveal their use and measurement limits.",
+    "resolution": "Foreground mass curves the paths of background light; image geometry depends on alignment and mass distribution. Magnification and distortions expose distant sources and constrain inferred mass, without glass or physical galaxy copies.",
+    "voice_direction": "One curious lucid narrator; questions breathe, mechanisms clear, resolved closing. Wording and measured PCM pauses, no unsupported emotion tags."
+  },
+  "beats": [
+    {
+      "narration": "This bright arc is not a crescent-shaped galaxy. Why does light from a distant galaxy appear stretched around a foreground galaxy cluster?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Separate the image into three layers: a distant source galaxy, a massive cluster along the way, and our telescope on the near side.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "In general relativity, mass curves spacetime. Light passing through that region follows a path bent relative to a straight path imagined without the cluster.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Light does not need to pass through a glass surface. The gravity of the whole cluster, including its dark matter, produces the lensing effect.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Light from the same galaxy can reach a telescope along different paths. These drawn paths are only a schematic explanation of the geometry.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "The telescope records the directions from which light arrives. Tracing those directions backward as straight lines gives different apparent positions in the sky.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "One source can therefore appear more than once. Its images may stretch, reverse orientation or distort; no physical copies of the galaxy are being created.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Near alignment of source, lens and observer can produce an Einstein ring. A nearly circular ring also requires a suitably symmetric mass distribution.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Away from alignment, a ring can become arcs or separate images. Their shapes also depend on the complicated distribution of foreground mass.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "That explains the bright arcs: the source galaxy remains behind the cluster. What changes is the route its light takes, and the image that route produces.",
+      "pause_after_ms": 380
+    }
+  ]
+}

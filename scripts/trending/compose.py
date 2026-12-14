@@ -145,6 +145,12 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         raise ValueError('Trending composer accepts storytelling/explainer only')
     timing=json.loads((project/'timeline.json').read_text())
     plan=json.loads(plan_path.read_text())
+    if plan.get('character_research_version') == 1 or any(
+        shot.get('licensed_people') for beats in plan.get('editions',{}).values()
+        for beat in beats for shot in beat
+    ):
+        from character_research import verify as verify_character_research
+        verify_character_research(project)
     if not (project/'voiceover.wav').is_file():
         raise ValueError('Prepare real narration first; this composer never fabricates audio')
     if json.loads((project/'summary.json').read_text()) != summary:
@@ -172,12 +178,25 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         sid=f's{i}';a=shot['startMs']/1000;b=shot['endMs']/1000;length=b-a
         phases=shot['acting'].get('phases') if shot['framing'] not in ('insert','diagram') else None
         phases=phases or [{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
-        if shot.get('performance') or shot.get('ensemble'):
+        if shot.get('performance') or shot.get('ensemble') or shot.get('scene_graph'):
             phases=[{'at':0,'pose':shot['pose'],'emotion':shot['emotion']}]
         performances=[];phase_svgs=[]
+        if shot.get("scene_graph"):
+            from scene_graph import materialize
+            graph_svg,layer_records=materialize(shot["scene_graph"],plan_path.parent,w,h,sid)
+            if 'data-person=' in graph_svg:
+                from character_research import verify as verify_character_research
+                verify_character_research(project)
+            shot["scene_layers"]=layer_records
+            for item in layer_records:
+                manifest.append({"file":item["file"],"sha256":item["sha256"],"provenance":item["provenance"]})
+                for raster in item.get('raster_assets',[]):
+                    manifest.append({k:raster[k] for k in ('file','sha256','provenance')})
         for j,phase in enumerate(phases):
             pid=f'{sid}-p{j}';pose_shot={**shot,'pose':phase['pose'],'emotion':phase['emotion'],'gaze':phase.get('gaze','forward')}
-            if shot.get('svg_asset'):
+            if shot.get('scene_graph'):
+                svg=graph_svg.replace('</svg>',light_overlay(shot,w,h,pid)+'</svg>')
+            elif shot.get('svg_asset'):
                 svg=native_svg(phase.get('svg_asset',shot['svg_asset']),shot.get('provenance'))
                 if '</svg>' not in svg:raise ValueError('Native SVG resource needs a closed root')
                 before,after=svg.rsplit('</svg>',1)
@@ -187,7 +206,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
             asset=f'shot-{i+1:03d}-phase-{j+1}.svg';(assets/asset).write_text(svg)
             phase_svgs.append(svg)
             manifest.append({'file':'assets/'+asset,'sha256':hashlib.sha256(svg.encode()).hexdigest(),
-                             'provenance':shot.get('provenance','Original Python/SVG drawing: scripts/trending/visuals.py')})
+                             'provenance':shot.get('provenance','Original authored scene-graph geometry; see hashed source layers.' if shot.get('scene_graph') else 'Original Python/SVG drawing: scripts/trending/visuals.py')})
             performances.append(f'<div class="performance" id="{pid}"><div class="camera">{svg}</div></div>')
             t=a+length*phase['at'];end=a+length*phases[j+1]['at'] if j+1<len(phases) else b
             anim.append(f'tl.set("#{pid}",{{opacity:1}},{t});')
@@ -201,7 +220,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
                     if not any(target in c.split() for c in re.findall(r'class=[\"\']([^\"\']*)[\"\']',svg)):
                         raise ValueError('Performance SVG missing required articulated target '+target)
                 anim.extend(compile_animation(shot['performance'],f'#{pid}',a,length))
-            elif not shot.get('svg_asset') and shot['framing'] not in ('insert','diagram'):
+            elif not shot.get('svg_asset') and not shot.get('scene_graph') and shot['framing'] not in ('insert','diagram'):
                 segment=end-t
                 # Pose, face and held prop change together; the prop remains on its hand socket.
                 anim.append(f'tl.fromTo("#{pid} .head",{{rotation:-2,transformOrigin:"50% 80%"}},{{rotation:0,duration:{min(.3,segment*.2)},ease:"sine.out"}},{t});')
@@ -209,6 +228,9 @@ def compose(summary_path, project, plan_path, gsap_path=None):
                     anim.append(f'tl.fromTo("#{pid} .eyes",{{scaleY:1,transformOrigin:"50% 50%"}},{{scaleY:.05,duration:.1,repeat:1,yoyo:true}},{t+segment*.55});')
                 if phase['pose']!='rest':
                     anim.append(f'tl.fromTo("#{pid} .arm-right",{{rotation:6,transformOrigin:"0% 0%"}},{{rotation:0,duration:{min(.25,segment*.2)},ease:"sine.out"}},{t});')
+        if shot.get('scene_graph'):
+            from scene_graph import compile_camera
+            anim.extend(compile_camera(shot['scene_graph'],sid,a,length,w,h))
         anim.extend(compile_motion(shot.get('motion',[]),sid,a,length,phase_svgs))
         scenes.append(f'<section class="scene" id="{sid}" aria-label="{html.escape(shot["action"],quote=True)}">{"".join(performances)}</section>')
         incoming=shot.get('transition','cut');duration_ms=shot.get('transition_ms',0) if incoming!='cut' else 0
@@ -223,7 +245,7 @@ def compose(summary_path, project, plan_path, gsap_path=None):
         move=shot['camera'].get('move')
         if move:
             anim.append(f'tl.fromTo("#{sid} .camera",{{x:0,scale:1,transformOrigin:"50% 45%"}},{{x:{move.get("x",0)*w},scale:{move.get("push",1)},duration:{length},ease:"sine.inOut"}},{a});')
-        if not shot.get('svg_asset') and shot['framing'] in ('insert','diagram'):
+        if not shot.get('svg_asset') and not shot.get('scene_graph') and shot['framing'] in ('insert','diagram'):
             for n in range(3):
                 anim.append(f'tl.fromTo("#{sid} .n{n}",{{opacity:.25}},{{opacity:1,duration:{min(.35,length*.12)}}},{a+length*(.12+n*.20)});')
     # Global verbatim chunks span shot changes; no manually invented summary captions.
@@ -245,19 +267,22 @@ def compose(summary_path, project, plan_path, gsap_path=None):
     anim.append(f'tl.set("#s{len(edit["shots"])-1}",{{opacity:1}},{duration});')
     left,width=(280,1360) if fmt=='youtube' else (110,760)
     doc=f'''<!doctype html><html lang="{summary.get('language','vi')}"><head><meta charset="utf-8"><title>{html.escape(summary['title'])}</title>
-<script src="assets/gsap.min.js"></script><style>*{{box-sizing:border-box}}html,body{{margin:0;font-family:"DejaVu Sans",sans-serif}}#root{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}.scene{{position:absolute;inset:0;opacity:0}}.scene svg{{width:{w}px;height:{h}px}}.performance{{position:absolute;inset:0;opacity:0}}.camera{{position:absolute;inset:0}}.caption{{position:absolute;left:{left}px;width:{width}px;opacity:0;text-align:center;font-size:48px;line-height:1.3;font-weight:700;color:#fff7e4;background:#233746ed;padding:12px 18px;border-radius:14px}}</style></head><body>
+<script src="assets/gsap.min.js"></script><style>*{{box-sizing:border-box}}html,body{{margin:0;font-family:"DejaVu Sans",sans-serif}}#root{{position:relative;width:{w}px;height:{h}px;overflow:hidden}}.scene{{position:absolute;inset:0;opacity:0}}.scene svg{{width:{w}px;height:{h}px}}.performance{{position:absolute;inset:0;opacity:0}}.camera{{position:absolute;inset:0}}.caption{{position:absolute;left:{left}px;width:{width}px;opacity:0;text-align:center;font-size:48px;line-height:1.3;font-weight:700;color:#fff7e4;background:none;padding:12px 18px;border-radius:0;text-shadow:0 2px 4px #000,0 0 2px #000}}</style></head><body>
 <div id="root" data-composition-id="trending" data-start="0" data-width="{w}" data-height="{h}" data-duration="{duration}">{''.join(scenes)}<audio id="voice" src="voiceover.wav" data-start="0" data-duration="{duration}" data-track-index="0"></audio></div>
 <script>const tl=gsap.timeline({{paused:true}});{''.join(anim)}window.__timelines={{trending:tl}};</script></body></html>'''
     for stale in ('verified.json','delivery.json','retention-review.json'):(project/stale).unlink(missing_ok=True)
     doc=bottom_captions(doc,fmt)
+    if plan.get('captions',{}).get('theme') is not None:
+        from whiteboard import caption_css
+        doc=doc.replace('</head>','<style>'+caption_css(plan['captions']['theme'])+'</style></head>',1)
     if plan.get('captions',{}).get('phrase_layout'):
         # Short phrases do not need a full-width box. Explicit measured line breaks
         # still cap narration at two lines, with the owner's bottom placement.
-        override=f'<style>.caption{{left:50%;width:max-content;max-width:{width}px;transform:translateX(-50%);border-radius:7px;background:#172e34dc}}</style>'
+        override=f'<style>.caption{{left:50%;width:max-content;max-width:{width}px;transform:translateX(-50%);border-radius:0;background:none}}</style>'
         doc=doc.replace('</head>',override+'</head>',1)
     (project/'index.html').write_text(doc)
     (project/'shot-plan.json').write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n')
-    (project/'editorial-audit.json').write_text(json.dumps(audit(edit),ensure_ascii=False,indent=2)+'\n')
+    (project/'editorial-audit.json').write_text(json.dumps(audit(edit,project),ensure_ascii=False,indent=2)+'\n')
     for name,value in [('edit-plan.json',edit),('visual-bible.json',{'style_id':STYLE,'cast':cast,'sets':plan['direction']['sets'],'palettes':plan['direction']['palettes'],'script':plan['direction']['script'],'original_asset_manifest':manifest,'limitations':'Legacy actors use staged poses. Opt-in performance uses authored profile IK sampled at 30 Hz; no walk cycles, automatic story acting or phoneme alignment. Custom SVG performances remain independent.'}),('hyperframes.json',{'paths':{'assets':'assets','compositions':'compositions'}})]:
         (project/name).write_text(json.dumps(value,ensure_ascii=False,indent=2)+'\n')
     record(project,edit['direction'],['summary.json','timeline.json','voiceover.wav','index.html','shot-plan.json','edit-plan.json','visual-bible.json','assets/gsap.min.js']+[item['file'] for item in manifest])

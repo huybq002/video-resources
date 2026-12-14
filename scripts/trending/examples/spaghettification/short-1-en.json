@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "spaghettification-2026-12-07",
+  "language": "en",
+  "title": "Weightless · yet stretched",
+  "caption": "Sourced science explainer; original schematic models and credited artist impression; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/black-holes/",
+    "https://imagine.gsfc.nasa.gov/ask_astro/black_holes.html",
+    "https://www.eso.org/public/news/eso2018/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve weightless free fall versus tidal stretching, then compare mass at specified distances.",
+    "resolution": "Differential inward acceleration stretches radially and compresses transversely; binding, distance and black hole mass determine disruption, not a solid horizon.",
+    "voice_direction": "One clear curious narrator, explanatory rather than horror; pause at the reference-frame change."
+  },
+  "beats": [
+    {
+      "narration": "An object in free fall feels weightless. So why can a black hole still stretch it into something resembling a strand of spaghetti?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Imagine dropping a soft clump of matter with one end closer to the black hole. Both ends fall, but the nearer end accelerates more strongly.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "That difference separates the ends. In a frame falling with the clump’s center, the near end moves toward the hole while the far end lags behind.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "The sides also fall toward the same center. Their paths converge slightly, squeezing the clump sideways while stretching it along the radial direction.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Those are tidal effects. No invisible hand pulls backward from behind: every part is attracted toward the black hole, but not in exactly the same way.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "If the stress exceeds the forces holding matter together, it deforms and breaks apart. Spaghettification names this stretching and squeezing; it does not turn matter into actual pasta.",
+      "pause_after_ms": 350
+    }
+  ]
+}

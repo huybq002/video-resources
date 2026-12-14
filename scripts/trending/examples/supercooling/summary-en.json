@@ -1,0 +1,154 @@
+{
+  "genre": "explainer",
+  "content_id": "supercooling-nucleation-and-heat-2026-12-02",
+  "language": "en",
+  "title": "Supercooled Water: Did One Tap Really Freeze the Whole Bottle?",
+  "caption": "Original physics illustrations. Supercooling is not the inverse Mpemba effect. Cloudiness does not establish complete freezing. Calculated values are idealized, not experimental measurements. AI narration.",
+  "sources": [
+    "https://van.physics.illinois.edu/ask/listing/1618",
+    "https://van.physics.illinois.edu/ask/listing/307315",
+    "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+    "https://arxiv.org/abs/1609.05271"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain the apparent tap-triggered transformation and distinguish rapid crystal spread from complete solidification.",
+    "resolution": "Cold permits a metastable liquid, nucleation starts growth, latent heat warms the mixture; complete freezing requires further heat removal.",
+    "voice_direction": "One curious, clear science storyteller; natural pace, no character exchanges or sensational shouting."
+  },
+  "beats": [
+    {
+      "narration": "Why can a gentle tap turn liquid water icy?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Picture a bottle just taken from a freezer. Its water is clear and still flows. After a disturbance, branches of ice appear and spread through the bottle like a white cloud.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The tap is not magic. The first question is why water colder than zero degrees Celsius had remained liquid in the first place.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "This is supercooling: water remaining liquid below its equilibrium freezing temperature. Here we are considering nearly pure water at ordinary atmospheric pressure.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "This is not the inverse Mpemba effect. The Mpemba effect concerns an initially hotter system cooling faster under particular conditions. Its inverse concerns anomalous heating, rather than tapping a bottle to start crystallization.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Zero degrees is an equilibrium boundary, not a switch ordering every molecule into place. Below it, ice can be the more favorable state while the water temporarily remains trapped as a liquid.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "In a liquid, molecules keep moving and changing neighbors. Briefly ordered clusters can appear and disappear. Being cold does not mean a stable ice crystal has already formed.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Freezing needs an ice nucleus stable enough to keep growing. Nucleation is a barrier to getting started. A cluster that is too small can disappear before it becomes the beginning of a crystal.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Once that nucleus exists, nearby molecules can join an existing ice structure. Starting a row is harder than extending one already laid out. That is an analogy, rather than a literal picture of molecular bricks.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Small particles and some surfaces can help ice get started. A clean bottle with few suspended particles and fewer surface imperfections can make that first step harder, allowing supercooling to persist.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Pure water can still freeze. Nor is every dissolved substance a nucleating particle. Suspended particles, container surfaces, and dissolved substances do not all play the same role.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A disturbance can help initiate nucleation. The details depend on the container, its surfaces, and what is in the water. There is no rule that hitting harder will make every bottle freeze.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A clearer illustration is supercooled water contacting an existing ice crystal. This provides a direct starting point. The important change is the available nucleus, rather than cold somehow created by the tap.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "From that starting point, the crystal network can grow rapidly. Branches extend into liquid water, and existing ice offers a structure for further growth. Every molecule does not change state simultaneously.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The transformation therefore has two separate requirements: the water was already cold, and crystal growth has now started. A disturbance can trigger the second step. It does not replace the earlier cooling.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "That explains the tap: a supercooled liquid was ready to change phase once a suitable start became available. But a white front crossing the bottle does not prove that every drop has become solid ice.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Why does freezing make the remaining water warmer?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "In a supercooled bottle that has just crystallized, the cloudy region can contain ice crystals mixed with liquid. It may look completely frozen while actually being a slush of ice and water.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Freezing releases latent heat. Remember the direction: melting ice absorbs energy, while freezing water releases energy. Making ice does not manufacture more cold.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "During rapid crystallization, the released heat warms the remaining water. Supercooled water can therefore rise toward zero degrees Celsius while part of it is turning into ice.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Once the mixture approaches its equilibrium temperature, further freezing is limited unless heat can escape. Ice and liquid can coexist. A crystallization front can move quickly, but heat still needs a way out.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Consider an idealized calculation. Warming one kilogram of water from minus five to zero degrees requires about twenty-one kilojoules. Freezing an entire kilogram releases about three hundred and thirty-three kilojoules.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Freezing only about six percent of the mass can supply that warming energy. This estimate ignores the container and heat exchange with the surroundings. It is a model calculation, not a measurement of this illustrated bottle.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "For the remaining water to freeze, the surroundings must remove more heat. That is what continued cooling in a freezer can do. A second tap cannot perform that energy transfer.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "This also explains why bottles behave differently. Water that has not cooled below its freezing point is not supercooled. A bottle containing an effective nucleus may already start freezing inside the freezer.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A purified-water label is not a guarantee. Particles, container surfaces, cooling history, and degree of supercooling can differ. One freezer time or one successful tap is not a universal recipe.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Whiteness is not a measurement of the ice fraction. Crystals distributed through the bottle scatter light and make a broad region cloudy. Ice being present throughout does not mean that only ice remains throughout.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A crystal front crossing the bottle is not complete solidification. This is an illustration; the actual ice fraction requires measurement.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Now connect the three steps: the freezer cools water below equilibrium; a stable nucleus starts crystal growth; and the release of latent heat limits how far freezing can proceed without further cooling.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "So why can a liquid bottle turn cloudy after a tap? The cooling happened earlier, and the disturbance can open a route to crystallization. It does not erase energy or turn the whole bottle solid through impact alone.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The surprise comes from two questions we often confuse: is ice the favorable state, and has ice had a chance to get started? Temperature supplies part of the answer. Nucleation controls the beginning.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A tap can begin the icy transformation. For the bottle to become fully solid, heat must still leave. What looks like magic is nucleation, crystal growth, and conservation of energy working together.",
+      "pause_after_ms": 280
+    }
+  ]
+}

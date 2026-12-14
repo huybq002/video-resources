@@ -1,6 +1,6 @@
 """Authored articulated cutout performance; local feet coordinates, no inferred acting.
 
-IK is baked at 30 Hz into seekable GSAP attribute tweens. No callback or wall clock.
+IK is baked at 60 Hz (at least 240 intervals per cut) into seekable GSAP attribute tweens. No callback or wall clock.
 This is an opt-in drawing/animation engine, not a universal shot or story template.
 """
 import json
@@ -65,7 +65,9 @@ def geometry(spec,t):
     elbows={hand:ik(s,p[hand],96,90,spec.get('arm_bend',{}).get(hand,1 if hand=='right' else -1)) for hand,s in shoulders.items()}
     feet=spec.get('feet',{'left':[-32,-12],'right':[32,-12]} if spec['stance']=='standing' else {'left':[100,-12],'right':[155,-12]})
     hips={'left':(-22,hip[1]),'right':(22,hip[1])}
-    knees={hand:ik(hips[hand],feet[hand],130,130,-1 if spec['stance']=='seated' or hand=='right' else 1) for hand in hips}
+    # Both legs belong to a profile figure. Opposite knee bends made a standing
+    # person bow-legged; facing is mirrored by the containing actor, not by one knee.
+    knees={hand:ik(hips[hand],feet[hand],130,130,-1) for hand in hips}
     return {'pose':p,'hip':hip,'shoulders':shoulders,'elbows':elbows,'hips':hips,'knees':knees,'feet':feet,'head':body((0,-239))}
 
 
@@ -160,6 +162,7 @@ def drawing(spec,color,design=None):
     for k in ('skin','hair','trousers','shirt'):
         if k in design and not re.fullmatch('#[0-9a-fA-F]{6}',design[k]):raise ValueError('Performance design requires hex colors')
     if design.get('hair_style','wave') not in ('wave','cropped','curls','bob'):raise ValueError('Unsupported authored hair silhouette')
+    if design.get('outfit','sleeveless') not in ('sleeveless','cardigan','collared-shirt'):raise ValueError('Unsupported authored outfit')
     color=design.get('shirt',color)
     skin=design.get('skin','#e6b18b');hair=design.get('hair','#283c40');pants=design.get('trousers','#50676b')
     s=state(spec,0)
@@ -169,12 +172,30 @@ def drawing(spec,color,design=None):
     b+='<ellipse cx="55" cy="9" rx="145" ry="15" fill="#173e3920" stroke="none"/>'
     if spec['stance']=='seated':
         b+='<path d="M-52 -145H55M-42 -145V0M47 -145V0M-51 -145V-280" stroke="#76918d" stroke-width="12" fill="none"/>'
+    # Furniture remains behind the seated body. Its near support is beyond the
+    # shins, so a vertical desk leg cannot read as the person's third leg.
+    for item in spec.get('supports',[]):
+        x,y=item['point']
+        if item['kind']=='desk':
+            b+=f'<path d="M{x-65} {y+12}H{x+140}M{x+65} {y+12}V0M{x+125} {y+12}V0" fill="none" stroke="#947255" stroke-width="13"/>'
+            b+=f'<path d="M{x+15} {y+4}h80m-70 -6h60" stroke="#4d7875" stroke-width="2"/>'
+        elif item['kind']=='surface':
+            b+=f'<path d="M{x-65} {y+12}H{x+140}" fill="none" stroke="#283d48" stroke-width="13"/>'
+        else:
+            b+=f'<path d="M{x} {y}L{x-40} {y+95}M{x-40} {y+95}V0M{x-80} 0H{x+5}" fill="none" stroke="#748c8c" stroke-width="13"/><circle cx="{x}" cy="{y}" r="10" fill="#dfa851"/>'
     for hand in ('left','right'):
-        b+=limb('leg',hand,pants,29)
+        far_pants='#'+''.join(f'{round(int(pants[i:i+2],16)*.82):02x}' for i in (1,3,5))
+        b+=limb('leg',hand,far_pants if hand=='left' else pants,29)
         fx,fy=geometry(spec,0)['feet'][hand]
-        b+=f'<path d="M{fx-14} {fy-5}h26l24 12q4 9 -9 9h-41Z" fill="{INK}"/>'
-    b+=limb('arm','left',skin,22)
-    b+=f'<g class="rig-torso" {attrs("torso")}><path d="M-43 -153Q0 -174 43 -153L48 0Q0 16 -48 0Z" fill="{color}"/><path d="M-14 -155V-202H14V-155" fill="{skin}"/><path d="M-19 -151Q0 -132 19 -151" fill="none" stroke="#ffffff55"/></g>'
+        # Ankle y=-12 places this flat sole exactly on local y=0.
+        b+=f'<path class="rig-shoe-{hand}" d="M{fx-14} {fy-7}h26l24 13q4 6 -9 6h-41Z" fill="{INK}" stroke="none"/>'
+    b+=limb('arm','left',color if design.get('outfit') in ('cardigan','collared-shirt') else skin,26 if design.get('outfit') in ('cardigan','collared-shirt') else 22)
+    b+=f'<g class="rig-torso" {attrs("torso")}><path d="M-43 -153Q0 -174 43 -153L48 0Q0 16 -48 0Z" fill="{color}"/><path d="M-14 -155V-202H14V-155" fill="{skin}"/><path d="M-19 -151Q0 -132 19 -151" fill="none" stroke="#ffffff55"/>'
+    if design.get('outfit')=='cardigan':
+        b+=f'<g><path d="M-20 -151L0 -98L20 -151L17 0H-17Z" fill="#f4e9d8"/><path d="M-21 -151L-12 -5M21 -151L12 -5" stroke="#754b50" stroke-width="3"/><path d="M-38 -44H-22V-18H-39M25 -44H40V-18H25" fill="none" stroke="#754b50" stroke-width="2"/></g>'
+    elif design.get('outfit')=='collared-shirt':
+        b+=f'<g><path d="M-20 -153L0 -132L-12 -113L-30 -144M20 -153L0 -132L13 -113L31 -144" fill="#c4d6d0"/><path d="M0 -130V4M20 -91H38V-66H20Z" fill="none" stroke="#c4d6d0" stroke-width="2"/><circle cx="3" cy="-82" r="2" fill="#eae9db"/><circle cx="3" cy="-40" r="2" fill="#eae9db"/></g>'
+    b+='</g>'
     b+=f'<g class="rig-head" {attrs("head")}><path d="M-45 -16Q-48 -69 5 -64Q43 -62 44 -20L58 -1L44 7Q46 51 4 54Q-43 48 -45 -16Z" fill="{skin}"/>'
     hair_path={'wave':'M-44 0Q-65 -61 -14 -73Q35 -84 47 -39L21 -44L3 -23L-18 -39L-29 3Z',
                'cropped':'M-44 0Q-55 -56 -12 -69Q29 -77 44 -40L17 -43L-17 -35L-29 3Z',
@@ -184,16 +205,7 @@ def drawing(spec,color,design=None):
     b+=f'<ellipse cx="-26" cy="3" rx="13" ry="18" fill="{skin}"/><path d="M-30 -1Q-18 -5 -21 9" stroke="#a7745b" fill="none"/>'
     b+=f'<ellipse class="rig-eye" cx="26" cy="-7" rx="8" {attrs("eye")} fill="#fdf6e9" stroke="none"/><ellipse class="rig-pupil" rx="3.5" {attrs("pupil")} fill="{INK}" stroke="none"/>'
     b+=f'<path class="rig-brow" {attrs("brow")} fill="none"/><path class="rig-mouth" {attrs("mouth")} fill="none"/></g>'
-    for item in spec.get('supports',[]):
-        x,y=item['point']
-        if item['kind']=='desk':
-            b+=f'<path d="M{x-65} {y+12}H{x+140}M{x-50} {y+12}V0M{x+125} {y+12}V0" fill="none" stroke="#947255" stroke-width="13"/>'
-            b+=f'<path d="M{x+15} {y+4}h80m-70 -6h60" stroke="#4d7875" stroke-width="2"/>'
-        elif item['kind']=='surface':
-            b+=f'<path d="M{x-65} {y+12}H{x+140}" fill="none" stroke="#283d48" stroke-width="13"/>'
-        else:
-            b+=f'<path d="M{x} {y}L{x-40} {y+95}M{x-40} {y+95}V0M{x-80} 0H{x+5}" fill="none" stroke="#748c8c" stroke-width="13"/><circle cx="{x}" cy="{y}" r="10" fill="#dfa851"/>'
-    b+=limb('arm','right',skin,22)
+    b+=limb('arm','right',color if design.get('outfit') in ('cardigan','collared-shirt') else skin,26 if design.get('outfit') in ('cardigan','collared-shirt') else 22)
     for hand in ('left','right'):
         b+=f'<g class="rig-hand-{hand}" {attrs("hand-"+hand)}>'
         prop=spec.get('prop',{})
@@ -208,14 +220,17 @@ def drawing(spec,color,design=None):
 
 
 def compile_animation(spec,selector,start,duration):
-    validate(spec);n=max(1,math.ceil(duration*30));out=[]
+    validate(spec);n=max(240,math.ceil(duration*60));out=[]
     # Key/contact boundaries are included exactly; ordinary samples cover interpolation.
     times=sorted({i/n for i in range(n+1)}|{k['at'] for k in spec['keys']}|{b['at'] for b in spec.get('blinks',[])}|{b['at']+b['duration']/2 for b in spec.get('blinks',[])})
-    previous=times[0]
+    previous=times[0];last_attributes={}
     for i,t in enumerate(times):
         for name,attributes in state(spec,t).items():
+            attributes={k:round(v,6) if isinstance(v,float) else v for k,v in attributes.items()}
+            if i and attributes==last_attributes[name]:continue
+            last_attributes[name]=attributes
             params={'attr':attributes}
-            if i:params.update(duration=(t-previous)*duration,ease='none')
-            out.append(f'tl.{"to" if i else "set"}({json.dumps(selector+" .rig-"+name)},{json.dumps(params)},{start+previous*duration});')
+            if i:params.update(duration=round((t-previous)*duration,5),ease='none')
+            out.append(f'tl.{"to" if i else "set"}({json.dumps(selector+" .rig-"+name)},{json.dumps(params,separators=(",",":"))},{round(start+previous*duration,5)});')
         previous=t
     return out

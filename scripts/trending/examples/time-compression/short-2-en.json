@@ -1,0 +1,86 @@
+{
+  "genre": "explainer",
+  "content_id": "time-compression-2026-12-04",
+  "language": "en",
+  "title": "Does age take time away?",
+  "caption": "Original illustrative story and diagrams; AI narration; scientific sources and limits in description.",
+  "sources": [
+    "https://link.springer.com/article/10.3758/s13423-025-02833-z",
+    "https://link.springer.com/article/10.3758/s13421-026-01879-1",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0195397"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "behavioral-psychology",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Distinguish time passing now from a duration reconstructed later.",
+    "resolution": "Subjective time involves attention, encoding and reconstructing experience; age is not a universal accelerator, and a counted-memory-only explanation is not established.",
+    "voice_direction": "One calm, warm, restrained storyteller. Reflective piano, no multi-character dialogue or exaggerated emotional promises."
+  },
+  "beats": [
+    {
+      "narration": "But why is the feeling of years rushing past so often linked to growing older? Does age automatically take time away from us?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Many first experiences in childhood are easy to distinguish: a new classroom, riding alone, an unfamiliar place. Adulthood can bring greater familiarity.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "That is a plausible account of experience, but it does not prove the cause of every age-related change. Findings also depend on the interval being judged.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "A study of one hundred and twenty people, aged twenty to ninety-one, linked older age with faster perceived passage of the previous decade.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Yet that feeling was not associated with the number of autobiographical memories retrieved. Older participants even reported more vivid recollections.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Ability to remember new information was associated with the effect. But this was correlational evidence, not proof that changing your routine makes time slow down.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "We should therefore avoid assuming older people have fewer memories, or that age is a fixed accelerator. Subjective time has several components.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Nor is routine an enemy. It helps us work, rest, and care for others. Every day does not need to become an adventure.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Linh does not abandon her work to race the calendar. One afternoon, she walks home through a park and pauses beside the flowers.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "At the weekend, she tries making a crooked bowl. When the clay first collapses, she laughs. One concrete detail differs from the preceding days.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "At dinner with a friend, she puts her phone away. Their conversation does not change the clock; it has a better chance of receiving her attention.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "That evening, Linh writes down one detail she wants to remember. It marks her experience; it is not a proven way to extend life or treat memory problems.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "At month’s end, she opens the notebook. Between work entries are the flowering path, the crooked bowl, and dinner. That month has distinctive places to return to.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Why can time seem faster as we grow older? Part of the answer lies in attention, encoding, and remembering. Age alone is not the whole explanation.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "We cannot promise to stop a year from passing. But among familiar days, we can make room for something we truly want to remember.",
+      "pause_after_ms": 280
+    }
+  ]
+}

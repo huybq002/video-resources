@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "spaghettification-2026-12-07",
+  "language": "vi",
+  "title": "Nặng hơn luôn nguy hiểm hơn?",
+  "caption": "Sourced science explainer; original schematic models and credited artist impression; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/black-holes/",
+    "https://imagine.gsfc.nasa.gov/ask_astro/black_holes.html",
+    "https://www.eso.org/public/news/eso2018/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve weightless free fall versus tidal stretching, then compare mass at specified distances.",
+    "resolution": "Differential inward acceleration stretches radially and compresses transversely; binding, distance and black hole mass determine disruption, not a solid horizon.",
+    "voice_direction": "One clear curious narrator, explanatory rather than horror; pause at the reference-frame change."
+  },
+  "beats": [
+    {
+      "narration": "Hố đen càng nặng thì xé vật càng mạnh, đúng không? Muốn so sánh lực thủy triều, trước hết phải nói rõ ta đứng cách tâm bao xa.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Ở cùng khoảng cách, thêm khối lượng làm chênh lệch hấp dẫn lớn hơn. Nhưng khi tiến gần tâm, chênh lệch ấy tăng rất nhanh; trong xấp xỉ Newton, nó tỉ lệ nghịch với khoảng cách mũ ba.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Còn chân trời của hố đen siêu nặng nằm xa tâm hơn rất nhiều. Với mô hình không quay, tại chính chân trời, lực thủy triều trên cùng một vật lại giảm khi khối lượng hố đen tăng.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vì vậy, vật nhỏ có thể qua chân trời của một hố đen siêu nặng trước khi bị xé, nếu bỏ qua khí nóng và bức xạ. Điều đó không tạo đường thoát: lực thủy triều tăng khi nó rơi sâu hơn.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hiện tượng không chỉ tồn tại trong tưởng tượng. Các kính thiên văn đã theo dõi ánh sáng từ sao bị phá vỡ bởi lực thủy triều. Bức hình này là tranh minh họa, không phải ảnh chụp cận cảnh sự kiện.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vậy điều quyết định không chỉ là hấp dẫn mạnh đến đâu, mà là nó đổi khác bao nhiêu trên chiều dài của vật. Rơi tự do không xóa được chênh lệch ấy: đó là lý do vật chất bị kéo thành sợi.",
+      "pause_after_ms": 350
+    }
+  ]
+}

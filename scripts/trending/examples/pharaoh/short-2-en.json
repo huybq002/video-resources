@@ -1,0 +1,73 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-evidence-2026-12-03",
+  "language": "en",
+  "title": "Mold: Hazard or Evidence?",
+  "caption": "Original illustrations and AI narration. Historical evidence, real fungal hazards and unconfirmed case causation are distinguished.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Test the death-list narrative against the full cohort and distinguish fungal hazard from historical causation.",
+    "resolution": "No association detected in a limited cohort; Aspergillus is a real general hazard but not an established cause of these historical deaths.",
+    "voice_direction": "One restrained documentary storyteller, curious rather than horror or character dialogue."
+  },
+  "beats": [
+    {
+      "narration": "Mold can genuinely cause disease. Does that establish what caused the Tutankhamun curse story?",
+      "pause_after_ms": 260
+    },
+    {
+      "narration": "According to the CDC, Aspergillus is a common environmental mold. Its microscopic spores can travel through air and be inhaled. An ancient tomb is not required for exposure.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Most people who breathe in these spores do not become ill. The body usually handles that exposure. Finding spores does not mean everyone present will develop pneumonia.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "People with weakened immunity or lung disease are more vulnerable. In severe invasive disease, infection can spread beyond the lungs. That is a known disease mechanism, not a diagnosis of the excavation team.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Separate three questions. Was an agent present? Was a particular person exposed? Did that agent cause that person’s illness? Each step needs its own evidence.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Connecting a fungus to a case requires appropriate evidence, such as clinical samples, testing, and the illness history. Dust, or the word pneumonia in an old account, cannot complete that chain.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Spores sleeping for millennia sound perfectly suited to a sealed chamber. The sources examined here do not establish that disease-causing spores in this episode survived from the original burial.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Finding mold today would not automatically date its arrival. An environmental finding, the age of archaeological material, and the cause of a death are three different things.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "We need not choose between magic and a certain fungal explanation. We can reject an unsupported story while acknowledging a real biological hazard without assigning it to a historical death.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Return to that doorway with the survivors, the deaths, and the gaps in the record. Look at a spore and ask whether it establishes presence, exposure, or the cause of illness.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The conclusion has two parts. The historical study found no evidence supporting early death from a curse. Aspergillus can cause severe illness in vulnerable people, but it has not been established as the cause of these deaths.",
+      "pause_after_ms": 260
+    },
+    {
+      "narration": "The enduring mystery is not a king punishing those who opened his tomb. It is how a death, a headline, and forgotten parts of the record become a story we mistake for proof.",
+      "pause_after_ms": 260
+    }
+  ]
+}

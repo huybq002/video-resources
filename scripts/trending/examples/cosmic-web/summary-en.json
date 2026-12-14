@@ -1,0 +1,108 @@
+{
+  "genre": "explainer",
+  "content_id": "cosmic-web-2026-12-08",
+  "language": "en",
+  "title": "The Cosmic Web — What Wove the Galaxies Together?",
+  "caption": "Sourced explanation; original qualitative diagrams, not measured maps; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/universe/galaxies/large-scale-structures/",
+    "https://www.illustris-project.org/about/",
+    "https://science.nasa.gov/mission/wmap/",
+    "https://www.desi.lbl.gov/mapping-the-universe/",
+    "https://www.desi.lbl.gov/redshifts-and-distance/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain the origin of the web and how redshift surveys and models test its existence.",
+    "resolution": "Gravity amplifies primordial density differences amid expansion; galaxies trace only part of the matter web. Maps are observational evidence, simulations are tests and voids are underdense rather than empty.",
+    "voice_direction": "One lucid, curious science narrator, punctuation-led pauses; no invented emotional voice tags."
+  },
+  "beats": [
+    {
+      "narration": "If each bright dot is a galaxy, why does the big picture resemble a web, wrapped around enormous empty-looking regions?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Across hundreds of millions of light-years, galaxies are not evenly spread. They gather along elongated filaments, broad sheets and crowded intersections.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "This is the cosmic web. The term superfilament sounds dramatic, but these filaments are not solid cables tying galaxies together.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "To understand their origin, return to the early universe. Matter was nearly uniform, but tiny differences in density were already present.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "A slightly denser region has a stronger gravitational pull. Nearby matter gradually moves toward it, making it denser and attracting still more matter.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "This happens within an expanding universe. Matter can still gather in particular regions even as distances grow on larger scales.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Matter does not gather only into isolated balls. Gravity acting on an uneven three-dimensional distribution produces sheets, filaments and dense nodes.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "In current cosmological models, dark matter supplies most of the matter mass. It forms a gravitational framework that also influences ordinary gas.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Gas can cool, collect and form stars within matter halos. Luminous galaxies therefore trace part of a much larger structure, rather than all its matter.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "So the web was not woven from outside. It grew over billions of years as gravity amplified initial differences within an expanding universe.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "How do we know the cosmic web is more than an attractive computer picture? We need to locate galaxies in three-dimensional space.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "A sky image gives us directions. Two galaxies that appear close together can still be widely separated along the line of sight.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Surveys such as DESI measure light spectra. Redshifts, interpreted with a cosmological model, help estimate distances and build three-dimensional maps.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "These maps reveal crowded regions interspersed with large voids. Simulations test whether physical laws and initial conditions can produce comparable structures.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "The continuous glowing strands in visualizations often represent matter density. Human eyes cannot see the whole web as strings of lights across the sky.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Cosmic voids are not absolutely empty. They contain fewer galaxies and less matter than average, but can still host gas and scattered galaxies.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Galaxy clusters can form at crowded intersections. But not every named superstructure is a single object held tightly together by gravity.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Soap foam offers a useful analogy: denser regions surround less crowded ones. It does not mean the universe contains solid bubble membranes.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "These diagrams exaggerate galaxy sizes and contrast for clarity. They are not photographs, measured maps or precise numerical simulations.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "From tiny differences to immense structures: the cosmic web records gravity acting across cosmic history. Its bright dots reveal only part of the picture.",
+      "pause_after_ms": 380
+    }
+  ]
+}

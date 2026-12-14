@@ -21,7 +21,7 @@
   },
   "beats": [
     {
-      "narration": "Còn duyên, sẽ quay lại?",
+      "narration": "Còn duyên, liệu họ có quay lại?",
       "pause_after_ms": 180,
       "stage": "hook",
       "shot": {
@@ -31,7 +31,7 @@
       }
     },
     {
-      "narration": "Ba tháng sau chia tay, Nhi trở lại quán cũ. Ghế đối diện vẫn trống.",
+      "narration": "Ba tháng sau chia tay, Nhi trở lại quán cũ. Cô vẫn chọn chiếc bàn ấy. Chỉ khác là lần này, chiếc ghế đối diện không có ai.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -41,7 +41,7 @@
       }
     },
     {
-      "narration": "Trong túi cô còn chiếc khăn của An. Một món đồ nhỏ, nhưng rất khó trả.",
+      "narration": "Trong túi cô vẫn còn chiếc khăn của An. Nhi đã giặt sạch từ lâu. Vậy mà mỗi lần định mang trả, cô lại cất nó vào.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -51,7 +51,7 @@
       }
     },
     {
-      "narration": "Cô nhớ lần hai người nhường nhau chỗ khô dưới mái hiên, giữa một cơn mưa.",
+      "narration": "Chiếc khăn nhắc cô nhớ buổi hai người trú mưa. Khi ấy, đứng sát nhau dưới một mái hiên chật cũng đủ khiến cô thấy mình có một nơi để về.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -61,7 +61,7 @@
       }
     },
     {
-      "narration": "Rồi nhớ cả lần An chờ ngoài cửa, còn cô im lặng ở phía bên kia.",
+      "narration": "Nhưng ký ức còn một cánh cửa khác. An chờ bên ngoài, Nhi im lặng bên trong. Ngày ấy, cô mong anh tự hiểu. Anh càng hỏi, cô càng khép lại.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -71,7 +71,7 @@
       }
     },
     {
-      "narration": "Nhi không chỉ nhớ An. Cô nhớ cả người mình từng là khi hai người ở bên nhau.",
+      "narration": "Sau chia tay, Nhi không chỉ nhớ An. Cô còn nhớ người mình từng là khi ở bên anh. Đứng trước gương, có lúc cô thấy chính mình cũng trở nên xa lạ.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -81,7 +81,7 @@
       }
     },
     {
-      "narration": "Nghiên cứu về chia tay ghi nhận những thay đổi trong cách con người hiểu về bản thân, cùng sự đau buồn.",
+      "narration": "Nghiên cứu về chia tay từng ghi nhận những thay đổi trong cách con người nhìn bản thân, cùng cảm giác đau buồn. Nhưng điều đó không nói thay được câu chuyện của Nhi.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -91,7 +91,7 @@
       }
     },
     {
-      "narration": "Nhưng điều đó không chứng minh rằng hai người sinh ra để quay về với nhau.",
+      "narration": "Nỗi nhớ có thể rất thật. Còn kết luận rằng hai người nhất định phải quay về bên nhau, lại là điều Nhi chưa thể biết. Hai điều ấy không giống nhau.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -101,7 +101,7 @@
       }
     },
     {
-      "narration": "Trong câu chuyện này, Nhi bắt đầu gặp lại bạn cũ. Chiếc ghế bên cô không còn luôn để trống.",
+      "narration": "Cô bắt đầu gặp lại một người bạn cũ. Chiếc ghế bên cạnh dần có người ngồi. Cuộc sống không hết buồn, nhưng không còn chỉ xoay quanh một người đã rời đi.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -111,7 +111,7 @@
       }
     },
     {
-      "narration": "Một tối, cô viết cho An: Em muốn nói chuyện về điều đã xảy ra. Anh có muốn gặp không?",
+      "narration": "Một tối, Nhi viết lời mời An gặp mặt. Cô chỉ hỏi anh có muốn nói chuyện không. Lần đầu, cô để trong lời mời ấy cả khả năng anh sẽ từ chối.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -121,7 +121,7 @@
       }
     },
     {
-      "narration": "An đồng ý một cuộc hẹn. Nhi không biến lời đồng ý ấy thành lời hứa quay lại.",
+      "narration": "An đồng ý. Nhi đọc câu trả lời rồi đặt xuống. Một cuộc hẹn đã được nhận lời. Chưa có lời nào hứa rằng họ sẽ bắt đầu lại.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -131,7 +131,7 @@
       }
     },
     {
-      "narration": "Cô mang chiếc khăn đến quán. Lần này, cô chuẩn bị lắng nghe cả câu trả lời mình không mong đợi.",
+      "narration": "Ngày gặp nhau, cô mang theo chiếc khăn. Lần này, Nhi muốn đủ bình tĩnh để nghe một câu trả lời mình có thể không thích, thay vì chỉ chờ điều mình mong.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -141,7 +141,7 @@
       }
     },
     {
-      "narration": "Nhớ nhau là một cảm xúc. Quay lại là một quyết định cần cả hai người.",
+      "narration": "Cô vẫn nhớ anh. Nhưng nỗi nhớ chỉ thuộc về một người. Để quay lại, cần hai lựa chọn cùng hướng về nhau. Nhi không thể chọn thay phần của An.",
       "pause_after_ms": 180,
       "stage": "closing",
       "shot": {
@@ -151,7 +151,7 @@
       }
     },
     {
-      "narration": "Quay lại, hay lặp lại?",
+      "narration": "Vậy đây sẽ là một lần quay lại, hay chỉ là bắt đầu lại chính vòng lặp cũ? Câu hỏi ấy đi cùng họ đến chiếc bàn quen.",
       "pause_after_ms": 180,
       "stage": "hook",
       "shot": {
@@ -161,7 +161,7 @@
       }
     },
     {
-      "narration": "Trong cuộc hẹn sau chia tay, Nhi và An ngồi xuống. Giữa họ là chiếc khăn chưa được trả.",
+      "narration": "Chiếc khăn nằm giữa hai người. Không ai vội chạm vào. Nhi từng nghĩ gặp lại sẽ khiến khoảng cách biến mất. Hóa ra, họ vẫn phải học cách ngồi cùng khoảng cách ấy.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -171,7 +171,7 @@
       }
     },
     {
-      "narration": "Nhi nói: Em đã từng im lặng, rồi mong anh tự hiểu. Em không muốn gọi điều đó là duyên nữa.",
+      "narration": "Nhi thừa nhận trước đây cô thường im lặng, rồi chờ An tự hiểu. Cô nhìn xuống một lúc mới ngẩng lại. Lần này, cô không muốn gọi sự im lặng ấy là duyên.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -181,7 +181,7 @@
       }
     },
     {
-      "narration": "An không vội nắm tay cô. Anh đặt cốc xuống: Nếu gặp chuyện cũ, lần này mình sẽ làm gì khác?",
+      "narration": "An đặt cốc xuống. Anh chưa nói đến chuyện quay lại. Anh muốn biết, nếu một ngày vấn đề cũ trở về, lần này hai người sẽ làm gì khác.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -191,7 +191,7 @@
       }
     },
     {
-      "narration": "Họ nhắc lại điều từng chia cắt mình: một người né tránh, người kia hỏi dồn, rồi cả hai đóng cửa.",
+      "narration": "Họ nhớ lại cánh cửa đã khép. Một người càng sợ mất nhau càng hỏi dồn. Người kia càng bị hỏi càng tránh đi. Cuối cùng, cả hai đều đứng ngoài điều người kia thật sự cần.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -201,7 +201,7 @@
       }
     },
     {
-      "narration": "Một nghiên cứu khác ghi nhận mối liên hệ giữa việc chia tay rồi tái hợp nhiều lần và sự căng thẳng tâm lý.",
+      "narration": "Một nghiên cứu ghi nhận mối liên hệ giữa những lần chia tay rồi tái hợp và căng thẳng tâm lý. Đó là một liên hệ được quan sát, không phải bằng chứng về nguyên nhân.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -211,7 +211,7 @@
       }
     },
     {
-      "narration": "Đó là mối liên hệ trong dữ liệu, không phải lời tiên đoán rằng mọi cuộc tái hợp đều thất bại.",
+      "narration": "Và càng không phải lời tiên đoán về mọi cặp đôi. Nhi và An không thể lấy một kết quả nghiên cứu làm câu trả lời sẵn. Họ vẫn phải nhìn vào cách mình đối xử với nhau.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -221,7 +221,7 @@
       }
     },
     {
-      "narration": "Nhi xin một khoảng dừng để suy nghĩ, rồi chủ động nói tiếp. An chờ cô nói hết, thay vì đoán hộ.",
+      "narration": "Giữa cuộc nói chuyện, Nhi xin một khoảng dừng. Cô nhìn xuống, rồi chủ động nhìn lại An. Anh chờ cô nói tiếp. Một việc rất nhỏ, nhưng khác với ngày cánh cửa còn khép.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -231,7 +231,7 @@
       }
     },
     {
-      "narration": "Vài tuần sau, họ vẫn gặp nhau. Không ai lấy một buổi chiều dịu dàng để xóa những điều chưa giải quyết.",
+      "narration": "Vài tuần sau, họ vẫn gặp nhau. Không ai lấy một buổi chiều dịu dàng để xóa những lần làm nhau tổn thương. Điều họ nhìn vào là những thay đổi còn ở lại qua nhiều cuộc gặp.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -241,7 +241,7 @@
       }
     },
     {
-      "narration": "Nhi trả lại chiếc khăn. Cô không cần giữ một món đồ để giữ người kia ở lại.",
+      "narration": "Rồi Nhi trả chiếc khăn. Cô không còn cần giữ một món đồ để níu một người. Trả lại không có nghĩa là hết yêu. Chỉ là chiếc khăn không phải giữ hộ cô câu trả lời nữa.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -251,7 +251,7 @@
       }
     },
     {
-      "narration": "Hai người chưa hứa một cái kết. Họ chọn tìm hiểu lại, và vẫn để nhau quyền nói không.",
+      "narration": "Họ chọn tiếp tục tìm hiểu nhau, chậm hơn. Cả hai vẫn có quyền đổi ý. Lần này, một lời đồng ý không biến thành món nợ buộc người kia phải ở lại.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -261,7 +261,7 @@
       }
     },
     {
-      "narration": "Nếu gọi đó là còn duyên, thì duyên mở ra một cơ hội gặp lại.",
+      "narration": "Nếu gọi đó là còn duyên, thì duyên đã cho họ một mái hiên để gặp lại. Nhưng đứng gần nhau dưới mưa vẫn chưa trả lời được họ sẽ sống cùng nhau ra sao.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -271,7 +271,7 @@
       }
     },
     {
-      "narration": "Còn có ở lại bên nhau hay không, phụ thuộc vào lựa chọn của cả hai và cách họ đối xử với nhau từ đây.",
+      "narration": "Có quay lại hay không, họ chưa thể biết hết. Nhưng lần này, Nhi không phải im lặng để thử xem An có hiểu. Và An không phải đoán. Câu chuyện còn mở, còn cách họ bắt đầu đã khác.",
       "pause_after_ms": 180,
       "stage": "closing",
       "shot": {
@@ -280,5 +280,8 @@
         "emotion": "reflective"
       }
     }
-  ]
+  ],
+  "voice": "Ngọc Linh",
+  "narration_mode": "single-third-person-storyteller",
+  "editorial_revision": "narrator-emotional-arc-v4"
 }

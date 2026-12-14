@@ -16,6 +16,20 @@ from review_direction import expected_samples, verify_review
 
 
 class FourFixRegressions(unittest.TestCase):
+    def test_audit_identifies_renamed_adjacent_identical_drawings(self):
+        from editorial_audit import audit
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            for name in ('first.svg','renamed.svg'):
+                (root/name).write_text('<svg><circle r="10"/></svg>')
+            (root/'changed.svg').write_text('<svg><rect width="10"/></svg>')
+            shots=[{'id':str(i),'svg_asset':name,'framing':'insert','acting':{},
+                    'new_information':'Different prose does not change the drawing'}
+                   for i,name in enumerate(('first.svg','renamed.svg','changed.svg'))]
+            report=audit({'shots':shots},root)
+            self.assertEqual(report['adjacent_identical_drawing_shots'],['1'])
+            self.assertEqual(report['status'],'requires-viewer-director-review')
+
     def test_preflight_checks_both_native_editions_and_accepts_valid_plan(self):
         summary,_,plan=fixture()
         for fmt in ('youtube','tiktok'):

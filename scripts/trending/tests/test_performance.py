@@ -6,6 +6,20 @@ from performance_demo import performances
 from test_compose import fixture,compose
 
 class PerformanceTests(unittest.TestCase):
+    def test_profile_knees_bend_forward_together_instead_of_bowing_out(self):
+        spec=performances()[0]
+        for stance in ('standing','seated'):
+            spec['stance']=stance
+            g=geometry(spec,0)
+            for hand in ('left','right'):
+                straight_x=(g['hips'][hand][0]+g['feet'][hand][0])/2
+                self.assertGreater(g['knees'][hand][0],straight_x)
+    def test_far_and_near_legs_remain_visually_distinct(self):
+        import xml.etree.ElementTree as ET
+        from performance import drawing
+        spec=performances()[0];svg=ET.fromstring(drawing(spec,'#ba6254',{'trousers':'#50676b'}))
+        legs={e.attrib['class']:e for e in svg.iter() if e.attrib.get('class','').startswith('rig-leg-')}
+        self.assertNotEqual(legs['rig-leg-left'].get('stroke'),legs['rig-leg-right'].get('stroke'))
     def test_renaming_intent_and_actor_does_not_hide_repeated_action(self):
         from editorial_audit import performance_pattern
         original=performances()[1]; renamed=copy.deepcopy(original)

@@ -21,7 +21,7 @@
   },
   "beats": [
     {
-      "narration": "A reunion, or a repeat?",
+      "narration": "Would this be a reunion, or another turn through the same old pattern? That question follows them back to the familiar table.",
       "pause_after_ms": 180,
       "stage": "hook",
       "shot": {
@@ -31,7 +31,7 @@
       }
     },
     {
-      "narration": "At their meeting after the breakup, Nhi and An sit down. Between them lies the scarf she has not yet returned.",
+      "narration": "The scarf lies between them. Neither reaches for it. Nhi thought meeting again would erase the distance. Instead, they have to learn to sit with it.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -41,7 +41,7 @@
       }
     },
     {
-      "narration": "Nhi says: I used to go silent and expect you to understand. I do not want to call that fate anymore.",
+      "narration": "Nhi admits she used to fall silent and expect An to understand. She looks down before meeting his eyes. This time, she does not want to call that silence fate.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -51,7 +51,7 @@
       }
     },
     {
-      "narration": "An does not rush to take her hand. He puts his cup down: If the old problem comes back, what will we do differently?",
+      "narration": "An lowers his cup. He does not promise a reunion. He wants to know what they would do differently if the old problem returned.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -61,7 +61,7 @@
       }
     },
     {
-      "narration": "They revisit what separated them: one withdrew, the other kept pressing for answers, and both ended up shutting each other out.",
+      "narration": "They remember the closed door. One pressed for answers because he feared losing her. The other withdrew under the pressure. Both ended up outside what the other needed.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -71,7 +71,7 @@
       }
     },
     {
-      "narration": "Another study found an association between repeated breakups and reunions and greater psychological distress.",
+      "narration": "One study found an association between repeated breakups and reunions and psychological distress. An observed association does not establish what caused it.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -81,7 +81,7 @@
       }
     },
     {
-      "narration": "That is an association in the data, not a prediction that every renewed relationship will fail.",
+      "narration": "It cannot predict the future of every couple, either. A study cannot give Nhi and An a ready-made answer. They still have to notice how they treat each other.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -91,7 +91,7 @@
       }
     },
     {
-      "narration": "Nhi asks for a moment to think, then returns to the conversation. An waits for her to finish instead of answering for her.",
+      "narration": "During the conversation, Nhi asks for a moment. She looks down, then returns her gaze to An. He waits. Something small has changed since the day behind the closed door.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -101,7 +101,7 @@
       }
     },
     {
-      "narration": "Over the following weeks, they keep meeting. Neither treats one gentle afternoon as an eraser for their unresolved problems.",
+      "narration": "Over the following weeks, they keep meeting. Neither uses one gentle afternoon to erase the hurt. They pay attention to the changes that last beyond a single meeting.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -111,7 +111,7 @@
       }
     },
     {
-      "narration": "Nhi returns the scarf. She no longer needs to keep an object in order to keep another person close.",
+      "narration": "Eventually, Nhi returns the scarf. She no longer needs an object to keep a person close. Returning it does not mean she feels nothing. It simply stops carrying the answer for her.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -121,7 +121,7 @@
       }
     },
     {
-      "narration": "They do not promise an ending. They choose to get to know each other again, while leaving each other free to say no.",
+      "narration": "They choose to get to know each other again, more slowly. Both can still change their minds. This time, saying yes does not make staying a debt.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -131,7 +131,7 @@
       }
     },
     {
-      "narration": "If they call that fate, then fate has opened an opportunity to meet again.",
+      "narration": "If they call it fate, fate has given them a roof under which to meet again. Standing close in the rain still cannot tell them how they will live together.",
       "pause_after_ms": 100,
       "stage": "escalation",
       "shot": {
@@ -141,7 +141,7 @@
       }
     },
     {
-      "narration": "Whether they stay together depends on both of their choices, and on how they treat each other from here.",
+      "narration": "They cannot know the whole ending yet. But Nhi no longer has to go silent to test whether An understands. And An does not have to guess. The story is open. The way they begin is different.",
       "pause_after_ms": 180,
       "stage": "closing",
       "shot": {
@@ -150,5 +150,7 @@
         "emotion": "reflective"
       }
     }
-  ]
+  ],
+  "narration_mode": "single-third-person-storyteller",
+  "editorial_revision": "narrator-emotional-arc-v4"
 }

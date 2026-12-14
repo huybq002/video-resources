@@ -1,0 +1,73 @@
+{
+  "genre": "explainer",
+  "content_id": "tulip-mania-2026-12-09",
+  "language": "en",
+  "title": "Tulip Mania: Promised Prices or Money Paid?",
+  "caption": "Sourced historical explainer; original schematic illustrations; AI narration. No investment advice.",
+  "sources": [
+    "https://press.uchicago.edu/Misc/Chicago/301259.html",
+    "https://press.uchicago.edu/ucp/books/book/chicago/T/bo5414939.html"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "narrative",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Separate bulb, quoted price, contract and paid money; qualify the house-price legend.",
+    "resolution": "Rare tulip prices and broken contracts were real; nationwide ruin and a completed bulb-for-house swap are not established by the popular comparison.",
+    "voice_direction": "One measured historical narrator, curious opening and restrained conclusion."
+  },
+  "beats": [
+    {
+      "narration": "A tulip bulb worth a house? The famous story from seventeenth-century Holland raises a question: was that a promised price, or money actually paid?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Tulips were rare, exotic collectors’ objects. Unusual flowers attracted wealthy enthusiasts before becoming a symbol of speculation.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "From around the summer of sixteen thirty-six, prices for some varieties rose sharply. Not every bulb became expensive, and the whole country was not buying.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "One detail changes the story: bulbs spent most of the year underground. Buyers and sellers could agree on contracts for later delivery and payment.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "A price written on paper does not prove that money changed hands. Comparing a rare bulb with a house is not the same as documenting a house exchanged for it.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Collecting flowers and hoping for a higher resale price could coexist. Rising prices could raise expectations, while promises of trade could look like certain wealth.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "In early February sixteen thirty-seven, the market turned. Many buyers would not pay, leaving sellers with bulbs and unfulfilled promises.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "A rapid reversal did not mean every dispute ended within days. Broken contracts left questions about debts and the honour of people who had promised to buy.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Historian Anne Goldgar traced archival evidence and showed how familiar stories passed from satirical accounts into retellings presented as established facts.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Her research describes particular networks of traders and collectors. The collapse did not destroy the Dutch economy as the popular legend suggests.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Calling this the first financial bubble is therefore a familiar label, rather than a conclusion to accept without examining definitions and evidence.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "The lesson is more than a flower’s price. A rare bulb, a quoted price, a contract and an actual payment are different things. Confusing them makes the legend larger than the history.",
+      "pause_after_ms": 350
+    }
+  ]
+}

@@ -27,6 +27,8 @@ class VieNeuAdapter:
     mode: str = "v3turbo"
 
     def __post_init__(self) -> None:
+        from .voice_policy import require_allowed
+        require_allowed(self.voice)
         try:
             from vieneu import Vieneu
         except ImportError as error:
@@ -35,6 +37,8 @@ class VieNeuAdapter:
         self.sample_rate = int(getattr(self.engine, "sample_rate", 48000))
 
     def synthesize(self, text: str) -> np.ndarray:
+        from .voice_policy import require_allowed
+        require_allowed(self.voice)
         kwargs: dict[str, str] = {}
         if self.voice:
             kwargs["voice"] = self.voice

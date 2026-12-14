@@ -1,0 +1,68 @@
+{
+  "genre": "explainer",
+  "content_id": "gravitational-lensing-2026-12-08",
+  "language": "en",
+  "title": "What can a cosmic lens reveal?",
+  "caption": "Sourced science explainer; AI narration; credited observations and original qualitative diagrams.",
+  "sources": [
+    "https://science.nasa.gov/universe/how-gravity-warps-light/",
+    "https://esahubble.org/wordbank/gravitational-lensing/",
+    "https://esawebb.org/images/weic2209a/",
+    "https://esahubble.org/images/potw2050a/",
+    "https://esahubble.org/news/heic1525/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve apparent arcs and multiple images, then reveal their use and measurement limits.",
+    "resolution": "Foreground mass curves the paths of background light; image geometry depends on alignment and mass distribution. Magnification and distortions expose distant sources and constrain inferred mass, without glass or physical galaxy copies.",
+    "voice_direction": "One curious lucid narrator; questions breathe, mechanisms clear, resolved closing. Wording and measured PCM pauses, no unsupported emotion tags."
+  },
+  "beats": [
+    {
+      "narration": "If a cluster is a natural magnifying glass, what can it reveal? Return to Webb’s image: thin arcs can expose detail in extremely distant galaxies.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Lensing can enlarge a source’s apparent area and increase the total light we receive from it. It does not create extra energy inside the galaxy.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Telescopes can then study sources otherwise too faint or too small to resolve. But magnification is uneven, and the images are usually distorted.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "How can two arcs be images of the same source? Astronomers compare colours, spectra, internal structure and lens models. Resemblance alone is not enough.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The paths need not have equal travel times. If the source varies in brightness, that change can appear in its different images at different times.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Lensing also helps weigh matter. Positions and distortions of multiple images constrain models of the foreground cluster’s mass distribution.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The inferred mass includes luminous matter and dark matter. Such a map depends on assumptions and has uncertainties; it is not a direct photograph of dark matter.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Not every lens produces a dramatic ring. Weak lensing changes shapes only slightly; many galaxies must be analysed statistically to separate the signal from their original shapes.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The astronomical images combine observing bands into colours that reveal structure. Our diagrams exaggerate angles and separations; they are not drawn to physical scale.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The universe has placed no glass in front of the galaxy. Mass bends light’s path, turning a distant source into arcs, rings or multiple images, and giving us another way to measure the cosmos.",
+      "pause_after_ms": 380
+    }
+  ]
+}

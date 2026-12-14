@@ -71,15 +71,31 @@ def validate_direction(summary, plan, fmt, emotions, poses):
     for name,palette in d.get('palettes',{}).items():
         text(palette,'meaning')
         for key in ('wall','floor','sky','trim'):color(palette.get(key))
-    for shot in (s for beat in shots_by_beat for s in beat):
+    if 'scene_contract' in summary and (type(summary['scene_contract']) is not int or summary['scene_contract']!=1):
+        raise ValueError('Unsupported scene_contract version')
+    for beat_index,shot in ((i,s) for i,beat in enumerate(shots_by_beat) for s in beat):
+        if summary.get('scene_contract') == 1 and not shot.get('scene_graph'):
+            raise ValueError('scene_contract=1 requires authored native scene_graph resources for every shot')
         from motion import validate as validate_motion
         validate_motion(shot.get('motion',[]))
         if shot.get('framing') not in ('wide','medium','close-up','reverse','insert','diagram'):
             raise ValueError('Unsupported framing in direction preflight')
         if shot.get('set') not in d.get('sets',{}) or shot.get('palette') not in d.get('palettes',{}):
             raise ValueError('Shot must reference authored set and palette states')
-        if d['sets'][shot['set']]['kind']=='custom' and not shot.get('svg_asset'):
+        if d['sets'][shot['set']]['kind']=='custom' and not (shot.get('svg_asset') or shot.get('scene_graph')):
             raise ValueError('Custom location requires its actual native SVG resource')
+        if shot.get('scene_graph'):
+            from scene_graph import validate as validate_scene_graph
+            validate_scene_graph(shot['scene_graph'])
+            if shot['scene_graph']['narration_link'] != summary['beats'][beat_index]['narration']:
+                raise ValueError('Scene graph narration_link must match the actual local spoken beat')
+            embedded = shot['scene_graph'].get('embedded_ensemble') is True
+            if shot.get('svg_asset') or shot.get('performance') or (shot.get('ensemble') and not embedded):
+                raise ValueError('Scene graph cannot be mixed with a second drawing/actor compiler')
+            if embedded and not shot.get('ensemble'):
+                raise ValueError('Embedded ensemble requires its actual authored actor bindings')
+            if not shot.get('motion') and not (embedded and shot.get('ensemble')):
+                raise ValueError('Stateful scene graph requires authored object motion')
         light=shot.get('lighting',{})
         if light.get('source') not in ('window','lamp','moon','ambient') or light.get('side') not in ('left','right'):
             raise ValueError('Lighting needs supported source and direction')
@@ -90,7 +106,8 @@ def validate_direction(summary, plan, fmt, emotions, poses):
         if 'ensemble' in shot:
             from ensemble import validate_ensemble
             validate_ensemble(shot['ensemble'],plan.get('cast',{}))
-            if shot.get('performance') or not shot.get('svg_asset') or camera['view']!='profile' or shot['framing'] in ('insert','diagram','reverse'):
+            native = shot.get('svg_asset') or shot.get('scene_graph',{}).get('embedded_ensemble') is True
+            if shot.get('performance') or not native or camera['view']!='profile' or shot['framing'] in ('insert','diagram','reverse'):
                 raise ValueError('Ensemble requires a native custom profile actor shot, without a second performance')
         elif shot.get('performance'):
             from performance import validate as validate_performance
@@ -111,9 +128,9 @@ def validate_direction(summary, plan, fmt, emotions, poses):
             number(move.get('x',0),-.12,.12,'Camera travel');number(move.get('push',1),1,1.12,'Camera push')
         acting=shot.get('acting',{})
         for key in ('intent','eyeline','continuity'):text(acting,key)
-        if shot['framing'] in ('insert','diagram'):
+        if shot['framing'] in ('insert','diagram') or shot.get('scene_graph'):
             text(acting,'object_action')
-            if shot['framing']=='insert' and not shot.get('svg_asset'):
+            if shot['framing']=='insert' and not (shot.get('svg_asset') or shot.get('scene_graph')):
                 labels=shot.get('labels',[])
                 if len(labels)!=3 or any(not isinstance(x,str) or not x or len(x)>14 for x in labels):
                     raise ValueError('Phone insert needs three short localized labels')

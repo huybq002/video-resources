@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "casimir-2026-12-08",
+  "language": "vi",
+  "title": "Nửa khoảng cách · 16 lần áp suất",
+  "caption": "Sourced Casimir explainer. Original schematic animation, not experimental footage. AI narration.",
+  "sources": [
+    "https://dwc.knaw.nl/DL/publications/PU00018547.pdf",
+    "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.88.041804",
+    "https://arxiv.org/pdf/hep-th/0503158",
+    "https://arxiv.org/pdf/quant-ph/0203002"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain attraction without a battery through boundary-dependent interaction energy, then test the prediction against real measurement.",
+    "resolution": "Casimir attraction is a material-field quantum interaction, not invisible particle wind, a photograph of vacuum energy or a free-energy cycle.",
+    "voice_direction": "Single curious clear science narrator; pause at whole-system energy, ideal-model limit and experimental inference."
+  },
+  "beats": [
+    {
+      "narration": "Lực ấy tăng nhanh đến mức nào? Trong cùng mô hình lý tưởng, độ lớn lực trên một đơn vị diện tích tỷ lệ nghịch với lũy thừa bốn của khe hở. Giữ nguyên diện tích, giảm khoảng cách một nửa thì áp suất hút tăng mười sáu lần.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Nhưng kim loại thật không phản xạ hoàn hảo ở mọi tần số. Độ dẫn điện, nhiệt độ, độ nhám và hình học đều có thể sửa kết quả. Công thức lý tưởng là mốc so sánh, không phải lời hứa chính xác cho mọi cặp bề mặt.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Năm hai nghìn không trăm linh hai, nhóm Bressi đo tương tác giữa hai bề mặt song song phủ crôm. Một mặt là dầm silic mềm. Khi mặt kia tiến lại, họ theo dõi sự đổi tần số dao động của dầm, chứ không quay được ảnh dao động chân không.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Phép đo ấy khảo sát khoảng cách từ nửa đến ba micromét. Nhóm còn đo và bù ảnh hưởng điện tĩnh. Một lực hút nhỏ tự nó chưa đủ chứng minh Casimir; phải kiểm soát các lực nền và đối chiếu sự phụ thuộc khoảng cách.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Lực hút không có nghĩa hai bề mặt luôn chuyển động mãi. Giá đỡ hoặc lực đàn hồi có thể giữ chúng lại. Nếu muốn tách chúng ra sau khi đã hút vào, ta phải cấp công trở lại; chu trình này không tạo năng lượng miễn phí.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Vậy lực sinh ra từ hư vô sao? Chính xác hơn, đây là tương tác lượng tử giữa vật liệu và trường điện từ, phụ thuộc khoảng cách và điều kiện biên. Có thể tính nó mà không viện đến năng lượng chân không tuyệt đối. Khoảng trống không đơn giản, nhưng cũng không phải một bình nhiên liệu vô tận.",
+      "pause_after_ms": 400
+    }
+  ]
+}
