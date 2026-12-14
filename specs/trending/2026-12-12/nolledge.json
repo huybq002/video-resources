@@ -73,7 +73,20 @@
       "t": 0.3
      }
     ],
-    "anims": []
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.15,
+      "do": "move",
+      "x": 480
+     },
+     {
+      "target": "me",
+      "t": 0.5,
+      "do": "pose",
+      "to": "point"
+     }
+    ]
    },
    {
     "say": "A nicer phone. A bigger rent. Dinner out.",
@@ -102,7 +115,20 @@
       "t": 0.55
      }
     ],
-    "anims": []
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 330
+     },
+     {
+      "target": "me",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     }
+    ]
    },
    {
     "say": "Each upgrade feels small.",
@@ -126,9 +152,15 @@
     "anims": [
      {
       "target": "me",
-      "t": 0.2,
-      "do": "pose",
-      "to": "idle"
+      "t": 0.1,
+      "do": "move",
+      "x": 260
+     },
+     {
+      "target": "me",
+      "t": 0.6,
+      "do": "fade",
+      "d": 0.4
      }
     ]
    },
@@ -204,6 +236,15 @@
     "caption": "SAVE THE SAME",
     "items": [
      {
+      "id": "m2",
+      "kind": "figure",
+      "x": 230,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "life": "all"
+     },
+     {
       "id": "pg",
       "kind": "piggy",
       "x": 640,
@@ -212,12 +253,6 @@
      }
     ],
     "anims": [
-     {
-      "target": "me",
-      "t": 0.2,
-      "do": "pose",
-      "to": "shrug"
-     },
      {
       "target": "pg",
       "t": 0.7,
@@ -252,8 +287,14 @@
     ],
     "anims": [
      {
-      "target": "me",
-      "t": 0.3,
+      "target": "m2",
+      "t": 0.1,
+      "do": "move",
+      "x": 520
+     },
+     {
+      "target": "m2",
+      "t": 0.5,
       "do": "pose",
       "to": "point"
      }
@@ -285,13 +326,29 @@
       "t": 0.2
      }
     ],
-    "anims": []
+    "anims": [
+     {
+      "target": "m2",
+      "t": 0.05,
+      "do": "fade",
+      "d": 0.3
+     }
+    ]
    },
    {
     "say": "An example, not a promise. It is not financial advice.",
     "caption": "JUST AN EXAMPLE",
     "sub": "not financial advice",
     "items": [
+     {
+      "id": "m3",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "life": "all"
+     },
      {
       "id": "tg",
       "kind": "tag",
@@ -301,14 +358,7 @@
       "t": 0.2
      }
     ],
-    "anims": [
-     {
-      "target": "me",
-      "t": 0.3,
-      "do": "pose",
-      "to": "think"
-     }
-    ]
+    "anims": []
    },
    {
     "say": "Raise the savings before the spending.",
@@ -340,7 +390,13 @@
     ],
     "anims": [
      {
-      "target": "me",
+      "target": "m3",
+      "t": 0.1,
+      "do": "move",
+      "x": 330
+     },
+     {
+      "target": "m3",
       "t": 0.5,
       "do": "pose",
       "to": "cheer"

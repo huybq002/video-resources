@@ -36,6 +36,25 @@ def spec_problems(spec):
     bad, beats = [], spec.get('beats') or []
     if len(beats) < 8:
         bad.append('need at least 8 beats (one per spoken phrase of 2-4 s; the references change the picture every 1-3 s)')
+    pal = spec.get('palette', 'cream')
+    figs = [(i, it) for i, b in enumerate(beats) for it in b.get('items', []) if it.get('kind') == 'figure']
+    if pal == 'taichinh' and figs:
+        bad.append('taichinh has no stick figures (news cards and illustrated objects only)')
+    if pal == 'bee':
+        if any(it.get('life') == 'all' for _, it in figs):
+            bad.append('bee: no figure that stays on screen the whole video; use a figure in a few beats only (hook, one reaction, the end)')
+        if len({i for i, _ in figs}) > .4 * len(beats):
+            bad.append('bee: a figure in more than 40% of the beats; the picture is the diagram, the figure only reacts')
+    if pal in ('dio', 'nol'):
+        for i, it in figs:
+            if it.get('life') != 'all':
+                continue
+            acts = sorted({j for j, b in enumerate(beats) for a in b.get('anims', []) + sum([x.get('anim', []) for x in b.get('items', [])], [])
+                           if a.get('do') == 'move' and a.get('target', it.get('id')) == it.get('id')})
+            end = next((j for j, b in enumerate(beats) if any(a.get('target') == it.get('id') and a.get('do') == 'fade' for a in b.get('anims', []))), len(beats))
+            span = [i] + acts + [end]
+            if any(b - a > 4 for a, b in zip(span, span[1:])):
+                bad.append(f'figure {it.get("id")} stands in place for more than 4 beats in a row: make it walk (`move`), act on an object, or `fade` it and bring it back later')
     if spec.get('palette', 'cream') not in G.LOOKS:
         bad.append(f"unknown palette {spec.get('palette')!r}: use one of {sorted(G.LOOKS)}")
     ids, words = set(), 0

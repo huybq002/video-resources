@@ -84,6 +84,12 @@
       "t": 0.2,
       "do": "pose",
       "to": "idle"
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 330
      }
     ]
    },
@@ -156,6 +162,12 @@
       "target": "tg",
       "t": 0.5,
       "do": "burst"
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 220
      }
     ]
    },
@@ -262,7 +274,14 @@
       "t": 0.3
      }
     ],
-    "anims": []
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.2,
+      "do": "move",
+      "x": 300
+     }
+    ]
    },
    {
     "say": "Like a tree, it grows quietly.",
@@ -281,6 +300,12 @@
       "t": 0.5,
       "do": "pose",
       "to": "idle"
+     },
+     {
+      "target": "you",
+      "t": 0.2,
+      "do": "move",
+      "x": 740
      }
     ]
    },
@@ -305,6 +330,12 @@
       "do": "scale",
       "to": 1.0,
       "d": 1.6
+     },
+     {
+      "target": "you",
+      "t": 0.2,
+      "do": "move",
+      "x": 840
      }
     ],
     "sub": "AN EXAMPLE, NOT A PROMISE"
@@ -397,6 +428,12 @@
       "t": 0,
       "do": "fade",
       "d": 0.3
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 260
      }
     ]
    },
@@ -452,6 +489,12 @@
       "t": 0.4,
       "do": "pose",
       "to": "cheer"
+     },
+     {
+      "target": "you",
+      "t": 0.1,
+      "do": "move",
+      "x": 760
      }
     ]
    },
@@ -488,6 +531,12 @@
       "target": "you",
       "t": 0.5,
       "do": "burst"
+     },
+     {
+      "target": "you",
+      "t": 0.1,
+      "do": "move",
+      "x": 800
      }
     ]
    }

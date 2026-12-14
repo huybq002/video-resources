@@ -105,6 +105,23 @@ class SceneGenTest(unittest.TestCase):
             bad = copy.deepcopy(s); bad['scenegen']['palette'] = 'cream'
             self.assertTrue(specs.validate(tid, CFG['types'][tid], bad), tid)
 
+    def test_figure_not_in_every_beat(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import qa
+        s = json.loads((ROOT / 'specs/trending/2026-12-12/bee.json').read_text(encoding='utf-8'))['scenegen']
+        self.assertEqual(qa.spec_problems(s), [])
+        bad = copy.deepcopy(s); bad['beats'][0]['items'][0]['life'] = 'all'
+        self.assertTrue(any('whole video' in p for p in qa.spec_problems(bad)))
+        t = json.loads((ROOT / 'specs/trending/2026-12-12/taichinh.json').read_text(encoding='utf-8'))['scenegen']
+        bad = copy.deepcopy(t); bad['beats'][0]['items'].append({'id': 'f', 'kind': 'figure', 'x': 300, 'y': 900})
+        self.assertTrue(any('no stick figures' in p for p in qa.spec_problems(bad)))
+        n = json.loads((ROOT / 'specs/trending/2026-12-12/nolledge.json').read_text(encoding='utf-8'))['scenegen']
+        self.assertEqual(qa.spec_problems(n), [])
+        bad = copy.deepcopy(n)
+        for b in bad['beats']:
+            b['anims'] = [a for a in b.get('anims', []) if a['do'] not in ('move', 'fade')]
+        self.assertTrue(any('stands in place' in p for p in qa.spec_problems(bad)))
+
     def test_scenegen_beats_need_say_and_enough_beats(self):
         sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
         import qa, scenegen_pack as G

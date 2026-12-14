@@ -7,8 +7,8 @@ timed over the speech, a soft whoosh under the voice at each beat, and a pop at 
 
   {"palette": "cream" | "line" | "bee" | "taichinh", "lang": "en" | "vi", "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
    "beats": [ {"say": "One coffee a day.", "caption": "ONE COFFEE A DAY", "sub": "small kicker",
-               "items": [ {"id": "p", "kind": "figure", "x": 300, "y": 900, "pose": "idle", "life": "all", "t": 0.1,
-                           "anim": [{"t": 0.5, "do": "pose", "to": "cheer"}]} ],
+               "items": [ {"id": "p", "kind": "figure", "x": 300, "y": 900, "pose": "idle", "t": 0.1,
+                           "anim": [{"t": 0.5, "do": "pose", "to": "cheer"}]} ],   # no life:"all": a figure in every beat is a template trap
                "anims": [ {"target": "p", "t": 0.6, "do": "burst"} ] } ]}
 
 Stage = 1080x1080 square (x, y in stage units, items anchored at bottom-centre).  Portrait: caption on top, stage below, karaoke under it.
@@ -259,9 +259,12 @@ class Build:
             svg += (f"<defs><radialGradient id='gl' cx='50%' cy='55%' r='75%'><stop offset='0' stop-color='#242424'/><stop offset='.7' stop-color='#0c0c0c'/><stop offset='1' stop-color='#000'/></radialGradient></defs>"
                     f"<rect width='{CW}' height='{CH}' fill='url(#gl)'/>")
             for i in range(70 if land else 40):
-                svg += f"<circle cx='{rnd.randint(10, CW - 10)}' cy='{rnd.randint(10, CH - 10)}' r='{rnd.choice((1.5, 2, 2.5))}' fill='#fff' opacity='{rnd.choice((.25, .45, .7))}'/>"
+                svg += f"<circle id='st{i}' cx='{rnd.randint(10, CW - 10)}' cy='{rnd.randint(10, CH - 10)}' r='{rnd.choice((1.5, 2, 2.5))}' fill='#fff' opacity='{rnd.choice((.25, .45, .7))}'/>"
+                tl(f"tl.to('#st{i}',{{opacity:.1,duration:{rnd.uniform(.8, 2.0):.2f},repeat:{int(dur / 1.2) + 1},yoyo:true,ease:'sine.inOut'}},0);")
         else:
             svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
+        if lk.get('card') and land:
+            svg += f"<rect x='90' y='250' width='1740' height='640' rx='44' fill='{P_['PAPER']}' stroke='{P_['FLOOR']}' stroke-width='6'/>"
         if lk.get('card') and not land:     # a paper card behind the picture, like the infographic cards of the references
             svg += (f"<rect x='36' y='400' width='1008' height='1060' rx='44' fill='{P_['PAPER']}' stroke='{P_['FLOOR']}' stroke-width='6'/>")
         dots = []
@@ -270,6 +273,10 @@ class Build:
             r, x0, y0 = rnd.choice((18, 26, 36, 48) if land else (14, 22, 32, 42)), rnd.randint(30, CW - 30), rnd.randint(0, CH)
             dots.append(f"<circle id='d{i}' cx='{x0}' cy='{y0}' r='{r}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.28'/>")
             tl(f"tl.to('#d{i}',{{y:{-rnd.randint(260, 520)},x:{rnd.randint(-70, 70)},duration:{rnd.uniform(5, 9):.1f},repeat:{int(dur / 5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
+        if bg == 'black':       # slow white motes drifting up through the dark, so a drawing-only beat is never frozen
+            for i in range(16):
+                dots.append(f"<circle id='m{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(300, CH - 100)}' r='{rnd.choice((3, 4, 5))}' fill='#ffffff' opacity='.45'/>")
+                tl(f"tl.to('#m{i}',{{y:{-rnd.randint(140, 320)},x:{rnd.randint(-80, 80)},duration:{rnd.uniform(2.5, 4.5):.1f},repeat:{int(dur / 2.5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
         if bg == 'dark':        # dust floating in the lamp light
             for i in range(22):
                 dots.append(f"<circle id='d{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(200, FY)}' r='{rnd.choice((2, 3, 4))}' fill='#ffe9b8' opacity='.35'/>")
