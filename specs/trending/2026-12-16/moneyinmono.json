@@ -2899,13 +2899,15 @@
       "color": "green"
      },
      {
-      "id": "sca44",
-      "kind": "scale",
+      "id": "box44",
+      "kind": "box",
       "x": 540,
-      "y": 900,
-      "left": "OWN",
-      "right": "INVEST",
-      "s": 1.0,
+      "y": 520,
+      "w": 420,
+      "h": 100,
+      "text": "OWN  VS  INVEST",
+      "color": "blue",
+      "size": 40,
       "t": 0.15
      }
     ],
@@ -2923,52 +2925,52 @@
       "to": "idle"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.23,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.74,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.3,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.78,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.82,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.85,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.88,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.92,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.94,
       "do": "pop"
      },
      {
-      "target": "sca44",
+      "target": "box44",
       "t": 0.94,
       "do": "pop"
      }

@@ -205,6 +205,7 @@ def draw(it):
                 f"<text x='0' y='-102' text-anchor='middle' font-size='{it.get('size', 56)}' fill='{P['RED']}' {FONT}>{it.get('text', '?')}</text>")
     if k == 'checklist':
         rows, n = it.get('items', []), it.get('n', 0)
+        it = {**it, 'size': min(it.get('size', 34), 495 / (.64 * max([len(str(r)) for r in rows] or [1])))}   # long lines shrink to stay on the card
         return ''.join(f"<g class='row' data-i='{i}' opacity='{1 if i < n else 0}'><rect x='-300' y='{-(len(rows) - i) * 90}' width='600' height='78' rx='14' fill='{PAPER}' stroke='{INK}' stroke-width='4'/>"
                        f"<path d='M-270 {-(len(rows) - i) * 90 + 40} l16 16 l30 -34' stroke='{P['GREEN']}' stroke-width='9' fill='none' stroke-linecap='round' stroke-linejoin='round'/>"
                        f"<text x='-195' y='{-(len(rows) - i) * 90 + 52}' font-size='{it.get('size', 34)}' fill='{INK}' {FONT}>{r}</text></g>" for i, r in enumerate(rows))
@@ -219,8 +220,12 @@ def draw(it):
         return out + (f"<circle cx='0' cy='{-r - 10}' r='{r * .5:.0f}' fill='{P['BG']}' stroke='{INK}' stroke-width='4'/><text x='0' y='{-r - 10 + it.get('size', 36) * .35:.0f}' text-anchor='middle' font-size='{it.get('size', 36)}' fill='{INK}' {FONT}>{it.get('text', '')}</text>")
     if k == 'receipt':
         rows = it.get('items', ['', '', ''])
-        return (f"<path d='M-110 0 L-110 -240 L110 -240 L110 0 L90 -14 L70 0 L50 -14 L30 0 L10 -14 L-10 0 L-30 -14 L-50 0 L-70 -14 L-90 0 Z' fill='{PAPER}' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
-                + ''.join(f"<text x='0' y='{-190 + i * 52}' text-anchor='middle' font-size='{it.get('size', 30)}' fill='{INK}' {FONT}>{r}</text>" for i, r in enumerate(rows)))
+        sz = it.get('size', 30); n = max(len(str(r)) for r in rows) or 1
+        sz = min(sz, 2 * (300 - 28) / (.64 * n))                  # a long line shrinks instead of leaving the paper
+        hw = max(110, .64 * sz * n / 2 + 28)                       # the paper widens to its longest line
+        zig = ''.join(f' L{hw - 20 - 40 * j:.0f} -14 L{hw - 40 - 40 * j:.0f} 0' for j in range(int(hw // 20)))
+        return (f"<path d='M{-hw:.0f} 0 L{-hw:.0f} -240 L{hw:.0f} -240 L{hw:.0f} 0{zig} L{-hw:.0f} 0 Z' fill='{PAPER}' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
+                + ''.join(f"<text x='0' y='{-190 + i * 52}' text-anchor='middle' font-size='{sz:.0f}' fill='{INK}' {FONT}>{r}</text>" for i, r in enumerate(rows)))
     raise ValueError(k)
 
 
