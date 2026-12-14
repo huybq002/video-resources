@@ -12,7 +12,7 @@ If a source theme is already covered by a video in `scripts/trending/*/examples/
 - ORIGINAL script and numbers. Never copy a source's words or footage. No real person, company, brand, news event or case.
 - Example numbers only, round, and the video says so; education, not advice, no promise of returns (see `data/platform-policy.md`).
 - Narration is plain text for TTS: spell out numbers in words, one idea per cue/beat. English for moneyinmono and nolledge, Vietnamese for bee and taichinh.
-- Vietnamese videos end with `Theo dõi Huy Ba Bit để học thêm nhiều điều hay.`
+- Vietnamese videos end with `Bấm theo dõi để học thêm nhiều điều hay.`
 - Do not set a voice. The content rule picks it and the blacklists (`tiktok/voices_*.json`) stay in force.
 
 ## Formats (the pack scene list is fixed; text, numbers and order inside it are yours)
@@ -49,5 +49,5 @@ The job marks a scenegen video `needs_review` and saves a contact sheet (`TYPE-9
 
 ALL VIDEOS ARE BRIGHT AND ILLUSTRATIVE: saturated colours, never a dark screen; show the idea with literal everyday props (a coffee `cup`, a shopping `cart`, a `wallet`, a `bank`, a `sprout`, a `phone`, a `house`) instead of abstract boxes and plain text, and give every beat 2-3 concrete drawn details. Objects: cup cart bank wallet sprout figure coin stack bar bucket bag tree house car clock tag counter box circle arrow text, plus scale (balance; `tilt` anim leans it), road (fork: `left`/`right` labels),
 ladder, piggy, gift, phone, calendar, card, chart (`pts` 0..1, draws itself), magnifier, checklist (`items`, `grow` anim reveals rows), pie (`parts`), receipt (`items`).
-Palettes: moneyinmono `cream`, nolledge `line`, bee `bee`, taichinh `taichinh`. For Vietnamese: captions in capitals, sub line lower case, brand outro
-`THEO DÕI HUY BA BIT` / `để học thêm nhiều điều hay`, narration cue on the last beat ends with `Theo dõi Huy Ba Bit để học thêm nhiều điều hay.`
+Palettes: moneyinmono `cream`, nolledge `line`, bee `bee`, taichinh `taichinh`. For Vietnamese: captions in capitals, sub line lower case, outro
+`BẤM THEO DÕI` / `để học thêm nhiều điều hay`, narration cue on the last beat ends with `Bấm theo dõi để học thêm nhiều điều hay.`

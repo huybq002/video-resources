@@ -23,6 +23,11 @@ import numpy as np
 
 STAGE = 1080
 FONT = "font-family='Inter,Helvetica,DejaVu Sans,Arial,sans-serif' font-weight='800'"
+def fit(text, size, maxw):
+    """font size that keeps `text` (bold sans, ~.64 em per character) inside `maxw`"""
+    return max(14, min(size, maxw / (.64 * max(1, len(str(text))))))
+
+
 PAL = {
     'cream': dict(BG='#fbf1d6', INK='#2a2724', ACC='#f2b705', RED='#e8503a', BLUE='#3b82c4', GREEN='#2e9e6b', PAPER='#fff8e6', SUB='#6f695a', FLOOR='#f1dfae', SW=8),
     'bee': dict(BG='#ffe9a8', INK='#14196b', ACC='#ffc400', RED='#ff5a1f', BLUE='#1e6fff', GREEN='#00c853', PAPER='#fffdf5', SUB='#6b5f3a', FLOOR='#ffd66b', SW=8),
@@ -68,11 +73,13 @@ def draw(it):
         return f"<text class='in' x='0' y='0' text-anchor='middle' font-size='{it.get('size', 56)}' fill='{col(it.get('color'))}' {FONT}>{it['text']}</text>"
     if k == 'box':
         w, h = it.get('w', 300), it.get('h', 120)
-        lab = f"<text x='0' y='{-h / 2 + it.get('size', 40) * .35}' text-anchor='middle' font-size='{it.get('size', 40)}' fill='{col(it.get('tcolor'), 'paper')}' {FONT}>{it.get('text', '')}</text>"
+        bs = fit(it.get('text', ''), it.get('size', 40), w - 36)
+        lab = f"<text x='0' y='{-h / 2 + bs * .35}' text-anchor='middle' font-size='{bs:.0f}' fill='{col(it.get('tcolor'), 'paper')}' {FONT}>{it.get('text', '')}</text>"
         return f"<rect x='{-w / 2}' y='{-h}' width='{w}' height='{h}' rx='16' fill='{col(it.get('color'), 'blue')}' stroke='{INK}' stroke-width='{sw - 2}'/>" + lab
     if k == 'circle':
         r = it.get('r', 60)
-        return f"<circle cx='0' cy='{-r}' r='{r}' fill='{col(it.get('color'), 'acc')}' stroke='{INK}' stroke-width='{sw - 2}'/>" + (f"<text x='0' y='{-r + it.get('size', 40) * .35}' text-anchor='middle' font-size='{it.get('size', 40)}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else '')
+        cs = fit(it.get('text', ''), it.get('size', 40), 2 * r * .86)
+        return f"<circle cx='0' cy='{-r}' r='{r}' fill='{col(it.get('color'), 'acc')}' stroke='{INK}' stroke-width='{sw - 2}'/>" + (f"<text x='0' y='{-r + cs * .35}' text-anchor='middle' font-size='{cs:.0f}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else '')
     if k == 'coin':
         return (f"<circle cx='0' cy='-34' r='34' fill='{P['ACC']}' stroke='{INK}' stroke-width='5'/><circle cx='0' cy='-34' r='25' fill='none' stroke='{INK}' stroke-width='3' opacity='.35'/>"
                 f"<text x='0' y='-23' text-anchor='middle' font-size='34' fill='{INK}' {FONT}>$</text><path d='M-22 -50 Q-14 -60 -4 -58' stroke='#fff' stroke-width='5' fill='none' stroke-linecap='round' opacity='.8'/>")
@@ -83,7 +90,7 @@ def draw(it):
     if k == 'bar':
         w, h = it.get('w', 120), it.get('h', 200)
         return (f"<rect class='bar' x='{-w / 2}' y='{-h}' width='{w}' height='{h}' rx='10' fill='{col(it.get('color'), 'blue')}' stroke='{INK}' stroke-width='{sw - 2}'/>"
-                + (f"<text class='barlab' x='0' y='{-h - 16}' text-anchor='middle' font-size='{it.get('size', 38)}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else ''))
+                + (f"<text class='barlab' x='0' y='{-h - 16}' text-anchor='middle' font-size='{fit(it['text'], it.get('size', 38), max(w, 380)):.0f}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else ''))
     if k == 'figure':
         pose, c = it.get('pose', 'idle'), col(it.get('color'), 'fig')
         ARMS = {'idle': ('M0 -150 L45 -95', 'M0 -150 L-45 -95', 'M-10 -196 Q0 -186 10 -196'), 'cheer': ('M0 -150 L55 -215', 'M0 -150 L-55 -215', 'M-12 -198 Q0 -176 12 -198 Z'),
@@ -186,14 +193,14 @@ def draw(it):
                 f"<rect x='-14' y='-150' width='28' height='150' fill='{P['ACC']}'/><path d='M0 -150 Q-50 -210 -60 -170 Q-30 -150 0 -150 Q30 -150 60 -170 Q50 -210 0 -150' fill='{P['ACC']}'/></g>")
     if k == 'phone':
         return (f"<rect x='-70' y='-220' width='140' height='220' rx='22' fill='{INK}'/><rect x='-60' y='-205' width='120' height='185' rx='10' fill='{col(it.get('color'), 'paper')}'/>"
-                f"<text x='0' y='-100' text-anchor='middle' font-size='{it.get('size', 34)}' fill='{INK}' {FONT}>{it.get('text', '')}</text>")
+                f"<text x='0' y='-100' text-anchor='middle' font-size='{fit(it.get('text', ''), it.get('size', 34), 108):.0f}' fill='{INK}' {FONT}>{it.get('text', '')}</text>")
     if k == 'calendar':
         return (f"<rect x='-85' y='-170' width='170' height='170' rx='14' fill='{PAPER}' stroke='{INK}' stroke-width='{sw - 2}'/><rect x='-85' y='-170' width='170' height='46' rx='14' fill='{P['RED']}' stroke='{INK}' stroke-width='{sw - 2}'/>"
-                f"<text x='0' y='-30' text-anchor='middle' font-size='{it.get('size', 80)}' fill='{INK}' {FONT}>{it.get('text', '12')}</text>")
+                f"<text x='0' y='-30' text-anchor='middle' font-size='{fit(it.get('text', '12'), it.get('size', 80), 150):.0f}' fill='{INK}' {FONT}>{it.get('text', '12')}</text>")
     if k == 'card':
         return (f"<rect x='-130' y='-170' width='260' height='170' rx='18' fill='{col(it.get('color'), 'blue')}' stroke='{INK}' stroke-width='{sw - 2}'/><rect x='-130' y='-130' width='260' height='34' fill='{INK}'/>"
                 f"<rect x='-100' y='-70' width='56' height='40' rx='6' fill='{P['ACC']}' stroke='{INK}' stroke-width='3'/>"
-                f"<text x='0' y='-8' text-anchor='middle' font-size='{it.get('size', 30)}' fill='{PAPER}' {FONT}>{it.get('text', '')}</text>")
+                f"<text x='0' y='-8' text-anchor='middle' font-size='{fit(it.get('text', ''), it.get('size', 30), 236):.0f}' fill='{PAPER}' {FONT}>{it.get('text', '')}</text>")
     if k == 'chart':
         pts = it.get('pts', [[0, 0], [.3, .15], [.6, .4], [1, 1]])
         w, h = it.get('w', 520), it.get('h', 320)

@@ -40,8 +40,8 @@ def validate(tid, tcfg, spec):
             bad.append(f'scenegen.palette must be {tcfg["palette"]!r} for {tid} (each video type has its own look)')
         if sg.get('lang') != tcfg['language']:
             bad.append(f'scenegen.lang must be {tcfg["language"]!r}')
-        if tcfg['language'] == 'vi' and 'Huy Ba Bit' not in (sg.get('beats') or [{}])[-1].get('say', ''):
-            bad.append('Vietnamese videos end with: Theo dõi Huy Ba Bit để học thêm nhiều điều hay.')
+        if tcfg['language'] == 'vi' and 'Bấm theo dõi để học thêm nhiều điều hay' not in (sg.get('beats') or [{}])[-1].get('say', ''):
+            bad.append('Vietnamese videos end with: Bấm theo dõi để học thêm nhiều điều hay.')
         return bad            # beats, captions, objects and pacing are checked by scenegen/qa.py (the CLI runs it)
     if pack in TIMELINE:
         cues = spec.get('cues') or []
