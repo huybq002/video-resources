@@ -152,6 +152,11 @@ def prepare(args):
     (args.project / 'script.txt').write_text(text, encoding='utf-8')
     timeline = synthesize_cues(cues_from_lines(text), tts, args.project / 'voiceover.wav', language=language)
     measured = timeline.to_dict()
+    if data.get('narration_tempo'):
+        from narration_tempo import apply_tempo
+        measured = apply_tempo(args.project, measured, data['narration_tempo'])
+        selection['narration_tempo'] = data['narration_tempo']
+        (args.project / 'voice.json').write_text(json.dumps(selection,ensure_ascii=False,indent=2),encoding='utf-8')
     if data.get('retention'):
         from retention import finish_narration
         measured = finish_narration(args.project, measured, data['retention'].get('tail_ms', 2000),

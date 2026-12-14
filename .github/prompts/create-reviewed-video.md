@@ -124,7 +124,7 @@ Chỉ hứa chuyển động mà engine hoặc tài nguyên đã tạo thực hi
 |---|---|
 | Sách/kể chuyện | Đức Trí hoặc Ngọc Linh |
 | Giải mã bí ẩn | Đức Trí or Hải Đăng |
-| Vũ trụ / khoa học không gian (owner 2026-12-14) | **Chỉ Đức Trí hoặc Thanh Bình**, ưu tiên Đức Trí (profile `cosmic`) |
+| Vũ trụ / khoa học không gian (owner 2026-12-14) | **Hải Đăng, Đức Trí hoặc Thanh Bình, chọn theo ý tưởng** (profile `cosmic`): Hải Đăng giải thích cơ chế/số đo, Đức Trí kể kịch tính/bí ẩn, Thanh Bình trầm lắng/gần người |
 | Giải thích khoa học khác | Hải Đăng |
 | Tâm lý hành vi | Thanh Bình |
 | Vai trò linh hoạt/chủ đề khác | Suy ra trong nhóm trên, có thể chọn Mai Anh |

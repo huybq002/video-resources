@@ -129,6 +129,7 @@
     },
     "cosmic": {
       "candidates": [
+        "Hải Đăng",
         "Đức Trí",
         "Thanh Bình"
       ],
@@ -161,7 +162,7 @@
         "sao chổi",
         "hệ mặt trời"
       ],
-      "owner_rule": "Owner 2026-12-14: every cosmos / space-science topic uses only Đức Trí or Thanh Bình, preferring Đức Trí. Overrides the older science->Hải Đăng mapping for space topics."
+      "owner_rule": "Owner 2026-12-14 (revised): space-science topics use Hải Đăng, Đức Trí or Thanh Bình, chosen per idea, with no standing preference. Hải Đăng: clear, faster explanation of mechanisms and measurements. Đức Trí: slow, dramatic story or mystery framing. Thanh Bình: reflective or human-scale framing. Set summary.voice explicitly after reading the script; candidate order is only the tie-break for automatic selection."
     }
   },
   "blacklist": [

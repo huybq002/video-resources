@@ -776,11 +776,13 @@ and no direct listening/continuous playback/artistic-approval claim. The shared 
 guard rejects opaque all-near-black extracted images; six focused tests passed, not
 semantic approval. No schedule, posting or commit changes.
 
-### Space-science voice rule (owner 2026-12-14)
+### Space-science voice rule (owner 2026-12-14, revised)
 
-Every cosmos / space-science / astrophysics topic (black holes, spacetime, stars, planets, gravity, missions)
-uses ONLY Đức Trí or Thanh Bình, preferring Đức Trí; Thanh Bình when the script needs a lighter Bắc voice or
-a shorter running time (Đức Trí reads about 45% slower). Encoded as `tiktok/voices.json` profile `cosmic`
-(keyword auto-selection; `voice_profile: "cosmic"` forces it) and tested in `scripts/books/tests/test_voices.py`.
-This supersedes the older science->Hải Đăng mapping for space topics; non-space science may still use Hải Đăng.
-Frame-dragging demo samples on the same text: Hải Đăng 29.3s, Thanh Bình 29.8s, Đức Trí 43.5s; no acoustic approval claimed.
+Cosmos / space-science / astrophysics topics use Hải Đăng, Đức Trí or Thanh Bình, chosen per idea (no standing
+preference): Hải Đăng for mechanism/measurement explainers (clear and quicker), Đức Trí for slow dramatic
+story or mystery, Thanh Bình for reflective human-scale framing. Encoded as `tiktok/voices.json` profile `cosmic`;
+set `summary.voice` after reading the script (automatic order is only a tie-break). Same text measured: Hải Đăng
+29.3s, Thanh Bình 29.8s, Đức Trí 43.5s; no acoustic approval claimed.
+`narration_tempo` (1.00-1.15, scripts/books/narration_tempo.py, wired in video.py prepare) is an owner-requested,
+opt-in pitch-preserving stretch of the whole narration; timeline ms are scaled with the audio. It is not prosody
+control and never a substitute for choosing a suitable voice.

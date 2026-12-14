@@ -38,12 +38,12 @@ class VoiceSelectionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'No installed voice'):
             recommend(data,catalog=CATALOG)
 
-    def test_space_science_topic_prefers_duc_tri_then_thanh_binh(self):
-        cat=CATALOG+[{'id':'Đức Trí','description':'Nam · Nam · Phong cách đọc truyện','gender':'male','region':'Nam','style':'doc_truyen'},
-                     {'id':'Thanh Bình','description':'Nam · Bắc · Phong cách kể chuyện','gender':'male','region':'Bắc','style':'doc_truyen'}]
+    def test_space_science_topic_uses_cosmic_pool_with_hai_dang_tiebreak(self):
+        cat=CATALOG
+        self.assertTrue({'Đức Trí','Thanh Bình','Hải Đăng'}<={v['id'] for v in cat})
         data={'title':'Hố đen quay','beats':[{'narration':'Hố đen xoắn không-thời gian; sóng hấp dẫn và quỹ đạo bị kéo.'}]}
-        r=recommend(data,catalog=cat);self.assertEqual((r['voice'],r['profile']),('Đức Trí','cosmic'))
-        self.assertEqual(recommend({'voice_profile':'cosmic','voice_preferences':{'region':'Bắc'}},catalog=cat)['voice'],'Thanh Bình')
+        r=recommend(data,catalog=cat);self.assertEqual((r['voice'],r['profile']),('Hải Đăng','cosmic'));self.assertEqual(recommend(data,explicit='Đức Trí',catalog=cat)['voice'],'Đức Trí')
+        self.assertEqual(recommend({'voice_profile':'cosmic','voice_preferences':{'region':'Nam'}},catalog=cat)['voice'],'Đức Trí')
 
     def test_unknown_profile_is_an_error(self):
         with self.assertRaisesRegex(ValueError,'Unknown voice_profile'):
