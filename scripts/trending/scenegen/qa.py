@@ -25,7 +25,7 @@ const out=[];
 for(let t=0.2;t<+dur;t+=0.5){
  const r=await p.evaluate((t)=>{window.__timelines.trending.time(t,false);
   const vis=[...document.querySelectorAll('text')].filter(e=>{let n=e,o=1;while(n&&n.tagName!=='svg'){o*=parseFloat(getComputedStyle(n).opacity||1);n=n.parentNode}return o>.6&&e.textContent.trim()});
-  const items=[...document.querySelectorAll('g[data-n]')].filter(e=>parseFloat(getComputedStyle(e).opacity)>.6).map(e=>{const r=e.getBoundingClientRect();return {n:e.dataset.n,x0:r.left,y0:r.top,x1:r.right,y1:r.bottom}});
+  const items=[...document.querySelectorAll('g[data-n]')].filter(e=>parseFloat(getComputedStyle(e).opacity)>.6).map(e=>{const r=(e.querySelector('.in')||e).getBoundingClientRect();return {n:e.dataset.n,x0:r.left,y0:r.top,x1:r.right,y1:r.bottom}});
   return {txt:vis.map(e=>{const r=e.getBoundingClientRect();return {t:e.textContent.trim().slice(0,28),x0:r.left,y0:r.top,x1:r.right,y1:r.bottom}}),items}},t);
  out.push({t,r});}
 console.log(JSON.stringify(out));await b.close();})().catch(e=>{console.error(e);process.exit(1)});

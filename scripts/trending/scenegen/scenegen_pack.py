@@ -28,24 +28,24 @@ PAL = {
     'bee': dict(BG='#fdf1dc', INK='#1f2370', ACC='#ffd23f', RED='#f0642a', BLUE='#3b82c4', GREEN='#17c964', PAPER='#fffaf0', SUB='#8a8473', FLOOR='#f3e1bd', SW=8),
     'taichinh': dict(BG='#fdf0dc', INK='#241c15', ACC='#ffd23f', RED='#f0642a', BLUE='#3b82c4', GREEN='#17c964', PAPER='#fffaf0', SUB='#8a8473', FLOOR='#f1dfae', SW=8),
     'line': dict(BG='#f4f1ea', INK='#1d1d1b', ACC='#1d1d1b', RED='#d9412b', BLUE='#2f6fb3', GREEN='#2a8a5c', PAPER='#ffffff', SUB='#6a6a64', FLOOR='#e5e0d3', SW=5),
-    # moneyinmono: dark diorama under warm lamps, white stick people, cream plaques
-    'dio': dict(BG='#0b0b0d', INK='#f1ece0', ACC='#f4c542', RED='#ec5b44', BLUE='#6fb1e8', GREEN='#4fcf8a', PAPER='#2a2926', SUB='#8d887a', FLOOR='#1d1c1e', SW=6, FIG='#f1ece0', HEAD='#f1ece0', EYE='#111111'),
-    # nolledge: black, white line drawing, one horizon, one huge keyword
-    'nol': dict(BG='#000000', INK='#ffffff', ACC='#ffffff', RED='#ff6b57', BLUE='#9ec9ff', GREEN='#8be6b0', PAPER='#000000', SUB='#9a9a9a', FLOOR='#222222', SW=5, FIG='#ffffff', HEAD='#000000', EYE='#ffffff'),
+    # moneyinmono: a bright toy-like room, two warm lamps, coloured stick people, white plaques
+    'dio': dict(BG='#cfeaff', INK='#1c2b5a', ACC='#ffc933', RED='#ff5a4a', BLUE='#2f7bff', GREEN='#1fc16b', PAPER='#ffffff', SUB='#54628f', FLOOR='#f2b66d', SW=6),
+    # nolledge: white paper, thick black line drawing, one horizon, one huge keyword, bright colour fills
+    'nol': dict(BG='#fffdf3', INK='#151515', ACC='#ffc933', RED='#ff4d4d', BLUE='#2f7bff', GREEN='#1fc16b', PAPER='#ffffff', SUB='#6b6b6b', FLOOR='#bdeab0', SW=5),
 }
 for _p in PAL.values():
-    _p.setdefault('FIG', _p['BLUE']); _p.setdefault('HEAD', _p['PAPER']); _p.setdefault('EYE', _p['INK'])
+    _p.setdefault('FIG', _p['BLUE']); _p['HEAD'] = '#ffdcb5'; _p.setdefault('EYE', _p['INK'])
 # how each video type looks: bg, floor, deco, caption, karaoke, progress, zoom (portrait, landscape), dots
 LOOKS = {
     'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
     'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=.8, card=True),
     'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=.9, card=True),
-    'dio': dict(bg='dark', floor='reflect', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0),
-    'nol': dict(bg='black', floor='line', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0),
+    'dio': dict(bg='room', floor='planks', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0),
+    'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520),
     'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
 }
-DEFS = {'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4}
-KINDS = {'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock'}
+DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4}
+KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock'}
 DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt'}
 COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub', 'fig'}
 P = PAL['cream']
@@ -74,7 +74,8 @@ def draw(it):
         r = it.get('r', 60)
         return f"<circle cx='0' cy='{-r}' r='{r}' fill='{col(it.get('color'), 'acc')}' stroke='{INK}' stroke-width='{sw - 2}'/>" + (f"<text x='0' y='{-r + it.get('size', 40) * .35}' text-anchor='middle' font-size='{it.get('size', 40)}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else '')
     if k == 'coin':
-        return f"<circle cx='0' cy='-34' r='34' fill='{P['ACC']}' stroke='{INK}' stroke-width='5'/><circle cx='0' cy='-34' r='22' fill='none' stroke='{INK}' stroke-width='3' opacity='.5'/>"
+        return (f"<circle cx='0' cy='-34' r='34' fill='{P['ACC']}' stroke='{INK}' stroke-width='5'/><circle cx='0' cy='-34' r='25' fill='none' stroke='{INK}' stroke-width='3' opacity='.35'/>"
+                f"<text x='0' y='-23' text-anchor='middle' font-size='34' fill='{INK}' {FONT}>$</text><path d='M-22 -50 Q-14 -60 -4 -58' stroke='#fff' stroke-width='5' fill='none' stroke-linecap='round' opacity='.8'/>")
     if k == 'stack':
         cols, n = it.get('cols', 4), it.get('n', 8)
         top = max(n, it.get('to', n))
@@ -88,9 +89,42 @@ def draw(it):
         ARMS = {'idle': ('M0 -150 L45 -95', 'M0 -150 L-45 -95', 'M-10 -196 Q0 -186 10 -196'), 'cheer': ('M0 -150 L55 -215', 'M0 -150 L-55 -215', 'M-12 -198 Q0 -176 12 -198 Z'),
                 'shrug': ('M0 -150 L55 -130', 'M0 -150 L-55 -130', 'M-9 -192 L9 -192'), 'sad': ('M0 -150 L35 -80', 'M0 -150 L-35 -80', 'M-10 -190 Q0 -199 10 -190'),
                 'point': ('M0 -150 L90 -150', 'M0 -150 L-45 -95', 'M-10 -196 Q0 -186 10 -196'), 'think': ('M0 -150 L30 -190', 'M0 -150 L-45 -95', 'M-8 -192 Q0 -196 8 -192')}
-        poses = ''.join(f"<g class='ps ps-{n}' opacity='{1 if n == pose else 0}'><path d='{a1}'/><path d='{a2}'/><path d='{m}' stroke='{INK}' stroke-width='4' fill='{P['RED'] if n == 'cheer' else 'none'}'/></g>" for n, (a1, a2, m) in ARMS.items())
-        return (f"<g stroke='{c}' stroke-width='9' stroke-linecap='round' fill='none'><path d='M0 -100 L-22 0 M0 -100 L22 0 M0 -100 L0 -170'/>{poses}"
-                f"<circle cx='0' cy='-205' r='30' fill='{P['HEAD']}' stroke='{c}' stroke-width='6'/><circle cx='-10' cy='-211' r='4' fill='{P['EYE']}' stroke='none'/><circle cx='10' cy='-211' r='4' fill='{P['EYE']}' stroke='none'/></g>")
+        poses = ''.join(f"<g class='ps ps-{n}' opacity='{1 if n == pose else 0}'><path d='{a1}'/><path d='{a2}'/></g>" for n, (a1, a2, m) in ARMS.items())
+        mouths = ''.join(f"<g class='ps ps-{n}' opacity='{1 if n == pose else 0}'><path d='{m}' stroke='{INK}' stroke-width='4' fill='{P['RED'] if n == 'cheer' else 'none'}' stroke-linecap='round'/></g>" for n, (a1, a2, m) in ARMS.items())
+        pants, hair = it.get('pants', '#34406e' if c != P['INK'] else P['INK']), it.get('hair', '#5a3418' if c != P['INK'] else P['INK'])
+        return (f"<g stroke-linecap='round' fill='none'>"
+                f"<path d='M-22 0 L0 -100 L22 0' stroke='{pants}' stroke-width='12' stroke-linejoin='round'/>"
+                f"<ellipse cx='-26' cy='-3' rx='17' ry='8' fill='{INK}' stroke='none'/><ellipse cx='26' cy='-3' rx='17' ry='8' fill='{INK}' stroke='none'/>"
+                f"<path d='M0 -100 L0 -170' stroke='{c}' stroke-width='26'/>"
+                f"<g stroke='{c}' stroke-width='11'>{poses}</g>"
+                f"<path d='M-32 -208 Q-34 -246 0 -244 Q34 -246 32 -208 Q16 -226 0 -222 Q-16 -226 -32 -208 Z' fill='{hair}' stroke='{hair}' stroke-width='4' stroke-linejoin='round'/>"
+                f"<circle cx='0' cy='-205' r='30' fill='{P['HEAD']}' stroke='{INK}' stroke-width='5'/>"
+                f"<path d='M-32 -208 Q-34 -246 0 -244 Q34 -246 32 -208 Q16 -226 0 -222 Q-16 -226 -32 -208 Z' fill='{hair}' stroke='none'/>"
+                f"<circle cx='-10' cy='-206' r='4' fill='{P['EYE']}' stroke='none'/><circle cx='10' cy='-206' r='4' fill='{P['EYE']}' stroke='none'/>"
+                f"<circle cx='-19' cy='-196' r='5' fill='#ff9aa2' opacity='.7' stroke='none'/><circle cx='19' cy='-196' r='5' fill='#ff9aa2' opacity='.7' stroke='none'/>{mouths}</g>")
+    if k == 'cup':
+        return (f"<path d='M-60 -150 Q-40 -170 0 -170 Q40 -170 60 -150 Z' fill='#fff' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
+                f"<path d='M-56 -150 L-42 0 L42 0 L56 -150 Z' fill='#fff' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
+                f"<path d='M-51 -108 L-46 -52 L46 -52 L51 -108 Z' fill='{col(it.get('color'), 'red')}'/>"
+                f"<text x='0' y='-72' text-anchor='middle' font-size='{it.get('size', 30)}' fill='#fff' {FONT}>{it.get('text', '')}</text>"
+                f"<path class='steam' d='M-20 -190 q-14 -22 0 -40 q14 -18 0 -38 M18 -190 q-14 -22 0 -40 q14 -18 0 -38' stroke='{P['SUB']}' stroke-width='6' fill='none' stroke-linecap='round' opacity='.6'/>")
+    if k == 'cart':
+        return (f"<path d='M-110 -150 L-80 -150 L-50 -50 L80 -50 L105 -120 L-66 -120' fill='{P['BLUE']}' fill-opacity='.25' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round' stroke-linecap='round'/>"
+                f"<rect x='-40' y='-108' width='30' height='40' rx='5' fill='{P['RED']}' stroke='{INK}' stroke-width='3'/><rect x='0' y='-120' width='30' height='52' rx='5' fill='{P['GREEN']}' stroke='{INK}' stroke-width='3'/><circle cx='52' cy='-92' r='17' fill='{P['ACC']}' stroke='{INK}' stroke-width='3'/>"
+                f"<circle cx='-30' cy='-22' r='16' fill='{INK}'/><circle cx='62' cy='-22' r='16' fill='{INK}'/>")
+    if k == 'bank':
+        return (f"<path d='M-110 -150 L0 -230 L110 -150 Z' fill='{P['BLUE']}' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
+                + ''.join(f"<rect x='{x}' y='-146' width='28' height='110' fill='#fff' stroke='{INK}' stroke-width='4'/>" for x in (-88, -44, 16, 60))
+                + f"<rect x='-116' y='-36' width='232' height='36' rx='4' fill='#fff' stroke='{INK}' stroke-width='{sw - 2}'/>"
+                f"<circle cx='0' cy='-176' r='20' fill='{P['ACC']}' stroke='{INK}' stroke-width='4'/><text x='0' y='-168' text-anchor='middle' font-size='26' fill='{INK}' {FONT}>$</text>")
+    if k == 'wallet':
+        return (f"<rect x='-30' y='-170' width='60' height='60' rx='6' fill='{P['GREEN']}' stroke='{INK}' stroke-width='4' transform='rotate(-12 0 -140)'/><rect x='-8' y='-176' width='60' height='60' rx='6' fill='#7be39f' stroke='{INK}' stroke-width='4' transform='rotate(8 20 -146)'/>"
+                f"<rect x='-100' y='-130' width='200' height='130' rx='22' fill='#b9772e' stroke='{INK}' stroke-width='{sw - 2}'/><path d='M-100 -100 H100' stroke='{INK}' stroke-width='4'/>"
+                f"<rect x='46' y='-86' width='62' height='44' rx='14' fill='{P['ACC']}' stroke='{INK}' stroke-width='4'/><circle cx='70' cy='-64' r='7' fill='{INK}'/>")
+    if k == 'sprout':
+        return (f"<path d='M-50 -70 L-40 0 L40 0 L50 -70 Z' fill='#d9733a' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/><rect x='-58' y='-86' width='116' height='22' rx='6' fill='#e8854b' stroke='{INK}' stroke-width='{sw - 2}'/>"
+                f"<path d='M0 -86 Q0 -140 6 -170' stroke='#2e9e4a' stroke-width='9' fill='none' stroke-linecap='round'/>"
+                f"<path d='M4 -150 Q-50 -170 -64 -130 Q-20 -112 4 -150 Z' fill='{P['GREEN']}' stroke='{INK}' stroke-width='4'/><path d='M6 -166 Q56 -196 76 -156 Q30 -134 6 -166 Z' fill='#35d982' stroke='{INK}' stroke-width='4'/>")
     if k == 'house':
         c = col(it.get('color'), 'red')
         return (f"<g stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'><rect x='-90' y='-130' width='180' height='130' fill='{PAPER}'/><path d='M-110 -130 L0 -220 L110 -130 Z' fill='{c}'/>"
@@ -187,6 +221,13 @@ def draw(it):
     raise ValueError(k)
 
 
+def shadow(it):
+    if it['kind'] in ('text', 'counter', 'arrow', 'chart', 'checklist', 'tag', 'bar', 'pie'):
+        return ''
+    w = {'figure': 62, 'house': 120, 'car': 125, 'bank': 128, 'cart': 110, 'tree': 70}.get(it['kind'], 80)
+    return f"<ellipse cx='0' cy='2' rx='{w}' ry='11' fill='#000' opacity='.16'/>"
+
+
 def wrap(text, size, width):
     words, lines, cur = text.split(), [], ''
     per = max(4, int(width / (size * .62)))
@@ -245,22 +286,30 @@ class Build:
             step = 48 if self.pal == 'bee' else 60
             svg += (f"<defs><pattern id='g' width='{step}' height='{step}' patternUnits='userSpaceOnUse'><path d='M{step} 0H0V{step}' fill='none' stroke='{P_['FLOOR']}' stroke-width='2'/></pattern></defs>"
                     f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/><rect width='{CW}' height='{CH}' fill='url(#g)'/>")
-        elif bg == 'dark':
-            svg += (f"<defs><radialGradient id='vg' cx='50%' cy='45%' r='75%'><stop offset='0' stop-color='#26221b'/><stop offset='1' stop-color='{P_['BG']}'/></radialGradient>"
-                    f"<linearGradient id='cone' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd98a' stop-opacity='.34'/><stop offset='1' stop-color='#ffd98a' stop-opacity='0'/></linearGradient></defs>"
-                    f"<rect width='{CW}' height='{CH}' fill='url(#vg)'/>")
-            for i, lx in enumerate((CW * .27, CW * .73)):       # two hanging lamps, each with its pool of light
-                top, half = (150 if not land else 90), (330 if not land else 360)
-                svg += (f"<g id='lamp{i}'><line x1='{lx}' y1='0' x2='{lx}' y2='{top}' stroke='{P_['SUB']}' stroke-width='4'/>"
-                        f"<path d='M{lx - 38} {top + 30} L{lx - 22} {top} L{lx + 22} {top} L{lx + 38} {top + 30} Z' fill='#e9b44c' stroke='{P_['INK']}' stroke-width='3'/>"
-                        f"<path d='M{lx - 22} {top + 30} L{lx - half} {FY} L{lx + half} {FY} L{lx + 22} {top + 30} Z' fill='url(#cone)'/></g>")
+        elif bg == 'room':      # bright toy room: sky-blue wall, a window with a sun, a shelf, two warm lamps
+            svg += (f"<defs><linearGradient id='wall' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#bfe3ff'/><stop offset='1' stop-color='#e9f6ff'/></linearGradient>"
+                    f"<linearGradient id='cone' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff2a8' stop-opacity='.75'/><stop offset='1' stop-color='#fff2a8' stop-opacity='0'/></linearGradient></defs>"
+                    f"<rect width='{CW}' height='{CH}' fill='url(#wall)'/>")
+            for k in range(0, CW, 120):          # wallpaper stripes
+                svg += f"<rect x='{k}' y='0' width='60' height='{FY}' fill='#ffffff' opacity='.28'/>"
+            for k in range(7):                   # bunting along the top wall
+                bx = CW * (k + .5) / 7
+                svg += f"<path d='M{bx - 40} {250 if not land else 170} L{bx + 40} {250 if not land else 170} L{bx} {310 if not land else 230} Z' fill='{[P_['RED'], P_['ACC'], P_['GREEN'], P_['BLUE']][k % 4]}' stroke='{P_['INK']}' stroke-width='3'/>"
+            for i, lx in enumerate((CW * .16, CW * .84)):       # two hanging lamps with a yellow pool of light
+                top, half = (170 if not land else 110), (300 if not land else 330)
+                svg += (f"<g id='lamp{i}'><line x1='{lx}' y1='0' x2='{lx}' y2='{top}' stroke='{P_['INK']}' stroke-width='5'/>"
+                        f"<path d='M{lx - 22} {top + 30} L{lx - half} {FY} L{lx + half} {FY} L{lx + 22} {top + 30} Z' fill='url(#cone)'/>"
+                        f"<path d='M{lx - 44} {top + 34} L{lx - 24} {top} L{lx + 24} {top} L{lx + 44} {top + 34} Z' fill='#ff8a3d' stroke='{P_['INK']}' stroke-width='4'/></g>")
                 tl(f"tl.to('#lamp{i}',{{opacity:.8,duration:{2.2 + i * .7},repeat:{int(dur / 2) + 1},yoyo:true,ease:'sine.inOut'}},0);")
-        elif bg == 'black':
-            svg += (f"<defs><radialGradient id='gl' cx='50%' cy='55%' r='75%'><stop offset='0' stop-color='#242424'/><stop offset='.7' stop-color='#0c0c0c'/><stop offset='1' stop-color='#000'/></radialGradient></defs>"
-                    f"<rect width='{CW}' height='{CH}' fill='url(#gl)'/>")
-            for i in range(70 if land else 40):
-                svg += f"<circle id='st{i}' cx='{rnd.randint(10, CW - 10)}' cy='{rnd.randint(10, CH - 10)}' r='{rnd.choice((1.5, 2, 2.5))}' fill='#fff' opacity='{rnd.choice((.25, .45, .7))}'/>"
-                tl(f"tl.to('#st{i}',{{opacity:.1,duration:{rnd.uniform(.8, 2.0):.2f},repeat:{int(dur / 1.2) + 1},yoyo:true,ease:'sine.inOut'}},0);")
+        elif bg == 'paper':     # bright paper: sun with rays, soft clouds, green hill behind the horizon
+            svg += (f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
+                    f"<g id='sun'><circle cx='{CW - 150 if not land else 150}' cy='{150 if land else 120}' r='46' fill='#ffd23f' stroke='{P_['INK']}' stroke-width='6'/>"
+                    + ''.join(f"<line x1='{(CW - 150 if not land else 150) + 70 * math.cos(k * math.pi / 4)}' y1='{(150 if land else 120) + 70 * math.sin(k * math.pi / 4)}' x2='{(CW - 150 if not land else 150) + 96 * math.cos(k * math.pi / 4)}' y2='{(150 if land else 120) + 96 * math.sin(k * math.pi / 4)}' stroke='{P_['INK']}' stroke-width='6' stroke-linecap='round'/>" for k in range(8)) + "</g>")
+            tl(f"tl.to('#sun',{{rotation:30,svgOrigin:'{CW - 150 if not land else 150} {150 if land else 120}',duration:{dur:.1f},ease:'none'}},0);")
+            svg += f"<path d='M0 {FY} Q{CW * .25} {FY - 150} {CW * .5} {FY - 40} T{CW} {FY - 90} V{FY} Z' fill='#c9f0b8' stroke='{P_['INK']}' stroke-width='5'/>"
+            for i, (cx, cy) in enumerate(((CW * .3, 700 if not land else 330), (CW * .72, 840 if not land else 470))):
+                svg += f"<g id='cl{i}' transform='translate({cx} {cy})'><ellipse rx='80' ry='28' fill='#fff' stroke='{P_['INK']}' stroke-width='5'/><ellipse cx='-30' cy='-22' rx='42' ry='28' fill='#fff' stroke='{P_['INK']}' stroke-width='5'/><ellipse cx='28' cy='-26' rx='46' ry='30' fill='#fff' stroke='{P_['INK']}' stroke-width='5'/><ellipse rx='78' ry='24' fill='#fff'/></g>"
+                tl(f"tl.to('#cl{i}',{{x:{160 if i % 2 else -160},duration:{dur / 2:.1f},repeat:1,yoyo:true,ease:'sine.inOut'}},0);")
         else:
             svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
         if lk.get('card') and land:
@@ -273,13 +322,13 @@ class Build:
             r, x0, y0 = rnd.choice((18, 26, 36, 48) if land else (14, 22, 32, 42)), rnd.randint(30, CW - 30), rnd.randint(0, CH)
             dots.append(f"<circle id='d{i}' cx='{x0}' cy='{y0}' r='{r}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.28'/>")
             tl(f"tl.to('#d{i}',{{y:{-rnd.randint(260, 520)},x:{rnd.randint(-70, 70)},duration:{rnd.uniform(5, 9):.1f},repeat:{int(dur / 5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
-        if bg == 'black':       # slow white motes drifting up through the dark, so a drawing-only beat is never frozen
+        if bg == 'paper':       # slow coloured motes drifting up through the dark, so a drawing-only beat is never frozen
             for i in range(16):
-                dots.append(f"<circle id='m{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(300, CH - 100)}' r='{rnd.choice((3, 4, 5))}' fill='#ffffff' opacity='.45'/>")
+                dots.append(f"<circle id='m{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(300, CH - 100)}' r='{rnd.choice((3, 4, 5))}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.5'/>")
                 tl(f"tl.to('#m{i}',{{y:{-rnd.randint(140, 320)},x:{rnd.randint(-80, 80)},duration:{rnd.uniform(2.5, 4.5):.1f},repeat:{int(dur / 2.5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
-        if bg == 'dark':        # dust floating in the lamp light
+        if bg == 'room':        # sparkles floating in the lamp light
             for i in range(22):
-                dots.append(f"<circle id='d{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(200, FY)}' r='{rnd.choice((2, 3, 4))}' fill='#ffe9b8' opacity='.35'/>")
+                dots.append(f"<circle id='d{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(200, FY)}' r='{rnd.choice((3, 4, 5))}' fill='{rnd.choice((P_['ACC'], '#ffffff', P_['RED']))}' opacity='.6'/>")
                 tl(f"tl.to('#d{i}',{{y:{-rnd.randint(60, 200)},x:{rnd.randint(-40, 40)},duration:{rnd.uniform(4, 8):.1f},repeat:{int(dur / 4) + 1},yoyo:true,ease:'sine.inOut'}},0);")
         if lk['deco']:      # clouds and a two-layer skyline (parallax) behind the stage
             clouds = []
@@ -301,11 +350,16 @@ class Build:
         fl = lk['floor']
         if fl == 'solid':
             self.stg.append(f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='{P_['FLOOR']}' opacity='.7'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW']}'/>")
-        elif fl == 'reflect':
-            self.stg.append(f"<defs><linearGradient id='fl' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#3a342a'/><stop offset='1' stop-color='{P_['BG']}'/></linearGradient></defs>"
-                            f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='url(#fl)' opacity='.9'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='3' opacity='.55'/>")
-        elif fl == 'line':
-            self.stg.append(f"<line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW']}'/>")
+        elif fl == 'planks':          # warm wood floor with plank lines and a soft rug
+            s = f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='{P_['FLOOR']}'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='5'/>"
+            for k in range(0, CW + 160, 160):
+                s += f"<line x1='{k}' y1='{FY}' x2='{k - 90}' y2='{CH}' stroke='#d99a4e' stroke-width='3'/>"
+            s += f"<ellipse cx='{CW / 2}' cy='{FY + 70}' rx='{CW * .34}' ry='34' fill='#ff8a8a' opacity='.55'/>"
+            self.stg.append(s)
+        elif fl == 'grass':           # thin ink horizon, grass band below it
+            self.stg.append(f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='{P_['FLOOR']}'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW'] + 2}'/>"
+                            + ''.join(f"<path d='M{k} {FY + 4} l-8 -22 M{k} {FY + 4} l8 -22' stroke='{P_['INK']}' stroke-width='4' stroke-linecap='round'/>" for k in range(40, CW, 90))
+                            + ''.join(f"<g transform='translate({rnd.randint(40, CW - 40)} {rnd.randint(FY + 60, CH - 40)})'><circle r='11' fill='{rnd.choice((P_['RED'], P_['ACC'], '#ff8fc0', '#ffffff'))}' stroke='{P_['INK']}' stroke-width='3'/><circle r='4' fill='{P_['INK']}'/></g>" for _ in range(14 if land else 20)))
         return svg, ''.join(dots)
 
     def caption(self, bi, b, w0, w1):
@@ -438,7 +492,7 @@ class Build:
                 x, y, s = self.mx(it['x']), self.my(it['y']), it.get('s', DEFS.get(it['kind'], 1)) * self.LS
                 self.info[eid] = dict(it, x=x, y=y, s=s, ts=ts, te=te, bi=bi)
                 # outer g: plain translate (moved/shaken/faded by GSAP as x,y,opacity); .sc: scale about the anchor; .in: idle bob
-                self.stg.append(f"<g id='{eid}' data-n='{key}' opacity='0' transform='translate({x} {y})'><g class='sc' data-svg-origin='0 0'><g class='in'>{draw(it)}</g></g></g>")
+                self.stg.append(f"<g id='{eid}' data-n='{key}' opacity='0' transform='translate({x} {y})'><g class='sc' data-svg-origin='0 0'>{shadow(it)}<g class='in'>{draw(it)}</g></g></g>")
                 tl(f"tl.set('#{eid} .sc',{{scale:{s}}},0).set('#{eid}',{{opacity:0}},0)")
                 tl(f".set('#{eid}',{{opacity:1}},{ts:.3f}).fromTo('#{eid} .sc',{{scale:{s * .2:.3f},y:30}},{{scale:{s},y:0,duration:.4,ease:'back.out(2.2)'}},{ts:.3f});")
                 self.hits.append(ts); ev.append(ts)

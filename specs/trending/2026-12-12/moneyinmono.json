@@ -36,11 +36,10 @@
      },
      {
       "id": "cup",
-      "kind": "circle",
+      "kind": "cup",
       "x": 520,
       "y": 780,
-      "r": 70,
-      "color": "acc",
+      "color": "red",
       "text": "$5",
       "size": 54,
       "t": 0.3

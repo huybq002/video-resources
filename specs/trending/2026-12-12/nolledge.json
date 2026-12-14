@@ -42,11 +42,10 @@
      },
      {
       "id": "cash",
-      "kind": "bag",
+      "kind": "wallet",
       "x": 700,
       "y": 900,
-      "t": 0.4,
-      "text": "+$"
+      "t": 0.4
      }
     ],
     "anims": [
@@ -95,10 +94,9 @@
     "items": [
      {
       "id": "ph",
-      "kind": "phone",
+      "kind": "cart",
       "x": 560,
       "y": 900,
-      "text": "NEW",
       "t": 0.15
      },
      {
