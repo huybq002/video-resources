@@ -67,7 +67,10 @@ def gpb(s,v):
  x,y=s.x,s.y
  if v==0:
   s.action+='<defs><radialGradient id="pl"><stop stop-color="#9fd7e8"/><stop offset="1" stop-color="#2b6f93"/></radialGradient></defs>'+circle(x,y,105,'url(#pl)')+f'<circle cx="{x}" cy="{y}" r="235" fill="none" stroke="#7184a6" stroke-width="3" stroke-dasharray="6 8"/>'
-  s.g(f'<circle cx="{x}" cy="{y-235}" r="16" fill="{AMB}"/>'+f'<circle cx="{x}" cy="{y}" r="235" fill="none" stroke="none"/>','probe');s.mv('probe',{'rotation':0},{'rotation':330},why='The probe travels along a polar orbit; schematic, one orbit is about 97 minutes in reality.')
+  trail=f'<path d="M{x-235*math.sin(1.4)} {y-235*math.cos(1.4)}A235 235 0 0 1 {x} {y-235}" fill="none" stroke="{AMB}" stroke-width="12" stroke-linecap="round" opacity=".55"/>'
+  s.g(trail+f'<circle cx="{x}" cy="{y-235}" r="18" fill="{AMB}"/>'+f'<circle cx="{x}" cy="{y}" r="235" fill="none" stroke="none"/>','probe')
+  swirl=''.join(f'<path d="M{x+155*math.cos(a)} {y+155*math.sin(a)}A155 155 0 0 1 {x+155*math.cos(a+.8)} {y+155*math.sin(a+.8)}" fill="none" stroke="#c9b6f5" stroke-width="6" stroke-linecap="round" opacity=".7"/>' for a in (0,2.1,4.2))
+  s.g(swirl+f'<circle cx="{x}" cy="{y}" r="155" fill="none" stroke="none"/>','earthdrag');s.mv('earthdrag',{'rotation':0},{'rotation':40},why='Faint streaks around Earth show the weak frame-dragging by its rotation, exaggerated; real drag is far smaller.');s.mv('probe',{'rotation':0},{'rotation':330},why='The probe travels along a polar orbit; schematic, one orbit is about 97 minutes in reality.')
   s.g(path(f'M{x} {y-60}L{x+50} {y-95}',stroke=AMB,sw=7)+circle(x,y-60,8,AMB),'gyro');s.mv('gyro',{'rotation':0},{'rotation':35},why='The gyroscope axis stays near fixed against distant stars while the planet beneath turns; the tiny drift is exaggerated.')
   s.overlay+=s.t(x+420,y-60,'Con quay giữ hướng, lệch cực nhỏ',28,AMB,420)+s.t(x,y+300,'Vệ tinh quay quanh Trái Đất qua hai cực',30,INK)
  else:
