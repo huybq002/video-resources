@@ -4068,7 +4068,7 @@
      {
       "id": "rec59",
       "kind": "receipt",
-      "x": 330,
+      "x": 400,
       "y": 900,
       "items": [
        "LOAN $1,517",
@@ -4087,9 +4087,9 @@
      {
       "id": "cou60",
       "kind": "counter",
-      "x": 780,
+      "x": 800,
       "y": 520,
-      "size": 96,
+      "size": 80,
       "color": "red",
       "fmt": "$%d",
       "sep": ",",
