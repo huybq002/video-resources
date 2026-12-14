@@ -1,0 +1,1251 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "title": "Same pay, same $100 a month for 10 years: spend vs invest",
+  "theme": "spend-vs-invest-silent",
+  "why": "Silent moneyinmono format (no voice, music + sound effects only): one continuous two-sided diorama, a YEAR chip, labels on each side and a two-line end card; the same-pay-two-choices comparison is the channel's own winning format (190-475K views on TikTok).",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=Uwl3-jBNEd4",
+    "views": 5322174
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nkT_K8l1rEw",
+    "views": 2353715
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714387493612719393",
+    "views": 228000
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714000296061521191",
+    "views": 190700
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "dio",
+  "lang": "en",
+  "note": "EXAMPLE NUMBERS. 7% A YEAR IS A GUESS. NOT FINANCIAL ADVICE.",
+  "beats": [
+   {
+    "items": [
+     {
+      "id": "chip",
+      "kind": "counter",
+      "x": 540,
+      "y": 130,
+      "size": 60,
+      "color": "ink",
+      "fmt": "YEAR %d",
+      "sep": "",
+      "from": 0,
+      "life": "all",
+      "t": 0.05
+     },
+     {
+      "id": "lab1",
+      "kind": "box",
+      "x": 270,
+      "y": 270,
+      "w": 340,
+      "h": 96,
+      "text": "SPEND",
+      "color": "red",
+      "size": 48,
+      "life": "all",
+      "t": 0.12
+     },
+     {
+      "id": "lab2",
+      "kind": "box",
+      "x": 810,
+      "y": 270,
+      "w": 340,
+      "h": 96,
+      "text": "INVEST",
+      "color": "green",
+      "size": 48,
+      "life": "all",
+      "t": 0.2
+     },
+     {
+      "id": "fm",
+      "kind": "figure",
+      "x": 130,
+      "y": 900,
+      "s": 1.05,
+      "pose": "idle",
+      "color": "blue",
+      "life": "all",
+      "t": 0.3
+     },
+     {
+      "id": "fy",
+      "kind": "figure",
+      "x": 670,
+      "y": 900,
+      "s": 1.05,
+      "pose": "idle",
+      "color": "green",
+      "life": "all",
+      "t": 0.4
+     },
+     {
+      "id": "c1",
+      "kind": "counter",
+      "x": 270,
+      "y": 420,
+      "size": 44,
+      "color": "red",
+      "fmt": "SAVED $%d",
+      "sep": ",",
+      "from": 0,
+      "life": "all",
+      "t": 0.5
+     },
+     {
+      "id": "c2",
+      "kind": "counter",
+      "x": 810,
+      "y": 420,
+      "size": 44,
+      "color": "green",
+      "fmt": "SAVED $%d",
+      "sep": ",",
+      "from": 0,
+      "life": "all",
+      "t": 0.58
+     },
+     {
+      "id": "s1",
+      "kind": "stack",
+      "x": 410,
+      "y": 900,
+      "s": 1.1,
+      "n": 0,
+      "to": 30,
+      "cols": 3,
+      "color": "red",
+      "life": "all",
+      "t": 0.66
+     },
+     {
+      "id": "s2",
+      "kind": "stack",
+      "x": 950,
+      "y": 900,
+      "s": 1.1,
+      "n": 0,
+      "to": 40,
+      "cols": 3,
+      "color": "acc",
+      "life": "all",
+      "t": 0.74
+     }
+    ],
+    "anims": [
+     {
+      "target": "fm",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "fy",
+      "t": 0.8,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ],
+    "d": 4.5
+   },
+   {
+    "items": [
+     {
+      "id": "lc1",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc1",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 1,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 2,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 2,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 1239,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "idle"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc2",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc2",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 4,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 4,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 2568,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.15,
+      "do": "move",
+      "x": 148,
+      "d": 0.6
+     },
+     {
+      "target": "fy",
+      "t": 0.15,
+      "do": "move",
+      "x": 688,
+      "d": 0.6
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc3",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc3",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 3,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 6,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 7,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 3993,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "idle"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc4",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc4",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 4,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 8,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 9,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 5521,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.15,
+      "do": "move",
+      "x": 130,
+      "d": 0.6
+     },
+     {
+      "target": "fy",
+      "t": 0.15,
+      "do": "move",
+      "x": 670,
+      "d": 0.6
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc5",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc5",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 5,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 10,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 12,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 7159,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "idle"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc6",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc6",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 6,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 12,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 15,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 8916,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.15,
+      "do": "move",
+      "x": 148,
+      "d": 0.6
+     },
+     {
+      "target": "fy",
+      "t": 0.15,
+      "do": "move",
+      "x": 688,
+      "d": 0.6
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc7",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc7",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 7,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 14,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 18,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 10800,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "idle"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc8",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc8",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 8,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 16,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 21,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 12820,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.15,
+      "do": "move",
+      "x": 130,
+      "d": 0.6
+     },
+     {
+      "target": "fy",
+      "t": 0.15,
+      "do": "move",
+      "x": 670,
+      "d": 0.6
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc9",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc9",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 9,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 18,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 25,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 14986,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "idle"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "lc10",
+      "kind": "coin",
+      "x": 272,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.42,
+        "do": "fade",
+        "d": 0.3
+       }
+      ]
+     },
+     {
+      "id": "rc10",
+      "kind": "coin",
+      "x": 806,
+      "y": 780,
+      "s": 1.0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 828,
+        "y": 700,
+        "d": 0.5
+       },
+       {
+        "t": 0.7,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 10,
+      "d": 0.5
+     },
+     {
+      "target": "s1",
+      "t": 0.35,
+      "do": "grow",
+      "to": 20,
+      "d": 1.1
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "s2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 29,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 17308,
+      "d": 1.6
+     },
+     {
+      "target": "s2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "fm",
+      "t": 0.15,
+      "do": "move",
+      "x": 148,
+      "d": 0.6
+     },
+     {
+      "target": "fy",
+      "t": 0.15,
+      "do": "move",
+      "x": 688,
+      "d": 0.6
+     },
+     {
+      "target": "fm",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "fy",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ],
+    "d": 5
+   },
+   {
+    "items": [
+     {
+      "id": "tex30",
+      "kind": "text",
+      "x": 540,
+      "y": 230,
+      "text": "SAME PAY. SAME $100 A MONTH.",
+      "size": 46,
+      "color": "ink",
+      "t": 0.12
+     },
+     {
+      "id": "tex31",
+      "kind": "text",
+      "x": 540,
+      "y": 320,
+      "text": "SPEND VS INVEST: $0 VS $17,308",
+      "size": 44,
+      "color": "blue",
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "lab1",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "lab2",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "fm",
+      "t": 0.4,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "fy",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "s2",
+      "t": 0.6,
+      "do": "burst"
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "fy",
+      "t": 0.75,
+      "do": "move",
+      "x": 690,
+      "d": 0.5
+     },
+     {
+      "target": "s2",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ],
+    "d": 6.5
+   }
+  ],
+  "silent": true
+ }
+}

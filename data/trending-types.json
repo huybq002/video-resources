@@ -5,7 +5,7 @@
     "moneyinmono": {
       "pack": "diorama",
       "language": "en",
-      "style": "one continuous diorama: two stick people, the same money, two choices, years pass",
+      "style": "NO VOICE: one continuous two-sided diorama (labels on each side, a YEAR chip counting up, the same money, two choices, years pass), a heavy beat + a sound for every coin/hit, a two-line end card",
       "tiktok_refs": [
         "moneyinmono"
       ],
@@ -15,7 +15,8 @@
         "what happens if you invest 500 a month",
         "renting vs buying explained"
       ],
-      "palette": "dio"
+      "palette": "dio",
+      "silent": true
     },
     "nolledge": {
       "pack": "nolledge",

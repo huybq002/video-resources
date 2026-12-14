@@ -122,6 +122,23 @@ class SceneGenTest(unittest.TestCase):
             b['anims'] = [a for a in b.get('anims', []) if a['do'] not in ('move', 'fade')]
         self.assertTrue(any('stands in place' in p for p in qa.spec_problems(bad)))
 
+    def test_silent_moneyinmono_needs_no_voice_and_vi_outro(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import qa, scenegen_pack as G
+        s = json.loads((ROOT / 'specs/trending/2026-12-17/moneyinmono.json').read_text(encoding='utf-8'))
+        sg = s['scenegen']
+        self.assertTrue(sg['silent'])
+        self.assertEqual(specs.validate('moneyinmono', CFG['types']['moneyinmono'], s), [])
+        self.assertEqual(qa.spec_problems(sg), [])
+        self.assertFalse(any(b.get('say') or b.get('caption') for b in sg['beats']))
+        spans, dur = G.nominal(sg); self.assertTrue(55 <= dur <= 75)
+        loud = copy.deepcopy(sg); loud['silent'] = False
+        self.assertTrue(qa.spec_problems(loud))               # a voiced spec without `say` is refused
+        b = json.loads((ROOT / 'specs/trending/2026-12-12/bee.json').read_text(encoding='utf-8'))
+        self.assertEqual(specs.validate('bee', CFG['types']['bee'], b), [])
+        b['scenegen']['beats'][-1]['say'] = 'Theo dõi Huy Ba Bit để học thêm nhiều điều hay.'
+        self.assertTrue(specs.validate('bee', CFG['types']['bee'], b))
+
     def test_scenegen_beats_need_say_and_enough_beats(self):
         sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
         import qa, scenegen_pack as G

@@ -68,24 +68,30 @@ def build_scenegen(tid, tcfg, spec, work, args, res, voice_dir):
     rep = qa.run(sg, GSAP, work / 'qa')
     if not rep['ok']:
         raise ValueError('scene QA: ' + '; '.join(rep['problems']))
-    texts = [b['say'] for b in sg['beats']]
-    text = ' '.join(texts)
-    if tcfg['language'] == 'en':
-        voice, profile, _ = voice_en.pick_voice(text); speak = None
+    narr = None
+    if sg.get('silent'):                  # moneyinmono: no voice at all; beats last their own `d` seconds, a music bed + a sound for every event carry the video
+        spans, dur = G.nominal(sg)
+        res['voice'] = None; res['silent'] = True
     else:
-        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'bee'))
-        import voice as vv
-        voice = vv.pick_auto({'title': spec['idea']['title'], 'beats': [{'narration': text}]}, tcfg['pack']); profile = 'vi'; speak = voice_en.tts_vi
-    sig, spans, dur = voice_en.sequence(texts, voice, speak)      # narration first; the picture follows it
-    voice_en.write(voice_dir / 'narration.wav', sig)
-    voiced = sum(e - s for s, e in spans) / dur
-    res['voice'] = {'name': voice, 'profile': profile, 'voiced_fraction': round(voiced, 2), 'duration': dur}
+        texts = [b['say'] for b in sg['beats']]
+        text = ' '.join(texts)
+        if tcfg['language'] == 'en':
+            voice, profile, _ = voice_en.pick_voice(text); speak = None
+        else:
+            sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'bee'))
+            import voice as vv
+            voice = vv.pick_auto({'title': spec['idea']['title'], 'beats': [{'narration': text}]}, tcfg['pack']); profile = 'vi'; speak = voice_en.tts_vi
+        sig, spans, dur = voice_en.sequence(texts, voice, speak)      # narration first; the picture follows it
+        voice_en.write(voice_dir / 'narration.wav', sig)
+        voiced = sum(e - s for s, e in spans) / dur
+        res['voice'] = {'name': voice, 'profile': profile, 'voiced_fraction': round(voiced, 2), 'duration': dur}
+        narr = voice_dir / 'narration.wav'
     res['engine'] = 'scenegen'; res['needs_review'] = True
     timing = (spans, dur)
     fmts = [(k, f) for k, f in (('9x16', 'portrait'), ('16x9', 'landscape')) if k in sg.get('formats', ['9x16', '16x9'])]
     for k, fmt in fmts:
         site = work / f'site-{k}'
-        G.build(site, GSAP, fmt, voice_dir / 'narration.wav', sg, timing)
+        G.build(site, GSAP, fmt, narr, sg, timing)
         mp4 = work.parent.parent / f'{tid}-{k}.mp4'
         video(site, site / 'sfx.wav', mp4, args)
         res['videos'][k] = {'file': mp4.name, 'gate': gate(mp4), 'layout': 'native'}

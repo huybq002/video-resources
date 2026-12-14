@@ -42,12 +42,12 @@ for _p in PAL.values():
     _p.setdefault('FIG', _p['BLUE']); _p['HEAD'] = '#ffdcb5'; _p.setdefault('EYE', _p['INK'])
 # how each video type looks: bg, floor, deco, caption, karaoke, progress, zoom (portrait, landscape), dots
 LOOKS = {
-    'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
-    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=1.0, dotop=.55, card=True),
-    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=1.1, dotop=.55, card=True),
-    'dio': dict(bg='room', floor='planks', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0),
-    'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520),
-    'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0),
+    'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol'),
+    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=1.0, dotop=.55, card=True, sound='bee'),
+    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=1.1, dotop=.55, card=True, sound='taichinh'),
+    'dio': dict(bg='room', floor='planks', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0, sound='dio'),
+    'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520, sound='nol'),
+    'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol'),
 }
 DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4}
 KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock'}
@@ -256,6 +256,11 @@ def wrap(text, size, width):
 
 def nominal(spec):
     """speech spans before any voice exists (QA): ~2.4 words/s English, ~3 syllable-words/s Vietnamese"""
+    if spec.get('silent'):                       # no voice: every beat lasts its own `d` seconds
+        pos, spans = .5, []
+        for b in spec['beats']:
+            spans.append((round(pos, 2), round(pos + b.get('d', 5) - .3, 2))); pos += b.get('d', 5)
+        return spans, round(pos + .8, 2)
     rate = 3.0 if spec.get('lang') == 'vi' else 2.4
     pos, spans = .35, []
     for b in spec['beats']:
@@ -279,7 +284,7 @@ class Build:
         self.spans, self.dur = spans, dur
         self.w0 = [0.0] + [max(0.0, s[0] - .12) for s in spans[1:]]
         self.w1 = self.w0[1:] + [dur]
-        self.cap, self.stg, self.js, self.hits, self.whoosh = [], [], [], [], []
+        self.cap, self.stg, self.js, self.hits, self.whoosh, self.snd = [], [], [], [], [], []   # snd: typed sound events (time, name)
         self.info, self.ids, self.nb = {}, {}, 0
 
     def mx(self, x):            # stage x (0..1080) -> canvas x. The wide frame spreads the scene over the whole width, no side panel
@@ -386,6 +391,8 @@ class Build:
     def caption(self, bi, b, w0, w1):
         P_, land, cap = P, self.land, self.lk['cap']
         ink, sub = P_['INK'], b.get('sub')
+        if not b.get('caption'):
+            return                          # silent videos carry their words in objects (labels, year chip), not in a caption
         lg = 1.25 if b['caption'].isascii() else 1.42
         W = self.CW
         if cap == 'plaque':                 # a cream plaque hanging from two strings, like the signs over the lamps
@@ -456,6 +463,8 @@ class Build:
         P_, land, kar = P, self.land, self.lk['kar']
         if kar == 'none':
             return
+        if not b.get('say'):
+            return
         words = b['say'].split()
         per = 1 if kar == 'word' else 3
         chunks, cur = [], []
@@ -495,7 +504,7 @@ class Build:
             L = w1 - w0
             span = L * .85
             ev = [w0]
-            self.whoosh.append(w0)
+            self.whoosh.append(w0); self.snd.append((w0, 'whoosh'))
             # camera: slow push in on even beats, push out on odd beats (never a jump)
             z0, z1 = (zb, zb * 1.04) if bi % 2 == 0 else (zb * 1.04, zb)
             tl(f"tl.fromTo(cam,{{z:{z0:.3f}}},{{z:{z1:.3f},duration:{L:.3f},ease:'none',onUpdate:camApply}},{w0:.3f});")
@@ -517,6 +526,7 @@ class Build:
                 tl(f"tl.set('#{eid} .sc',{{scale:{s}}},0).set('#{eid}',{{opacity:0}},0)")
                 tl(f".set('#{eid}',{{opacity:1}},{ts:.3f}).fromTo('#{eid} .sc',{{scale:{s * .2:.3f},y:30}},{{scale:{s},y:0,duration:.4,ease:'back.out(2.2)'}},{ts:.3f});")
                 self.hits.append(ts); ev.append(ts)
+                self.snd.append((ts, 'coin' if it['kind'] in ('coin', 'bag', 'wallet', 'piggy', 'stack', 'gift') else 'blip' if it['kind'] in ('figure', 'counter', 'text') else 'pop'))
                 if it.get('life') == 'all':
                     pers.append(eid)
                 else:
@@ -604,14 +614,14 @@ class Build:
                 for i in range(n0, n1):
                     tt = t + (i - n0) * min(.12, d / max(1, n1 - n0))
                     tl(f"tl.fromTo('#{eid} .br[data-i=\"{i}\"]',{{opacity:0,y:'-=40'}},{{opacity:1,y:'+=40',duration:.15}},{tt:.3f});")
-                    self.hits.append(tt)
+                    self.hits.append(tt); self.snd.append((tt, 'coin'))
                 it['n'] = n1
             elif k == 'checklist':
                 n0, n1 = it.get('n', 0), a['to']
                 for i in range(n0, n1):
                     tt = t + (i - n0) * .5
                     tl(f"tl.fromTo('#{eid} .row[data-i=\"{i}\"]',{{opacity:0,x:-40}},{{opacity:1,x:0,duration:.3,ease:'back.out(2)'}},{tt:.3f});")
-                    self.hits.append(tt)
+                    self.hits.append(tt); self.snd.append((tt, 'tick'))
                 it['n'] = n1
             elif k == 'bucket':
                 tl(f"tl.to('#{eid} .water',{{attr:{{height:{150 * a['to']:.0f},y:{-150 * a['to']:.0f}}},duration:{d},ease:'power2.inOut'}},{base});")
@@ -626,6 +636,12 @@ class Build:
         else:
             raise ValueError(do)
         self.hits.append(t)
+        name = {'pop': 'pop', 'burst': 'sparkle', 'move': 'whoosh', 'shake': 'thud', 'scale': 'rise', 'grow': 'rise', 'tilt': 'thud', 'pose': 'blip', 'fade': 'whoosh'}.get(do)
+        if do == 'count':
+            for j in range(max(2, int(d / .09))):
+                self.snd.append((t + j * .09, 'tick'))
+        elif name:
+            self.snd.append((t, name))
         return t
 
 
@@ -638,11 +654,13 @@ def build(out, gsap, fmt='portrait', voice=None, spec=None, timing=None):
     (out / 'proof.json').write_text(json.dumps({'duration': b.dur, 'width': b.CW, 'height': b.CH}))
     (out / 'beats.json').write_text(json.dumps([[round(a, 2), round(c, 2)] for a, c in zip(b.w0, b.w1)]))
     (out / 'events.json').write_text(json.dumps(sorted(round(h, 2) for h in b.hits + b.whoosh)))
-    audio(out / 'sfx.wav', b.hits, b.whoosh, b.dur, voice)
+    audio(out / 'sfx.wav', b.hits, b.whoosh, b.dur, voice, snd=b.snd, sound=b.lk.get('sound'))
     return {'out': str(out), 'duration': b.dur, 'events': len(b.hits), 'format': fmt}
 
 
-def audio(path, hits, whoosh, dur, voice=None, sr=44100):
+def audio(path, hits, whoosh, dur, voice=None, sr=44100, snd=None, sound=None):
+    if snd is not None and sound:
+        return audio2(path, snd, dur, voice, sound, sr)
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     import audio_bed
     n = int(dur * sr)
@@ -670,6 +688,31 @@ def audio(path, hits, whoosh, dur, voice=None, sr=44100):
     with wave.open(str(path), 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
         w.writeframes((np.clip(sig, -1, 1) * 32000).astype('<i2').tobytes())
+
+
+def audio2(path, snd, dur, voice, sound, sr=44100):
+    """music bed (ducked under the voice) + a typed sound for every event on screen, normalised to -13 LUFS"""
+    import subprocess, tempfile
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    import sound as SN
+    n = int(dur * sr)
+    vv = None
+    if voice:
+        with wave.open(str(voice), 'rb') as w:
+            assert w.getframerate() == sr, 'voice wav must be 44.1 kHz'
+            v = np.frombuffer(w.readframes(w.getnframes()), '<i2').astype(np.float32) / 32768
+        vv = np.zeros(n, np.float32); vv[:min(len(v), n)] = v[:n]
+    sig = SN.mix(dur, vv, snd + [(max(0, dur - 1.6), 'chime')] if sound == 'dio' else snd, sound, sr)
+    sig = sig / max(1.0, float(np.abs(sig).max()) / .98)
+    raw = Path(str(path) + '.raw.wav')
+    with wave.open(str(raw), 'wb') as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+        w.writeframes((np.clip(sig, -1, 1) * 32000).astype('<i2').tobytes())
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-af', 'loudnorm=I=-13:TP=-1.5:LRA=9', '-ar', str(sr), '-ac', '1', str(path)], capture_output=True)
+    if r.returncode:
+        raw.replace(path)
+    else:
+        raw.unlink()
 
 
 if __name__ == '__main__':

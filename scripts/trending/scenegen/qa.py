@@ -59,12 +59,13 @@ def spec_problems(spec):
         bad.append(f"unknown palette {spec.get('palette')!r}: use one of {sorted(G.LOOKS)}")
     ids, words = set(), 0
     for i, b in enumerate(beats):
-        if not b.get('say'):
+        silent = bool(spec.get('silent'))
+        if not b.get('say') and not silent:
             bad.append(f'beat {i}: `say` (the sentence spoken while this beat is on screen) missing'); continue
-        n = len(b['say'].split()); words += n
+        n = len(b.get('say', '').split()); words += n
         if n > 22:
             bad.append(f'beat {i}: `say` has {n} words; keep a beat to one short phrase (<= 22 words) so the picture changes with the voice')
-        if not b.get('caption'):
+        if not b.get('caption') and not silent:
             bad.append(f'beat {i}: caption missing')
         if len(b.get('caption', '')) > 46:
             bad.append(f'beat {i}: caption longer than 46 characters')
