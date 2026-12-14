@@ -82,14 +82,15 @@ def build_scenegen(tid, tcfg, spec, work, args, res, voice_dir):
     res['voice'] = {'name': voice, 'profile': profile, 'voiced_fraction': round(voiced, 2), 'duration': dur}
     res['engine'] = 'scenegen'; res['needs_review'] = True
     timing = (spans, dur)
-    for k, fmt in (('9x16', 'portrait'), ('16x9', 'landscape')):
+    fmts = [(k, f) for k, f in (('9x16', 'portrait'), ('16x9', 'landscape')) if k in sg.get('formats', ['9x16', '16x9'])]
+    for k, fmt in fmts:
         site = work / f'site-{k}'
         G.build(site, GSAP, fmt, voice_dir / 'narration.wav', sg, timing)
         mp4 = work.parent.parent / f'{tid}-{k}.mp4'
         video(site, site / 'sfx.wav', mp4, args)
         res['videos'][k] = {'file': mp4.name, 'gate': gate(mp4), 'layout': 'native'}
     qa.sheet(sg, GSAP, work / 'qa', timing)
-    for k, fmt in (('9x16', 'portrait'), ('16x9', 'landscape')):
+    for k, fmt in fmts:
         shutil.copyfile(work / 'qa' / f'sheet-{fmt}.png', work.parent.parent / f'{tid}-{k}-sheet.png')
     return res
 

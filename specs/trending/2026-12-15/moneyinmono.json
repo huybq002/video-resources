@@ -1,0 +1,970 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "title": "Rent or buy in 75 seconds: two friends, same pay",
+  "theme": "rent-vs-buy-75s",
+  "why": "Short sibling of the 30 s rent-vs-buy video: 60-90 s keeps TikTok Creator Rewards eligibility; all numbers come from one reproducible example model.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=Uwl3-jBNEd4",
+    "views": 5322174
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nkT_K8l1rEw",
+    "views": 2353715
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714387493612719393",
+    "views": 228000
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714000296061521191",
+    "views": 190700
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "dio",
+  "lang": "en",
+  "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+  "beats": [
+   {
+    "say": "Rent or buy? Let's test it with two friends.",
+    "caption": "RENT OR BUY?",
+    "items": [
+     {
+      "id": "sca1",
+      "kind": "scale",
+      "x": 540,
+      "y": 900,
+      "left": "RENT",
+      "right": "BUY",
+      "s": 1.15,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "sca1",
+      "t": 0.5,
+      "do": "tilt",
+      "deg": -7,
+      "d": 0.5
+     }
+    ]
+   },
+   {
+    "say": "Same job, same pay, same city.",
+    "caption": "SAME PAY, SAME CITY",
+    "items": [
+     {
+      "id": "fig2",
+      "kind": "figure",
+      "x": 215,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "color": "blue"
+     },
+     {
+      "id": "fig3",
+      "kind": "figure",
+      "x": 865,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.12,
+      "color": "green"
+     }
+    ],
+    "anims": [
+     {
+      "target": "fig2",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "fig3",
+      "t": 0.7,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "Mia buys a three hundred thousand dollar home.",
+    "caption": "MIA BUYS: $300,000",
+    "items": [
+     {
+      "id": "hou4",
+      "kind": "house",
+      "x": 600,
+      "y": 900,
+      "color": "red",
+      "s": 1.2,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "burst"
+       }
+      ]
+     },
+     {
+      "id": "fig5",
+      "kind": "figure",
+      "x": 215,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "color": "blue"
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Leo rents a flat for eighteen hundred a month.",
+    "caption": "LEO RENTS: $1,800 / MONTH",
+    "items": [
+     {
+      "id": "hou6",
+      "kind": "house",
+      "x": 480,
+      "y": 900,
+      "color": "blue",
+      "s": 1.0,
+      "t": 0.15
+     },
+     {
+      "id": "fig7",
+      "kind": "figure",
+      "x": 865,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.12,
+      "color": "green"
+     },
+     {
+      "id": "tag8",
+      "kind": "tag",
+      "x": 400,
+      "y": 520,
+      "text": "RENT $1,800",
+      "color": "green",
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mia puts sixty thousand down, plus nine thousand in fees.",
+    "caption": "MIA PAYS $69,000 UP FRONT",
+    "items": [
+     {
+      "id": "sta9",
+      "kind": "stack",
+      "x": 540,
+      "y": 900,
+      "n": 6,
+      "cols": 3,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 14,
+        "d": 1.4
+       }
+      ]
+     },
+     {
+      "id": "cou10",
+      "kind": "counter",
+      "x": 540,
+      "y": 440,
+      "size": 100,
+      "color": "red",
+      "fmt": "$%d",
+      "sep": ",",
+      "from": 0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 69000,
+        "d": 1.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Leo invests that same sixty nine thousand instead.",
+    "caption": "LEO INVESTS $69,000",
+    "items": [
+     {
+      "id": "spr11",
+      "kind": "sprout",
+      "x": 540,
+      "y": 900,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "cou12",
+      "kind": "counter",
+      "x": 540,
+      "y": 440,
+      "size": 100,
+      "color": "green",
+      "fmt": "$%d",
+      "sep": ",",
+      "from": 0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 69000,
+        "d": 1.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "But owning costs more than the loan payment.",
+    "caption": "OWNING COSTS MORE THAN THE LOAN",
+    "items": [
+     {
+      "id": "rec13",
+      "kind": "receipt",
+      "x": 540,
+      "y": 900,
+      "items": [
+       "LOAN $1,517",
+       "+ TAX $275",
+       "+ INSURANCE $100",
+       "+ REPAIRS $250"
+      ],
+      "t": 0.25,
+      "anim": [
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Loan, tax, insurance and repairs: about twenty one forty a month.",
+    "caption": "OWNING: ~$2,142 / MONTH",
+    "items": [
+     {
+      "id": "hou14",
+      "kind": "house",
+      "x": 300,
+      "y": 900,
+      "color": "red",
+      "s": 0.9,
+      "t": 0.1
+     },
+     {
+      "id": "cou15",
+      "kind": "counter",
+      "x": 720,
+      "y": 520,
+      "size": 96,
+      "color": "red",
+      "fmt": "$%d",
+      "sep": ",",
+      "from": 0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 2142,
+        "d": 1.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Leo pays eighteen hundred, and invests the gap.",
+    "caption": "RENTING: $1,800 + INVEST THE GAP",
+    "items": [
+     {
+      "id": "bar16",
+      "kind": "bar",
+      "x": 330,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "red",
+      "text": "OWN $2,142",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 257,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "bar17",
+      "kind": "bar",
+      "x": 750,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "green",
+      "text": "RENT $1,800",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 216,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "bar16",
+      "t": 0.56,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Early on, most of Mia's loan payment is interest, not progress.",
+    "caption": "FIRST PAYMENT: MOSTLY INTEREST",
+    "items": [
+     {
+      "id": "pie18",
+      "kind": "pie",
+      "x": 540,
+      "y": 900,
+      "r": 130,
+      "parts": [
+       [
+        "INTEREST",
+        1300,
+        "red"
+       ],
+       [
+        "LOAN",
+        217,
+        "green"
+       ]
+      ],
+      "text": "$1,300",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.7,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mia's loan payment never rises. Leo's rent does.",
+    "caption": "LOAN STAYS FLAT. RENT CLIMBS.",
+    "items": [
+     {
+      "id": "cha19",
+      "kind": "chart",
+      "x": 540,
+      "y": 900,
+      "w": 520,
+      "h": 300,
+      "pts": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        0.1
+       ],
+       [
+        0.5,
+        0.25
+       ],
+       [
+        0.75,
+        0.5
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "color": "green",
+      "t": 0.1
+     },
+     {
+      "id": "tag20",
+      "kind": "tag",
+      "x": 540,
+      "y": 400,
+      "text": "RENT +3% / YEAR",
+      "color": "green",
+      "t": 0.4
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Year one: Leo leads, seventy seven thousand to forty five.",
+    "caption": "YEAR 1",
+    "items": [
+     {
+      "id": "bar21",
+      "kind": "bar",
+      "x": 330,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "blue",
+      "text": "MIA $45K",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 187,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "bar22",
+      "kind": "bar",
+      "x": 750,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "green",
+      "text": "LEO $77K",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 320,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [],
+    "sub": "Total savings and ownership"
+   },
+   {
+    "say": "Year five: Leo still leads.",
+    "caption": "YEAR 5: LEO STILL LEADS",
+    "items": [
+     {
+      "id": "bar23",
+      "kind": "bar",
+      "x": 330,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "blue",
+      "text": "MIA $93K",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 266,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "bar24",
+      "kind": "bar",
+      "x": 750,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "green",
+      "text": "LEO $112K",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 320,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "By year ten, Mia owns about one hundred eighty eight thousand dollars of her home.",
+    "caption": "YEAR 10: MIA'S EQUITY ~$188K",
+    "items": [
+     {
+      "id": "hou25",
+      "kind": "house",
+      "x": 330,
+      "y": 900,
+      "color": "red",
+      "s": 1.2,
+      "t": 0.1
+     },
+     {
+      "id": "cou26",
+      "kind": "counter",
+      "x": 770,
+      "y": 520,
+      "size": 92,
+      "color": "green",
+      "fmt": "$%d",
+      "sep": ",",
+      "from": 0,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 187969,
+        "d": 1.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Around year nine, Mia pulls ahead.",
+    "caption": "BREAK-EVEN: ABOUT YEAR 9",
+    "items": [
+     {
+      "id": "clo27",
+      "kind": "clock",
+      "x": 540,
+      "y": 900,
+      "s": 1.1,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "tag28",
+      "kind": "tag",
+      "x": 540,
+      "y": 400,
+      "text": "YEAR 9",
+      "color": "blue",
+      "t": 0.35
+     },
+     {
+      "id": "fig29",
+      "kind": "figure",
+      "x": 215,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "color": "blue"
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Year thirty: Mia, eight eighty nine thousand. Leo, five nineteen.",
+    "caption": "YEAR 30",
+    "items": [
+     {
+      "id": "bar30",
+      "kind": "bar",
+      "x": 330,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "blue",
+      "text": "MIA $889K",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 320,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "bar31",
+      "kind": "bar",
+      "x": 750,
+      "y": 900,
+      "w": 170,
+      "h": 20,
+      "color": "green",
+      "text": "LEO $519K",
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 187,
+        "d": 1.2
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [],
+    "sub": "Mia owns the home outright"
+   },
+   {
+    "say": "But change the guesses, and the answer flips.",
+    "caption": "CHANGE THE GUESSES, FLIP THE ANSWER",
+    "items": [
+     {
+      "id": "sca32",
+      "kind": "scale",
+      "x": 540,
+      "y": 900,
+      "left": "BUY",
+      "right": "RENT",
+      "s": 1.15,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "sca32",
+      "t": 0.3,
+      "do": "tilt",
+      "deg": -7,
+      "d": 0.5
+     },
+     {
+      "target": "sca32",
+      "t": 0.7,
+      "do": "tilt",
+      "deg": 7,
+      "d": 0.5
+     }
+    ]
+   },
+   {
+    "say": "If the home grows only one percent a year, Mia needs twenty two years.",
+    "caption": "HOME +1% / YEAR: ~22 YEARS",
+    "items": [
+     {
+      "id": "hou33",
+      "kind": "house",
+      "x": 540,
+      "y": 900,
+      "color": "red",
+      "s": 1.0,
+      "t": 0.1
+     },
+     {
+      "id": "cal34",
+      "kind": "calendar",
+      "x": 840,
+      "y": 900,
+      "text": "22",
+      "t": 0.4
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "If rent is only fifteen hundred, Leo wins even at thirty years.",
+    "caption": "RENT $1,500: LEO WINS EVEN AT 30",
+    "items": [
+     {
+      "id": "hou35",
+      "kind": "house",
+      "x": 300,
+      "y": 900,
+      "color": "blue",
+      "s": 0.95,
+      "t": 0.1
+     },
+     {
+      "id": "spr36",
+      "kind": "sprout",
+      "x": 780,
+      "y": 900,
+      "t": 0.4
+     },
+     {
+      "id": "tag37",
+      "kind": "tag",
+      "x": 300,
+      "y": 560,
+      "text": "$1,500",
+      "color": "green",
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "hou35",
+      "t": 0.94,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "A common rule of thumb: plan to stay at least five years.",
+    "caption": "RULE OF THUMB: STAY 5+ YEARS",
+    "items": [
+     {
+      "id": "cal38",
+      "kind": "calendar",
+      "x": 540,
+      "y": 900,
+      "text": "5",
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "And renting only wins if you really invest the difference.",
+    "caption": "RENTING ONLY WINS IF YOU INVEST",
+    "items": [
+     {
+      "id": "pig39",
+      "kind": "piggy",
+      "x": 400,
+      "y": 900,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "coi40",
+      "kind": "coin",
+      "x": 800,
+      "y": 900,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "These are example numbers, not financial advice.",
+    "caption": "EXAMPLE NUMBERS. NOT ADVICE.",
+    "items": [
+     {
+      "id": "che41",
+      "kind": "checklist",
+      "x": 540,
+      "y": 900,
+      "s": 0.9,
+      "items": [
+       "SAME PAY",
+       "EXAMPLE NUMBERS",
+       "YOUR CASE DIFFERS"
+      ],
+      "n": 0,
+      "size": 30,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1,
+        "d": 0.9
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "che41",
+      "t": 0.65,
+      "do": "pop"
+     },
+     {
+      "target": "che41",
+      "t": 0.4,
+      "do": "pop"
+     },
+     {
+      "target": "che41",
+      "t": 0.82,
+      "do": "pop"
+     },
+     {
+      "target": "che41",
+      "t": 0.89,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Follow for more simple money pictures.",
+    "caption": "FOLLOW FOR MORE",
+    "items": [
+     {
+      "id": "fig42",
+      "kind": "figure",
+      "x": 215,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "color": "blue"
+     },
+     {
+      "id": "fig43",
+      "kind": "figure",
+      "x": 865,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.12,
+      "color": "green"
+     },
+     {
+      "id": "gif44",
+      "kind": "gift",
+      "x": 540,
+      "y": 900,
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.55,
+        "do": "burst"
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "fig42",
+      "t": 0.45,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fig43",
+      "t": 0.6,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "fig42",
+      "t": 0.75,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "fig43",
+      "t": 0.9,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -149,8 +149,11 @@ def draw(it):
         gx, gy = dx - 30 * math.cos(a + .5), dy - 30 * math.sin(a + .5)
         return f"<g stroke='{col(it.get('color'), 'red')}' stroke-width='14' stroke-linecap='round' stroke-linejoin='round' fill='none'><path d='M0 0 L{dx} {dy}'/><path d='M{hx:.0f} {hy:.0f} L{dx} {dy} L{gx:.0f} {gy:.0f}'/></g>"
     if k == 'tag':
-        return (f"<g stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'><path d='M-120 -40 L-80 -90 L120 -90 L120 0 L-80 0 Z' fill='{col(it.get('color'), 'acc')}'/><circle cx='-80' cy='-45' r='9' fill='{PAPER}'/></g>"
-                f"<text x='20' y='-30' text-anchor='middle' font-size='{it.get('size', 48)}' fill='{INK}' {FONT}>{it['text']}</text>")
+        sz = it.get('size', 48); n = max(1, len(str(it['text'])))
+        sz = min(sz, 2 * (300 - 70) / (.62 * n))              # very long text shrinks a little instead of overflowing
+        hw = max(120, .62 * sz * n / 2 + 70)                  # the tag grows with its text
+        return (f"<g stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'><path d='M{-hw:.0f} -40 L{-hw + 40:.0f} -90 L{hw:.0f} -90 L{hw:.0f} 0 L{-hw + 40:.0f} 0 Z' fill='{col(it.get('color'), 'acc')}'/><circle cx='{-hw + 40:.0f}' cy='-45' r='9' fill='{PAPER}'/></g>"
+                f"<text x='20' y='-30' text-anchor='middle' font-size='{sz:.0f}' fill='{INK}' {FONT}>{it['text']}</text>")
     if k == 'counter':
         return f"<text class='cnt' x='0' y='0' text-anchor='middle' font-size='{it.get('size', 96)}' fill='{col(it.get('color'))}' {FONT}>{fnum(it.get('from', 0), it.get('fmt', '%d'), it.get('sep', ','))}</text>"
     if k == 'clock':

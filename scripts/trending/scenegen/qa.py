@@ -82,8 +82,9 @@ def spec_problems(spec):
             if a.get('do') not in G.DOS or a.get('target') not in ids or not 0 <= a.get('t', -1) <= 1:
                 bad.append(f'beat {i}: anim {a.get("do")!r} on target {a.get("target")!r} (unknown name/target, or t not a fraction 0..1)')
     _, dur = G.nominal(spec) if not bad else (0, 30)
-    if not bad and not 20 <= dur <= 90:
-        bad.append(f'narration would run {dur:.0f} s; make it 20-90 s')
+    top = 760 if spec.get('long') else 100     # "long": true = a YouTube long-form video (up to ~11 min real time; nominal speech estimate is conservative)
+    if not bad and not 20 <= dur <= top:
+        bad.append(f'narration would run {dur:.0f} s; make it 20-{top} s')
     return bad
 
 
