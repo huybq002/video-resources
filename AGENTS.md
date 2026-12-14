@@ -284,3 +284,13 @@ and checks bone/contact constraints and deterministic seek. This is not acting
 approval. `episodes/after_breakup.py` is bespoke, not a universal topic template.
 Final encoded review and remaining limitations belong in the dated director report;
 no schedule/workflow changes. Prior approved narration remains separate.
+
+### Space-science voice rule (owner 2026-12-14)
+
+Every cosmos / space-science / astrophysics topic (black holes, spacetime, stars, planets, gravity, missions)
+uses ONLY Đức Trí or Thanh Bình, preferring Đức Trí; Thanh Bình when the script needs a lighter Bắc voice or
+a shorter running time (Đức Trí reads about 45% slower, so the same text runs much longer). Encoded as
+`tiktok/voices.json` profile `cosmic` (keyword auto-selection; `voice_profile: "cosmic"` forces it) and
+checked in `scripts/books/tests/test_voices.py`. This supersedes the older science→Hải Đăng mapping for
+space topics; non-space science may still use Hải Đăng. Frame-dragging demo samples compared Hải Đăng 29.3s,
+Thanh Bình 29.8s, Đức Trí 43.5s on the same text; no acoustic approval is claimed.

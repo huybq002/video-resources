@@ -35,6 +35,13 @@ class VoiceSelectionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'No installed voice'):
             recommend(data,catalog=CATALOG)
 
+    def test_space_science_topic_prefers_duc_tri_then_thanh_binh(self):
+        cat=CATALOG+[{'id':'Đức Trí','description':'Nam · Nam · Phong cách đọc truyện','gender':'male','region':'Nam','style':'doc_truyen'},
+                     {'id':'Thanh Bình','description':'Nam · Bắc · Phong cách kể chuyện','gender':'male','region':'Bắc','style':'doc_truyen'}]
+        data={'title':'Hố đen quay','beats':[{'narration':'Hố đen xoắn không-thời gian; sóng hấp dẫn và quỹ đạo bị kéo.'}]}
+        r=recommend(data,catalog=cat);self.assertEqual((r['voice'],r['profile']),('Đức Trí','cosmic'))
+        self.assertEqual(recommend({'voice_profile':'cosmic','voice_preferences':{'region':'Bắc'}},catalog=cat)['voice'],'Thanh Bình')
+
     def test_unknown_profile_is_an_error(self):
         with self.assertRaisesRegex(ValueError,'Unknown voice_profile'):
             recommend({'voice_profile':'imagined'},catalog=CATALOG)

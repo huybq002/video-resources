@@ -106,6 +106,42 @@
         "tu_nhien"
       ],
       "keywords": []
+    },
+    "cosmic": {
+      "candidates": [
+        "Đức Trí",
+        "Thanh Bình"
+      ],
+      "styles": [
+        "doc_truyen",
+        "ke_chuyen"
+      ],
+      "keywords": [
+        "vũ trụ",
+        "không gian",
+        "không-thời gian",
+        "thiên văn",
+        "hố đen",
+        "sao neutron",
+        "thiên hà",
+        "hành tinh",
+        "siêu tân tinh",
+        "sóng hấp dẫn",
+        "thuyết tương đối",
+        "hấp dẫn",
+        "tinh vân",
+        "quỹ đạo",
+        "kilonova",
+        "magnetar",
+        "ergosphere",
+        "vệ tinh",
+        "vật lý thiên văn",
+        "big bang",
+        "lỗ đen",
+        "sao chổi",
+        "hệ mặt trời"
+      ],
+      "owner_rule": "Owner 2026-12-14: every cosmos / space-science topic uses only Đức Trí or Thanh Bình, preferring Đức Trí. Overrides the older science->Hải Đăng mapping for space topics."
     }
   }
 }
