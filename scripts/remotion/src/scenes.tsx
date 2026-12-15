@@ -72,7 +72,7 @@ export const Node: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <path d={`M${cx - 135 * s} ${cy - 70 * s}Q${cx - 185 * s} ${cy} ${cx - 135 * s} ${cy + 70 * s}`} fill="none" stroke={C.amber} strokeWidth={7} opacity={spinOn} strokeLinecap="round"/>
       <Label x={cx} y={portrait ? h * 0.15 : h * 0.12} size={(portrait ? 40 : 54) * s} opacity={label}>{L.nodeTitle}</Label>
       <Label x={portrait ? w - 40 * s : cx + rx * 0.86} y={portrait ? cy - 300 * s : cy - 60 * s} size={28 * s} color={C.amber} opacity={prog(f, fps * 2.4, fps * 3.2)} anchor={portrait ? 'end' : 'start'}>{L.nodeMarker}</Label>
-      <Label x={cx} y={cy + 345 * s} size={32 * s} opacity={prog(f, fps * 1.6, fps * 2.6)}>{L.nodeNote}</Label>
+      <Label x={cx} y={cy + 345 * s} size={(portrait ? 23 : 32) * s} opacity={prog(f, fps * 1.6, fps * 2.6)}>{L.nodeNote}</Label>
     </svg>
   );
 };
@@ -140,7 +140,7 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <Label x={portrait ? w - 40 * s : cx + 480 * s} y={cy - 245 * s + (portrait ? 0 : 75 * s)} anchor={portrait ? 'end' : 'middle'} size={26 * s} color={C.dim} opacity={(1 - earthSlide) * prog(f, 20, 36)}>{L.probeStar}</Label>
       <Label x={cx} y={portrait ? h * 0.17 : h * 0.185} size={30 * s} color={C.cyan} opacity={(1 - earthSlide) * prog(f, 10, 28)}>{L.gpbSpec}</Label>
       <Label x={cx} y={by0 + 105 * s} size={30 * s} color={C.cyan} opacity={prog(f, chartAt + (durF - chartAt) * 0.55, chartAt + (durF - chartAt) * 0.55 + 20) * earthSlide}>{L.lageos}</Label>
-      <Label x={ex + 270 * s * es} y={ey + 8 * s} size={28 * s} color={C.amber} anchor="start" opacity={(1 - earthSlide) * prog(f, 26, 44)}>{L.probeGyro}</Label>
+      <Label x={portrait ? cx : ex + 270 * s * es} y={portrait ? ey + 330 * s : ey + 8 * s} size={28 * s} color={C.amber} anchor={portrait ? 'middle' : 'start'} opacity={(1 - earthSlide) * prog(f, 26, 44)}>{L.probeGyro}</Label>
       <g opacity={earthSlide}>
         <line x1={bx - 120 * s} y1={by0} x2={bx + 520 * s} y2={by0} stroke="#68789c" strokeWidth={3}/>
         <rect x={bx} y={by0 - m} width={130 * s} height={m} fill={C.amber} rx={6}/>
