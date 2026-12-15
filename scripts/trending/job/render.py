@@ -59,6 +59,11 @@ def gate(mp4):
     return {'pass': r.returncode == 0, 'report': r.stdout.strip().splitlines()[-6:]}
 
 
+def enabled_formats():
+    """data/trending-types.json `formats`: which aspect ratios the job makes (16:9 is switched off for now)"""
+    return S.load_config().get('formats', ['9x16', '16x9'])
+
+
 def build_scenegen(tid, tcfg, spec, work, args, res, voice_dir):
     """idea-specific generated scenes (scenegen DSL): both formats native, flagged for a human look"""
     import voice_en
@@ -88,7 +93,8 @@ def build_scenegen(tid, tcfg, spec, work, args, res, voice_dir):
         narr = voice_dir / 'narration.wav'
     res['engine'] = 'scenegen'; res['needs_review'] = True
     timing = (spans, dur)
-    fmts = [(k, f) for k, f in (('9x16', 'portrait'), ('16x9', 'landscape')) if k in sg.get('formats', ['9x16', '16x9'])]
+    on = enabled_formats()
+    fmts = [(k, f) for k, f in (('9x16', 'portrait'), ('16x9', 'landscape')) if k in sg.get('formats', ['9x16', '16x9']) and k in on]
     for k, fmt in fmts:
         site = work / f'site-{k}'
         G.build(site, GSAP, fmt, narr, sg, timing)
@@ -125,7 +131,7 @@ def build_type(tid, tcfg, spec, work, args):
         voice_en.write(voice_dir / 'narration.wav', sig)
         res['voice'] = {'name': voice, 'profile': profile, 'overflow': [l['text'] for l in lines if not l['fits']]}
         (work / 'params.json').write_text(json.dumps(spec['params'], ensure_ascii=False))
-        formats = {'9x16': 'portrait', '16x9': 'landscape'} if pack == 'nolledge' else {'9x16': 'portrait'}
+        formats = {k: v for k, v in {'9x16': 'portrait', '16x9': 'landscape'}.items() if k in enabled_formats()} if pack == 'nolledge' else {'9x16': 'portrait'}
         sites = {}
         for k, fmt in formats.items():
             site = work / f'site-{k}'
@@ -150,7 +156,7 @@ def build_type(tid, tcfg, spec, work, args):
         mp4 = out_dir / f'{tid}-{k}.mp4'
         video(site, audio, mp4, args)
         res['videos'][k] = {'file': mp4.name, 'gate': gate(mp4), 'layout': 'native'}
-    if '16x9' not in res['videos']:
+    if '16x9' not in res['videos'] and '16x9' in enabled_formats():
         mp4 = out_dir / f'{tid}-16x9.mp4'
         pillarbox(out_dir / f'{tid}-9x16.mp4', mp4)
         res['videos']['16x9'] = {'file': mp4.name, 'gate': None, 'layout': 'pillarbox'}

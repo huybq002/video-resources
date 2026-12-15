@@ -202,7 +202,7 @@ def draw(it):
         return (f"<g stroke='{INK}' stroke-width='{sw - 2}'><rect x='-14' y='-110' width='28' height='110' fill='#8a5a2b'/><circle cx='0' cy='-170' r='85' fill='{col(it.get('color'), 'green')}'/>"
                 f"<circle cx='-30' cy='-190' r='10' fill='{P['RED']}'/><circle cx='34' cy='-155' r='10' fill='{P['RED']}'/><circle cx='8' cy='-220' r='10' fill='{P['RED']}'/></g>")
     if k == 'bucket':
-        return (f"<rect class='water' x='-76' y='-150' width='152' height='0' fill='{P['BLUE']}' opacity='.8'/><path d='M-90 -170 L-70 0 L70 0 L90 -170' fill='none' stroke='{INK}' stroke-width='{sw}' stroke-linejoin='round'/>"
+        return (f"<rect class='water' x='-76' y='-150' width='152' height='0' fill='{col(it.get('color'), 'blue')}' opacity='.8'/><path d='M-90 -170 L-70 0 L70 0 L90 -170' fill='none' stroke='{INK}' stroke-width='{sw}' stroke-linejoin='round'/>"
                 + (f"<circle cx='40' cy='-20' r='8' fill='{INK}'/>" if it.get('hole') else ''))
     if k == 'bag':
         return (f"<path d='M-70 0 Q-95 -90 -35 -135 L-45 -165 L45 -165 L35 -135 Q95 -90 70 0 Z' fill='{col(it.get('color'), 'green')}' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"

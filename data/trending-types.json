@@ -69,5 +69,9 @@
   }
  },
  "plan_required_from": "2026-12-19",
- "_plan": "Every scenegen spec dated plan_required_from or later must carry scenegen.plan (analysis, cast, props, scenes): the idea is analysed and storyboarded first, then the scenes are built to match it (scenegen/director.py)."
+ "_plan": "Every scenegen spec dated plan_required_from or later must carry scenegen.plan (analysis, cast, props, scenes): the idea is analysed and storyboarded first, then the scenes are built to match it (scenegen/director.py).",
+ "formats": [
+  "9x16"
+ ],
+ "_formats": "Aspect ratios the nightly job builds and QA-checks. 16:9 is switched off for now; set [\"9x16\", \"16x9\"] to turn it back on."
 }

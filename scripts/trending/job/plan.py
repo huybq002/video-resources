@@ -63,7 +63,7 @@ date: {a.date}
 theme: {c['theme'] or 'new'}
 status: needs-spec
 spec: specs/trending/{a.date}/{tid}.json
-formats: [9x16, 16x9]
+formats: [9x16]
 ---
 # {tid}: {c['title']}
 

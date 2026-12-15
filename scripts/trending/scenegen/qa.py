@@ -11,6 +11,15 @@ import argparse, json, subprocess, sys, tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+
+
+def formats():
+    """the formats that are built and checked: data/trending-types.json `formats` (["9x16"] while 16:9 is switched off)"""
+    try:
+        f = json.loads((HERE.parents[2] / 'data' / 'trending-types.json').read_text(encoding='utf-8')).get('formats', ['9x16', '16x9'])
+    except Exception:
+        f = ['9x16', '16x9']
+    return [n for k, n in (('9x16', 'portrait'), ('16x9', 'landscape')) if k in f]
 sys.path.insert(0, str(HERE))
 import scenegen_pack as G
 DUR = 0
@@ -114,7 +123,7 @@ def run(spec, gsap, out):
         return {'ok': False, 'problems': problems}
     (out / 'qa-worker.cjs').write_text(CHECK)
     DUR = G.nominal(spec)[1]
-    for fmt in ('portrait', 'landscape'):
+    for fmt in formats():
         try:
             G.build(out / fmt, gsap, fmt, None, spec)
         except Exception as e:
@@ -164,7 +173,7 @@ def run(spec, gsap, out):
 def sheet(spec, gsap, out, timing=None):
     """one frame per beat (portrait + landscape) as sheet.png, for the human review flag"""
     shots = []
-    for fmt in ('portrait', 'landscape'):
+    for fmt in formats():
         G.build(out / fmt, gsap, fmt, None, spec, timing)
         site = out / fmt
         W, H = (1080, 1920) if fmt == 'portrait' else (1920, 1080)
@@ -178,7 +187,7 @@ def sheet(spec, gsap, out, timing=None):
                     f"await p.screenshot({{path:'{png}'}});await b.close()}})()")
             subprocess.run(['node', '-e', code], check=True, cwd=str(HERE))
             shots.append((fmt, png))
-    for fmt in ('portrait', 'landscape'):
+    for fmt in formats():
         files = [str(p) for f, p in shots if f == fmt]
         cols = min(len(files), 5 if fmt == 'portrait' else 3)
         sw, sh = (216, 384) if fmt == 'portrait' else (480, 270)
