@@ -84,7 +84,8 @@
       "style": "kid",
       "hair": "#2b1d12",
       "skin": "tan",
-      "hairstyle": "spiky"
+      "hairstyle": "spiky",
+      "hoodie": "red"
      },
      {
       "id": "fy",
@@ -99,7 +100,8 @@
       "style": "kid",
       "hair": "#7a4a1e",
       "skin": "light",
-      "hairstyle": "bowl"
+      "hairstyle": "bowl",
+      "hoodie": "green"
      },
      {
       "id": "c1",
