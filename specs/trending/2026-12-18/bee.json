@@ -71,7 +71,7 @@
       "size": 150,
       "color": "red",
       "from": 0,
-      "fmt": "%d%%",
+      "fmt": "%d%",
       "sep": ".",
       "t": 0.1,
       "anim": [
@@ -109,9 +109,7 @@
       "y": 900,
       "items": [
        "TỐI THIỂU",
-       "500.000đ",
-       "",
-       "XONG!"
+       "500.000đ"
       ],
       "t": 0.2
      },
@@ -291,7 +289,7 @@
       "kind": "counter",
       "x": 700,
       "y": 480,
-      "size": 90,
+      "size": 70,
       "color": "blue",
       "from": 0,
       "fmt": "%d THÁNG",
@@ -600,7 +598,7 @@
    },
    {
     "say": "Số liệu chỉ là ví dụ, không phải lời khuyên tài chính.",
-    "caption": "CHỈ LÀ VÍ DỤ, KHÔNG PHẢI LỜI KHUYÊN",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
     "items": [
      {
       "id": "g1",
