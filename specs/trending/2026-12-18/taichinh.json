@@ -98,7 +98,7 @@
      {
       "id": "cal",
       "kind": "calendar",
-      "x": 500,
+      "x": 380,
       "y": 900,
       "text": "1",
       "t": 0.1,
@@ -107,8 +107,8 @@
      {
       "id": "n1",
       "kind": "counter",
-      "x": 660,
-      "y": 500,
+      "x": 720,
+      "y": 480,
       "size": 84,
       "color": "green",
       "from": 1000000,
@@ -229,7 +229,7 @@
        {
         "t": 0.25,
         "do": "count",
-        "to": 1790000,
+        "to": 1790848,
         "d": 2.4
        }
       ]
@@ -367,7 +367,7 @@
    },
    {
     "say": "Ba, giá thật bằng tiền cộng cơ hội.",
-    "caption": "3. GIÁ THẬT = TIỀN + CƠ HỘI",
+    "caption": "3. GIÁ = TIỀN + CƠ HỘI",
     "items": [
      {
       "id": "bg8",
