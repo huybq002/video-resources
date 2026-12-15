@@ -57,8 +57,8 @@ LOOKS = {
     'mc': dict(bg='sets', floor='none', deco=False, cap='pill', kar='outline', prog='none', zoom=(1.0, 1.0), dots=.0, sound='nol', kid=True),
     'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol'),
 }
-DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0}
-KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill'}
+DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0, 'coffee': 1.5, 'suitcase': 1.4}
+KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill', 'coffee', 'suitcase'}
 DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt'}
 COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub', 'fig'}
 P = PAL['cream']
@@ -119,6 +119,23 @@ def draw(it):
                 f"<path d='M-32 -208 Q-34 -246 0 -244 Q34 -246 32 -208 Q16 -226 0 -222 Q-16 -226 -32 -208 Z' fill='{hair}' stroke='none'/>"
                 f"<circle cx='-10' cy='-206' r='4' fill='{P['EYE']}' stroke='none'/><circle cx='10' cy='-206' r='4' fill='{P['EYE']}' stroke='none'/>"
                 f"<circle cx='-19' cy='-196' r='5' fill='#ff9aa2' opacity='.7' stroke='none'/><circle cx='19' cy='-196' r='5' fill='#ff9aa2' opacity='.7' stroke='none'/>{mouths}</g>")
+    if k == 'coffee':      # a coffee: takeaway paper cup (lid, brown sleeve, steam) or, with "home": true, a ceramic mug
+        if it.get('home'):
+            mc = col(it.get('color'), 'blue')
+            return (f"<path d='M-46 -104 L-40 -6 Q-40 0 -32 0 L32 0 Q40 0 40 -6 L46 -104 Z' fill='{mc}' stroke='{INK}' stroke-width='{sw - 1}' stroke-linejoin='round'/>"
+                    f"<ellipse cx='0' cy='-104' rx='46' ry='11' fill='#6b3f1d' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                    f"<path d='M44 -84 Q82 -84 78 -50 Q74 -24 38 -28' fill='none' stroke='{INK}' stroke-width='{sw + 5}' stroke-linecap='round'/><path d='M44 -84 Q82 -84 78 -50 Q74 -24 38 -28' fill='none' stroke='{mc}' stroke-width='{sw - 1}' stroke-linecap='round'/>"
+                    f"<path d='M-18 -128 q-12 -20 0 -36 q12 -16 0 -32 M14 -128 q-12 -20 0 -36 q12 -16 0 -32' stroke='{P['SUB']}' stroke-width='6' fill='none' stroke-linecap='round' opacity='.55'/>")
+        return (f"<path d='M-44 -138 L-32 -4 Q-31 0 -24 0 L24 0 Q31 0 32 -4 L44 -138 Z' fill='#fff' stroke='{INK}' stroke-width='{sw - 1}' stroke-linejoin='round'/>"
+                f"<path d='M-41 -104 L-35 -50 L35 -50 L41 -104 Z' fill='#c68a52' stroke='{INK}' stroke-width='3'/>"
+                f"<rect x='-52' y='-160' width='104' height='26' rx='9' fill='#3b2a22' stroke='{INK}' stroke-width='{sw - 1}'/><rect x='-40' y='-172' width='80' height='16' rx='7' fill='#4a362c' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                f"<path d='M-14 -190 q-12 -18 0 -34 q12 -16 0 -32 M16 -190 q-12 -18 0 -34 q12 -16 0 -32' stroke='{P['SUB']}' stroke-width='6' fill='none' stroke-linecap='round' opacity='.55'/>")
+    if k == 'suitcase':
+        sc = col(it.get('color'), 'red')
+        return (f"<path d='M-26 -118 V-136 Q-26 -144 -18 -144 H18 Q26 -144 26 -136 V-118' fill='none' stroke='{INK}' stroke-width='{sw + 3}'/>"
+                f"<rect x='-72' y='-120' width='144' height='112' rx='16' fill='{sc}' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                f"<path d='M-34 -120 V-8 M34 -120 V-8' stroke='{INK}' stroke-width='4' opacity='.5'/><rect x='-14' y='-72' width='28' height='18' rx='4' fill='#ffc933' stroke='{INK}' stroke-width='3'/>"
+                f"<circle cx='-44' cy='0' r='9' fill='{INK}'/><circle cx='44' cy='0' r='9' fill='{INK}'/>")
     if k == 'cup':
         return (f"<path d='M-60 -150 Q-40 -170 0 -170 Q40 -170 60 -150 Z' fill='#fff' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
                 f"<path d='M-56 -150 L-42 0 L42 0 L56 -150 Z' fill='#fff' stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'/>"
