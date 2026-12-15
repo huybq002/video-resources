@@ -23,7 +23,7 @@ FIELDS = ('insight', 'audience', 'metaphor', 'twist', 'difference')
 
 # noun spoken in `say` -> item kinds that show it. English and Vietnamese.
 NOUNS = {
-    'en': {'coffee': {'coffee', 'cup'}, 'latte': {'coffee', 'cup'}, 'phone': {'phone'}, 'car': {'car', 'shapes'}, 'house': {'house', 'shapes'},
+    'en': {'coffee': {'coffee', 'cup'}, 'latte': {'coffee', 'cup'}, 'phone': {'phone', 'shapes'}, 'car': {'car', 'shapes'}, 'house': {'house', 'shapes'},
            'suitcase': {'suitcase'}, 'piggy': {'piggy'}, 'gift': {'gift'}, 'wallet': {'wallet'}, 'bank': {'bank'}, 'cart': {'cart'},
            'bag': {'bag'}, 'clock': {'clock'}, 'calendar': {'calendar'}, 'receipt': {'receipt'}},
     'vi': {'thẻ': {'card', 'cash', 'shapes'}, 'cà phê': {'coffee', 'cup', 'shapes'}, 'điện thoại': {'phone', 'shapes'}, 'xe': {'car', 'shapes'},

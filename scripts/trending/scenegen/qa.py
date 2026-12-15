@@ -42,7 +42,7 @@ console.log(JSON.stringify(out));await b.close();})().catch(e=>{console.error(e)
 
 
 # "illustrate every noun": word spoken in `say` -> item kinds that show it (checked for the `mc` look)
-NOUNS = {'coffee': {'coffee', 'cup'}, 'latte': {'coffee', 'cup'}, 'phone': {'phone'}, 'phones': {'phone'}, 'car': {'car'}, 'house': {'house'},
+NOUNS = {'coffee': {'coffee', 'cup'}, 'latte': {'coffee', 'cup'}, 'phone': {'phone', 'shapes'}, 'phones': {'phone', 'shapes'}, 'car': {'car'}, 'house': {'house'},
          'suitcase': {'suitcase'}, 'luggage': {'suitcase'}, 'piggy': {'piggy'}, 'gift': {'gift'}, 'gifts': {'gift'}, 'wallet': {'wallet'},
          'bank': {'bank'}, 'cart': {'cart'}, 'bag': {'bag'}, 'clock': {'clock'}, 'calendar': {'calendar'}, 'receipt': {'receipt'}}
 
