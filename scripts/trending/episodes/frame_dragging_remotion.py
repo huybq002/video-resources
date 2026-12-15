@@ -6,6 +6,7 @@ import sys,json,subprocess,re,shutil,os
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 REMO=ROOT/'scripts/remotion'
+FPS=int(os.environ.get('FD_FPS','60'))
 BROWSER=next(iter(sorted(Path('/opt/pw-browsers').glob('chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell'))),None)
 LABELS={'en':{'hookTitle':'Standing still is impossible','hookSub':'The ship is swept around the black hole','dragLabel':'Spacetime around the black hole is dragged along',
  'nodeTitle':'Lense–Thirring (1918): orbits dragged','nodeMarker':'orbit node line','nodeNote':'The body starts spinning → the node line drifts with it (exaggerated)',
@@ -41,7 +42,7 @@ def build(project,lang='vi',fmt='youtube'):
            {'kind':'slide-left','frames':14,'reason':'From energy extraction in theory to its astrophysical consequence: jets.'},
            {'kind':'slide-up','frames':16,'reason':'Scale change from a supermassive black hole to the weak effect around Earth.'},
            {'kind':'fade','frames':20,'reason':'Return to the black hole for the closing image.'}][:max(0,len(beats)-1)]
-    props={'width':w,'height':h,'fps':30,'durationMs':t['durationMs'],'beats':beats,'phrases':phrases(t),'labels':LABELS[lang],'transitions':trans}
+    props={'width':w,'height':h,'fps':FPS,'durationMs':t['durationMs'],'beats':beats,'phrases':phrases(t),'labels':LABELS[lang],'transitions':trans}
     pp=project/'remotion-props.json';pp.write_text(json.dumps(props,ensure_ascii=False,indent=2)+'\n');return pp,props
 def render(project,lang='vi',fmt='youtube',frames=None):
     project=Path(project).resolve();pp,props=build(project,lang,fmt);silent=project/'picture-remotion.mp4'

@@ -29,18 +29,19 @@ const Explainer: React.FC<Props> = (p) => {
   const {fps, width, height} = useVideoConfig();
   const frame = useCurrentFrame();
   const fr = (ms: number) => Math.round((ms / 1000) * fps);
+  const k = fps / 30; // scenes are authored in 30 fps units; render at higher fps for smoother motion
   const scenes = [Hook, Node, Ergo, Penrose, Jet, Probe, Outro];
   const pres = (k: Props['transitions'][number]['kind']): any => k === 'fade' ? fade() : k === 'wipe' ? wipe({direction: 'from-left'}) : k === 'slide-up' ? slide({direction: 'from-bottom'}) : slide({direction: 'from-right'});
   const items: React.ReactNode[] = [];
   p.beats.forEach((b, i) => {
     const Scene = scenes[i];
     const last = i === p.beats.length - 1;
-    const tNext = last ? 0 : p.transitions[i].frames;
+    const tNext = last ? 0 : Math.round(p.transitions[i].frames * k);
     const base = fr(b.endMs) - fr(b.startMs);
     const dur = base + tNext + (last ? 0 : 0);
     items.push(
       <TransitionSeries.Sequence key={`s${i}`} durationInFrames={dur}>
-        <SceneFrame Scene={Scene} w={width} h={height} fps={fps} L={p.labels} durF={dur} seed={i + 1} />
+        <SceneFrame Scene={Scene} w={width} h={height} k={k} L={p.labels} durF={dur / k} seed={i + 1} />
       </TransitionSeries.Sequence>
     );
     if (!last) items.push(<TransitionSeries.Transition key={`t${i}`} presentation={pres(p.transitions[i].kind)} timing={p.transitions[i].kind === 'slide-left' || p.transitions[i].kind === 'slide-up' ? springTiming({durationInFrames: tNext, config: {damping: 200}}) : linearTiming({durationInFrames: tNext})} />);
@@ -53,12 +54,15 @@ const Explainer: React.FC<Props> = (p) => {
   );
 };
 
-const SceneFrame: React.FC<{Scene: React.FC<any>; w: number; h: number; fps: number; L: Record<string, string>; durF: number; seed: number}> = ({Scene, w, h, fps, L, durF, seed}) => {
-  const f = useCurrentFrame();
+const SceneFrame: React.FC<{Scene: React.FC<any>; w: number; h: number; k: number; L: Record<string, string>; durF: number; seed: number}> = ({Scene, w, h, k, L, durF, seed}) => {
+  const f = useCurrentFrame() / k;
+  const push = 1 + 0.025 * Math.min(1, f / Math.max(1, durF)); // slow continuous camera push-in keeps the picture alive between beats
   return (
     <AbsoluteFill style={{background: C.bg}}>
-      <Stars w={w} h={h} f={f} seed={seed} />
-      <Scene f={f} w={w} h={h} fps={fps} L={L} durF={durF} />
+      <AbsoluteFill style={{transform: `scale(${push})`, transformOrigin: '50% 45%'}}>
+        <Stars w={w} h={h} f={f} seed={seed} />
+        <Scene f={f} w={w} h={h} fps={30} L={L} durF={durF} />
+      </AbsoluteFill>
     </AbsoluteFill>
   );
 };
