@@ -49,13 +49,13 @@ for _p in PAL.values():
     _p.setdefault('FIG', _p['BLUE']); _p['HEAD'] = '#ffdcb5'; _p.setdefault('EYE', _p['INK'])
 # how each video type looks: bg, floor, deco, caption, karaoke, progress, zoom (portrait, landscape), dots
 LOOKS = {
-    'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol'),
-    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=1.0, dotop=.55, card=True, sound='bee'),
-    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=1.1, dotop=.55, card=True, sound='taichinh'),
+    'cream': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol', kid=True, kidfit=.7),
+    'bee': dict(bg='grid', floor='none', deco=False, cap='left', kar='word', prog='top', zoom=(1.12, 1.0), dots=1.0, dotop=.55, card=True, sound='bee', kid=True, kidfit=.7),
+    'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=1.1, dotop=.55, card=True, sound='taichinh', kid=True, kidfit=.7),
     'dio': dict(bg='room', floor='planks', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0, sound='dio', kid=True),
-    'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520, sound='nol'),
+    'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520, sound='nol', kid=True, kidfit=.7),
     'mc': dict(bg='sets', floor='none', deco=False, cap='pill', kar='outline', prog='none', zoom=(1.0, 1.0), dots=.0, sound='nol', kid=True),
-    'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol'),
+    'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol', kid=True, kidfit=.7),
 }
 DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0, 'coffee': 1.5, 'suitcase': 1.4}
 KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill', 'coffee', 'suitcase'}
@@ -592,6 +592,8 @@ class Build:
                 ts = w0 + frac * span
                 te = dur if it.get('life') == 'all' else w1
                 x, y, s = self.mx(it['x']), self.my(it['y']), it.get('s', 1.6 if it.get('style') == 'kid' else DEFS.get(it['kind'], 1)) * self.LS
+                if it['kind'] == 'figure' and it.get('style') == 'kid':
+                    s *= lk.get('kidfit', 1.0)           # specs written for the stick figure: the kid is wider, so it is drawn a bit smaller
                 self.info[eid] = dict(it, x=x, y=y, s=s, ts=ts, te=te, bi=bi)
                 # outer g: plain translate (moved/shaken/faded by GSAP as x,y,opacity); .sc: scale about the anchor; .in: idle bob
                 self.stg.append(f"<g id='{eid}' data-n='{key}' opacity='0' transform='translate({x} {y})'><g class='sc' data-svg-origin='0 0'>{shadow(it)}<g class='in'>{draw(it)}</g></g></g>")
