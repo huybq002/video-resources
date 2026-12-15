@@ -103,7 +103,7 @@ export const Ergo: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       </g>
       <Label x={cx} y={portrait ? h * 0.15 : h * 0.12} size={(portrait ? 40 : 54) * s} opacity={prog(f, 4, 18)}>{L.ergoTitle}</Label>
       <Label x={cx - er * 1.45} y={cy - er * 0.98} size={30 * s} color={C.violet} opacity={prog(f, fps * 0.6, fps * 1.2)}>{L.ergoName}</Label>
-      <Label x={portrait ? w - 40 * s : cx + 430 * s * zoom} y={cy + (portrait ? 70 : 20) * s} anchor={portrait ? 'end' : 'middle'} size={28 * s} color={C.cyan} opacity={prog(f, fps * 1.0, fps * 1.8)}>{L.ergoStill}</Label>
+      <Label x={portrait ? w - 40 * s : cx + 430 * s * zoom} y={cy + (portrait ? -300 : 20) * s} anchor={portrait ? 'end' : 'middle'} size={28 * s} color={C.cyan} opacity={prog(f, fps * 1.0, fps * 1.8)}>{L.ergoStill}</Label>
       <Label x={cx} y={cy + er * 1.32} size={32 * s} opacity={prog(f, fps * 1.4, fps * 2.2)}>{L.ergoInside}</Label>
       <Label x={cx} y={cy + er * 1.32 + 46 * s} size={28 * s} color={C.dim} opacity={strength}>{L.ergoFar}</Label>
     </svg>
@@ -134,10 +134,10 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
         <circle cx={ox} cy={oy} r={16 * s * es} fill={C.amber}/>
         <g transform={`rotate(${drift} ${gx} ${gy})`}><line x1={gx} y1={gy} x2={gx + 70 * s * es} y2={gy - 28 * s * es} stroke={C.amber} strokeWidth={7} strokeLinecap="round"/></g>
         <line x1={gx} y1={gy} x2={gx + 70 * s * es} y2={gy - 28 * s * es} stroke={C.cyan} strokeWidth={2} strokeDasharray="3 6" opacity={0.9}/>
-        <polygon points={`${cx + 480 * s},${cy - 330 * s} ${cx + 488 * s},${cy - 310 * s} ${cx + 510 * s},${cy - 308 * s} ${cx + 493 * s},${cy - 294 * s} ${cx + 499 * s},${cy - 272 * s} ${cx + 480 * s},${cy - 285 * s} ${cx + 461 * s},${cy - 272 * s} ${cx + 467 * s},${cy - 294 * s} ${cx + 450 * s},${cy - 308 * s} ${cx + 472 * s},${cy - 310 * s}`} fill="#fff" opacity={1 - earthSlide}/>
+        <polygon transform={`translate(0 ${portrait ? 0 : 75 * s})`} points={`${cx + 480 * s},${cy - 330 * s} ${cx + 488 * s},${cy - 310 * s} ${cx + 510 * s},${cy - 308 * s} ${cx + 493 * s},${cy - 294 * s} ${cx + 499 * s},${cy - 272 * s} ${cx + 480 * s},${cy - 285 * s} ${cx + 461 * s},${cy - 272 * s} ${cx + 467 * s},${cy - 294 * s} ${cx + 450 * s},${cy - 308 * s} ${cx + 472 * s},${cy - 310 * s}`} fill="#fff" opacity={1 - earthSlide}/>
       </g>
       <Label x={cx} y={portrait ? h * 0.12 : h * 0.12} size={(portrait ? 36 : 52) * s} opacity={prog(f, 4, 18)}>{L.probeTitle}</Label>
-      <Label x={portrait ? w - 40 * s : cx + 480 * s} y={cy - 245 * s} anchor={portrait ? 'end' : 'middle'} size={26 * s} color={C.dim} opacity={(1 - earthSlide) * prog(f, 20, 36)}>{L.probeStar}</Label>
+      <Label x={portrait ? w - 40 * s : cx + 480 * s} y={cy - 245 * s + (portrait ? 0 : 75 * s)} anchor={portrait ? 'end' : 'middle'} size={26 * s} color={C.dim} opacity={(1 - earthSlide) * prog(f, 20, 36)}>{L.probeStar}</Label>
       <Label x={ex + 270 * s * es} y={ey + 8 * s} size={28 * s} color={C.amber} anchor="start" opacity={(1 - earthSlide) * prog(f, 26, 44)}>{L.probeGyro}</Label>
       <g opacity={earthSlide}>
         <line x1={bx - 120 * s} y1={by0} x2={bx + 520 * s} y2={by0} stroke="#68789c" strokeWidth={3}/>
