@@ -1,0 +1,137 @@
+"""Full-frame scene sets for the 'mc' look: one place per beat run (living room, office, phone shop, apartment,
+restaurant, street, bank), flat vector with thick outlines like the MoneyChoices-style references (see
+data/ref-moneychoices.md). Every set draws wall + floor over the whole canvas; `sign` puts a place name plaque on the wall.
+Original drawing code."""
+INK = '#1b1b2b'
+
+
+def _r(x, y, w, h, fill, rx=0, sw=4):
+    return f"<rect x='{x:.0f}' y='{y:.0f}' width='{w:.0f}' height='{h:.0f}' rx='{rx}' fill='{fill}' stroke='{INK}' stroke-width='{sw}' stroke-linejoin='round'/>"
+
+
+def _c(x, y, r, fill, sw=4):
+    return f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='{fill}' stroke='{INK}' stroke-width='{sw}'/>"
+
+
+def _window(x, y, w, h, sky='#9fd2ff', city=True):
+    s = _r(x, y, w, h, sky, 6)
+    if city:
+        for i, (bx, bh) in enumerate(((.1, .5), (.34, .72), (.6, .42), (.8, .6))):
+            s += f"<rect x='{x + w * bx:.0f}' y='{y + h * (1 - bh):.0f}' width='{w * .18:.0f}' height='{h * bh:.0f}' fill='#5d79b8' stroke='{INK}' stroke-width='3'/>"
+    s += f"<line x1='{x + w / 2:.0f}' y1='{y}' x2='{x + w / 2:.0f}' y2='{y + h}' stroke='{INK}' stroke-width='5'/><line x1='{x}' y1='{y + h / 2:.0f}' x2='{x + w}' y2='{y + h / 2:.0f}' stroke='{INK}' stroke-width='5'/>"
+    return s
+
+
+def _picture(x, y, w, h, kind='hill'):
+    s = _r(x, y, w, h, '#fff7e3', 4, 5)
+    if kind == 'hill':
+        s += f"<path d='M{x + w * .12:.0f} {y + h * .82:.0f} L{x + w * .4:.0f} {y + h * .3:.0f} L{x + w * .62:.0f} {y + h * .6:.0f} L{x + w * .72:.0f} {y + h * .45:.0f} L{x + w * .9:.0f} {y + h * .82:.0f} Z' fill='#58b36f' stroke='{INK}' stroke-width='3'/>" + _c(x + w * .7, y + h * .26, w * .08, '#ffd23f', 3)
+    else:
+        s += f"<ellipse cx='{x + w / 2:.0f}' cy='{y + h / 2:.0f}' rx='{w * .28:.0f}' ry='{h * .2:.0f}' fill='#ff9a5c' stroke='{INK}' stroke-width='3'/>"
+    return s
+
+
+def _sofa(cx, fy, w, col, dk):
+    h = w * .42
+    return (_r(cx - w / 2, fy - h, w, h * .72, col, 26) + _r(cx - w / 2 - 22, fy - h * .62, 46, h * .62, dk, 16) + _r(cx + w / 2 - 24, fy - h * .62, 46, h * .62, dk, 16)
+            + _r(cx - w * .46, fy - h * .62, w * .92, h * .34, dk, 14))
+
+
+def _plant(x, fy, s=1.0):
+    return (f"<path d='M{x - 30 * s:.0f} {fy - 56 * s:.0f} L{x + 30 * s:.0f} {fy - 56 * s:.0f} L{x + 22 * s:.0f} {fy:.0f} L{x - 22 * s:.0f} {fy:.0f} Z' fill='#e0794a' stroke='{INK}' stroke-width='4'/>"
+            + ''.join(f"<path d='M{x:.0f} {fy - 56 * s:.0f} Q{x + dx * s:.0f} {fy - 120 * s:.0f} {x + dx * 1.3 * s:.0f} {fy - 150 * s:.0f} Q{x + dx * .3 * s:.0f} {fy - 120 * s:.0f} {x:.0f} {fy - 56 * s:.0f} Z' fill='#3fae5f' stroke='{INK}' stroke-width='3'/>" for dx in (-40, 0, 40)))
+
+
+def _lamp(x, fy, h=250):
+    return (f"<line x1='{x}' y1='{fy}' x2='{x}' y2='{fy - h}' stroke='{INK}' stroke-width='6'/>" + _r(x - 26, fy - 10, 52, 10, '#c9a24a', 4)
+            + f"<path d='M{x - 38} {fy - h} L{x - 22} {fy - h - 50} L{x + 22} {fy - h - 50} L{x + 38} {fy - h} Z' fill='#ffe58a' stroke='{INK}' stroke-width='4'/>")
+
+
+def _sign(txt, cx, y, fill='#22306b', tc='#fff', W=1080):
+    sz = 60
+    w = max(220, len(txt) * sz * .62 + 70)
+    if w > W * .86:
+        sz = sz * W * .86 / w; w = W * .86
+    return (_r(cx - w / 2, y, w, 96, fill, 22, 5) + f"<text x='{cx}' y='{y + 68}' text-anchor='middle' font-size='{sz:.0f}' fill='{tc}' font-family='Poppins,Arial Black,Arial,sans-serif' font-weight='900'>{txt}</text>")
+
+
+def _floor(fy, W, H, col, kind='planks', line='#00000022'):
+    s = f"<rect x='0' y='{fy}' width='{W}' height='{H - fy}' fill='{col}'/><line x1='0' y1='{fy}' x2='{W}' y2='{fy}' stroke='{INK}' stroke-width='5'/>"
+    if kind == 'planks':
+        for k in range(0, W + 200, 170):
+            s += f"<line x1='{k}' y1='{fy}' x2='{k - 120}' y2='{H}' stroke='{line}' stroke-width='4'/>"
+    elif kind == 'tiles':
+        for k in range(0, W + 200, 140):
+            s += f"<line x1='{k}' y1='{fy}' x2='{k - 90}' y2='{H}' stroke='{line}' stroke-width='3'/>"
+        for yy in range(int(fy) + 90, H, 120):
+            s += f"<line x1='0' y1='{yy}' x2='{W}' y2='{yy}' stroke='{line}' stroke-width='3'/>"
+    return s
+
+
+def _stripes(W, fy, col, a=.35):
+    return ''.join(f"<rect x='{k}' y='0' width='70' height='{fy:.0f}' fill='{col}' opacity='{a}'/>" for k in range(0, W, 140))
+
+
+def room(name, W, H, FY, sign=''):
+    f = FY
+    cx = W / 2
+    left, right = W * .22, W * .78
+    s = ''
+    if name == 'living':
+        s += f"<rect width='{W}' height='{f}' fill='#fbeed0'/>" + _stripes(W, f, '#f1dbb0', .8)
+        s += _window(right - 110, f * .12, 220, 260) + _picture(left - 80, f * .13, 150, 170) + _sofa(cx, f, 440, '#b6b8c9', '#8f91a8') + _lamp(int(W * .9), f)
+        s += _floor(f, W, H, '#d99a5c') + f"<ellipse cx='{cx}' cy='{f + 110}' rx='{W * .3:.0f}' ry='46' fill='#e8d7a0' stroke='{INK}' stroke-width='4'/>"
+    elif name == 'apartment':
+        s += f"<rect width='{W}' height='{f}' fill='#cfe8ee'/>" + _stripes(W, f, '#ffffff', .35)
+        s += _window(left - 90, f * .1, 220, 280) + _picture(right - 80, f * .12, 160, 170, 'blob') + _sofa(cx, f, 520, '#17a0a0', '#0e7474') + _lamp(int(W * .88), f)
+        s += _floor(f, W, H, '#e0a45e') + f"<ellipse cx='{cx}' cy='{f + 110}' rx='{W * .3:.0f}' ry='46' fill='#ffe58a' stroke='{INK}' stroke-width='4'/>"
+    elif name == 'office':
+        s += f"<rect width='{W}' height='{f}' fill='#e4edf7'/>" + _window(cx - 150, f * .1, 300, 330)
+        s += _c(left, f * .15 + 40, 46, '#fff') + f"<path d='M{left:.0f} {f * .15 + 40:.0f} V{f * .15 + 12:.0f} M{left:.0f} {f * .15 + 40:.0f} L{left + 22:.0f} {f * .15 + 40:.0f}' stroke='{INK}' stroke-width='5'/>"
+        s += _r(right - 70, f * .12, 150, 110, '#fff', 6, 5) + f"<path d='M{right - 50:.0f} {f * .12 + 85:.0f} L{right - 10:.0f} {f * .12 + 55:.0f} L{right + 20:.0f} {f * .12 + 68:.0f} L{right + 55:.0f} {f * .12 + 25:.0f}' fill='none' stroke='#2da45a' stroke-width='6' stroke-linecap='round'/>"
+        s += _plant(int(W * .08), f, 1.1) + _r(cx + W * .16, f - 150, W * .3, 150, '#9a6232', 8, 5) + _r(cx + W * .16, f - 170, W * .3, 22, '#b97a40', 6, 5)
+        s += _floor(f, W, H, '#8c93b4', 'tiles', '#ffffff40')
+    elif name == 'phoneshop':
+        s += f"<rect width='{W}' height='{f}' fill='#e9f1f4'/>"
+        for r in range(3):
+            y = f * .3 + r * 150
+            s += _r(W * .06, y + 90, W * .88, 14, '#b78752', 4, 4)
+            for k in range(int(W * .88 // 54)):
+                s += f"<rect x='{W * .07 + k * 54:.0f}' y='{y + 30:.0f}' width='34' height='60' rx='6' fill='{['#4b86e8', '#ef5d4a', '#3fb274', '#f1b92e', '#8e5fd0'][(k + r) % 5]}' stroke='{INK}' stroke-width='3'/>"
+        s += _floor(f, W, H, '#cfd3da', 'tiles')
+    elif name == 'restaurant':
+        s += f"<rect width='{W}' height='{f}' fill='#8a1f2c'/>" + _stripes(W, f, '#6c1521', .6)
+        s += f"<line x1='{cx}' y1='0' x2='{cx}' y2='{f * .24:.0f}' stroke='{INK}' stroke-width='5'/>" + _c(cx, f * .26, 36, '#ffd45a')
+        for k in range(8):
+            s += f"<line x1='{cx}' y1='{f * .3:.0f}' x2='{cx + (k - 3.5) * 36:.0f}' y2='{f * .38:.0f}' stroke='#ffd45a' stroke-width='5'/>"
+        s += _r(W * .12, f * .46, 90, 110, '#2a0f15', 6, 4) + _r(W * .76, f * .46, 90, 110, '#2a0f15', 6, 4)
+        s += _r(cx - 230, f - 130, 460, 40, '#fff', 8, 5) + _r(cx - 20, f - 90, 40, 90, '#fff', 4, 5) + _c(cx - 90, f - 150, 26, '#f1f1f1', 4) + _c(cx + 90, f - 150, 26, '#f1f1f1', 4)
+        s += _floor(f, W, H, '#3a1a20', 'planks', '#ffffff22')
+    elif name == 'street':
+        s += f"<rect width='{W}' height='{f}' fill='#8fd0ff'/>" + _c(W * .84, f * .12, 60, '#ffd23f', 5)
+        for i, (x, y) in enumerate(((.2, .18), (.6, .1), (.45, .3))):
+            s += f"<ellipse cx='{W * x:.0f}' cy='{f * y:.0f}' rx='90' ry='34' fill='#fff' stroke='{INK}' stroke-width='4'/><ellipse cx='{W * x + 36:.0f}' cy='{f * y - 22:.0f}' rx='56' ry='34' fill='#fff' stroke='{INK}' stroke-width='4'/>"
+        for i, (x, col) in enumerate(((.12, '#e87a5a'), (.5, '#f3c969'), (.86, '#7fb0e8'))):
+            hx = W * x
+            s += _r(hx - 110, f - 240, 220, 240, col, 6, 5) + f"<path d='M{hx - 130:.0f} {f - 240:.0f} L{hx:.0f} {f - 340:.0f} L{hx + 130:.0f} {f - 240:.0f} Z' fill='#8a3b2b' stroke='{INK}' stroke-width='5'/>" + _r(hx - 22, f - 120, 44, 120, '#6b3a1f', 4, 4)
+        s += f"<rect x='0' y='{f}' width='{W}' height='{(H - f) * .22:.0f}' fill='#74c36a'/><rect x='0' y='{f + (H - f) * .22:.0f}' width='{W}' height='{(H - f) * .5:.0f}' fill='#555a6b'/><rect x='0' y='{f + (H - f) * .72:.0f}' width='{W}' height='{(H - f) * .28 + 4:.0f}' fill='#74c36a'/><line x1='0' y1='{f}' x2='{W}' y2='{f}' stroke='{INK}' stroke-width='5'/>"
+        yy = f + (H - f) * .47
+        s += ''.join(f"<rect x='{k}' y='{yy:.0f}' width='70' height='10' fill='#ffd23f'/>" for k in range(20, W, 150))
+    elif name == 'bank':
+        s += f"<rect width='{W}' height='{f}' fill='#f2eadb'/>"
+        for k in range(4):
+            px = W * (.14 + k * .24)
+            s += _r(px - 40, f * .14, 80, f * .78, '#fff8ea', 6, 5) + _r(px - 54, f * .12, 108, 26, '#e6d7b4', 4, 4)
+        s += f"<path d='M{cx - 250:.0f} {f * .1:.0f} L{cx:.0f} {f * .02:.0f} L{cx + 250:.0f} {f * .1:.0f} Z' fill='#d9c795' stroke='{INK}' stroke-width='4'/>" + _r(cx - 280, f - 150, 560, 150, '#a8743c', 10, 5)
+        s += _floor(f, W, H, '#cdb68a', 'tiles', '#00000018')
+    elif name == 'night':
+        s += f"<rect width='{W}' height='{f}' fill='#1d2457'/>" + _c(W * .78, f * .14, 50, '#fff3b0', 4) + ''.join(f"<circle cx='{W * x:.0f}' cy='{f * y:.0f}' r='5' fill='#fff'/>" for x, y in ((.15, .1), (.3, .2), (.5, .08), (.62, .26), (.9, .3)))
+        s += _sofa(cx, f, 460, '#47507f', '#323a68') + _floor(f, W, H, '#3a3f66')
+    else:
+        raise ValueError(f'unknown set {name!r}')
+    if sign:
+        s += _sign(sign, cx, f * {'living': .44, 'apartment': .44, 'phoneshop': .07, 'restaurant': .5, 'bank': .44}.get(name, .06), W=W)
+    return s
+
+
+NAMES = ('living', 'apartment', 'office', 'phoneshop', 'restaurant', 'street', 'bank', 'night')

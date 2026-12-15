@@ -1,0 +1,382 @@
+{
+ "palette": "mc",
+ "lang": "en",
+ "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+ "beats": [
+  {
+   "say": "Meet Sam. He loves his morning coffee.",
+   "set": "living",
+   "items": [
+    {
+     "id": "s1",
+     "kind": "figure",
+     "x": 540,
+     "y": 900,
+     "pose": "hold",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "p1",
+     "kind": "pill",
+     "x": 540,
+     "y": 200,
+     "text": "SMALL HABIT, BIG BILL",
+     "color": "acc",
+     "size": 40,
+     "t": 0.2
+    }
+   ],
+   "caption": "SMALL HABIT, BIG BILL"
+  },
+  {
+   "say": "One cup costs six dollars. Sam buys one every workday.",
+   "set": "street",
+   "items": [
+    {
+     "id": "s2",
+     "kind": "figure",
+     "x": 320,
+     "y": 900,
+     "pose": "cheer",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "t2",
+     "kind": "tag",
+     "x": 760,
+     "y": 620,
+     "text": "$6 A CUP",
+     "t": 0.4
+    }
+   ],
+   "sign": "COFFEE SHOP"
+  },
+  {
+   "say": "Six dollars sounds tiny. Who would even notice?",
+   "set": "office",
+   "items": [
+    {
+     "id": "s3",
+     "kind": "figure",
+     "x": 540,
+     "y": 900,
+     "pose": "shrug",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "q3",
+     "kind": "pill",
+     "x": 540,
+     "y": 200,
+     "text": "TINY, RIGHT?",
+     "color": "blue",
+     "size": 48,
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "say": "But five days a week is thirty dollars.",
+   "set": "bank",
+   "items": [
+    {
+     "id": "s4",
+     "kind": "figure",
+     "x": 300,
+     "y": 900,
+     "pose": "point",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "c4",
+     "kind": "cash",
+     "x": 760,
+     "y": 560,
+     "name": "SAM",
+     "text": "$30",
+     "sub": "A WEEK",
+     "color": "green",
+     "t": 0.35,
+     "anim": [
+      {
+       "t": 0.5,
+       "do": "pop"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Thirty dollars a week adds up to fifteen hundred sixty dollars a year.",
+   "set": "bank",
+   "items": [
+    {
+     "id": "s5",
+     "kind": "figure",
+     "x": 300,
+     "y": 900,
+     "pose": "shock",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "c5",
+     "kind": "cash",
+     "x": 760,
+     "y": 560,
+     "name": "SAM",
+     "text": "$0",
+     "sub": "A YEAR",
+     "color": "red",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.25,
+       "do": "count",
+       "to": 1560,
+       "d": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "That is a nice weekend trip, gone in coffee.",
+   "set": "apartment",
+   "items": [
+    {
+     "id": "s6",
+     "kind": "figure",
+     "x": 540,
+     "y": 900,
+     "pose": "sad",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "ph6",
+     "kind": "coin",
+     "x": 160,
+     "y": 760,
+     "t": 0.3
+    },
+    {
+     "id": "g6",
+     "kind": "gift",
+     "x": 900,
+     "y": 880,
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Now meet Lena. She makes coffee at home for about one dollar.",
+   "set": "living",
+   "items": [
+    {
+     "id": "l7",
+     "kind": "figure",
+     "x": 330,
+     "y": 900,
+     "pose": "hold",
+     "hoodie": "purple",
+     "hairstyle": "bowl",
+     "hair": "#6b3f1d",
+     "t": 0.05
+    },
+    {
+     "id": "t7",
+     "kind": "tag",
+     "x": 790,
+     "y": 520,
+     "text": "$1 A CUP",
+     "t": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Her coffee costs about two hundred sixty dollars a year.",
+   "set": "apartment",
+   "items": [
+    {
+     "id": "l8",
+     "kind": "figure",
+     "x": 300,
+     "y": 900,
+     "pose": "cheer",
+     "hoodie": "purple",
+     "hairstyle": "bowl",
+     "hair": "#6b3f1d",
+     "t": 0.05
+    },
+    {
+     "id": "c8",
+     "kind": "cash",
+     "x": 760,
+     "y": 560,
+     "name": "LENA",
+     "text": "$0",
+     "sub": "A YEAR",
+     "color": "blue",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.25,
+       "do": "count",
+       "to": 260,
+       "d": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The gap between them is thirteen hundred dollars every year.",
+   "set": "bank",
+   "items": [
+    {
+     "id": "s9",
+     "kind": "figure",
+     "x": 300,
+     "y": 900,
+     "pose": "idle",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "l9",
+     "kind": "figure",
+     "x": 780,
+     "y": 900,
+     "pose": "idle",
+     "hoodie": "purple",
+     "hairstyle": "bowl",
+     "hair": "#6b3f1d",
+     "t": 0.05
+    },
+    {
+     "id": "gp9",
+     "kind": "tag",
+     "x": 540,
+     "y": 230,
+     "text": "GAP $1,300",
+     "t": 0.4,
+     "color": "acc"
+    }
+   ],
+   "sign": "EVERY YEAR"
+  },
+  {
+   "say": "Over ten years, that gap is about thirteen thousand dollars.",
+   "set": "street",
+   "items": [
+    {
+     "id": "l10",
+     "kind": "figure",
+     "x": 830,
+     "y": 900,
+     "pose": "cheer",
+     "hoodie": "purple",
+     "hairstyle": "bowl",
+     "hair": "#6b3f1d",
+     "t": 0.05,
+     "s": 1.45
+    },
+    {
+     "id": "s10",
+     "kind": "figure",
+     "x": 250,
+     "y": 900,
+     "pose": "cheer",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05,
+     "s": 1.45
+    },
+    {
+     "id": "st10",
+     "kind": "stack",
+     "x": 540,
+     "y": 900,
+     "cols": 3,
+     "n": 6,
+     "t": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Sam did nothing wrong. The habit just added up quietly.",
+   "set": "night",
+   "items": [
+    {
+     "id": "s11",
+     "kind": "figure",
+     "x": 540,
+     "y": 900,
+     "pose": "think",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    }
+   ]
+  },
+  {
+   "say": "Small daily choices become big yearly numbers.",
+   "set": "living",
+   "items": [
+    {
+     "id": "s12",
+     "kind": "figure",
+     "x": 300,
+     "y": 900,
+     "pose": "wide",
+     "hoodie": "green",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "t": 0.05
+    },
+    {
+     "id": "l12",
+     "kind": "figure",
+     "x": 780,
+     "y": 900,
+     "pose": "wide",
+     "hoodie": "purple",
+     "hairstyle": "bowl",
+     "hair": "#6b3f1d",
+     "t": 0.05
+    },
+    {
+     "id": "p12",
+     "kind": "pill",
+     "x": 540,
+     "y": 190,
+     "text": "WHAT IS YOUR COFFEE?",
+     "color": "acc",
+     "size": 44,
+     "t": 0.3
+    }
+   ]
+  }
+ ]
+}

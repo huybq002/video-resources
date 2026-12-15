@@ -22,9 +22,9 @@ import argparse, json, math, shutil, sys, wave
 from pathlib import Path
 import numpy as np
 try:
-    from . import kid
+    from . import kid, sets
 except ImportError:
-    import kid
+    import kid, sets
 
 STAGE = 1080
 FONT = "font-family='Inter,Helvetica,DejaVu Sans,Arial,sans-serif' font-weight='800'"
@@ -40,6 +40,8 @@ PAL = {
     'line': dict(BG='#f4f1ea', INK='#1d1d1b', ACC='#1d1d1b', RED='#d9412b', BLUE='#2f6fb3', GREEN='#2a8a5c', PAPER='#ffffff', SUB='#6a6a64', FLOOR='#e5e0d3', SW=5),
     # moneyinmono: a bright toy-like room, two warm lamps, coloured stick people, white plaques
     'dio': dict(BG='#cfeaff', INK='#1c2b5a', ACC='#ffc933', RED='#ff5a4a', BLUE='#2f7bff', GREEN='#1fc16b', PAPER='#ffffff', SUB='#54628f', FLOOR='#f2b66d', SW=6),
+    # mc: MoneyChoices-style full-frame sets, kid characters in hoodies, yellow title pill, outlined one-word karaoke
+    'mc': dict(BG='#cfeaff', INK='#1b1b2b', ACC='#ffc933', RED='#ff5a4a', BLUE='#2f7bff', GREEN='#1fc16b', PAPER='#ffffff', SUB='#54628f', FLOOR='#e0a45e', SW=5),
     # nolledge: white paper, thick black line drawing, one horizon, one huge keyword, bright colour fills
     'nol': dict(BG='#fffdf3', INK='#151515', ACC='#ffc933', RED='#ff4d4d', BLUE='#2f7bff', GREEN='#1fc16b', PAPER='#ffffff', SUB='#6b6b6b', FLOOR='#bdeab0', SW=5),
 }
@@ -52,10 +54,11 @@ LOOKS = {
     'taichinh': dict(bg='plain', floor='none', deco=False, cap='head', kar='pill', prog='none', zoom=(1.12, 1.0), dots=1.1, dotop=.55, card=True, sound='taichinh'),
     'dio': dict(bg='room', floor='planks', deco=False, cap='plaque', kar='small', prog='none', zoom=(1.08, 1.0), dots=.0, sound='dio'),
     'nol': dict(bg='paper', floor='grass', deco=False, cap='huge', kar='none', prog='none', zoom=(1.12, 1.0), dots=.0, oy=520, sound='nol'),
+    'mc': dict(bg='sets', floor='none', deco=False, cap='pill', kar='outline', prog='none', zoom=(1.0, 1.0), dots=.0, sound='nol', kid=True),
     'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol'),
 }
-DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4}
-KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock'}
+DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0}
+KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill'}
 DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt'}
 COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub', 'fig'}
 P = PAL['cream']
@@ -168,6 +171,22 @@ def draw(it):
         hw = max(120, .62 * sz * n / 2 + 70)                  # the tag grows with its text
         return (f"<g stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'><path d='M{-hw:.0f} -40 L{-hw + 40:.0f} -90 L{hw:.0f} -90 L{hw:.0f} 0 L{-hw + 40:.0f} 0 Z' fill='{col(it.get('color'), 'acc')}'/><circle cx='{-hw + 40:.0f}' cy='-45' r='9' fill='{PAPER}'/></g>"
                 f"<text x='20' y='-30' text-anchor='middle' font-size='{sz:.0f}' fill='{INK}' {FONT}>{it['text']}</text>")
+    if k == 'cash':        # white money card: coloured name header, big amount, CASH caption
+        w = it.get('w', 300); nm = str(it.get('name', '')).upper(); am = str(it.get('text', '$0'))
+        asz = fit(am, 62, w - 40)
+        return (f"<rect x='{-w / 2}' y='-150' width='{w}' height='150' rx='16' fill='#fff' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                f"<path d='M{-w / 2} -112 V-134 Q{-w / 2} -150 {-w / 2 + 16} -150 H{w / 2 - 16} Q{w / 2} -150 {w / 2} -134 V-112 Z' fill='{col(it.get('color'), 'green')}' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                f"<text x='0' y='-122' text-anchor='middle' font-size='22' fill='#fff' {FONT}>{nm}</text>"
+                f"<text class='cnt' x='0' y='-48' text-anchor='middle' font-size='{asz:.0f}' fill='{INK}' {FONT}>{am}</text>"
+                f"<text x='0' y='-16' text-anchor='middle' font-size='20' fill='{P['SUB']}' {FONT}>{it.get('sub', 'CASH')}</text>")
+    if k == 'pill':        # rounded label: navy (DAY 07 / 30) or yellow title
+        tx = str(it.get('text', '')); sz = it.get('size', 44)
+        w = max(200, .62 * sz * len(tx) + 70)
+        if w > 940:
+            sz = sz * 940 / w; w = 940
+        fl = col(it.get('color'), 'acc'); tc = INK if it.get('color', 'acc') in ('acc', 'paper') else '#fff'
+        return (f"<rect x='{-w / 2:.0f}' y='-{sz * 1.9:.0f}' width='{w:.0f}' height='{sz * 1.9:.0f}' rx='{sz * .95:.0f}' fill='{fl}' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                f"<text x='0' y='-{sz * .6:.0f}' text-anchor='middle' font-size='{sz:.0f}' fill='{tc}' {FONT}>{tx}</text>")
     if k == 'counter':
         return f"<text class='cnt' x='0' y='0' text-anchor='middle' font-size='{it.get('size', 96)}' fill='{col(it.get('color'))}' {FONT}>{fnum(it.get('from', 0), it.get('fmt', '%d'), it.get('sep', ','))}</text>"
     if k == 'clock':
@@ -244,7 +263,7 @@ def draw(it):
 
 
 def shadow(it):
-    if it['kind'] in ('text', 'counter', 'arrow', 'chart', 'checklist', 'tag', 'bar', 'pie'):
+    if it['kind'] in ('text', 'counter', 'arrow', 'chart', 'checklist', 'tag', 'bar', 'pie', 'pill', 'cash'):
         return ''
     w = {'figure': 62, 'house': 120, 'car': 125, 'bank': 128, 'cart': 110, 'tree': 70}.get(it['kind'], 80)
     return f"<ellipse cx='0' cy='2' rx='{w}' ry='11' fill='#000' opacity='.16'/>"
@@ -328,6 +347,8 @@ class Build:
                         f"<path d='M{lx - 22} {top + 30} L{lx - half} {FY} L{lx + half} {FY} L{lx + 22} {top + 30} Z' fill='url(#cone)'/>"
                         f"<path d='M{lx - 44} {top + 34} L{lx - 24} {top} L{lx + 24} {top} L{lx + 44} {top + 34} Z' fill='#ff8a3d' stroke='{P_['INK']}' stroke-width='4'/></g>")
                 tl(f"tl.to('#lamp{i}',{{opacity:.8,duration:{2.2 + i * .7},repeat:{int(dur / 2) + 1},yoyo:true,ease:'sine.inOut'}},0);")
+        elif bg == 'sets':      # the beats bring their own full-frame sets
+            svg += f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
         elif bg == 'paper':     # bright paper: sun with rays, soft clouds, green hill behind the horizon
             svg += (f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/>"
                     f"<g id='sun'><circle cx='{CW - 150 if not land else 150}' cy='{150 if land else 120}' r='46' fill='#ffd23f' stroke='{P_['INK']}' stroke-width='6'/>"
@@ -398,7 +419,7 @@ class Build:
     def caption(self, bi, b, w0, w1):
         P_, land, cap = P, self.land, self.lk['cap']
         ink, sub = P_['INK'], b.get('sub')
-        if not b.get('caption'):
+        if not b.get('caption') or (cap == 'pill' and not b.get('title')):
             return                          # silent videos carry their words in objects (labels, year chip), not in a caption
         lg = 1.25 if b['caption'].isascii() else 1.42
         W = self.CW
@@ -437,6 +458,14 @@ class Build:
                 body += f"<text x='{x}' y='{yy:.0f}' font-size='{size}' fill='{ink}' {FONT}>{ln}</text>"
             if sub:
                 body += f"<text x='{x}' y='{y0 + len(lines) * size * lg + 6:.0f}' font-size='38' fill='{P_['RED']}' {FONT}>{sub}</text>"
+        elif cap == 'pill':                 # yellow rounded title pill at the top (only on beats with "title": true)
+            size = 44 if land else 50
+            tx = b['caption'].upper()
+            pw = min(self.CW * .9, len(tx) * size * .64 + 80)
+            size = min(size, size * (pw - 80) / max(1, len(tx) * size * .64))
+            y0 = 120 if land else 330
+            body = (f"<rect x='{W / 2 - pw / 2:.0f}' y='{y0}' width='{pw:.0f}' height='{size * 1.9:.0f}' rx='{size * .95:.0f}' fill='{P_['ACC']}' stroke='{ink}' stroke-width='5'/>"
+                    f"<text x='{W / 2}' y='{y0 + size * 1.3:.0f}' text-anchor='middle' font-size='{size:.0f}' fill='{ink}' {FONT}>{tx}</text>")
         elif cap == 'head':                 # news-style big coloured headline
             size = 96 if land else 88
             wd = 1500 if land else 960
@@ -473,7 +502,7 @@ class Build:
         if not b.get('say'):
             return
         words = b['say'].split()
-        per = 1 if kar == 'word' else 3
+        per = 1 if kar in ('word', 'outline') else 3
         chunks, cur = [], []
         for w in words:
             cur.append(w)
@@ -484,18 +513,18 @@ class Build:
         tot = sum(len(c) for c in chunks) or 1
         tt = s0
         kx = self.CW / 2
-        ky = {'chunks': 1620, 'word': 1640, 'pill': 1640, 'small': 1640}[kar] if not land else {'chunks': 950, 'word': 995, 'pill': 995, 'small': 980}[kar]
+        ky = {'chunks': 1620, 'word': 1640, 'pill': 1640, 'small': 1640, 'outline': 1560}[kar] if not land else {'chunks': 950, 'word': 995, 'pill': 995, 'small': 980, 'outline': 960}[kar]
         kw = 1500 if land else 980
         for ci, c in enumerate(chunks):
             dd = (s1 - s0) * len(c) / tot
-            ks = min(80 if kar == 'word' else (46 if kar == 'small' else 66), int(kw / (len(c) * .6)))
+            ks = min(96 if kar == 'outline' else 80 if kar == 'word' else (46 if kar == 'small' else 66), int(kw / (len(c) * .6)))
             eid = f'k{bi}_{ci}'
             pill = ''
             if kar == 'pill':
                 pw = len(c) * ks * .58 + 90
                 pill = f"<rect x='{kx - pw / 2:.0f}' y='{ky - ks * .95:.0f}' width='{pw:.0f}' height='{ks * 1.45:.0f}' rx='{ks * .72:.0f}' fill='{P_['RED']}' stroke='{P_['INK']}' stroke-width='4'/>"
-            fill = '#ffffff' if kar == 'pill' else (P_['INK'] if kar in ('small', 'word') or ci % 2 == 0 else P_['RED'])
-            stroke = '' if kar == 'pill' else f" stroke='{P_['BG']}' stroke-width='10' paint-order='stroke'"
+            fill = '#ffffff' if kar in ('pill', 'outline') else (P_['INK'] if kar in ('small', 'word') or ci % 2 == 0 else P_['RED'])
+            stroke = '' if kar == 'pill' else (f" stroke='{P_['INK']}' stroke-width='16' stroke-linejoin='round' paint-order='stroke'" if kar == 'outline' else f" stroke='{P_['BG']}' stroke-width='10' paint-order='stroke'")
             self.cap.append(f"<g id='{eid}' opacity='0'>{pill}<text x='{kx}' y='{ky}' text-anchor='middle' font-size='{ks}' fill='{fill}'{stroke} {FONT}>{c}</text></g>")
             self.tl(f"tl.set('#{eid}',{{opacity:1}},{tt:.3f}).fromTo('#{eid}',{{scale:.85,svgOrigin:'{kx} {ky}'}},{{scale:1,duration:.15}},{tt:.3f}).set('#{eid}',{{opacity:0}},{tt + dd:.3f});")
             tt += dd
@@ -506,6 +535,7 @@ class Build:
         zb = lk['zoom'][1 if land else 0]
         tl(f"const cam={{z:1}};function camApply(){{document.querySelector('#stg').setAttribute('transform','matrix('+cam.z+',0,0,'+cam.z+','+({self.CW / 2}*(1-cam.z))+','+({self.FY}*(1-cam.z))+')')}};")
         pers = []     # persistent item element ids
+        cur_set, nset = None, 0
         for bi, b in enumerate(self.beats):
             w0, w1, (s0, s1) = self.w0[bi], self.w1[bi], self.spans[bi]
             L = w1 - w0
@@ -517,16 +547,30 @@ class Build:
             tl(f"tl.fromTo(cam,{{z:{z0:.3f}}},{{z:{z1:.3f},duration:{L:.3f},ease:'none',onUpdate:camApply}},{w0:.3f});")
             self.caption(bi, b, w0, w1)
             self.karaoke(bi, b, s0, s1)
+            if b.get('set') and (b['set'], b.get('sign', '')) != cur_set:      # a new place: full-frame set + a navy wipe panel crossing the picture
+                key = (b['set'], b.get('sign', ''))
+                sid = f'set{nset}'; nset += 1
+                self.stg.append(f"<g id='{sid}' opacity='0'>{sets.room(b['set'], self.CW, self.CH, self.FY, b.get('sign', ''))}</g>")
+                tl(f"tl.set('#{sid}',{{opacity:1}},{w0:.3f});")
+                if nset > 1:
+                    tl(f"tl.set('#set{nset - 2}',{{opacity:0}},{w0:.3f});")
+                if cur_set is not None:
+                    wid = f'wipe{nset}'
+                    self.cap.append(f"<g id='{wid}' opacity='0'><polygon points='{self.CW + 160},0 {self.CW * 2 + 160},0 {self.CW * 2},{self.CH} {self.CW},{self.CH}' fill='#1d2457'/><polygon points='{self.CW + 130},0 {self.CW + 160},0 {self.CW},{self.CH} {self.CW - 30},{self.CH}' fill='#ffc933'/></g>")
+                    tl(f"tl.set('#{wid}',{{opacity:1,x:0}},{w0:.3f}).to('#{wid}',{{x:{-self.CW * 2 - 200},duration:.42,ease:'power2.inOut'}},{w0:.3f}).set('#{wid}',{{opacity:0}},{w0 + .44:.3f});")
+                cur_set = key
             # items
             local = []
             for ii, it in enumerate(b.get('items', [])):
                 eid = f"i{bi}_{ii}"
                 key = it.get('id', eid)
+                if lk.get('kid') and it['kind'] == 'figure':
+                    it.setdefault('style', 'kid')
                 self.ids[key] = eid
                 frac = it.get('t', min(.8, .04 + .14 * ii))
                 ts = w0 + frac * span
                 te = dur if it.get('life') == 'all' else w1
-                x, y, s = self.mx(it['x']), self.my(it['y']), it.get('s', DEFS.get(it['kind'], 1)) * self.LS
+                x, y, s = self.mx(it['x']), self.my(it['y']), it.get('s', 1.6 if it.get('style') == 'kid' else DEFS.get(it['kind'], 1)) * self.LS
                 self.info[eid] = dict(it, x=x, y=y, s=s, ts=ts, te=te, bi=bi)
                 # outer g: plain translate (moved/shaken/faded by GSAP as x,y,opacity); .sc: scale about the anchor; .in: idle bob
                 self.stg.append(f"<g id='{eid}' data-n='{key}' opacity='0' transform='translate({x} {y})'><g class='sc' data-svg-origin='0 0'>{shadow(it)}<g class='in'>{draw(it)}</g></g></g>")

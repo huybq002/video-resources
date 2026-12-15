@@ -65,7 +65,7 @@ def spec_problems(spec):
         n = len(b.get('say', '').split()); words += n
         if n > 22:
             bad.append(f'beat {i}: `say` has {n} words; keep a beat to one short phrase (<= 22 words) so the picture changes with the voice')
-        if not b.get('caption') and not silent:
+        if not b.get('caption') and not silent and pal != 'mc':
             bad.append(f'beat {i}: caption missing')
         if len(b.get('caption', '')) > 46:
             bad.append(f'beat {i}: caption longer than 46 characters')
