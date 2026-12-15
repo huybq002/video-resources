@@ -15,11 +15,16 @@ Stage = 1080x1080 square (x, y in stage units, items anchored at bottom-centre).
 Landscape: stage left, caption and karaoke right.  An item with no `t` appears in order (about 0.14 of the beat after the previous one).
 `life: "all"` keeps an item to the end; otherwise it leaves with its beat.
 kinds: text box circle coin stack bar figure house car tree bucket bag arrow tag counter clock scale road ladder piggy gift phone calendar card chart magnifier checklist pie receipt
-anims: pop shake move(x,y,d) scale(to,d) fade grow(to,d: bar/stack/bucket/tree/checklist) count(to,d) tilt(deg) pose(to: idle|cheer|shrug|sad|point|think) burst
+anims: pop shake move(x,y,d) scale(to,d) fade grow(to,d: bar/stack/bucket/tree/checklist) count(to,d) tilt(deg) pose(to: idle|cheer|shrug|sad|point|think; style kid adds shock|wide|hold) burst
+figure style "kid": hoodie green|red|blue|purple|yellow|teal|navy, hairstyle spiky|flat|bowl, hair colour, pants (see kid.py)
 """
 import argparse, json, math, shutil, sys, wave
 from pathlib import Path
 import numpy as np
+try:
+    from . import kid
+except ImportError:
+    import kid
 
 STAGE = 1080
 FONT = "font-family='Inter,Helvetica,DejaVu Sans,Arial,sans-serif' font-weight='800'"
@@ -91,6 +96,8 @@ def draw(it):
         w, h = it.get('w', 120), it.get('h', 200)
         return (f"<rect class='bar' x='{-w / 2}' y='{-h}' width='{w}' height='{h}' rx='10' fill='{col(it.get('color'), 'blue')}' stroke='{INK}' stroke-width='{sw - 2}'/>"
                 + (f"<text class='barlab' x='0' y='{-h - 16}' text-anchor='middle' font-size='{fit(it['text'], it.get('size', 38), max(w, 380)):.0f}' fill='{INK}' {FONT}>{it['text']}</text>" if it.get('text') else ''))
+    if k == 'figure' and it.get('style') == 'kid':
+        return kid.kid(it, P, INK)
     if k == 'figure':
         pose, c = it.get('pose', 'idle'), col(it.get('color'), 'fig')
         ARMS = {'idle': ('M0 -150 L45 -95', 'M0 -150 L-45 -95', 'M-10 -196 Q0 -186 10 -196'), 'cheer': ('M0 -150 L55 -215', 'M0 -150 L-55 -215', 'M-12 -198 Q0 -176 12 -198 Z'),

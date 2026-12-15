@@ -56,3 +56,19 @@ Noted flaw to avoid: title says $5,000 raise, narration says $1,000 (numbers mus
 
 ## Not known yet (needs the video files)
 Exact cut times (1 fps only), audio loudness/music/SFX, other videos' formats (two-friends comparison, price comparison).
+
+## Character style (from the 12 thumbnails at 1280x720, zoomed 9:16 frame backgrounds show faces large)
+- Shapes: thick near-black outline (about 4-5 px at 1080 wide) on everything; flat fills, no gradients.
+- Head: large circle (about 1/3 of body height), tan skin, round ears, NO nose. Eyes: big white ovals with black outline,
+  black pupil with a white highlight (this is what makes them lively), small eyebrows above, pink blush ovals on cheeks,
+  small mouth (smile / open with pink tongue / frown / flat / "o").
+- Hair: simple solid shapes: black spiky, blond or brown flat top with straight fringe, bowl cut.
+- Body: hoodie (or sweater) in a saturated colour per character (green, red, blue, purple, yellow, teal), darker kangaroo pocket,
+  white drawstrings with round ends, darker hem band; dark navy trousers; white shoes. Arms are tapered tubes with round skin hands.
+- Casting trick: same body, different hoodie colour + hair = a different person (compare two friends at a glance).
+- Emotion carried by eyebrows + mouth + arm pose (cheer arms up, shrug, shock hands on face, sad droop).
+- On-screen money UI: white cards with a coloured name header (name in tiny caps, big $ amount, "CASH" caption),
+  "DAY 07 / 30" navy pill, calendar page, progress bars; coin/bill piles as small isometric stacks.
+## Implemented in the tool
+`scripts/trending/scenegen/kid.py` = original `figure` style "kid" (9 poses/expressions, 7 hoodies, 3 hair styles);
+preview `data/kid-character-sheet.png`. Not yet wired into the nolledge look or the room sets.
