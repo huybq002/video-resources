@@ -233,13 +233,27 @@
      "t": 0.05,
      "do": "count",
      "to": 65,
-     "d": 1.6
+     "d": 2.4
     },
     {
      "target": "ben",
      "t": 0.3,
      "do": "pose",
      "to": "idle"
+    },
+    {
+     "target": "cb",
+     "t": 0.05,
+     "do": "count",
+     "to": 243994,
+     "d": 2.4
+    },
+    {
+     "target": "cm",
+     "t": 0.05,
+     "do": "count",
+     "to": 280968,
+     "d": 2.4
     }
    ]
   },
@@ -248,13 +262,6 @@
    "set": "split",
    "items": [],
    "anims": [
-    {
-     "target": "cb",
-     "t": 0.1,
-     "do": "count",
-     "to": 243994,
-     "d": 2.0
-    },
     {
      "target": "ben",
      "t": 0.5,
@@ -268,13 +275,6 @@
    "set": "split",
    "items": [],
    "anims": [
-    {
-     "target": "cm",
-     "t": 0.2,
-     "do": "count",
-     "to": 280968,
-     "d": 2.2
-    },
     {
      "target": "maya",
      "t": 0.8,
