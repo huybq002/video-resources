@@ -72,3 +72,53 @@ Exact cut times (1 fps only), audio loudness/music/SFX, other videos' formats (t
 ## Implemented in the tool
 `scripts/trending/scenegen/kid.py` = original `figure` style "kid" (9 poses/expressions, 7 hoodies, 3 hair styles);
 preview `data/kid-character-sheet.png`. Not yet wired into the nolledge look or the room sets.
+
+# Round 2: 9 Shorts from the channel (storyboards 1 fps + transcripts + stats; video files not downloadable)
+Coverage: 9 of the 12 newest Shorts have stats; 6 have transcripts. Frame detail is low (101x180 px), so layout and scene structure
+are reliable, fine detail is not. Channel is small (about 700-9,800 views per Short), so this is a style reference, not proof of income.
+
+| Short (title shortened) | s | views | words | format |
+|---|---|---|---|---|
+| Two Friends Bought $50,000 Sports Cars | 49 | 9,769 | 126 | two friends, same buy, one rents it out |
+| $10 Every Day vs $300 Every Month | 44 | 9,527 | n/a | two people, two saving strategies, calendar |
+| Two Friends Got $500... One Ended Up With $900 | 50 | 4,108 | n/a | two friends, same money, different use |
+| He Found $100... Then Everything Changed | 38 | 1,225 | 97 | one person: spends, then phone breaks |
+| He Had Only $20... Then Tried This | 37 | 1,390 | 94 | one person: $20 into a car-wash business ($125) |
+| $5,000 Watch or $200 Watch? | 40 | 1,430 | 107 | one person, choice |
+| He Bought an $800 Phone... His Friend Got Rich | 45 | 1,244 | 113 | two friends: show-off vs resale business |
+| He Lost $300 Overnight | 40 | 714 | 104 | one person, scam |
+| He Got a Raise... Still Broke | 39 | 1,558 | 96 | one person, lifestyle creep |
+
+## What the data suggests (small sample, treat as hypothesis)
+- The two best Shorts (about 9.5-9.8K) are TWO-PERSON COMPARISONS with the same starting money and a different choice. One-person
+  stories (spend, scam, raise) get about 0.7-1.6K. Title formula: "Two Friends ... / A vs B" + exact dollar amounts + ellipsis + emoji.
+- Length 37-50 s, 94-126 words, about 2.5 words/s; the longer comparison Shorts do best.
+
+## Script formula (all 6 transcripts)
+1. Hook line = the whole twist with a number ("Two friends bought the exact same $50,000 car, but one decision changed everything").
+2. Name + starting amount ("Alex had $70,000"). Exact numbers every time, simple arithmetic only.
+3. Action A, then the contrast character/action B ("Meanwhile, his friend Mike...").
+4. Time jump marker ("One month later", "Day 7", "Day 30", "By the end of the day").
+5. Result in numbers for both, a one-line lesson, then a question to the viewer with the two options ("Spend it or save it?").
+Weaknesses to beat: some numbers are inconsistent or unrealistic (raise $1,000 vs title $5,000; car "earns $4,000 in a month before
+expenses"; a $200 watch "looks almost identical"); no disclaimer; advice implied without risk.
+
+## Graphics structure (from storyboards)
+- Two-person Shorts keep ONE persistent set with a split: both characters side by side the whole time (garage with two cars; room with
+  green/purple columns for the two strategies), plus a header row of two white money cards (name, amount, small sub-values:
+  START / SENT / LEFT in coloured boxes) that update as the story moves.
+- Set changes only for story beats (street, phone-app screen on purple background, calendar "DAY 01 / 14" or "DAY 20 / 30" over a street scene).
+- Bottom third: one-word karaoke. Top: yellow pill (hook/final question), navy pill with day counter.
+- Numbers shown on bar/line charts at the end (log-scale note in one video), progress bars with name and amount.
+- Characters recur across Shorts with the same names/colours (green hoodie, purple hoodie, orange hoodie, red hoodie): a cast.
+- A mid-video phone-app screen (rental app) = good "device UI" beat. Small series tag "MONEY CHOICES #7" at the top of the card.
+
+## How to beat it (plan for our tool)
+1. Always compare two people on a persistent SPLIT set with two live money cards (needs: `split` set, cards that update with `count`).
+2. Day/month counter pill and a calendar page that flips as time passes ("DAY 07 / 30").
+3. Final beat: both outcomes side by side as cards/bars, with the difference highlighted, then the A-or-B question.
+4. Make numbers correct and realistic with a model script (like rent_vs_buy_model.py) and keep the disclaimer; list assumptions in a pinned comment.
+5. Cast: recurring characters, but more variety than the reference (women, different skin tones, ages, glasses) for the US/UK audience.
+6. Richer motion: characters walk to objects, hold props, coins fly between cards, screen shake on loss, confetti on win (reference is mostly pose swaps).
+7. Sound: original bed + typed SFX (reference audio not measured; ours is already designed in sound.py).
+8. Title formula for our own ideas (not copies): "Two friends, same $X... one choice" with a different scenario every time (do not reuse their scenarios).
