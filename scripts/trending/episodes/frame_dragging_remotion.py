@@ -16,16 +16,19 @@ LABELS={'en':{'hookTitle':'Standing still is impossible','hookSub':'The ship is 
  'ergoTitle':'Ergosphere: không gì đứng yên','ergoName':'ergosphere','ergoStill':'ở ngoài: giữ được vị trí','ergoInside':'Bên trong: mọi vật và cả ánh sáng bị cuốn quay theo','ergoFar':'Xa hố đen, sức kéo yếu dần',
  'probeTitle':'Trái Đất kéo cực yếu: Gravity Probe B','probeStar':'sao dẫn đường IM Pegasi','probeGyro':'hướng con quay','probePred':'dự đoán −39,2','probeMeas':'đo được','probeUnit':'mili-giây cung mỗi năm (độ lớn)','probeErr':'sai số ≈ 19%','decimal':','}}
 def phrases(timeline,maxwords=9):
+    """Split each sentence into near-equal chunks (never a 1-2 word orphan) so captions read as phrases."""
+    import math
     out=[]
     for cue in timeline['cues']:
-        words=cue['words'];cur=[]
-        for w in words:
-            cur.append(w)
-            end=w['text'].rstrip().endswith(('.','!','?',';'))
-            comma=w['text'].rstrip().endswith(',') and len(cur)>=5
-            if end or comma or len(cur)>=maxwords:
-                out.append({'text':' '.join(x['text'] for x in cur),'startMs':cur[0]['startMs'],'endMs':cur[-1]['endMs']});cur=[]
-        if cur:out.append({'text':' '.join(x['text'] for x in cur),'startMs':cur[0]['startMs'],'endMs':cur[-1]['endMs']})
+        sent=[];groups=[]
+        for w in cue['words']:
+            sent.append(w)
+            if w['text'].rstrip().endswith(('.','!','?',';')):groups.append(sent);sent=[]
+        if sent:groups.append(sent)
+        for g in groups:
+            k=max(1,math.ceil(len(g)/maxwords));size=math.ceil(len(g)/k)
+            for i in range(0,len(g),size):
+                c=g[i:i+size];out.append({'text':' '.join(x['text'] for x in c),'startMs':c[0]['startMs'],'endMs':c[-1]['endMs']})
     return out
 def build(project,lang='vi',fmt='youtube'):
     project=Path(project);t=json.loads((project/'timeline.json').read_text())
