@@ -86,17 +86,20 @@ PROFILES = {
     # moneyinmono: no voice, so the bed IS the video: heavy 4-on-the-floor, driving sub bass, short stabs
     'dio': dict(bpm=124, root=45, prog=[0, 0, 5, 7], minor=True, kick=[1, 0, 0, 0] * 4, clap=[0, 0, 0, 0, 1, 0, 0, 0] * 2, hat=[0, 0, 1, 0] * 4,
                 bass=[1, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0], stab=[0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0], arp=None, pad=.7,
-                bed=1.0, fx=1.0, duck=.0),
+                bed=1.0, fx=1.0, duck=.0, form=True, lead=[0, 2, 4, 7, 4, 2, 0, -3], sub=True, pump=.55, riser=True, echo=.28,
+                fxmap={'whoosh': ['whoosh', 'thud'], 'coin': ['coin', 'cash']}),
     # nolledge: bright, bouncy, a pluck melody on top of a light kick/shaker
     'nol': dict(bpm=116, root=48, prog=[0, 7, 9, 5], minor=False, kick=[1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0], clap=[0, 0, 0, 0, 1, 0, 0, 0] * 2,
                 hat=[1, 0, 1, 0] * 4, bass=[1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0], stab=None, arp=[0, 2, 4, 2, 5, 4, 2, 4], pad=.5,
                 bed=.55, fx=.85, duck=.55),
     # bee: driving pop bed, a little brighter than nolledge
     'bee': dict(bpm=122, root=47, prog=[0, 5, 7, 5], minor=False, kick=[1, 0, 0, 0] * 4, clap=[0, 0, 0, 0, 1, 0, 0, 0] * 2, hat=[0, 0, 1, 0] * 4,
-                bass=[1, 0, 1, 0, 0, 1, 0, 0] * 2, stab=None, arp=[0, 4, 2, 4, 5, 4, 2, 0], pad=.4, bed=.5, fx=.75, duck=.6),
+                bass=[1, 0, 1, 0, 0, 1, 0, 0] * 2, stab=None, arp=[0, 4, 2, 4, 5, 4, 2, 0], pad=.4, bed=.62, fx=.85, duck=.6,
+                form=True, lead=[4, 2, 4, 5, 7, 5, 4, 2], sub=False, pump=.4, riser=True, echo=.3, fxmap={'whoosh': ['whoosh', 'swish'], 'pop': ['pop', 'tick']}),
     # taichinh: the reference is voice only; a barely-there pad and tiny effects
-    'taichinh': dict(bpm=84, root=50, prog=[0, 5, 7, 3], minor=True, kick=None, clap=None, hat=None, bass=None, stab=None, arp=[0, 2, 4, 2, 4, 2, 0, 2], pad=1.0,
-                     bed=.28, fx=.45, duck=.6),
+    'taichinh': dict(bpm=84, root=50, prog=[0, 5, 7, 3], minor=True, kick=[1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0], clap=None, hat=[0, 0, 1, 0, 0, 0, 1, 0] * 2, bass=[1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], stab=None, arp=[0, 2, 4, 2, 4, 2, 0, 2], pad=1.0,
+                     bed=.42, fx=.6, duck=.6, form=True, soft=True, lead=[0, 4, 2, 0, -1, 2, 0, None], sub=True, pump=.3, riser=False, echo=.35,
+                     fxmap={'whoosh': ['swish'], 'pop': ['blip'], 'coin': ['coin']}),
 }
 MAJOR, MINOR = [0, 4, 7], [0, 3, 7]
 SCALE_MAJ, SCALE_MIN = [0, 2, 4, 5, 7, 9, 11], [0, 2, 3, 5, 7, 8, 10]
@@ -110,8 +113,94 @@ def _add(sig, note, at, sr, g=1.0):
     sig[a:a + k] += note[:k] * g
 
 
+def _echo(x, sr, t=.375, fb=.35, mix=.3):
+    d = int(t * sr); y = x.copy()
+    for k in (1, 2, 3):
+        if k * d < len(x):
+            y[k * d:] += x[:len(x) - k * d] * (mix * fb ** (k - 1))
+    return y
+
+
+def _sidechain(x, hits, sr, depth, rel=.16):
+    g = np.ones(len(x), np.float32)
+    n = int(rel * sr); env = 1 - depth * np.exp(-np.arange(n) / (rel * sr / 3))
+    for t in hits:
+        a = int(t * sr)
+        if a < len(g):
+            k = min(n, len(g) - a); g[a:a + k] = np.minimum(g[a:a + k], env[:k])
+    return x * g
+
+
+def riser(ln, sr=SR):
+    n = int(ln * sr); t = _t(n, sr); rng = np.random.default_rng(2)
+    x = rng.standard_normal(n); k = (sr / (300 + 5000 * (t / t[-1]) ** 2)).astype(int)
+    y = np.zeros(n)
+    for a in range(0, n, 2048):
+        kk = max(2, int(k[min(a, n - 1)])); y[a:a + 2048] = (_lp(x, kk) * np.sqrt(kk))[a:a + 2048]
+    return (y * (t / t[-1]) ** 2 * .35).astype(np.float32)
+
+
+def music2(dur, profile, sr=SR, seed=11):
+    """phrased bed for dio / bee / taichinh: 4-bar phrases, an intro that builds, fills + a riser before each new phrase,
+    a lead melody with echo, sidechain pump of bass/pad on every kick (the nolledge bed stays as it is)"""
+    P = PROFILES[profile]
+    rng = np.random.default_rng(seed)
+    n = int(dur * sr)
+    drums, harm, lead = (np.zeros(n, np.float32) for _ in range(3))
+    spb = 60.0 / P['bpm']; step = spb / 4; bar = spb * 4
+    tri = MINOR if P['minor'] else MAJOR
+    scale = SCALE_MIN if P['minor'] else SCALE_MAJ
+    kk, cl, ht, oh = kick(sr), clap(rng, sr), hat(rng, sr), hat(rng, sr, True)
+    khits = []
+    for b in range(int(dur / bar) + 2):
+        t0 = b * bar; ph = b % 4; first = b == 0
+        root = P['root'] + P['prog'][b % len(P['prog'])]
+        chord = [root + 12 + x for x in tri]
+        _add(harm, pad(chord, bar + .3, sr), t0, sr, P['pad'])
+        for s_ in range(16):
+            ts = t0 + s_ * step
+            if P['kick'] and P['kick'][s_] and not first:
+                _add(drums, kk, ts, sr, .8 if P.get('soft') else .95); khits.append(ts)
+            if P['clap'] and P['clap'][s_] and not first:
+                _add(drums, cl, ts, sr, .42)
+            if P['hat'] and P['hat'][s_]:
+                _add(drums, oh if s_ % 8 == 6 and ph == 3 else ht, ts, sr, .45 if first else .5)
+            if P['bass'] and P['bass'][s_] and not first:
+                _add(harm, bass(hz(root - 12), step * 1.8, sr), ts, sr, .8)
+            if P['stab'] and P['stab'][s_] and not first:
+                _add(harm, stab(chord, .28, sr), ts, sr, .7)
+        if P.get('sub') and not first:
+            _add(harm, bass(hz(root - 24), bar * .95, sr), t0, sr, .5)
+        if ph == 3 and not first:                      # fill: rising hat roll + two claps, so every 4 bars has a turn
+            for j in range(8):
+                _add(drums, ht, t0 + bar - (8 - j) * step * .5, sr, .25 + .06 * j)
+            _add(drums, cl, t0 + 14 * step, sr, .5); _add(drums, cl, t0 + 15 * step, sr, .6)
+            if P.get('riser'):
+                _add(harm, riser(bar * .9, sr), t0 + bar * .1, sr, .5)
+        if P['arp'] and (ph in (0, 2) or P.get('soft')):
+            for i, d in enumerate(P['arp']):
+                deg = d % len(scale)
+                _add(harm, pluck(hz(root + 24 + scale[deg] + 12 * (d // len(scale))), .45, sr), t0 + i * step * 2, sr, .4)
+        if P.get('lead') and ph >= 1 and not first:   # lead motif enters from the 2nd bar of each phrase
+            for i, d in enumerate(P['lead']):
+                if d is None or (ph == 1 and i % 2):
+                    continue
+                m = root + 12 + scale[d % len(scale)] + 12 * (d // len(scale)) + 12
+                _add(lead, pluck(hz(m), .6, sr, 1.3), t0 + i * step * 2, sr, .5)
+    if P.get('echo'):
+        lead = _echo(lead, sr, spb * .75, .4, P['echo'])
+    harm = _sidechain(harm, khits, sr, P.get('pump', .4))
+    sig = drums + harm + lead
+    fade = int(1.2 * sr)
+    sig[:int(.3 * sr)] *= np.linspace(0, 1, int(.3 * sr))
+    sig[-fade:] *= np.linspace(1, 0, fade)
+    return sig / (np.abs(sig).max() + 1e-9) * .5
+
+
 def music(dur, profile='nol', sr=SR, seed=11):
     P = PROFILES[profile]
+    if P.get('form'):
+        return music2(dur, profile, sr, seed)
     rng = np.random.default_rng(seed)
     n = int(dur * sr)
     sig = np.zeros(n, np.float32)
@@ -182,6 +271,15 @@ def sfx(name, rng, sr=SR):
     if name == 'blip':
         n = int(.09 * sr); t = _t(n, sr)
         return (np.sin(2 * np.pi * 880 * t) * np.exp(-t * 45) * .5).astype(np.float32)
+    if name == 'cash':                                          # register ka-ching: noise click + two bright bells
+        n = int(.7 * sr); t = _t(n, sr); y = rng.standard_normal(n) * np.exp(-t * 120) * .3
+        for f, d, r in ((2093, 0, 6), (3136, .07, 5), (4186, .07, 9)):
+            tt = np.maximum(t - d, 0); y += np.sin(2 * np.pi * f * tt) * np.exp(-tt * r) * (t >= d) * .4
+        return (y * np.minimum(1, t / .002) * .8).astype(np.float32)
+    if name == 'swish':
+        n = int(.2 * sr); t = _t(n, sr); x = rng.standard_normal(n)
+        y = (x - _lp(x, 8)) * np.sin(np.pi * t / t[-1]) ** 2
+        return (y * .25).astype(np.float32)
     if name == 'chime':
         n = int(1.4 * sr); t = _t(n, sr)
         y = sum(np.sin(2 * np.pi * hz(m) * t) * np.exp(-t * r) for m, r in ((79, 3), (83, 3.4), (86, 3.8), (91, 4.4)))
@@ -189,8 +287,8 @@ def sfx(name, rng, sr=SR):
     raise ValueError(name)
 
 
-GAP = {'pop': .07, 'coin': .06, 'sparkle': .3, 'whoosh': .15, 'thud': .12, 'tick': .03, 'rise': .2, 'blip': .08, 'chime': .5}
-GAIN = {'pop': .5, 'coin': .5, 'sparkle': .5, 'whoosh': .5, 'thud': .7, 'tick': .35, 'rise': .45, 'blip': .35, 'chime': .6}
+GAP = {'cash': .5, 'swish': .12, 'pop': .07, 'coin': .06, 'sparkle': .3, 'whoosh': .15, 'thud': .12, 'tick': .03, 'rise': .2, 'blip': .08, 'chime': .5}
+GAIN = {'cash': .55, 'swish': .5, 'pop': .5, 'coin': .5, 'sparkle': .5, 'whoosh': .5, 'thud': .7, 'tick': .35, 'rise': .45, 'blip': .35, 'chime': .6}
 
 
 def effects(dur, events, profile, sr=SR, seed=5):
@@ -200,7 +298,14 @@ def effects(dur, events, profile, sr=SR, seed=5):
     sig = np.zeros(n, np.float32)
     last = {}
     bank = {k: sfx(k, rng, sr) for k in GAIN}
+    fm = PROFILES[profile].get('fxmap', {})
+    ev = []
     for t, name in sorted(events):
+        for j, nm in enumerate(fm.get(name, [name])):
+            if nm == 'cash' and int(t * 10) % 2:               # every other coin is a register, the rest stay plain coins
+                nm = 'coin'
+            ev.append((t + j * .004, nm))
+    for t, name in sorted(ev):
         if name not in bank or t - last.get(name, -9) < GAP[name]:
             continue
         last[name] = t

@@ -112,6 +112,19 @@ class SceneGenTest(unittest.TestCase):
             self.assertEqual(qa.noun_problems(json.loads(f.read_text(encoding='utf-8'))['beats']), [], f.name)
         self.assertTrue(qa.noun_problems([{'say': 'He bought a coffee.', 'items': []}]))
 
+    def test_sound_profiles_render_and_nolledge_bed_unchanged(self):
+        import numpy as np
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import sound as SN
+        ev = [(i * .7, 'pop') for i in range(12)] + [(2.0, 'whoosh'), (3.0, 'coin'), (4.1, 'coin')]
+        for pr in ('nol', 'dio', 'bee', 'taichinh'):
+            x = SN.mix(9, None, ev, pr)
+            self.assertEqual(len(x), 9 * 44100, pr)
+            self.assertTrue(np.isfinite(x).all() and float(np.abs(x).max()) > .05, pr)
+        self.assertNotIn('form', SN.PROFILES['nol'])            # the approved nolledge bed is not phrased/changed
+        for pr in ('dio', 'bee', 'taichinh'):
+            self.assertTrue(SN.PROFILES[pr]['form'], pr)
+
     def test_figure_not_in_every_beat(self):
         sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
         import qa
