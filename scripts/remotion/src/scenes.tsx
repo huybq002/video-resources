@@ -123,7 +123,7 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const barP = prog(f, chartAt + 14, chartAt + 60), predP = prog(f, chartAt + 40, chartAt + 70);
   const bx = portrait ? cx - 120 * s : cx + 120 * s, by0 = portrait ? cy + 520 * s : cy + 220 * s, sc = 6.2 * s;
   const m = 37.2 * sc * barP, e = 7.2 * sc, pr = 39.2 * sc;
-  const num = (37.2 * barP).toFixed(1).replace('.', ',');
+  const num = (37.2 * barP).toFixed(1).replace('.', L.decimal ?? ',');
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
       <defs><radialGradient id="pl2" cx="38%" cy="35%"><stop offset="0" stopColor="#bfe9f4"/><stop offset="1" stopColor="#245f86"/></radialGradient></defs>
@@ -144,7 +144,7 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
         <rect x={bx} y={by0 - m} width={130 * s} height={m} fill={C.amber} rx={6}/>
         <g opacity={barP}><line x1={bx + 65 * s} y1={by0 - m - e} x2={bx + 65 * s} y2={by0 - m + e} stroke={C.ink} strokeWidth={5}/><line x1={bx + 40 * s} y1={by0 - m - e} x2={bx + 90 * s} y2={by0 - m - e} stroke={C.ink} strokeWidth={5}/><line x1={bx + 40 * s} y1={by0 - m + e} x2={bx + 90 * s} y2={by0 - m + e} stroke={C.ink} strokeWidth={5}/></g>
         <line x1={bx - 60 * s} y1={by0 - pr} x2={bx + 520 * s} y2={by0 - pr} stroke={C.cyan} strokeWidth={5} strokeDasharray={`${580 * s * predP} 2000`}/>
-        <Label x={bx + 65 * s} y={by0 - m - e - 28 * s} size={40 * s} opacity={barP}>{`${num} ± 7,2`}</Label>
+        <Label x={bx + 65 * s} y={by0 - m - e - 28 * s} size={40 * s} opacity={barP}>{`${num} ± 7${L.decimal ?? ","}2`}</Label>
         <Label x={bx + 520 * s} y={by0 - pr - 24 * s} size={30 * s} color={C.cyan} anchor="end" opacity={predP}>{L.probePred}</Label>
         <Label x={bx + 65 * s} y={by0 + 44 * s} size={28 * s} color={C.amber}>{L.probeMeas}</Label>
         <Label x={bx + 260 * s} y={by0 - pr - 230 * s} size={28 * s} color={C.dim}>{L.probeUnit}</Label>

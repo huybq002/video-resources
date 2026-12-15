@@ -7,10 +7,14 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[3]
 REMO=ROOT/'scripts/remotion'
 BROWSER=next(iter(sorted(Path('/opt/pw-browsers').glob('chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell'))),None)
-LABELS={'vi':{'hookTitle':'Đứng yên là điều không thể','hookSub':'Tàu bị cuốn quay quanh hố đen','dragLabel':'Không-thời gian quanh hố đen bị kéo xoay theo',
+LABELS={'en':{'hookTitle':'Standing still is impossible','hookSub':'The ship is swept around the black hole','dragLabel':'Spacetime around the black hole is dragged along',
+ 'nodeTitle':'Lense–Thirring (1918): orbits dragged','nodeMarker':'orbit node line','nodeNote':'The body starts spinning → the node line drifts with it (exaggerated)',
+ 'ergoTitle':'Ergosphere: nothing stays still','ergoName':'ergosphere','ergoStill':'outside: can hold position','ergoInside':'Inside: everything, even light, is dragged around','ergoFar':'Far from the hole, the drag fades',
+ 'probeTitle':'Earth drags very weakly: Gravity Probe B','probeStar':'guide star IM Pegasi','probeGyro':'gyroscope direction','probePred':'predicted −39.2','probeMeas':'measured','probeUnit':'milliarcseconds per year (magnitude)','probeErr':'error ≈ 19%','decimal':'.'},
+'vi':{'hookTitle':'Đứng yên là điều không thể','hookSub':'Tàu bị cuốn quay quanh hố đen','dragLabel':'Không-thời gian quanh hố đen bị kéo xoay theo',
  'nodeTitle':'Lense–Thirring (1918): quỹ đạo bị kéo lệch','nodeMarker':'đường nút quỹ đạo','nodeNote':'Vật bắt đầu quay → đường nút trôi theo chiều quay (đã phóng đại)',
  'ergoTitle':'Ergosphere: không gì đứng yên','ergoName':'ergosphere','ergoStill':'ở ngoài: giữ được vị trí','ergoInside':'Bên trong: mọi vật và cả ánh sáng bị cuốn quay theo','ergoFar':'Xa hố đen, sức kéo yếu dần',
- 'probeTitle':'Trái Đất kéo cực yếu: Gravity Probe B','probeStar':'sao dẫn đường IM Pegasi','probeGyro':'hướng con quay','probePred':'dự đoán −39,2','probeMeas':'đo được','probeUnit':'mili-giây cung mỗi năm (độ lớn)','probeErr':'sai số ≈ 19%'}}
+ 'probeTitle':'Trái Đất kéo cực yếu: Gravity Probe B','probeStar':'sao dẫn đường IM Pegasi','probeGyro':'hướng con quay','probePred':'dự đoán −39,2','probeMeas':'đo được','probeUnit':'mili-giây cung mỗi năm (độ lớn)','probeErr':'sai số ≈ 19%','decimal':','}}
 def phrases(timeline,maxwords=9):
     out=[]
     for cue in timeline['cues']:
