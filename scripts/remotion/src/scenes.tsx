@@ -117,7 +117,7 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const earthSlide = prog(f, chartAt - 10, chartAt + 18);
   const ex = lerp(cx, portrait ? cx : cx - 330 * s, earthSlide), ey = lerp(cy, portrait ? cy - 150 * s : cy, earthSlide), es = lerp(1, 0.62, earthSlide);
   const orb = (f / fps) * 1.1;
-  const drift = prog(f, 12, chartAt + 40, (x) => x) * 30;
+  const drift = prog(f, 12, Math.max(durF, chartAt + 41), (x) => x) * (30 + 14 * Math.max(0, durF - chartAt - 40) / fps / 3);
   const [ox, oy] = P(ex, ey, 245 * s * es, orb - 1.57);
   const gx = ex + 55 * s * es, gy = ey - 55 * s * es;
   const barP = prog(f, chartAt + 14, chartAt + 60), predP = prog(f, chartAt + 40, chartAt + 70);
@@ -128,7 +128,7 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
       <defs><radialGradient id="pl2" cx="38%" cy="35%"><stop offset="0" stopColor="#bfe9f4"/><stop offset="1" stopColor="#245f86"/></radialGradient></defs>
       <g opacity={1 - earthSlide * 0.1}>
-        <circle cx={ex} cy={ey} r={245 * s * es} fill="none" stroke="#7184a6" strokeWidth={3} strokeDasharray="6 9"/>
+        <circle cx={ex} cy={ey} r={245 * s * es} fill="none" stroke="#7184a6" strokeWidth={3} strokeDasharray="6 9" strokeDashoffset={-f * 0.9}/>
         <circle cx={ex} cy={ey} r={105 * s * es} fill="url(#pl2)"/>
         <path d={`M${ex + 245 * s * es * Math.cos(orb - 1.57 - 1.2)} ${ey + 245 * s * es * Math.sin(orb - 1.57 - 1.2)}A${245 * s * es} ${245 * s * es} 0 0 1 ${ox} ${oy}`} fill="none" stroke={C.amber} strokeWidth={9} strokeLinecap="round" opacity={0.5}/>
         <circle cx={ox} cy={oy} r={16 * s * es} fill={C.amber}/>
