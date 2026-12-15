@@ -39,7 +39,7 @@
      "id": "cj",
      "kind": "cash",
      "x": 270,
-     "y": 300,
+     "y": 330,
      "name": "JADE",
      "from": 3000,
      "fmt": "$%d",
@@ -52,7 +52,7 @@
      "id": "cl",
      "kind": "cash",
      "x": 810,
-     "y": 300,
+     "y": 330,
      "name": "LUIS",
      "from": 3000,
      "fmt": "$%d",
@@ -153,12 +153,14 @@
      "id": "tm",
      "kind": "counter",
      "x": 540,
-     "y": 720,
+     "y": 112,
      "from": 0,
      "fmt": "MONTH %d",
-     "size": 38,
+     "size": 48,
      "life": "all",
-     "t": 0.05
+     "t": 0.05,
+     "pill": true,
+     "w": 380
     }
    ],
    "anims": [
@@ -331,6 +333,12 @@
     }
    ],
    "anims": [
+    {
+     "target": "tm",
+     "t": 0.02,
+     "do": "fade",
+     "d": 0.2
+    },
     {
      "target": "jade",
      "t": 0.3,

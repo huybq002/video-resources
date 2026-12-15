@@ -197,7 +197,7 @@ def room(name, W, H, FY, sign=''):
     elif name == 'split':       # two people side by side: a lavender column and a peach column with a divider, a window and a plant each
         s += f"<rect width='{cx}' height='{f}' fill='#e6dcf7'/><rect x='{cx}' width='{cx}' height='{f}' fill='#fbe3d6'/>" + _stripes(W, f, '#ffffff', .25)
         s += _window(W * .1, f * .12, 200, 240) + _picture(W * .3, f * .16, 120, 140) + _window(W * .66, f * .12, 200, 240) + _picture(W * .87, f * .16, 110, 130, 'blob')
-        s += _plant(int(W * .05), f, 1.0) + _plant(int(W * .95), f, 1.0) + _lamp(int(W * .44), f, 210) + _lamp(int(W * .56), f, 210)
+        s += _plant(int(W * .05), f, 1.0) + _plant(int(W * .95), f, 1.0)
         s += f"<rect x='{cx - 5}' y='0' width='10' height='{f + (H - f)}' fill='{INK}'/>"
         s += _floor(f, W, H, '#d99a5c')
         s += f"<ellipse cx='{W * .25}' cy='{f + 90}' rx='{W * .17:.0f}' ry='38' fill='#c9b8ee' stroke='{INK}' stroke-width='4'/><ellipse cx='{W * .75}' cy='{f + 90}' rx='{W * .17:.0f}' ry='38' fill='#ffc9a8' stroke='{INK}' stroke-width='4'/>"

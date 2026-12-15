@@ -204,6 +204,10 @@ def draw(it):
         fl = col(it.get('color'), 'acc'); tc = INK if it.get('color', 'acc') in ('acc', 'paper') else '#fff'
         return (f"<rect x='{-w / 2:.0f}' y='-{sz * 1.9:.0f}' width='{w:.0f}' height='{sz * 1.9:.0f}' rx='{sz * .95:.0f}' fill='{fl}' stroke='{INK}' stroke-width='{sw - 1}'/>"
                 f"<text x='0' y='-{sz * .6:.0f}' text-anchor='middle' font-size='{sz:.0f}' fill='{tc}' {FONT}>{tx}</text>")
+    if k == 'counter' and it.get('pill'):      # counter on a navy rounded plate (time marker: MONTH 12)
+        sz = it.get('size', 52); w = it.get('w', 400)
+        return (f"<rect x='{-w / 2}' y='{-sz * 1.3:.0f}' width='{w}' height='{sz * 1.75:.0f}' rx='{sz * .87:.0f}' fill='#22306b' stroke='{INK}' stroke-width='{sw - 1}'/>"
+                f"<text class='cnt' x='0' y='0' text-anchor='middle' font-size='{sz}' fill='#fff' {FONT}>{fnum(it.get('from', 0), it.get('fmt', '%d'), it.get('sep', ','))}</text>")
     if k == 'counter':
         return f"<text class='cnt' x='0' y='0' text-anchor='middle' font-size='{it.get('size', 96)}' fill='{col(it.get('color'))}' {FONT}>{fnum(it.get('from', 0), it.get('fmt', '%d'), it.get('sep', ','))}</text>"
     if k == 'clock':
