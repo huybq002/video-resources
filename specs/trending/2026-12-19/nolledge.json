@@ -254,7 +254,7 @@
      {
       "id": "p0",
       "kind": "pill",
-      "x": 540,
+      "x": 300,
       "y": 95,
       "text": "TEN YEARS AGO",
       "color": "acc",
@@ -370,7 +370,7 @@
      {
       "id": "p1",
       "kind": "pill",
-      "x": 540,
+      "x": 300,
       "y": 95,
       "text": "TODAY, 2026",
       "color": "acc",
@@ -421,7 +421,7 @@
       "kind": "shapes",
       "x": 780,
       "y": 900,
-      "s": 1.3,
+      "s": 1.6,
       "shapes": [
        {
         "t": "rect",
@@ -554,7 +554,7 @@
      {
       "id": "sm3",
       "kind": "figure",
-      "x": 240,
+      "x": 200,
       "y": 900,
       "pose": "think",
       "t": 0.05,
@@ -568,7 +568,7 @@
      {
       "id": "ct3",
       "kind": "cart",
-      "x": 560,
+      "x": 520,
       "y": 900,
       "s": 1.3,
       "t": 0.1
@@ -588,9 +588,9 @@
      {
       "id": "sh3",
       "kind": "shapes",
-      "x": 860,
+      "x": 880,
       "y": 900,
-      "s": 1.1,
+      "s": 1.25,
       "shapes": [
        {
         "t": "rect",
@@ -726,9 +726,9 @@
      {
       "id": "sh4",
       "kind": "shapes",
-      "x": 860,
+      "x": 820,
       "y": 900,
-      "s": 1.1,
+      "s": 1.4,
       "shapes": [
        {
         "t": "rect",
@@ -850,7 +850,7 @@
    },
    {
     "say": "Nothing was stolen. The number stayed the same, but its value shrank.",
-    "set": "bank",
+    "set": "living",
     "items": [
      {
       "id": "sm5",
@@ -888,7 +888,7 @@
    },
    {
     "say": "Inflation simply means prices rise over time, so each dollar buys less.",
-    "set": "bank",
+    "set": "living",
     "items": [
      {
       "id": "sm6",
@@ -1098,7 +1098,7 @@
    },
    {
     "say": "Always compare the rate you earn with how fast prices rise.",
-    "set": "bank",
+    "set": "living",
     "items": [
      {
       "id": "sm9",
