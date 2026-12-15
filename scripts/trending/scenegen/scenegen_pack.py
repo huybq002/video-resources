@@ -189,7 +189,7 @@ def draw(it):
         return (f"<g stroke='{INK}' stroke-width='{sw - 2}' stroke-linejoin='round'><path d='M{-hw:.0f} -40 L{-hw + 40:.0f} -90 L{hw:.0f} -90 L{hw:.0f} 0 L{-hw + 40:.0f} 0 Z' fill='{col(it.get('color'), 'acc')}'/><circle cx='{-hw + 40:.0f}' cy='-45' r='9' fill='{PAPER}'/></g>"
                 f"<text x='20' y='-30' text-anchor='middle' font-size='{sz:.0f}' fill='{INK}' {FONT}>{it['text']}</text>")
     if k == 'cash':        # white money card: coloured name header, big amount, CASH caption
-        w = it.get('w', 300); nm = str(it.get('name', '')).upper(); am = str(it.get('text', '$0'))
+        w = it.get('w', 300); nm = str(it.get('name', '')).upper(); am = fnum(it['from'], it.get('fmt', '%d'), it.get('sep', ',')) if 'from' in it else str(it.get('text', '$0'))
         asz = fit(am, 62, w - 40)
         return (f"<rect x='{-w / 2}' y='-150' width='{w}' height='150' rx='16' fill='#fff' stroke='{INK}' stroke-width='{sw - 1}'/>"
                 f"<path d='M{-w / 2} -112 V-134 Q{-w / 2} -150 {-w / 2 + 16} -150 H{w / 2 - 16} Q{w / 2} -150 {w / 2} -134 V-112 Z' fill='{col(it.get('color'), 'green')}' stroke='{INK}' stroke-width='{sw - 1}'/>"
@@ -645,7 +645,8 @@ class Build:
         base = f"{t:.3f}"
         s0 = it['s']
         if do == 'pop':
-            tl(f"tl.to('#{eid} .sc',{{scale:{s0 * 1.3:.3f},duration:.18,ease:'power2.out'}},{base}).to('#{eid} .sc',{{scale:{s0},duration:.3,ease:'back.out(3)'}},{t + .18:.3f});")
+            amp = 1.1 if it['kind'] in ('figure', 'cash', 'pill', 'counter') else 1.3     # big objects hop a little so they never swallow their neighbours
+            tl(f"tl.to('#{eid} .sc',{{scale:{s0 * amp:.3f},duration:.18,ease:'power2.out'}},{base}).to('#{eid} .sc',{{scale:{s0},duration:.3,ease:'back.out(3)'}},{t + .18:.3f});")
         elif do == 'shake':
             tl(f"tl.to('#{eid}',{{x:'+=14',duration:.06,repeat:7,yoyo:true}},{base});")
         elif do == 'move':

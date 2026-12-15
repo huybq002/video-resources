@@ -194,6 +194,13 @@ def room(name, W, H, FY, sign=''):
         s += _shadow(cx, f - 2, 640) + _teller(cx - W * .3, f - 190, 190) + _teller(cx + W * .3 - 190, f - 190, 190) + _r(cx - 150, f - 120, 300, 120, '#a8743c', 10, 5)
         s += _c(cx, f - 60, 36, '#ffd45a', 4) + f"<text x='{cx}' y='{f - 46}' text-anchor='middle' font-size='40' font-weight='900' fill='{INK}' font-family='Poppins,Arial Black,Arial,sans-serif'>$</text>"
         s += _floor(f, W, H, '#cdb68a', 'tiles', '#00000018')
+    elif name == 'split':       # two people side by side: a lavender column and a peach column with a divider, a window and a plant each
+        s += f"<rect width='{cx}' height='{f}' fill='#e6dcf7'/><rect x='{cx}' width='{cx}' height='{f}' fill='#fbe3d6'/>" + _stripes(W, f, '#ffffff', .25)
+        s += _window(W * .1, f * .12, 200, 240) + _picture(W * .3, f * .16, 120, 140) + _window(W * .66, f * .12, 200, 240) + _picture(W * .87, f * .16, 110, 130, 'blob')
+        s += _plant(int(W * .05), f, 1.0) + _plant(int(W * .95), f, 1.0) + _lamp(int(W * .44), f, 210) + _lamp(int(W * .56), f, 210)
+        s += f"<rect x='{cx - 5}' y='0' width='10' height='{f + (H - f)}' fill='{INK}'/>"
+        s += _floor(f, W, H, '#d99a5c')
+        s += f"<ellipse cx='{W * .25}' cy='{f + 90}' rx='{W * .17:.0f}' ry='38' fill='#c9b8ee' stroke='{INK}' stroke-width='4'/><ellipse cx='{W * .75}' cy='{f + 90}' rx='{W * .17:.0f}' ry='38' fill='#ffc9a8' stroke='{INK}' stroke-width='4'/>"
     elif name == 'night':
         s += f"<rect width='{W}' height='{f}' fill='#1d2457'/>" + _c(W * .78, f * .14, 50, '#fff3b0', 4) + ''.join(f"<circle cx='{W * x:.0f}' cy='{f * y:.0f}' r='5' fill='#fff'/>" for x, y in ((.15, .1), (.3, .2), (.5, .08), (.62, .26), (.9, .3)))
         s += _window(left - 90, f * .3, 200, 240, '#2a3a8a') + _shadow(cx, f - 2, 500) + _sofa(cx, f, 460, '#47507f', '#323a68') + _lamp(int(W * .86), f, 230)
@@ -207,4 +214,4 @@ def room(name, W, H, FY, sign=''):
     return s
 
 
-NAMES = ('living', 'apartment', 'office', 'phoneshop', 'restaurant', 'street', 'bank', 'night')
+NAMES = ('split', 'living', 'apartment', 'office', 'phoneshop', 'restaurant', 'street', 'bank', 'night')

@@ -4,7 +4,8 @@ pupil + highlight, pink cheeks, hoodie with pocket and drawstrings, dark trouser
 arms with round hands. Local origin = feet (0,0), y up is negative, about 270 units tall.
 Each pose is one group (class ps ps-<name>) holding arms + brows + pupils + mouth, so the existing 'pose' anim just swaps groups.
 Original drawing code: no pixels or shapes copied from any channel."""
-SKIN, SHOE = '#efb98c', '#f4f4f4'
+SKIN_DEFAULT, SHOE = '#efb98c', '#f4f4f4'
+SKINS = {'light': '#f6cfa8', 'tan': '#efb98c', 'brown': '#b9794c', 'deep': '#7a4a2e'}
 HOODIES = {'green': ('#1faa59', '#16813f'), 'red': ('#e5483b', '#b1281f'), 'blue': ('#2f6fe0', '#1f4fa8'),
            'purple': ('#7a45c8', '#552f96'), 'yellow': ('#f2bf1b', '#c08f00'), 'teal': ('#17a2a2', '#0e7474'), 'navy': ('#2c3a78', '#1d2753')}
 HAIR = {'spiky': 'M-44 -226 L-38 -262 L-24 -240 L-14 -270 L-2 -244 L10 -272 L20 -242 L34 -264 L40 -232 Q0 -214 -44 -226 Z',
@@ -37,6 +38,7 @@ def mouth(kind, ink, red):
 
 
 def kid(it, P, ink):
+    SKIN = SKINS.get(it.get('skin'), it.get('skin') or SKIN_DEFAULT)
     pose = it.get('pose', 'idle')
     hood, dark = HOODIES.get(it.get('hoodie', 'green'), HOODIES['green'])
     hair = HAIR.get(it.get('hairstyle', 'spiky'), HAIR['spiky'])

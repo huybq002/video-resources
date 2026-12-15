@@ -1,0 +1,365 @@
+{
+ "palette": "mc",
+ "lang": "en",
+ "note": "EXAMPLE NUMBERS. 22% A YEAR IS ASSUMED. NOT FINANCIAL ADVICE.",
+ "beats": [
+  {
+   "say": "Two friends owed the exact same three thousand dollars on a credit card.",
+   "set": "split",
+   "items": [
+    {
+     "id": "jade",
+     "kind": "figure",
+     "x": 270,
+     "y": 900,
+     "pose": "idle",
+     "hoodie": "purple",
+     "hairstyle": "bowl",
+     "hair": "#2b1a12",
+     "skin": "deep",
+     "t": 0.05,
+     "life": "all",
+     "s": 1.2
+    },
+    {
+     "id": "luis",
+     "kind": "figure",
+     "x": 810,
+     "y": 900,
+     "pose": "idle",
+     "hoodie": "red",
+     "hairstyle": "spiky",
+     "hair": "#1b1b24",
+     "skin": "tan",
+     "t": 0.05,
+     "life": "all",
+     "s": 1.2
+    },
+    {
+     "id": "cj",
+     "kind": "cash",
+     "x": 270,
+     "y": 300,
+     "name": "JADE",
+     "from": 3000,
+     "fmt": "$%d",
+     "sub": "OWES",
+     "color": "purple",
+     "life": "all",
+     "t": 0.15
+    },
+    {
+     "id": "cl",
+     "kind": "cash",
+     "x": 810,
+     "y": 300,
+     "name": "LUIS",
+     "from": 3000,
+     "fmt": "$%d",
+     "sub": "OWES",
+     "color": "red",
+     "life": "all",
+     "t": 0.15
+    },
+    {
+     "id": "tt",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "SAME DEBT, DIFFERENT END",
+     "color": "acc",
+     "size": 36,
+     "t": 0.1
+    },
+    {
+     "id": "cc",
+     "kind": "card",
+     "x": 540,
+     "y": 790,
+     "t": 0.3,
+     "s": 0.9
+    }
+   ]
+  },
+  {
+   "say": "The card charged twenty two percent interest every year.",
+   "set": "split",
+   "items": [
+    {
+     "id": "tg",
+     "kind": "tag",
+     "x": 540,
+     "y": 432,
+     "text": "22% A YEAR",
+     "t": 0.3,
+     "color": "red",
+     "size": 34
+    }
+   ]
+  },
+  {
+   "say": "Jade paid only the minimum each month. It felt small and easy.",
+   "set": "split",
+   "items": [
+    {
+     "id": "tj",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "MINIMUM",
+     "t": 0.3,
+     "color": "acc",
+     "size": 34
+    }
+   ],
+   "anims": [
+    {
+     "target": "jade",
+     "t": 0.2,
+     "do": "pose",
+     "to": "shrug"
+    }
+   ]
+  },
+  {
+   "say": "Luis paid one hundred fifty dollars a month, every month.",
+   "set": "split",
+   "items": [
+    {
+     "id": "tl",
+     "kind": "tag",
+     "x": 800,
+     "y": 432,
+     "text": "$150 A MONTH",
+     "t": 0.3,
+     "color": "green",
+     "size": 34
+    }
+   ],
+   "anims": [
+    {
+     "target": "luis",
+     "t": 0.2,
+     "do": "pose",
+     "to": "point"
+    }
+   ]
+  },
+  {
+   "say": "After one year, Jade's balance had barely moved.",
+   "set": "split",
+   "items": [
+    {
+     "id": "tm",
+     "kind": "counter",
+     "x": 540,
+     "y": 720,
+     "from": 0,
+     "fmt": "MONTH %d",
+     "size": 38,
+     "life": "all",
+     "t": 0.05
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 12,
+     "d": 1.8
+    },
+    {
+     "target": "cj",
+     "t": 0.3,
+     "do": "count",
+     "to": 2659,
+     "d": 1.4
+    },
+    {
+     "target": "jade",
+     "t": 0.3,
+     "do": "pose",
+     "to": "sad"
+    }
+   ]
+  },
+  {
+   "say": "Luis's balance was dropping fast.",
+   "set": "split",
+   "items": [],
+   "anims": [
+    {
+     "target": "cl",
+     "t": 0.1,
+     "do": "count",
+     "to": 1738,
+     "d": 1.4
+    },
+    {
+     "target": "luis",
+     "t": 0.1,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "After twenty six months, Luis was completely free. He paid about thirty seven hundred dollars in total.",
+   "set": "split",
+   "items": [
+    {
+     "id": "pl",
+     "kind": "tag",
+     "x": 800,
+     "y": 432,
+     "text": "PAID $3,771",
+     "t": 0.5,
+     "color": "green",
+     "size": 34
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 26,
+     "d": 1.4
+    },
+    {
+     "target": "cl",
+     "t": 0.1,
+     "do": "count",
+     "to": 0,
+     "d": 1.4
+    },
+    {
+     "target": "luis",
+     "t": 0.5,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "Jade was still paying. Fifteen years later, she would finally be done.",
+   "set": "split",
+   "items": [],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.1,
+     "do": "count",
+     "to": 180,
+     "d": 2.6
+    },
+    {
+     "target": "cj",
+     "t": 0.4,
+     "do": "count",
+     "to": 0,
+     "d": 2.0
+    },
+    {
+     "target": "jade",
+     "t": 0.1,
+     "do": "pose",
+     "to": "think"
+    }
+   ]
+  },
+  {
+   "say": "Jade paid about seventy four hundred dollars in total.",
+   "set": "split",
+   "items": [
+    {
+     "id": "pj",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "PAID $7,433",
+     "t": 0.4,
+     "color": "red",
+     "size": 34
+    }
+   ],
+   "anims": [
+    {
+     "target": "jade",
+     "t": 0.4,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "That is more than four thousand dollars of pure interest.",
+   "set": "split",
+   "items": [
+    {
+     "id": "ti",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "$4,433 INTEREST",
+     "t": 0.2,
+     "color": "red",
+     "s": 1.0,
+     "size": 30
+    }
+   ],
+   "anims": [
+    {
+     "target": "ti",
+     "t": 0.5,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "The minimum payment is not a plan. It is how the card keeps you.",
+   "set": "split",
+   "items": [
+    {
+     "id": "lp",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "MINIMUM = SLOW TRAP",
+     "color": "red",
+     "size": 34,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "jade",
+     "t": 0.3,
+     "do": "pose",
+     "to": "shrug"
+    },
+    {
+     "target": "luis",
+     "t": 0.3,
+     "do": "pose",
+     "to": "wide"
+    }
+   ]
+  },
+  {
+   "say": "If you owed three thousand today, what monthly payment would you pick?",
+   "set": "split",
+   "items": [
+    {
+     "id": "qp",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "WHICH PAYMENT WOULD YOU PICK?",
+     "color": "acc",
+     "size": 32,
+     "t": 0.2
+    }
+   ]
+  }
+ ]
+}
