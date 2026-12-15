@@ -144,6 +144,10 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
         <rect x={bx} y={by0 - m} width={130 * s} height={m} fill={C.amber} rx={6}/>
         <g opacity={barP}><line x1={bx + 65 * s} y1={by0 - m - e} x2={bx + 65 * s} y2={by0 - m + e} stroke={C.ink} strokeWidth={5}/><line x1={bx + 40 * s} y1={by0 - m - e} x2={bx + 90 * s} y2={by0 - m - e} stroke={C.ink} strokeWidth={5}/><line x1={bx + 40 * s} y1={by0 - m + e} x2={bx + 90 * s} y2={by0 - m + e} stroke={C.ink} strokeWidth={5}/></g>
         <line x1={bx - 60 * s} y1={by0 - pr} x2={bx + 520 * s} y2={by0 - pr} stroke={C.cyan} strokeWidth={5} strokeDasharray={`${580 * s * predP} 2000`}/>
+        {f > chartAt + 75 && (() => {
+          const k = ((f - chartAt - 75) % 75) / 75, px = bx - 60 * s + 580 * s * k;
+          return <g><circle cx={px} cy={by0 - pr} r={26 * s} fill={C.cyan} opacity={0.18}/><circle cx={px} cy={by0 - pr} r={11 * s} fill={C.cyan}/><line x1={px} y1={by0 - pr} x2={px} y2={by0 - m} stroke={C.cyan} strokeWidth={3} strokeDasharray="4 7" opacity={0.7}/></g>;
+        })()}
         <Label x={bx + 65 * s} y={by0 - m - e - 28 * s} size={40 * s} opacity={barP}>{`${num} ± 7${L.decimal ?? ","}2`}</Label>
         <Label x={bx + 520 * s} y={by0 - pr - 24 * s} size={30 * s} color={C.cyan} anchor="end" opacity={predP}>{L.probePred}</Label>
         <Label x={bx + 65 * s} y={by0 + 44 * s} size={28 * s} color={C.amber}>{L.probeMeas}</Label>
