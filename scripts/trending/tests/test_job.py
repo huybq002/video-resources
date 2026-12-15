@@ -125,6 +125,25 @@ class SceneGenTest(unittest.TestCase):
         for pr in ('dio', 'bee', 'taichinh'):
             self.assertTrue(SN.PROFILES[pr]['form'], pr)
 
+    def test_plan_is_enforced(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import director as plan, scenegen_pack as G
+        sg = json.loads((ROOT / 'specs/trending/2026-12-18/bee.json').read_text(encoding='utf-8'))['scenegen']
+        self.assertEqual(plan.problems(sg, [], 'vi'), [])
+        bad = copy.deepcopy(sg); del bad['plan']
+        self.assertTrue(any('plan missing' in p for p in plan.problems(bad, [], 'vi')))
+        bad = copy.deepcopy(sg); bad['plan']['scenes'][0]['beats'] = [0, 1]
+        self.assertTrue(any('every beat' in p for p in plan.problems(bad, [], 'vi')))
+        bad = copy.deepcopy(sg); bad['plan']['props'].append({'id': 'ghost', 'kind': 'car', 'purpose': 'not drawn anywhere'})
+        self.assertTrue(any('never drawn' in p for p in plan.problems(bad, [], 'vi')))
+        bad = copy.deepcopy(sg); bad['plan']['analysis']['twist'] = 'short'
+        self.assertTrue(any('twist' in p for p in plan.problems(bad, [], 'vi')))
+        clone = copy.deepcopy(sg); clone['beats'][0]['say'] = 'Khác lời nhưng cùng hình.'
+        self.assertTrue(any('same composition' in p for p in plan.problems(sg, [('earlier', clone)], 'vi')))
+        self.assertTrue(plan.noun_problems([{'say': 'Hôm nay An mua một chiếc xe.', 'items': []}], 'vi'))
+        self.assertEqual(plan.noun_problems([{'say': 'Số liệu chỉ là ví dụ.', 'items': []}], 'vi'), [])    # "ví dụ" = example, not wallet
+        self.assertIn('<rect', G.draw({'kind': 'shapes', 'shapes': [{'t': 'rect', 'x': 0, 'y': -10, 'w': 10, 'h': 10}]}))
+
     def test_figure_not_in_every_beat(self):
         sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
         import qa

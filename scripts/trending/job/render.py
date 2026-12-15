@@ -189,7 +189,7 @@ def main():
         f = ROOT / 'specs' / 'trending' / args.date / f'{tid}.json'
         try:
             spec = json.loads(f.read_text(encoding='utf-8'))
-            bad = S.validate(tid, cfg['types'][tid], spec)
+            bad = S.validate(tid, cfg['types'][tid], spec, args.date, cfg)
             if bad:
                 raise ValueError('invalid spec: ' + '; '.join(bad))
             manifest['types'][tid] = build_type(tid, cfg['types'][tid], spec, args.out / 'work' / tid, args)

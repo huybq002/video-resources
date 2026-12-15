@@ -25,6 +25,15 @@ Common: `type`, `language`, `idea: {title, why, evidence: [{url, views}]}`.
 - bee / taichinh: `script` = the pack's script.json (beats with scene + fields + `narration`; the last beat is the outro).
   Examples: `scripts/trending/bee/examples/*/script.json`, `scripts/trending/taichinh/examples/*/script.json`. Scene field lists: `NEED` in `scripts/trending/job/specs.py`.
 
+## STEP 0 (mandatory, all four types): ANALYSE THE IDEA, STORYBOARD IT, THEN BUILD IT
+A video is never a template with new text. For every idea, in this order:
+1. ANALYSE: write `scenegen.plan.analysis` = `insight` (the ONE thing it teaches, with the fact/number behind it), `audience`, `metaphor` (the visual idea that carries it: a scale, a race, a leaking bucket, a staircase, a subscription "vampire"... chosen for THIS idea, never the same as an earlier video), `twist` (what the viewer does not expect: the hook) and `difference` (how this video looks and plays unlike the previous ones).
+2. CAST AND PROPS: `plan.cast` = people (name, role, the figure ids that draw them) and `plan.props` = every object (id, kind, purpose). Pick the objects the idea needs: a library kind, or invent one with `kind: "shapes"` (a custom prop drawn from rect/circle/ellipse/line/path/text primitives, see `scenegen_pack.shapes_svg`) when the library has none (a subscription remote, a loan contract, a thermometer...).
+3. STORYBOARD: `plan.scenes` = 3-8 chapters, each with `title`, `goal`, `beats` (indexes, in order, covering every beat once), `visual` (what the frame looks like, DIFFERENT in every chapter) and `motion` (what moves).
+4. ONLY THEN build the `beats` chapter by chapter so each one delivers its `goal`/`visual`/`motion`. Print the storyboard with `python3 scripts/trending/job/specs.py storyboard specs/trending/DATE/TYPE.json` and re-read it against the pictures.
+`specs.py check` enforces it (specs dated 2026-12-19 or later): missing/short analysis, a prop or figure in the plan that is not drawn, a spoken noun (coffee, card, thẻ, xe...) with no object in that beat, scenes that do not cover the beats, and a picture that is >93% the same composition (objects, animation verbs, sets) as an earlier video of the same type or reuses its metaphor.
+Each type keeps its reference look (moneyinmono diorama, nolledge `mc` sets, bee notebook, taichinh news cards) but the SCENES, OBJECTS, CAST and CHOREOGRAPHY must be invented for the idea: vary where it happens (`set` per beat in `mc`), who is on screen, which objects tell the story, how the numbers move (count, grow, tilt, move, burst), not only the words.
+
 ## Idea-specific scenes (engine: scenegen) - use it for ALL four types (moneyinmono, nolledge in English; bee, taichinh in Vietnamese)
 The fixed packs (loan-vs-save diorama, bucket with a hole) are only for numbers-only variations. A NEW idea gets its OWN scenes:
 set `"engine": "scenegen"` and write `scenegen` (a scene script: `palette`, `lang` = the type's language, `note`, `beats`) instead of `params`. NO `cues` and no times.

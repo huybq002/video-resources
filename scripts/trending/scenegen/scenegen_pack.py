@@ -57,8 +57,8 @@ LOOKS = {
     'mc': dict(bg='sets', floor='none', deco=False, cap='pill', kar='outline', prog='none', zoom=(1.0, 1.0), dots=.0, sound='nol', kid=True),
     'line': dict(bg='grid', floor='solid', deco=True, cap='center', kar='chunks', prog='bar', zoom=(1.24, 1.0), dots=1.0, sound='nol', kid=True, kidfit=.7),
 }
-DEFS = {'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0, 'coffee': 1.5, 'suitcase': 1.4}
-KINDS = {'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill', 'coffee', 'suitcase'}
+DEFS = {'shapes': 1.0, 'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0, 'coffee': 1.5, 'suitcase': 1.4}
+KINDS = {'shapes', 'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill', 'coffee', 'suitcase'}
 DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt'}
 COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub', 'fig'}
 P = PAL['cream']
@@ -73,10 +73,41 @@ def fnum(v, fmt, sep=','):
     return fmt.replace('%d', s)
 
 
+PATH_OK = set('0123456789MmLlHhVvCcSsQqTtAaZz ,.-eE')
+
+
+def shapes_svg(shapes, INK, sw):
+    """custom prop: list of primitives in local coordinates (0,0 = bottom-centre, y up is negative):
+    rect {x,y,w,h,r}, circle {cx,cy,r}, ellipse {cx,cy,rx,ry}, line {x1,y1,x2,y2}, path {d}, text {x,y,text,size}; each takes fill, stroke, sw, opacity"""
+    import html
+    out = []
+    if not shapes:      # an empty custom prop is a spec bug: show a visible placeholder instead of nothing
+        shapes = [{'t': 'rect', 'x': -40, 'y': -80, 'w': 80, 'h': 80, 'r': 10, 'fill': 'acc'}, {'t': 'text', 'x': 0, 'y': -26, 'text': '?', 'size': 54}]
+    for sh in shapes:
+        t = sh.get('t')
+        fill, stroke = col(sh.get('fill'), 'paper') if sh.get('fill') != 'none' else 'none', col(sh.get('stroke'), 'ink') if sh.get('stroke') != 'none' else 'none'
+        st = f"fill='{fill}' stroke='{stroke}' stroke-width='{sh.get('sw', sw - 2)}' stroke-linejoin='round' stroke-linecap='round' opacity='{sh.get('opacity', 1)}'"
+        if t == 'rect':
+            out.append(f"<rect x='{sh['x']}' y='{sh['y']}' width='{sh['w']}' height='{sh['h']}' rx='{sh.get('r', 0)}' {st}/>")
+        elif t == 'circle':
+            out.append(f"<circle cx='{sh['cx']}' cy='{sh['cy']}' r='{sh['r']}' {st}/>")
+        elif t == 'ellipse':
+            out.append(f"<ellipse cx='{sh['cx']}' cy='{sh['cy']}' rx='{sh['rx']}' ry='{sh['ry']}' {st}/>")
+        elif t == 'line':
+            out.append(f"<line x1='{sh['x1']}' y1='{sh['y1']}' x2='{sh['x2']}' y2='{sh['y2']}' {st.replace(f'fill={chr(39)}{fill}{chr(39)}', 'fill=' + chr(39) + 'none' + chr(39))}/>")
+        elif t == 'path' and set(sh['d']) <= PATH_OK:
+            out.append(f"<path d='{sh['d']}' {st}/>")
+        elif t == 'text':
+            out.append(f"<text x='{sh['x']}' y='{sh['y']}' text-anchor='middle' font-size='{sh.get('size', 32)}' fill='{col(sh.get('fill'), 'ink')}' {FONT}>{html.escape(str(sh['text']))}</text>")
+    return ''.join(out)
+
+
 def draw(it):
     """inner SVG of one item, anchored at (0,0) = bottom-centre. Returns (svg, extra_ids)"""
     k, c, sw = it['kind'], col(it.get('color')), P['SW']
     INK, PAPER = P['INK'], P['PAPER']
+    if k == 'shapes':      # an idea-specific object drawn from primitives (see shapes_svg)
+        return shapes_svg(it.get('shapes') or [], INK, sw)
     if k == 'text':
         return f"<text class='in' x='0' y='0' text-anchor='middle' font-size='{it.get('size', 56)}' fill='{col(it.get('color'))}' {FONT}>{it['text']}</text>"
     if k == 'box':

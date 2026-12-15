@@ -67,5 +67,7 @@
    ],
    "palette": "taichinh"
   }
- }
+ },
+ "plan_required_from": "2026-12-19",
+ "_plan": "Every scenegen spec dated plan_required_from or later must carry scenegen.plan (analysis, cast, props, scenes): the idea is analysed and storyboarded first, then the scenes are built to match it (scenegen/director.py)."
 }

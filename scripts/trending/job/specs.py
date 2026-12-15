@@ -23,7 +23,20 @@ NEED = {'phone_tag': ['title', 'sub', 'price', 'stamp'], 'slots': ['title', 'sub
         'debate': ['title', 'left', 'right'], 'tips': ['title', 'items']}
 
 
-def validate(tid, tcfg, spec):
+def earlier_specs(tid, date, spec=None):
+    """[(name, scenegen)] of the other scenegen specs of this type (what a new video must not be a reskin of)"""
+    out = []
+    for f in sorted((ROOT / 'specs' / 'trending').glob(f'*/{tid}.json')):
+        try:
+            o = json.loads(f.read_text(encoding='utf-8'))
+        except Exception:
+            continue
+        if o.get('engine') == 'scenegen' and f.parent.name != date:
+            out.append((f'{f.parent.name}/{tid}', o['scenegen']))
+    return out
+
+
+def validate(tid, tcfg, spec, date=None, cfg=None):
     pack, bad = tcfg['pack'], []
     if spec.get('type') != tid:
         bad.append(f'type must be {tid!r}')
@@ -42,6 +55,10 @@ def validate(tid, tcfg, spec):
             bad.append(f'scenegen.lang must be {tcfg["language"]!r}')
         if tcfg['language'] == 'vi' and 'Bấm theo dõi để học thêm nhiều điều hay' not in (sg.get('beats') or [{}])[-1].get('say', ''):
             bad.append('Vietnamese videos end with: Bấm theo dõi để học thêm nhiều điều hay.')
+        if date and date >= (cfg or {}).get('plan_required_from', '9999'):
+            sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+            import director as plan
+            bad += plan.problems(sg, earlier_specs(tid, date), tcfg['language'])
         return bad            # beats, captions, objects and pacing are checked by scenegen/qa.py (the CLI runs it)
     if pack in TIMELINE:
         cues = spec.get('cues') or []
@@ -93,13 +110,17 @@ def load_config():
 
 if __name__ == '__main__':
     import sys
+    if len(sys.argv) >= 3 and sys.argv[1] == 'storyboard':
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import director as plan
+        print(plan.storyboard(json.loads(Path(sys.argv[2]).read_text(encoding='utf-8'))['scenegen'])); sys.exit(0)
     if len(sys.argv) < 3 or sys.argv[1] != 'check':
-        sys.exit('usage: specs.py check specs/trending/DATE/TYPE.json [gsap.min.js]')
+        sys.exit('usage: specs.py check specs/trending/DATE/TYPE.json [gsap.min.js]   |   specs.py storyboard specs/trending/DATE/TYPE.json')
     f = Path(sys.argv[2]); spec = json.loads(f.read_text(encoding='utf-8'))
     tcfg = load_config()['types'].get(spec.get('type'))
     if not tcfg:
         sys.exit('unknown type')
-    bad = validate(spec['type'], tcfg, spec)
+    bad = validate(spec['type'], tcfg, spec, f.parent.name, load_config())
     import themes
     th = (spec.get('idea') or {}).get('theme')
     if th in themes.blocked(f.parent.name):

@@ -64,6 +64,16 @@
     "caption": "LÃI 2% MỖI THÁNG",
     "items": [
      {
+      "id": "cd1",
+      "kind": "card",
+      "x": 250,
+      "y": 900,
+      "s": 0.9,
+      "text": "LÃI 2%",
+      "size": 26,
+      "t": 0.05
+     },
+     {
       "id": "n0",
       "kind": "counter",
       "x": 540,
@@ -545,12 +555,15 @@
     "caption": "2. XEM SAO KÊ, BIẾT LÃI",
     "items": [
      {
-      "id": "mg",
-      "kind": "magnifier",
-      "x": 210,
+      "id": "rc12",
+      "kind": "receipt",
+      "x": 270,
       "y": 900,
-      "text": "%",
-      "t": 0.2
+      "t": 0.2,
+      "items": [
+       "SAO KÊ",
+       "LÃI 200K"
+      ]
      }
     ],
     "anims": [
@@ -656,6 +669,122 @@
      }
     ]
    }
-  ]
+  ],
+  "plan": {
+   "analysis": {
+    "insight": "Paying only the minimum on a card keeps the debt alive for 26 months and costs 2.9 million in interest; paying double ends it in 12 months.",
+    "audience": "Vietnamese young adults with a credit card who pay only the minimum and think it is safe.",
+    "metaphor": "A monthly receipt next to a calendar: each month interest eats most of the payment, so the debt barely moves.",
+    "twist": "Paying 500 thousand sounds light, yet 200 thousand of it is only interest in month one.",
+    "difference": "Number-led explainer: one calendar month at a time, then a bar fight between payment and interest, then two timelines compared."
+   },
+   "cast": [
+    {
+     "name": "Lan",
+     "role": "A young cardholder who pays only the minimum and learns the cost",
+     "ids": [
+      "f0",
+      "f5",
+      "f10",
+      "f15"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "cd",
+     "kind": "card",
+     "purpose": "the 10 million debt"
+    },
+    {
+     "id": "rc",
+     "kind": "receipt",
+     "purpose": "the minimum payment slip"
+    },
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "purpose": "month one"
+    },
+    {
+     "id": "b1",
+     "kind": "bar",
+     "purpose": "the payment"
+    },
+    {
+     "id": "b2",
+     "kind": "bar",
+     "purpose": "the interest eating it"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "the three tips"
+    },
+    {
+     "id": "rc12",
+     "kind": "receipt",
+     "purpose": "the statement showing monthly interest"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "The debt",
+     "beats": [
+      0,
+      1,
+      2
+     ],
+     "goal": "Set up 10 million at 2 percent a month, paying the minimum",
+     "visual": "Lan beside a blue card, then a receipt and coin stack",
+     "motion": "card bursts in, receipt slides, stack grows"
+    },
+    {
+     "title": "Where the money goes",
+     "beats": [
+      3,
+      4
+     ],
+     "goal": "Show interest takes 200 thousand of the 500 thousand",
+     "visual": "Calendar page 1 with a red counter, then two bars",
+     "motion": "counter counts up, bars grow and pop"
+    },
+    {
+     "title": "The long road",
+     "beats": [
+      5,
+      6,
+      7
+     ],
+     "goal": "6 months later still 8.1 million; 26 months, 12.9 million paid",
+     "visual": "Sad Lan with the shrinking debt counter, calendar 26, total receipt",
+     "motion": "counters count, receipt pops"
+    },
+    {
+     "title": "Pay double",
+     "beats": [
+      8,
+      9,
+      10
+     ],
+     "goal": "1 million a month ends in 12 months and saves 1.6 million",
+     "visual": "Green 12-month counter, two interest bars, cheering Lan with a piggy bank",
+     "motion": "bars compare, savings counter counts"
+    },
+    {
+     "title": "Three tips and close",
+     "beats": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "goal": "Three habits and the follow call",
+     "visual": "Checklist grows beside a stack, statement, wallet, gift, then Lan with the piggy",
+     "motion": "checklist rows tick, shake, burst"
+    }
+   ]
+  }
  }
 }
