@@ -1,0 +1,740 @@
+{
+ "type": "bee",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "installment-phone",
+  "title": "Mua điện thoại 20 triệu trả góp 12 tháng: thực ra tốn 22,4 triệu",
+  "why": "Trả góp điện thoại là nhu cầu phổ biến với người trẻ; video cộng tổng phí và so với để dành, kèm lưu ý đây chỉ là ví dụ.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=6ym7XCaoHPo",
+    "views": 32193
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ez3xB-IewUA",
+    "views": 215238
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "bee",
+  "lang": "vi",
+  "note": "Số liệu chỉ là ví dụ. Phí 1% mỗi tháng là giả định. Không phải lời khuyên tài chính.",
+  "plan": {
+   "analysis": {
+    "insight": "Một chiếc điện thoại 20 triệu trả góp 12 tháng với phí 1% mỗi tháng trên giá gốc thật ra tốn 22,4 triệu, tức đắt hơn mua thẳng 2,4 triệu; mỗi tháng trả khoảng 1.867.000 đồng.",
+    "audience": "Người trẻ Việt Nam hay mua điện thoại và đồ điện tử bằng trả góp, chỉ nhìn số tiền mỗi tháng mà không cộng tổng.",
+    "metaphor": "Một chiếc điện thoại có hai giá: giá trên nhãn và giá thật sau mười hai tháng, đặt lên cân để thấy chênh lệch, rồi so với con heo đất để dành.",
+    "twist": "Khoản trả mỗi tháng nghe rất nhẹ, nhưng cộng lại đắt hơn mua thẳng 2,4 triệu; để dành cùng số tháng thì mua thẳng không tốn phí, chỉ phải chờ.",
+    "difference": "Khác video thẻ tín dụng: không có nợ quay vòng hay lãi kép; câu chuyện về một món đồ cụ thể, phí cố định, cân hai giá và heo đất để dành."
+   },
+   "cast": [
+    {
+     "name": "Minh",
+     "role": "Người muốn mua điện thoại mới và chọn giữa trả góp hoặc để dành",
+     "ids": [
+      "m0",
+      "m3",
+      "m6",
+      "m9",
+      "m10",
+      "m14"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "ph0",
+     "kind": "phone",
+     "purpose": "chiếc điện thoại giá hai mươi triệu"
+    },
+    {
+     "id": "cal1",
+     "kind": "calendar",
+     "purpose": "mười hai tháng trả góp"
+    },
+    {
+     "id": "n2",
+     "kind": "counter",
+     "purpose": "phí một phần trăm mỗi tháng"
+    },
+    {
+     "id": "rc3",
+     "kind": "receipt",
+     "purpose": "phí hai trăm nghìn mỗi tháng"
+    },
+    {
+     "id": "s4",
+     "kind": "stack",
+     "purpose": "tổng phí hai triệu bốn"
+    },
+    {
+     "id": "n6",
+     "kind": "counter",
+     "purpose": "giá thật tăng lên hai mươi hai triệu bốn"
+    },
+    {
+     "id": "sc7",
+     "kind": "scale",
+     "purpose": "cân trả góp và mua thẳng"
+    },
+    {
+     "id": "pg8",
+     "kind": "piggy",
+     "purpose": "heo đất để dành mỗi tháng"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "ba mẹo hỏi trước khi trả góp"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Chiếc điện thoại",
+     "beats": [
+      0,
+      1
+     ],
+     "goal": "Giới thiệu món đồ giá 20 triệu và lời mời trả góp 12 tháng",
+     "visual": "Điện thoại và lịch mười hai tháng bên cạnh Minh",
+     "motion": "điện thoại nổ ra, lịch bật lên"
+    },
+    {
+     "title": "Phí trả góp",
+     "beats": [
+      2,
+      3,
+      4
+     ],
+     "goal": "Phí 1% mỗi tháng, 200.000 đồng, cộng thành 2,4 triệu",
+     "visual": "Bộ đếm phần trăm, hóa đơn phí và chồng tiền",
+     "motion": "bộ đếm chạy, chồng tiền cao dần"
+    },
+    {
+     "title": "Giá thật",
+     "beats": [
+      5,
+      6,
+      7
+     ],
+     "goal": "Trả 1.867.000 mỗi tháng, thực trả 22,4 triệu so với mua thẳng 20 triệu",
+     "visual": "Bộ đếm tăng lên 22,4 triệu và chiếc cân nghiêng",
+     "motion": "số đếm tăng, cân nghiêng về phía trả góp"
+    },
+    {
+     "title": "Để dành tiền",
+     "beats": [
+      8,
+      9
+     ],
+     "goal": "Để dành 1.667.000 mỗi tháng đủ 20 triệu sau 12 tháng, không phí nhưng phải chờ",
+     "visual": "Heo đất và điện thoại đã mua",
+     "motion": "heo đất nổ, điện thoại nổ"
+    },
+    {
+     "title": "Ba mẹo hay",
+     "beats": [
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "goal": "Ba câu hỏi trước khi trả góp, lưu ý ví dụ, kêu gọi theo dõi",
+     "visual": "Danh sách ba mẹo, quà, heo đất",
+     "motion": "danh sách hiện từng dòng, heo đất nổ"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Minh thích một chiếc điện thoại mới, giá hai mươi triệu đồng.",
+    "caption": "ĐIỆN THOẠI 20 TRIỆU",
+    "items": [
+     {
+      "id": "m0",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "point",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "ph0",
+      "kind": "phone",
+      "x": 640,
+      "y": 900,
+      "t": 0.3,
+      "text": "20.000.000đ"
+     }
+    ],
+    "anims": [
+     {
+      "target": "ph0",
+      "t": 0.7,
+      "do": "burst"
+     }
+    ],
+    "sub": "VÍ DỤ MINH HOẠ"
+   },
+   {
+    "say": "Cửa hàng cho trả góp mười hai tháng, mỗi tháng trả một khoản nhỏ.",
+    "caption": "TRẢ GÓP 12 THÁNG",
+    "items": [
+     {
+      "id": "cal1",
+      "kind": "calendar",
+      "x": 540,
+      "y": 900,
+      "text": "12",
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "cal1",
+      "t": 0.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Phí trả góp trong ví dụ này là một phần trăm mỗi tháng, tính trên giá gốc.",
+    "caption": "PHÍ 1% MỖI THÁNG",
+    "items": [
+     {
+      "id": "n2",
+      "kind": "counter",
+      "x": 540,
+      "y": 520,
+      "size": 150,
+      "color": "red",
+      "from": 0,
+      "fmt": "%d%",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 1,
+        "d": 0.9
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "ph2",
+      "kind": "phone",
+      "x": 540,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.3,
+      "text": "20.000.000đ"
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mỗi tháng, phí là hai trăm nghìn đồng.",
+    "caption": "PHÍ: 200.000đ MỖI THÁNG",
+    "items": [
+     {
+      "id": "m3",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "shock",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "rc3",
+      "kind": "receipt",
+      "x": 640,
+      "y": 900,
+      "items": [
+       "PHÍ THÁNG",
+       "200.000đ"
+      ],
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "rc3",
+      "t": 0.7,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Cộng mười hai tháng, tổng phí là hai triệu bốn trăm nghìn đồng.",
+    "caption": "TỔNG PHÍ 2.400.000đ",
+    "items": [
+     {
+      "id": "n4",
+      "kind": "counter",
+      "x": 540,
+      "y": 470,
+      "size": 90,
+      "color": "red",
+      "from": 200000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.1,
+        "do": "count",
+        "to": 2400000,
+        "d": 2.0
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "s4",
+      "kind": "stack",
+      "x": 540,
+      "y": 900,
+      "n": 2,
+      "to": 9,
+      "cols": 3,
+      "color": "acc",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "grow",
+        "to": 9,
+        "d": 1.6
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mỗi tháng, Minh trả khoảng một triệu tám trăm sáu mươi bảy nghìn đồng.",
+    "caption": "TRẢ ~1.867.000đ MỖI THÁNG",
+    "items": [
+     {
+      "id": "n5",
+      "kind": "counter",
+      "x": 540,
+      "y": 520,
+      "size": 90,
+      "color": "ink",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 1867000,
+        "d": 1.8
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Sau mười hai tháng, chiếc điện thoại thật ra tốn hai mươi hai triệu bốn trăm nghìn đồng.",
+    "caption": "THỰC TRẢ 22.400.000đ",
+    "items": [
+     {
+      "id": "m6",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "shock",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "ph6",
+      "kind": "phone",
+      "x": 680,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.2,
+      "text": "THỰC TRẢ"
+     },
+     {
+      "id": "n6",
+      "kind": "counter",
+      "x": 540,
+      "y": 450,
+      "size": 84,
+      "color": "red",
+      "from": 20000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 22400000,
+        "d": 1.8
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Nếu mua thẳng, giá chỉ hai mươi triệu đồng.",
+    "caption": "MUA THẲNG RẺ HƠN 2,4 TRIỆU",
+    "items": [
+     {
+      "id": "sc7",
+      "kind": "scale",
+      "x": 540,
+      "y": 900,
+      "s": 1.25,
+      "left": "TRẢ GÓP",
+      "right": "MUA THẲNG",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "tilt",
+        "deg": -12
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Minh có cách khác: để dành mỗi tháng một triệu sáu trăm sáu mươi bảy nghìn đồng.",
+    "caption": "ĐỂ DÀNH ~1.667.000đ MỖI THÁNG",
+    "items": [
+     {
+      "id": "pg8",
+      "kind": "piggy",
+      "x": 540,
+      "y": 900,
+      "t": 0.3
+     },
+     {
+      "id": "n8",
+      "kind": "counter",
+      "x": 540,
+      "y": 470,
+      "size": 90,
+      "color": "green",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 1667000,
+        "d": 1.8
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "pg8",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Sau mười hai tháng, anh có đủ hai mươi triệu để mua thẳng, không trả thêm phí.",
+    "caption": "ĐỦ 20 TRIỆU, KHÔNG PHÍ",
+    "items": [
+     {
+      "id": "m9",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "pg9",
+      "kind": "piggy",
+      "x": 450,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.2
+     },
+     {
+      "id": "ph9",
+      "kind": "phone",
+      "x": 750,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.4,
+      "text": "ĐÃ MUA"
+     }
+    ],
+    "anims": [
+     {
+      "target": "ph9",
+      "t": 0.7,
+      "do": "burst"
+     }
+    ],
+    "sub": "NHƯNG PHẢI CHỜ 12 THÁNG"
+   },
+   {
+    "say": "Mẹo một: trước khi trả góp, hãy hỏi tổng số tiền phải trả.",
+    "caption": "1. HỎI TỔNG SỐ TIỀN PHẢI TRẢ",
+    "items": [
+     {
+      "id": "m10",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "point",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 740,
+      "y": 900,
+      "s": 0.8,
+      "items": [
+       "Hỏi tổng số tiền phải trả",
+       "Hỏi có phí nào khác không",
+       "So với việc để dành"
+      ],
+      "n": 0,
+      "size": 26,
+      "life": "all",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1,
+        "d": 0.5
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mẹo hai: hỏi xem còn phí nào khác không.",
+    "caption": "2. HỎI PHÍ KHÁC",
+    "items": [
+     {
+      "id": "mg11",
+      "kind": "magnifier",
+      "x": 230,
+      "y": 900,
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "mg11",
+      "t": 0.35,
+      "do": "pop"
+     },
+     {
+      "target": "mg11",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "mg11",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo ba: so sánh với việc để dành rồi mua thẳng.",
+    "caption": "3. SO VỚI ĐỂ DÀNH",
+    "items": [
+     {
+      "id": "pg12",
+      "kind": "piggy",
+      "x": 230,
+      "y": 900,
+      "s": 0.8,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 3,
+      "d": 0.5
+     },
+     {
+      "target": "ck",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Số liệu chỉ là ví dụ. Phí một phần trăm mỗi tháng là giả định, không phải lời khuyên tài chính.",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
+    "items": [
+     {
+      "id": "g13",
+      "kind": "gift",
+      "x": 270,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "pg12",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "g13",
+      "t": 0.35,
+      "do": "pop"
+     },
+     {
+      "target": "g13",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "g13",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Bấm theo dõi để học thêm nhiều điều hay.",
+    "caption": "BẤM THEO DÕI",
+    "items": [
+     {
+      "id": "m14",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "pg14",
+      "kind": "piggy",
+      "x": 640,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "g13",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "pg14",
+      "t": 0.5,
+      "do": "burst"
+     },
+     {
+      "target": "pg14",
+      "t": 0.7,
+      "do": "shake"
+     },
+     {
+      "target": "m14",
+      "t": 0.8,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "pg14",
+      "t": 0.95,
+      "do": "pop"
+     }
+    ],
+    "sub": "để học thêm nhiều điều hay"
+   }
+  ]
+ }
+}
