@@ -32,6 +32,24 @@ console.log(JSON.stringify(out));await b.close();})().catch(e=>{console.error(e)
 """
 
 
+# "illustrate every noun": word spoken in `say` -> item kinds that show it (checked for the `mc` look)
+NOUNS = {'coffee': {'coffee', 'cup'}, 'latte': {'coffee', 'cup'}, 'phone': {'phone'}, 'phones': {'phone'}, 'car': {'car'}, 'house': {'house'},
+         'suitcase': {'suitcase'}, 'luggage': {'suitcase'}, 'piggy': {'piggy'}, 'gift': {'gift'}, 'gifts': {'gift'}, 'wallet': {'wallet'},
+         'bank': {'bank'}, 'cart': {'cart'}, 'bag': {'bag'}, 'clock': {'clock'}, 'calendar': {'calendar'}, 'receipt': {'receipt'}}
+
+
+def noun_problems(beats):
+    bad = []
+    always = {it.get('kind') for b in beats for it in b.get('items', []) if it.get('life') == 'all'}
+    for i, b in enumerate(beats):
+        words = {w.strip('.,!?;:"\'').lower() for w in b.get('say', '').split()}
+        here = {it.get('kind') for it in b.get('items', [])} | always
+        for w in sorted(words & set(NOUNS)):
+            if not NOUNS[w] & here:
+                bad.append(f'beat {i}: the narration says "{w}" but no {"/".join(sorted(NOUNS[w]))} is drawn in that beat (illustrate every noun)')
+    return bad
+
+
 def spec_problems(spec):
     bad, beats = [], spec.get('beats') or []
     if len(beats) < 8:
@@ -55,6 +73,8 @@ def spec_problems(spec):
             span = [i] + acts + [end]
             if any(b - a > 4 for a, b in zip(span, span[1:])):
                 bad.append(f'figure {it.get("id")} stands in place for more than 4 beats in a row: make it walk (`move`), act on an object, or `fade` it and bring it back later')
+    if pal == 'mc':
+        bad += noun_problems(beats)
     if spec.get('palette', 'cream') not in G.LOOKS:
         bad.append(f"unknown palette {spec.get('palette')!r}: use one of {sorted(G.LOOKS)}")
     ids, words = set(), 0

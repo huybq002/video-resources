@@ -105,6 +105,13 @@ class SceneGenTest(unittest.TestCase):
             bad = copy.deepcopy(s); bad['scenegen']['palette'] = 'cream'
             self.assertTrue(specs.validate(tid, CFG['types'][tid], bad), tid)
 
+    def test_mc_examples_illustrate_every_noun(self):
+        sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
+        import qa
+        for f in sorted((ROOT / 'scripts/trending/scenegen/examples').glob('mc-*.json')):
+            self.assertEqual(qa.noun_problems(json.loads(f.read_text(encoding='utf-8'))['beats']), [], f.name)
+        self.assertTrue(qa.noun_problems([{'say': 'He bought a coffee.', 'items': []}]))
+
     def test_figure_not_in_every_beat(self):
         sys.path.insert(0, str(ROOT / 'scripts' / 'trending' / 'scenegen'))
         import qa
