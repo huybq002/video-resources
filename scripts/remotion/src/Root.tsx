@@ -5,7 +5,7 @@ import {fade} from '@remotion/transitions/fade';
 import {slide} from '@remotion/transitions/slide';
 import {wipe} from '@remotion/transitions/wipe';
 import {C, Stars} from './common';
-import {Ergo, Hook, Node, Probe} from './scenes';
+import {Ergo, Hook, Jet, Node, Outro, Penrose, Probe} from './scenes';
 import type {Props} from './types';
 
 const Captions: React.FC<{p: Props}> = ({p}) => {
@@ -29,7 +29,7 @@ const Explainer: React.FC<Props> = (p) => {
   const {fps, width, height} = useVideoConfig();
   const frame = useCurrentFrame();
   const fr = (ms: number) => Math.round((ms / 1000) * fps);
-  const scenes = [Hook, Node, Ergo, Probe];
+  const scenes = [Hook, Node, Ergo, Penrose, Jet, Probe, Outro];
   const pres = (k: Props['transitions'][number]['kind']): any => k === 'fade' ? fade() : k === 'wipe' ? wipe({direction: 'from-left'}) : k === 'slide-up' ? slide({direction: 'from-bottom'}) : slide({direction: 'from-right'});
   const items: React.ReactNode[] = [];
   p.beats.forEach((b, i) => {

@@ -10,11 +10,11 @@ BROWSER=next(iter(sorted(Path('/opt/pw-browsers').glob('chromium_headless_shell-
 LABELS={'en':{'hookTitle':'Standing still is impossible','hookSub':'The ship is swept around the black hole','dragLabel':'Spacetime around the black hole is dragged along',
  'nodeTitle':'Lense–Thirring (1918): orbits dragged','nodeMarker':'orbit node line','nodeNote':'The body starts spinning → the node line drifts with it (exaggerated)',
  'ergoTitle':'Ergosphere: nothing stays still','ergoName':'ergosphere','ergoStill':'outside: can hold position','ergoInside':'Inside: everything, even light, is dragged around','ergoFar':'Far from the hole, the drag fades',
- 'probeTitle':'Earth drags very weakly: Gravity Probe B','probeStar':'guide star IM Pegasi','probeGyro':'gyroscope direction','probePred':'predicted −39.2','probeMeas':'measured','probeUnit':'milliarcseconds per year (magnitude)','probeErr':'error ≈ 19%','decimal':'.'},
+ 'probeTitle':'Earth drags very weakly: Gravity Probe B','probeStar':'guide star IM Pegasi','probeGyro':'gyroscope direction','probePred':'predicted −39.2','probeMeas':'measured','probeUnit':'milliarcseconds per year (magnitude)','probeErr':'error ≈ 19%','decimal':'.','penTitle':'Penrose process (1969)','penIn':'① An object dives into the ergosphere','penFall':'② One piece falls in with negative energy','penOut':'③ The other flies out with more energy than it started with','penCap':'Best case: up to ≈ 20.7% of its mass (theory)','jetTitle':'Blandford–Znajek (1977): jets','jetBZ':'Magnetic fields tap the hole\'s rotation','jetM87':'M87 jet: position wobbles with a ≈ 11-year period','gpbSpec':'4 gyroscopes · 642 km polar orbit · 2004–2005','lageos':'LAGEOS / LARES: agree with theory within ≈ 5%','outroTitle':'Everything turns with it'},
 'vi':{'hookTitle':'Đứng yên là điều không thể','hookSub':'Tàu bị cuốn quay quanh hố đen','dragLabel':'Không-thời gian quanh hố đen bị kéo xoay theo',
  'nodeTitle':'Lense–Thirring (1918): quỹ đạo bị kéo lệch','nodeMarker':'đường nút quỹ đạo','nodeNote':'Vật bắt đầu quay → đường nút trôi theo chiều quay (đã phóng đại)',
  'ergoTitle':'Ergosphere: không gì đứng yên','ergoName':'ergosphere','ergoStill':'ở ngoài: giữ được vị trí','ergoInside':'Bên trong: mọi vật và cả ánh sáng bị cuốn quay theo','ergoFar':'Xa hố đen, sức kéo yếu dần',
- 'probeTitle':'Trái Đất kéo cực yếu: Gravity Probe B','probeStar':'sao dẫn đường IM Pegasi','probeGyro':'hướng con quay','probePred':'dự đoán −39,2','probeMeas':'đo được','probeUnit':'mili-giây cung mỗi năm (độ lớn)','probeErr':'sai số ≈ 19%','decimal':','}}
+ 'probeTitle':'Trái Đất kéo cực yếu: Gravity Probe B','probeStar':'sao dẫn đường IM Pegasi','probeGyro':'hướng con quay','probePred':'dự đoán −39,2','probeMeas':'đo được','probeUnit':'mili-giây cung mỗi năm (độ lớn)','probeErr':'sai số ≈ 19%','decimal':',','penTitle':'Quá trình Penrose (1969)','penIn':'① Vật lao vào ergosphere','penFall':'② Một mảnh rơi vào với năng lượng âm','penOut':'③ Mảnh kia bay ra với nhiều năng lượng hơn lúc đầu','penCap':'Lý tưởng nhất: tối đa ≈ 20,7% khối lượng (lý thuyết)','jetTitle':'Blandford–Znajek (1977): tia phản lực','jetBZ':'Từ trường rút năng lượng quay của hố đen','jetM87':'Tia của M87: vị trí lắc theo chu kỳ ≈ 11 năm','gpbSpec':'4 con quay · quỹ đạo cực 642 km · 2004–2005','lageos':'LAGEOS / LARES: khớp lý thuyết trong ≈ 5%','outroTitle':'Mọi thứ đều quay theo'}}
 def phrases(timeline,maxwords=9):
     """Split each sentence into near-equal chunks (never a 1-2 word orphan) so captions read as phrases."""
     import math
@@ -37,7 +37,10 @@ def build(project,lang='vi',fmt='youtube'):
     beats[0]['startMs']=0
     trans=[{'kind':'slide-left','frames':14,'reason':'Hook to explanation: the viewer is carried from the thrown ship to the named effect.'},
            {'kind':'fade','frames':18,'reason':'From orbit precession to the black-hole region where the same dragging becomes strongest.'},
-           {'kind':'slide-up','frames':16,'reason':'Scale change from a black hole to the weak effect around Earth.'}]
+           {'kind':'wipe','frames':16,'reason':'Same ergosphere, new question: what can be done inside it (energy extraction).'},
+           {'kind':'slide-left','frames':14,'reason':'From energy extraction in theory to its astrophysical consequence: jets.'},
+           {'kind':'slide-up','frames':16,'reason':'Scale change from a supermassive black hole to the weak effect around Earth.'},
+           {'kind':'fade','frames':20,'reason':'Return to the black hole for the closing image.'}][:max(0,len(beats)-1)]
     props={'width':w,'height':h,'fps':30,'durationMs':t['durationMs'],'beats':beats,'phrases':phrases(t),'labels':LABELS[lang],'transitions':trans}
     pp=project/'remotion-props.json';pp.write_text(json.dumps(props,ensure_ascii=False,indent=2)+'\n');return pp,props
 def render(project,lang='vi',fmt='youtube',frames=None):

@@ -17,7 +17,7 @@ def apply(p):
   ang=(np.asarray(pan)+1)*math.pi/4;l=np.cos(ang);r=np.sin(ang)
   k=len(sig);music[at:at+k,0]+=sig*l;music[at:at+k,1]+=sig*r
  # 1) circulating drone: slow beating pair, pan sweeps a full circle every 9 s, depth rises into the ergosphere beat
- starts=[c['startMs']/1000 for c in cues]+[dur];swell=np.interp(t,[0,starts[1],starts[2],starts[3],dur],[.55,.65,1.0,.5,.35])
+ starts=[c['startMs']/1000 for c in cues]+[dur];N=len(cues);swell=np.interp(t,[0]+starts[1:N]+[dur],[.55,.65,1.0,.5,.35] if N==4 else [.55,.65,1.0,.9,.8,.5,.4,.3])
  drone=(np.sin(2*np.pi*D2*t)+.6*np.sin(2*np.pi*(D2*1.004)*t)+.35*np.sin(2*np.pi*A2*t+.8*np.sin(2*np.pi*.11*t)))*swell
  put(drone*.22,.85*np.sin(2*np.pi*t/9.0))
  events.append({'kind':'drone','pan':'circular 9s','hz':[D2,A2]})
@@ -32,6 +32,16 @@ def apply(p):
   tb=np.arange(k)/sr;sig=(np.sin(2*np.pi*hz*tb)+.35*np.sin(2*np.pi*hz*2.76*tb)+.12*np.sin(2*np.pi*hz*5.4*tb))*np.exp(-tb*1.15)*np.minimum(tb/.01,1)
   put(sig*amp,pan,int(at*sr));events.append({'kind':'bell','time':at,'hz':hz})
  plan={1:([D4,A4,F4s,E3*2,A4,D4],.11,'Orbit precession: slow bells turn like the node'),2:([D4,F4s,A4,D4*2,A4,F4s],.09,'Ergosphere: bells thin out under the swirl'),3:([A4,D4*2,F4s*2,A4*2],.10,'Measurement: clear high tones, resolve')}
+ if N==7:
+  plan={1:plan[1],2:plan[2],3:([F4s,A4,D4*2],.07,'Penrose: sparse bells under the rising shimmer, a bright bell at release'),4:([D4,A4,F4s,A4],.08,'Jets: slow bells over the pulse'),5:plan[3],6:([A4,D4*2],.08,'Closing: two bells settle')}
+  # Penrose: rising shimmer through the middle of the beat, release hit at 80%
+  a,b=starts[3],starts[4];k=int((b-a)*.8*sr);th=np.arange(k)/sr;g=np.sin(2*np.pi*(180*th+(520-180)/(2*(k/sr))*th**2))*np.minimum(th/.8,1)*np.minimum(((k/sr)-th)/.3,1)*.14
+  put(g,np.sin(2*np.pi*th/2.4),int(a*sr));events.append({'kind':'rising-shimmer','beat':3})
+  # Jets: a soft sub pulse every 2.4 s with a slow circulating hiss
+  a,b=starts[4],starts[5];j=0
+  while a+j*2.4<b-.8:
+   at=int((a+j*2.4)*sr);kk=int(1.6*sr);tt=np.arange(kk)/sr;pu=np.sin(2*np.pi*65*tt)*np.exp(-tt*2.6)*.36;put(pu,0,at);j+=1
+  events.append({'kind':'jet-pulse','beat':4,'every_s':2.4})
  for i,(notes,amp,why) in plan.items():
   a,b=starts[i],starts[i+1];sections.append({'beat':i,'start':a,'end':b,'intent':why})
   for j,hz in enumerate(notes):
@@ -41,7 +51,7 @@ def apply(p):
  lp=np.convolve(noise,np.ones(60)/60,mode='same');env=np.sin(np.pi*np.arange(k)/k)**1.5
  put(lp*env*1.1,np.sin(2*np.pi*np.arange(k)/sr/3.0),a);events.append({'kind':'swirl-noise','beat':2})
  # 5) resolution: open fifth under the last beat
- a=int(starts[3]*sr);k=min(int(7*sr),n-a);tr=np.arange(k)/sr;res=(np.sin(2*np.pi*D3*tr)+.8*np.sin(2*np.pi*A3*tr))*np.minimum(tr/1.2,1)*np.minimum((k/sr-tr)/2.5,1)*.1
+ a=int(starts[N-1]*sr);k=min(int(7*sr),n-a);tr=np.arange(k)/sr;res=(np.sin(2*np.pi*D3*tr)+.8*np.sin(2*np.pi*A3*tr))*np.minimum(tr/1.2,1)*np.minimum((k/sr-tr)/2.5,1)*.1
  put(res,0,a)
  vrms=np.sqrt(np.mean(voice**2));music*=vrms*.30/max(np.sqrt(np.mean(music**2)),1e-9)
  mix(p,music,sr,{'style':STYLE,'composition':'Circulating-pan low drone, hook shimmer, sparse inharmonic bells, ergosphere swirl, open-fifth resolution; no piano, no drums, no samples','sections':sections,'events':events,'generator_sha256':digest(Path(__file__)),'provenance':'Original additive synthesis written for this episode; no external samples, song or paid service.'})

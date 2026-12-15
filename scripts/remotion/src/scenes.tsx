@@ -113,7 +113,7 @@ export const Ergo: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
 /** Beat 3: Gravity Probe B: gyroscope axis against a fixed guide star, then measured vs predicted drift with error bar. */
 export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const chartAt = fps * 4.4;
+  const chartAt = Math.max(fps * 4.4, durF * 0.42);
   const earthSlide = prog(f, chartAt - 10, chartAt + 18);
   const ex = lerp(cx, portrait ? cx : cx - 330 * s, earthSlide), ey = lerp(cy, portrait ? cy - 150 * s : cy, earthSlide), es = lerp(1, 0.62, earthSlide);
   const orb = (f / fps) * 1.1;
@@ -138,6 +138,8 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       </g>
       <Label x={cx} y={portrait ? h * 0.12 : h * 0.12} size={(portrait ? 36 : 52) * s} opacity={prog(f, 4, 18)}>{L.probeTitle}</Label>
       <Label x={portrait ? w - 40 * s : cx + 480 * s} y={cy - 245 * s + (portrait ? 0 : 75 * s)} anchor={portrait ? 'end' : 'middle'} size={26 * s} color={C.dim} opacity={(1 - earthSlide) * prog(f, 20, 36)}>{L.probeStar}</Label>
+      <Label x={cx} y={portrait ? h * 0.17 : h * 0.185} size={30 * s} color={C.cyan} opacity={(1 - earthSlide) * prog(f, 10, 28)}>{L.gpbSpec}</Label>
+      <Label x={cx} y={by0 + 105 * s} size={30 * s} color={C.cyan} opacity={prog(f, chartAt + (durF - chartAt) * 0.55, chartAt + (durF - chartAt) * 0.55 + 20) * earthSlide}>{L.lageos}</Label>
       <Label x={ex + 270 * s * es} y={ey + 8 * s} size={28 * s} color={C.amber} anchor="start" opacity={(1 - earthSlide) * prog(f, 26, 44)}>{L.probeGyro}</Label>
       <g opacity={earthSlide}>
         <line x1={bx - 120 * s} y1={by0} x2={bx + 520 * s} y2={by0} stroke="#68789c" strokeWidth={3}/>
@@ -154,6 +156,100 @@ export const Probe: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
         <Label x={bx + 260 * s} y={by0 - pr - 230 * s} size={28 * s} color={C.dim}>{L.probeUnit}</Label>
         <Label x={bx + 330 * s} y={by0 + 44 * s} size={32 * s} opacity={prog(f, chartAt + 80, chartAt + 100)}>{L.probeErr}</Label>
       </g>
+    </svg>
+  );
+};
+
+/** Beat 3: Penrose process: a body enters the ergosphere, splits; one piece falls in with negative energy, the other leaves with more. */
+export const Penrose: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
+  const {s, cx, cy, portrait} = layout(w, h);
+  const R = 215 * s, r0 = 58 * s;
+  const tS = durF * 0.36, tE = durF * 0.8;
+  const A = [cx - (portrait ? 480 : 640) * s, cy - 300 * s] as const, S = [cx - 70 * s, cy - 150 * s] as const;
+  const Out = [cx + (portrait ? 480 : 640) * s, cy - 330 * s] as const;
+  const a1 = prog(f, 8, tS, (x) => x), a2 = prog(f, tS, tE, (x) => x * x * 0.4 + x * 0.6);
+  const bx = lerp(A[0], S[0], a1), by = lerp(A[1], S[1], a1);
+  const split = f >= tS;
+  // falling piece spirals into the horizon; escaping piece accelerates away
+  const ang = Math.atan2(S[1] - cy, S[0] - cx) + a2 * 2.4, rr = lerp(Math.hypot(S[0] - cx, S[1] - cy), r0 * 1.08, a2);
+  const [fx, fy] = P(cx, cy, rr, ang);
+  const ex = lerp(S[0], Out[0], a2), ey = lerp(S[1], Out[1], a2);
+  const swirl = [0.55, 0.75, 0.95].map((k) => k * 180 * s);
+  const line = (k: number, label: string, at: number, y: number, color?: string) => <Label key={k} x={cx} y={y} size={30 * s} color={color} opacity={prog(f, at, at + 14)}>{label}</Label>;
+  return (
+    <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
+      <circle cx={cx} cy={cy} r={R} fill={C.violet} opacity={0.2 + 0.04 * Math.sin(f / 8)} stroke={C.violet} strokeWidth={3}/>
+      {swirl.map((r, i) => <circle key={i} cx={cx} cy={cy} r={r} fill="none" stroke={C.violet} strokeWidth={4} strokeDasharray={`${60 * s} ${90 * s}`} strokeDashoffset={-f * (3.4 - i * 0.7)} opacity={0.7 - i * 0.12}/>)}
+      <BlackHole cx={cx} cy={cy} r={r0}/>
+      <line x1={A[0]} y1={A[1]} x2={bx} y2={by} stroke={C.cyan} strokeWidth={3} strokeDasharray="3 9" opacity={0.6}/>
+      {!split && <circle cx={bx} cy={by} r={24 * s} fill={C.cyan}/>}
+      {split && <g>
+        <line x1={S[0]} y1={S[1]} x2={fx} y2={fy} stroke={C.violet} strokeWidth={3} strokeDasharray="3 8" opacity={0.7}/>
+        <circle cx={fx} cy={fy} r={15 * s} fill={C.violet}/>
+        <line x1={S[0]} y1={S[1]} x2={ex} y2={ey} stroke={C.amber} strokeWidth={5} opacity={0.75}/>
+        <circle cx={ex} cy={ey} r={lerp(15, 28, a2) * s} fill={C.amber}/>
+        <circle cx={ex} cy={ey} r={lerp(30, 58, a2) * s} fill={C.amber} opacity={0.18}/>
+      </g>}
+      <Label x={cx} y={portrait ? h * 0.15 : h * 0.12} size={(portrait ? 40 : 54) * s} opacity={prog(f, 4, 18)}>{L.penTitle}</Label>
+      {line(1, L.penIn, 20, cy + 300 * s)}
+      {line(2, L.penFall, tS + 10, cy + 345 * s, C.violet)}
+      {line(3, L.penOut, tS + 40, cy + 390 * s, C.amber)}
+      {line(4, L.penCap, Math.max(tE, tS + 80), cy + 435 * s, C.cyan)}
+    </svg>
+  );
+};
+
+/** Beat 4: Blandford-Znajek jets + a tilted disk precessing (Lense-Thirring); the M87 jet position angle wobbles with a ~11 yr period. */
+export const Jet: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
+  const {s, cx, cy, portrait} = layout(w, h);
+  const phase = (f / fps) * 0.85;
+  const tilt = 24 * Math.sin(phase);
+  const jetL = 330 * s;
+  const dots = Array.from({length: 7}, (_, i) => { const a = f / 22 + (i * Math.PI * 2) / 7; return [cx + 300 * s * Math.cos(a), cy + 64 * s * Math.sin(a)] as const; });
+  const pulses = [0, 1, 2].map((k) => ((f / 45 + k / 3) % 1));
+  const wx = cx - 330 * s, ww = 660 * s, wy = cy + 380 * s, amp = 42 * s;
+  const curve = Array.from({length: 61}, (_, i) => `${i ? 'L' : 'M'}${wx + (ww * i) / 60} ${wy - amp * Math.sin((i / 60) * Math.PI * 2)}`).join(' ');
+  const dpos = ((phase / (Math.PI * 2)) % 1);
+  return (
+    <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
+      <defs><linearGradient id="jetg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={C.cyan} stopOpacity="0"/><stop offset="1" stopColor={C.cyan} stopOpacity="0.85"/></linearGradient><linearGradient id="jetg2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stopColor={C.cyan} stopOpacity="0"/><stop offset="1" stopColor={C.cyan} stopOpacity="0.85"/></linearGradient></defs>
+      <g transform={`rotate(${tilt} ${cx} ${cy})`}>
+        <polygon points={`${cx - 16 * s},${cy} ${cx + 16 * s},${cy} ${cx + 60 * s},${cy - jetL} ${cx - 60 * s},${cy - jetL}`} fill="url(#jetg)" opacity={0.55}/>
+        <polygon points={`${cx - 16 * s},${cy} ${cx + 16 * s},${cy} ${cx + 60 * s},${cy + jetL} ${cx - 60 * s},${cy + jetL}`} fill="url(#jetg2)" opacity={0.55}/>
+        {pulses.map((k, i) => <g key={i}><circle cx={cx} cy={cy - 80 * s - k * jetL * 0.9} r={9 * s} fill={C.ink} opacity={1 - k}/><circle cx={cx} cy={cy + 80 * s + k * jetL * 0.9} r={9 * s} fill={C.ink} opacity={1 - k}/></g>)}
+        {[-1, 1].map((m) => <path key={m} d={`M${cx + m * 40 * s} ${cy - 20 * s} C${cx + m * 170 * s} ${cy - 90 * s} ${cx + m * 170 * s} ${cy + 90 * s} ${cx + m * 40 * s} ${cy + 20 * s}`} fill="none" stroke={C.violet} strokeWidth={3} strokeDasharray="6 8" strokeDashoffset={-f * 1.2} opacity={0.8}/>)}
+        <ellipse cx={cx} cy={cy} rx={300 * s} ry={64 * s} fill="none" stroke={C.amber} strokeWidth={7} opacity={0.75}/>
+        {dots.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={7 * s} fill={C.amber}/>)}
+      </g>
+      <BlackHole cx={cx} cy={cy} r={50 * s}/>
+      <Label x={cx} y={portrait ? h * 0.15 : h * 0.1} size={(portrait ? 38 : 52) * s} opacity={prog(f, 4, 18)}>{L.jetTitle}</Label>
+      <Label x={cx} y={portrait ? h * 0.19 : h * 0.145} size={28 * s} color={C.violet} opacity={prog(f, 14, 30)}>{L.jetBZ}</Label>
+      <g opacity={prog(f, durF * 0.4, durF * 0.4 + 24)}>
+        <path d={curve} fill="none" stroke={C.dim} strokeWidth={3}/>
+        <circle cx={wx + ww * dpos} cy={wy - amp * Math.sin(dpos * Math.PI * 2)} r={11 * s} fill={C.amber}/>
+        <Label x={cx} y={wy + 78 * s} size={28 * s} color={C.amber}>{L.jetM87}</Label>
+      </g>
+    </svg>
+  );
+};
+
+/** Beat 6: closing image: dragged rings turning round the hole. */
+export const Outro: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
+  const {s, cx, cy, portrait} = layout(w, h);
+  const rings = [150, 220, 290, 360, 430].map((r) => r * s);
+  const zoom = lerp(1, 1.12, prog(f, 0, durF, (x) => x));
+  return (
+    <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
+      <g transform={`translate(${cx} ${cy}) scale(${zoom}) translate(${-cx} ${-cy})`}>
+        {rings.map((r, i) => (
+          <g key={i} opacity={(0.95 - i * 0.14) * prog(f, i * 4, i * 4 + 16)} transform={`rotate(${f * (3.4 - i * 0.6)} ${cx} ${cy})`}>
+            <circle cx={cx} cy={cy} r={r} fill="none" stroke={C.violet} strokeWidth={4}/>
+            {[0, 1.57, 3.14, 4.71].map((a) => { const [x1, y1] = P(cx, cy, r, a), [x2, y2] = P(cx, cy, r - 26 * s, a); return <line key={a} x1={x1} y1={y1} x2={x2} y2={y2} stroke={C.cyan} strokeWidth={5}/>; })}
+          </g>
+        ))}
+        <BlackHole cx={cx} cy={cy} r={58 * s}/>
+      </g>
+      <Label x={cx} y={portrait ? h * 0.16 : h * 0.1} size={(portrait ? 44 : 60) * s} opacity={prog(f, 6, 22)}>{L.outroTitle}</Label>
     </svg>
   );
 };
