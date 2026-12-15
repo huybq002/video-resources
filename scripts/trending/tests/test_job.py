@@ -133,8 +133,8 @@ class SceneGenTest(unittest.TestCase):
         bad = copy.deepcopy(s); bad['beats'][0]['items'][0]['life'] = 'all'
         self.assertTrue(any('whole video' in p for p in qa.spec_problems(bad)))
         t = json.loads((ROOT / 'specs/trending/2026-12-12/taichinh.json').read_text(encoding='utf-8'))['scenegen']
-        bad = copy.deepcopy(t); bad['beats'][0]['items'].append({'id': 'f', 'kind': 'figure', 'x': 300, 'y': 900})
-        self.assertTrue(any('no stick figures' in p for p in qa.spec_problems(bad)))
+        bad = copy.deepcopy(t); bad['beats'][0]['items'].append({'id': 'f', 'kind': 'figure', 'x': 300, 'y': 900, 'life': 'all'})
+        self.assertTrue(any('whole video' in p for p in qa.spec_problems(bad)))
         n = json.loads((ROOT / 'specs/trending/2026-12-12/nolledge.json').read_text(encoding='utf-8'))['scenegen']
         self.assertEqual(qa.spec_problems(n), [])
         bad = copy.deepcopy(n)

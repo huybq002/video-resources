@@ -56,13 +56,11 @@ def spec_problems(spec):
         bad.append('need at least 8 beats (one per spoken phrase of 2-4 s; the references change the picture every 1-3 s)')
     pal = spec.get('palette', 'cream')
     figs = [(i, it) for i, b in enumerate(beats) for it in b.get('items', []) if it.get('kind') == 'figure']
-    if pal == 'taichinh' and figs:
-        bad.append('taichinh has no stick figures (news cards and illustrated objects only)')
-    if pal == 'bee':
+    if pal in ('bee', 'taichinh'):
         if any(it.get('life') == 'all' for _, it in figs):
-            bad.append('bee: no figure that stays on screen the whole video; use a figure in a few beats only (hook, one reaction, the end)')
+            bad.append(f'{pal}: no figure that stays on screen the whole video; use a figure in a few beats only (hook, one reaction, the end)')
         if len({i for i, _ in figs}) > .4 * len(beats):
-            bad.append('bee: a figure in more than 40% of the beats; the picture is the diagram, the figure only reacts')
+            bad.append(f'{pal}: a figure in more than 40% of the beats; the picture is the diagram, the figure only reacts')
     if pal in ('dio', 'nol'):
         for i, it in figs:
             if it.get('life') != 'all':
