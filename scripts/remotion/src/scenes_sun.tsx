@@ -70,19 +70,19 @@ export const Barrier: React.FC<SceneProps> = ({f, w, h, fps, L}) => {
 /** 2: short history. */
 export const History: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const items = [{y: L.h1y, t: L.h1, at: 0.08}, {y: L.h2y, t: L.h2, at: 0.36}, {y: L.h3y, t: L.h3, at: 0.66}];
-  const pos = (i: number) => portrait ? [cx, cy - 330 * s + i * 340 * s] as const : [cx + (i - 1) * 640 * s, cy] as const;
+  const items = [{y: L.h1y, t: L.h1, at: 0.03}, {y: L.h2y, t: L.h2, at: 0.2}, {y: L.h3y, t: L.h3, at: 0.42}];
+  const pos = (i: number) => portrait ? [w * 0.13, cy - 380 * s + i * 400 * s] as const : [cx + (i - 1) * 640 * s, cy] as const;
   const dotT = ((f / fps) * 0.18) % 1;
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
       <Label x={cx} y={portrait ? h * 0.1 : h * 0.12} size={(portrait ? 44 : 54) * s} opacity={prog(f, 4, 18)}>{L.histTitle}</Label>
-      {portrait ? <line x1={cx} y1={pos(0)[1]} x2={cx} y2={pos(2)[1]} stroke="#68789c" strokeWidth={4}/> : <line x1={pos(0)[0] - 220 * s} y1={cy} x2={pos(2)[0] + 220 * s} y2={cy} stroke="#68789c" strokeWidth={4}/>}
-      {(() => { const a = pos(0), b = pos(2); const x = portrait ? cx : lerp(a[0] - 220 * s, b[0] + 220 * s, dotT), y = portrait ? lerp(a[1], b[1], dotT) : cy; return <circle cx={x} cy={y} r={11 * s} fill={C.cyan} opacity={0.9}/>; })()}
+      {portrait ? <line x1={pos(0)[0]} y1={pos(0)[1]} x2={pos(0)[0]} y2={pos(2)[1]} stroke="#68789c" strokeWidth={4}/> : <line x1={pos(0)[0] - 220 * s} y1={cy} x2={pos(2)[0] + 220 * s} y2={cy} stroke="#68789c" strokeWidth={4}/>}
+      {(() => { const a = pos(0), b = pos(2); const x = portrait ? pos(0)[0] : lerp(a[0] - 220 * s, b[0] + 220 * s, dotT), y = portrait ? lerp(a[1], b[1], dotT) : cy; return <circle cx={x} cy={y} r={11 * s} fill={C.cyan} opacity={0.9}/>; })()}
       {items.map((it, i) => { const [x, y] = pos(i), o = prog(f, durF * it.at, durF * it.at + 18), up = (1 - o) * 30 * s; return (
         <g key={i} opacity={o} transform={`translate(0 ${up})`}>
           <circle cx={x} cy={y} r={24 * s} fill={i === 2 ? C.amber : C.violet}/>
-          <Label x={x} y={y - 60 * s} size={60 * s} color={i === 2 ? C.amber : C.violet}>{it.y}</Label>
-          {it.t.split('|').map((ln, j) => <Label key={j} x={x} y={y + (portrait ? 80 : 90) * s + j * 40 * s} size={(portrait ? 27 : 26) * s} weight={500}>{ln}</Label>)}
+          <Label x={portrait ? x + 60 * s : x} y={portrait ? y - 10 * s : y - 60 * s} anchor={portrait ? 'start' : 'middle'} size={60 * s} color={i === 2 ? C.amber : C.violet}>{it.y}</Label>
+          {it.t.split('|').map((ln, j) => <Label key={j} x={portrait ? x + 60 * s : x} y={y + (portrait ? 50 : 90) * s + j * 40 * s} anchor={portrait ? 'start' : 'middle'} size={(portrait ? 27 : 26) * s} weight={500}>{ln}</Label>)}
         </g>); })}
     </svg>
   );
