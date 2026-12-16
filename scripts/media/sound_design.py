@@ -107,7 +107,7 @@ def render_score(dur,beats_s,intensity,bpm=84,chords=None,key_major_end=True,see
             at=a+j*step;ii=int(at*SR)
             if ii>=n:break
             inten=float(I[ii]);
-            if inten<.3:continue
+            if inten<.12:continue
             f=notes[pat[j%8]]*(2 if j%16>=8 and inten>.6 else 1);d=min(int(1.2*SR),n-ii);u=np.arange(d)/SR
             y=(np.sin(2*math.pi*f*u)+.9*np.sin(2*math.pi*2*f*u)*np.exp(-u*4)+.6*np.sin(2*math.pi*3*f*u)*np.exp(-u*6)+.4*np.sin(2*math.pi*5*f*u)*np.exp(-u*9))*np.exp(-u*4.5)*np.minimum(u/.003,1)
             arp[ii:ii+d]+=pan(y,math.sin(j*1.3)*.6)*(.13+.17*inten)
