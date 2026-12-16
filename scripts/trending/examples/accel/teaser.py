@@ -10,10 +10,10 @@ VI=[
 'Theo các ước tính hiện nay, thứ đó chiếm khoảng sáu mươi tám phần trăm vũ trụ. Và đến nay, chưa ai biết nó thực sự là gì.',
 'Chỉ một vụ nổ sao xa xôi đã tiết lộ điều đó. Xem video đầy đủ để biết bằng cách nào.']
 EN=[
-'The universe should be slowing down. Gravity pulls everything together, right? But in 1998, astronomers found the exact opposite.',
-'They measured exploding stars, very far away, the kind with almost identical brightness. And those stars were fainter than expected. Two independent teams saw it.',
-'Fainter means farther. About ten to fifteen percent farther than a universe without dark energy. Something is pushing the universe apart faster and faster.',
-'By current estimates, that something makes up about sixty-eight percent of the universe. And to this day, nobody knows what it really is.',
+'The universe should be slowing down. Gravity pulls everything together. But in 1998, astronomers found the opposite.',
+'They measured exploding stars, very far away. And those stars were fainter than expected. Two teams saw it.',
+'Fainter means farther. About ten to fifteen percent farther than a universe without dark energy.',
+'By current estimates, that something makes up about sixty-eight percent of the universe. And nobody knows what it is.',
 'One distant exploding star gave it away. Watch the full video to see how.']
 def summary(lang):
  d=A.summary(lang);T=VI if lang=='vi' else EN
