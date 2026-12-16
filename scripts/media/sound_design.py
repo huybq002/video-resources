@@ -13,7 +13,7 @@ from pathlib import Path
 import numpy as np,soundfile as sf
 from scipy import signal
 SR=48000
-NOTE={'C':0,'C#':1,'D':2,'D#':3,'E':4,'F':5,'F#':6,'G':7,'G#':8,'A':9,'A#':10,'B':11}
+NOTE={'Db':1,'Eb':3,'Gb':6,'Ab':8,'Bb':10,'C':0,'C#':1,'D':2,'D#':3,'E':4,'F':5,'F#':6,'G':7,'G#':8,'A':9,'A#':10,'B':11}
 def hz(name):  # 'A3' -> 220.0
     n=name[:-1];o=int(name[-1]);return 440.0*2**((NOTE[n]+12*(o+1)-69)/12)
 def _rng(seed):return np.random.default_rng(seed)
