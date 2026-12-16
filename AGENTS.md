@@ -800,3 +800,28 @@ explainer) and short 9:16 VI + EN (30-40 s teaser). Short requirements:
 - Disclose AI narration as in the long video; same honesty rules, original music, text-only captions.
 - Narration 30-40 s measured on the encoded file; verify with ffprobe, ASR repeat check and viewed frames.
 Earlier full-length portrait renders (100-145 s) are legacy editions and do not satisfy this rule.
+
+### Real imagery first + YouTube-performance research rule (owner 2026-12-16)
+
+Visuals:
+- Default to REAL imagery: NASA/ESA/ESO/Hubble/JWST images, NASA SVS visualizations and footage, Wikimedia Commons
+  (allowed hosts include nasa.gov, svs.gsfc.nasa.gov, science.nasa.gov, www.eso.org, commons.wikimedia.org,
+  upload.wikimedia.org, polyhaven.com). Check each file's licence/credit, record it in the source ledger and show
+  the credit on screen or in the description. Never present artist impressions or simulations as photographs: label them.
+- Draw (Remotion diagrams) ONLY when (a) research finds no suitable real image/footage, or (b) the motion of the
+  drawing is itself needed to explain a principle (e.g. how a curve bends, how a process unfolds). Say which case
+  applies per scene in the shot list. Schematics stay labelled "schematic, not real data".
+- Real images get motion too: slow push/pan (Ken Burns), parallax of layers, crops that guide attention, with text
+  captions at the bottom. Mix real footage/photos and a minimal diagram overlay rather than full-screen drawings.
+- Check the encoded frames: real images sharp at 1080p, no stretched/blurred upscales, no unreadable crops in 9:16.
+
+YouTube-performance research (before scripting each idea):
+- Study what works for the topic: top videos and Shorts on the same query (titles, first 3 s hooks, length, thumbnail
+  patterns, comment questions), via web search and, only with the owner's yes because it costs credits, vidIQ
+  (keyword research, outliers, trending). Record findings and sources in the ledger; never claim demand evidence
+  that was not retrieved.
+- Apply it: curiosity-gap title with the concrete keyword in the first 40 characters, one clear promise, a thumbnail
+  with <=4 words and one focal real image, hook in 3 s, a re-hook or pattern change every 15-20 s in long videos,
+  open loops paid off at the end, end-screen/pinned-comment link between Short and long video, chapters,
+  searchable description first two lines, 3-5 tags + 1-3 hashtags.
+- Report per video which of these were applied, and state that retention/CTR results are unknown until published.
