@@ -14,14 +14,14 @@ const bit = (i: number, f: number) => (rnd(i, 3) + Math.floor(f / 24) * 0.0 > 0.
 /** 0: hook: two distant particles, correlated, with no signal between them. */
 export const BHook: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const dx = (portrait ? 330 : 560) * s, ax = cx - dx, bx = cx + dx, y = cy;
+  const dx = (portrait ? 330 : 700) * s, ax = cx - dx, bx = cx + dx, y = cy;
   const o = prog(f, 6, 24), pulse = ((f / fps) % 2.4) / 2.4, px = lerp(ax, cx, Math.min(1, pulse * 2.2));
   const crossO = prog(f, fps * 1.8, fps * 2.4);
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
-      <Label x={cx} y={portrait ? h * 0.14 : h * 0.14} size={(portrait ? 56 : 72) * s} opacity={prog(f, 3, 14)}>{L.hookTitle}</Label>
+      <Label x={cx} y={portrait ? h * 0.14 : h * 0.14} size={(portrait ? 44 : 72) * s} opacity={prog(f, 3, 14)}>{L.hookTitle}</Label>
       <Link x1={ax} x2={bx} y={y} f={f} s={s} o={o}/>
-      <Particle x={ax} y={y} r={34 * s} c={C.cyan} f={f}/><Particle x={bx} y={y} r={34 * s} c={C.amber} f={f} k={2}/>
+      <Particle x={ax} y={y} r={46 * s} c={C.cyan} f={f}/><Particle x={bx} y={y} r={46 * s} c={C.amber} f={f} k={2}/>
       <circle cx={px} cy={y} r={9 * s} fill={C.ink} opacity={pulse < 0.45 ? crossO : 0}/>
       <text x={cx} y={y + 14 * s} fontSize={52 * s} textAnchor="middle" fill="#d96a6a" fontWeight={800} opacity={crossO * (pulse >= 0.45 ? 1 : 0.0)}>✕</text>
       <Label x={cx} y={y - 80 * s} size={30 * s} color={C.dim} opacity={prog(f, 20, 40)}>{L.hookDist}</Label>
@@ -108,10 +108,10 @@ export const Chsh: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <rect x={X(2)} y={y - 40 * s} width={(X(qb) - X(2)) * prog(f, fps * 2.2, fps * 3.4)} height={80 * s} fill={C.amber} opacity={0.35}/>
       <line x1={X(0)} y1={y} x2={X(3)} y2={y} stroke="#68789c" strokeWidth={4 * s}/>
       {[0, 1, 2, 3].map((v) => <g key={v}><line x1={X(v)} y1={y} x2={X(v)} y2={y + 18 * s} stroke="#68789c" strokeWidth={4 * s}/><Label x={X(v)} y={y + 56 * s} size={26 * s} color={C.dim} weight={500}>{String(v)}</Label></g>)}
-      <line x1={X(2)} y1={y - 120 * s} x2={X(2)} y2={y + 40 * s} stroke={C.cyan} strokeWidth={6 * s} opacity={u}/>
+      <line x1={X(2)} y1={y - 60 * s} x2={X(2)} y2={y + 40 * s} stroke={C.cyan} strokeWidth={6 * s} opacity={u}/>
       <Label x={X(2)} y={y - 140 * s} size={(portrait ? 40 : 46) * s} color={C.cyan} opacity={u}>{`S ≤ 2`}</Label>
       <Label x={X(2)} y={y - 100 * s} size={24 * s} color={C.cyan} weight={500} opacity={u}>{L.chLocal}</Label>
-      <line x1={X(qb)} y1={y - 120 * s} x2={X(qb)} y2={y + 40 * s} stroke={C.amber} strokeWidth={6 * s} opacity={prog(f, fps * 3, fps * 3.6)}/>
+      <line x1={X(qb)} y1={y - 60 * s} x2={X(qb)} y2={y + 40 * s} stroke={C.amber} strokeWidth={6 * s} opacity={prog(f, fps * 3, fps * 3.6)}/>
       <Label x={X(qb)} y={y + 130 * s} size={(portrait ? 36 : 44) * s} color={C.amber} opacity={prog(f, fps * 3, fps * 3.6)}>{`2√2 ≈ ${dec(L, qb, 2)}`}</Label>
       <Label x={X(qb)} y={y + 170 * s} size={24 * s} color={C.amber} weight={500} opacity={prog(f, fps * 3, fps * 3.6)}>{L.chQuantum}</Label>
       <circle cx={X(Math.min(sweep, 3))} cy={y} r={14 * s} fill={C.ink} opacity={prog(f, durF * 0.55, durF * 0.6)}/>
@@ -172,7 +172,7 @@ export const BOutro: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
       <Link x1={cx - dx} x2={cx + dx} y={cy - 60 * s} f={f} s={s}/>
       <Particle x={cx - dx} y={cy - 60 * s} r={30 * s} c={C.cyan} f={f}/><Particle x={cx + dx} y={cy - 60 * s} r={30 * s} c={C.amber} f={f} k={2}/>
-      <Label x={cx} y={portrait ? h * 0.22 : h * 0.24} size={(portrait ? 54 : 70) * s} opacity={prog(f, 6, 22)}>{L.ouTitle}</Label>
+      <Label x={cx} y={portrait ? h * 0.22 : h * 0.24} size={(portrait ? 36 : 70) * s} opacity={prog(f, 6, 22)}>{L.ouTitle}</Label>
       <Label x={cx} y={cy + 110 * s} size={34 * s} color="#d96a6a" opacity={prog(f, fps * 1.4, fps * 2.0)}>{L.ouNo}</Label>
       <Label x={cx} y={cy + 170 * s} size={30 * s} color={C.cyan} opacity={prog(f, fps * 3, fps * 3.8)}>{L.ouApp}</Label>
     </svg>
