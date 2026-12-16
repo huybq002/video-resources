@@ -1,4 +1,4 @@
-import copy, json, sys, unittest
+import copy, json, pathlib, sys, unittest
 from pathlib import Path
 J = Path(__file__).resolve().parents[1] / 'job'
 sys.path.insert(0, str(J))
@@ -189,3 +189,19 @@ class SceneGenTest(unittest.TestCase):
         bad = copy.deepcopy(s['scenegen']); bad['beats'][0]['say'] = 'word ' * 40
         self.assertTrue(qa.spec_problems(bad))
         spans, dur = G.nominal(s['scenegen']); self.assertEqual(len(spans), len(s['scenegen']['beats'])); self.assertTrue(20 <= dur <= 90)
+
+
+class ReviewTest(unittest.TestCase):
+    def test_publish_review_flags_missing_package_and_disclaimer(self):
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scenegen'))
+        import review
+        d = json.load(open(pathlib.Path(__file__).resolve().parents[3] / 'specs/trending/2026-12-23/taichinh.json'))
+        rows = {r[0]: r[1] for r in review.review(d)}
+        self.assertEqual(rows['S6'], 'PASS')
+        self.assertEqual(rows['S5'], 'PASS')
+        d['publish'] = {}
+        d['scenegen']['beats'][-1]['say'] = 'Cảm ơn bạn.'
+        for b in d['scenegen']['beats']:
+            b['say'] = b['say'].replace('lời khuyên tài chính', '').replace('không phải', '')
+        rows = {r[0]: r[1] for r in review.review(d)}
+        self.assertEqual((rows['S6'], rows['S5'], rows['S3']), ('FAIL', 'FAIL', 'FAIL'))

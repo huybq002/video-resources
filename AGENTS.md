@@ -775,3 +775,22 @@ remaining VI reading warnings (27 wide/54 portrait; EN zero), estimated caption 
 and no direct listening/continuous playback/artistic-approval claim. The shared raster
 guard rejects opaque all-near-black extracted images; six focused tests passed, not
 semantic approval. No schedule, posting or commit changes.
+
+### Publish criteria (owner request 2026-12-16) — a video is NOT sent to the owner until it passes this review
+Run `python3 scripts/trending/scenegen/review.py SPEC.json VIDEO.mp4` (automatic part) and tick the manual part by looking at the frames. Report the result to the owner (PASS/FAIL list) together with the video. Videos are built and sent ONE AT A TIME so the owner can review each.
+Automatic (a FAIL blocks sending):
+- S1 plan present (analysis/cast/props/scenes), every spoken noun is a drawn object, not a reskin of an earlier video.
+- S2 hook in the first beat (a number, a question or a contrast) — the first frame already carries it.
+- S3 disclaimer said or shown inside the LAST 3 beats. The footer note alone is not enough: the app UI (title/channel) covers the bottom ~15% of a Short.
+- S4 assumptions / "example" stated in the video. S5 end: VI = the fixed follow line; EN = a question or follow prompt.
+- S6 `publish` package in the spec: `title` (<= 70 chars), `description` (>= 200 chars, with the disclaimer and the assumptions), `hashtags` (>= 3).
+- S7 on-screen text size >= 30. S8 >= 8 beats. V1 1080x1920 30 fps. V2 length 20-58 s. V3 loudness -16..-12 LUFS.
+- Plus the motion gate (`gate.py`) and `qa.run` (no overlap / cut-off) — never lower thresholds.
+Manual (look at the frames, say what was checked):
+- M1 first frame shows the hook. M2 nothing overlaps or is cut off; key text inside the safe zone (5% sides, 6%-80% height).
+- M3 every counter ends on the exact narrated number (check the frame at the END of the beat, not mid-count).
+- M4 each spoken noun is visible; the picture explains the idea with the sound off.
+- M5 objects are big enough (main prop >= 20% of the stage width; no tiny prop in an empty room).
+- M6 numbers computed by a model script, rounding stated; no real brands/people/news; original scenario.
+- M7 voice/music: the agent cannot listen, so say so and ask the owner to listen.
+Lessons from the 2026-12-20..23 videos (fixed in the tool or the checklist): a `stack` needs `to` (= max blocks) or its blocks never exist; counters caught mid-count in a sheet are not errors, but check the end frame; jars/phones drawn too small look empty; a silent video still needs a hook text and a disclaimer in its last beats; the footer note sits at y=1850 (hidden by the app UI).

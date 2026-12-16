@@ -1,0 +1,29 @@
+{
+ "_note": "Ideas waiting to be built (owner 2026-12-16). Build one at a time with the director workflow, review with review.py, then send.",
+ "pending": [
+  {
+   "id": "nol-no-spend",
+   "type": "nolledge",
+   "lang": "en",
+   "title": "No-spend month: what four small habits save in 30 days",
+   "metaphor": "Month calendar with crossed-out days while the wallet fills",
+   "note": "Compute with a model script; pick 4 generic habits, example prices, not financial advice"
+  },
+  {
+   "id": "tc-emergency-fund",
+   "type": "taichinh",
+   "lang": "vi",
+   "title": "Quỹ dự phòng 3 tháng: lương 15 triệu cần để sẵn bao nhiêu",
+   "metaphor": "Chiếc phao cứu sinh có ba vòng, mỗi vòng một tháng chi phí",
+   "note": "Khác 50/30/20: tập trung vào khoản dự phòng; số liệu ví dụ"
+  },
+  {
+   "id": "bee-bnpl",
+   "type": "bee",
+   "lang": "vi",
+   "title": "Mua trước trả sau cho đồ 3 triệu: phí và rủi ro lỡ hạn",
+   "metaphor": "Bậc thang nợ chồng lên từng tháng",
+   "note": "Khác video trả góp điện thoại: có phí trễ hạn; phí là giả định"
+  }
+ ]
+}
