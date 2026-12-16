@@ -1154,6 +1154,7 @@
     ]
    }
   ],
-  "backdrop": "apartment"
+  "backdrop": "apartment",
+  "layout": "solo"
  }
 }

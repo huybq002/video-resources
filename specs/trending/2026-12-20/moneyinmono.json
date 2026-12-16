@@ -26,6 +26,8 @@
   ]
  },
  "scenegen": {
+  "layout": "lanes",
+  "backdrop": "bank",
   "palette": "dio",
   "lang": "en",
   "silent": true,
@@ -108,7 +110,7 @@
       0
      ],
      "goal": "Introduce both savers with 10,000 dollars each and the two rates",
-     "visual": "Two labelled halves, a drizzle cloud and a sun, two empty-half jars",
+     "visual": "Two stacked lanes, each with its saver, jar and weather prop",
      "motion": "labels drop in, jars fill to half, weather pops"
     },
     {
@@ -158,10 +160,50 @@
     "d": 5,
     "items": [
      {
+      "id": "fa",
+      "kind": "shapes",
+      "x": 540,
+      "y": 505,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -480,
+        "y": 0,
+        "w": 960,
+        "h": 14,
+        "r": 7,
+        "fill": "#8a5a2b",
+        "stroke": "#1c2b5a"
+       }
+      ],
+      "life": "all",
+      "t": 0.02
+     },
+     {
+      "id": "fb",
+      "kind": "shapes",
+      "x": 540,
+      "y": 965,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -480,
+        "y": 0,
+        "w": 960,
+        "h": 14,
+        "r": 7,
+        "fill": "#8a5a2b",
+        "stroke": "#1c2b5a"
+       }
+      ],
+      "life": "all",
+      "t": 0.03
+     },
+     {
       "id": "jl",
       "kind": "text",
       "x": 540,
-      "y": 990,
+      "y": 1030,
       "text": "JAR = INTEREST EARNED SO FAR",
       "size": 36,
       "color": "ink",
@@ -172,7 +214,7 @@
       "id": "h0",
       "kind": "text",
       "x": 540,
-      "y": 190,
+      "y": 175,
       "text": "SAME $10,000. WHICH BANK WINS?",
       "size": 42,
       "color": "ink",
@@ -182,7 +224,7 @@
       "id": "chip",
       "kind": "counter",
       "x": 540,
-      "y": 100,
+      "y": 75,
       "size": 60,
       "color": "ink",
       "fmt": "YEAR %d",
@@ -194,8 +236,8 @@
      {
       "id": "lab1",
       "kind": "box",
-      "x": 270,
-      "y": 295,
+      "x": 300,
+      "y": 275,
       "w": 340,
       "h": 96,
       "text": "BANK A  0.4%",
@@ -207,8 +249,8 @@
      {
       "id": "lab2",
       "kind": "box",
-      "x": 810,
-      "y": 295,
+      "x": 300,
+      "y": 640,
       "w": 340,
       "h": 96,
       "text": "BANK B  4%",
@@ -220,9 +262,9 @@
      {
       "id": "iv",
       "kind": "figure",
-      "x": 165,
-      "y": 900,
-      "s": 0.9,
+      "x": 225,
+      "y": 505,
+      "s": 0.8,
       "pose": "idle",
       "life": "all",
       "t": 0.3,
@@ -235,9 +277,9 @@
      {
       "id": "le",
       "kind": "figure",
-      "x": 640,
-      "y": 900,
-      "s": 0.9,
+      "x": 225,
+      "y": 965,
+      "s": 0.8,
       "pose": "idle",
       "life": "all",
       "t": 0.4,
@@ -250,9 +292,9 @@
      {
       "id": "cl",
       "kind": "shapes",
-      "x": 270,
-      "y": 600,
-      "s": 0.8,
+      "x": 900,
+      "y": 430,
+      "s": 0.7,
       "shapes": [
        {
         "t": "ellipse",
@@ -322,9 +364,9 @@
      {
       "id": "su",
       "kind": "shapes",
-      "x": 810,
-      "y": 600,
-      "s": 0.8,
+      "x": 900,
+      "y": 890,
+      "s": 0.7,
       "shapes": [
        {
         "t": "line",
@@ -420,8 +462,8 @@
      {
       "id": "c1",
       "kind": "counter",
-      "x": 270,
-      "y": 420,
+      "x": 760,
+      "y": 275,
       "size": 44,
       "color": "blue",
       "fmt": "SAVED $%d",
@@ -433,8 +475,8 @@
      {
       "id": "c2",
       "kind": "counter",
-      "x": 810,
-      "y": 420,
+      "x": 760,
+      "y": 640,
       "size": 44,
       "color": "green",
       "fmt": "SAVED $%d",
@@ -446,9 +488,9 @@
      {
       "id": "j1",
       "kind": "bucket",
-      "x": 400,
-      "y": 900,
-      "s": 1.15,
+      "x": 620,
+      "y": 505,
+      "s": 0.85,
       "color": "acc",
       "life": "all",
       "t": 0.65
@@ -456,9 +498,9 @@
      {
       "id": "j2",
       "kind": "bucket",
-      "x": 880,
-      "y": 900,
-      "s": 1.15,
+      "x": 620,
+      "y": 965,
+      "s": 0.85,
       "color": "acc",
       "life": "all",
       "t": 0.7
@@ -497,8 +539,8 @@
      {
       "id": "li1",
       "kind": "text",
-      "x": 400,
-      "y": 690,
+      "x": 430,
+      "y": 420,
       "text": "+$40",
       "size": 40,
       "color": "blue",
@@ -507,8 +549,8 @@
        {
         "t": 0.35,
         "do": "move",
-        "x": 400,
-        "y": 650,
+        "x": 430,
+        "y": 380,
         "d": 0.7
        },
        {
@@ -521,8 +563,8 @@
      {
       "id": "ri1",
       "kind": "text",
-      "x": 880,
-      "y": 690,
+      "x": 430,
+      "y": 880,
       "text": "+$400",
       "size": 40,
       "color": "green",
@@ -531,8 +573,8 @@
        {
         "t": 0.4,
         "do": "move",
-        "x": 880,
-        "y": 650,
+        "x": 430,
+        "y": 840,
         "d": 0.7
        },
        {
@@ -625,8 +667,8 @@
      {
       "id": "li2",
       "kind": "text",
-      "x": 400,
-      "y": 690,
+      "x": 430,
+      "y": 420,
       "text": "+$40",
       "size": 40,
       "color": "blue",
@@ -635,8 +677,8 @@
        {
         "t": 0.35,
         "do": "move",
-        "x": 400,
-        "y": 650,
+        "x": 430,
+        "y": 380,
         "d": 0.7
        },
        {
@@ -649,8 +691,8 @@
      {
       "id": "ri2",
       "kind": "text",
-      "x": 880,
-      "y": 690,
+      "x": 430,
+      "y": 880,
       "text": "+$416",
       "size": 40,
       "color": "green",
@@ -659,8 +701,8 @@
        {
         "t": 0.4,
         "do": "move",
-        "x": 880,
-        "y": 650,
+        "x": 430,
+        "y": 840,
         "d": 0.7
        },
        {
@@ -743,14 +785,14 @@
       "target": "iv",
       "t": 0.15,
       "do": "move",
-      "x": 178,
+      "x": 240,
       "d": 0.6
      },
      {
       "target": "le",
       "t": 0.15,
       "do": "move",
-      "x": 688,
+      "x": 240,
       "d": 0.6
      }
     ]
@@ -761,8 +803,8 @@
      {
       "id": "li3",
       "kind": "text",
-      "x": 400,
-      "y": 690,
+      "x": 430,
+      "y": 420,
       "text": "+$40",
       "size": 40,
       "color": "blue",
@@ -771,8 +813,8 @@
        {
         "t": 0.35,
         "do": "move",
-        "x": 400,
-        "y": 650,
+        "x": 430,
+        "y": 380,
         "d": 0.7
        },
        {
@@ -785,8 +827,8 @@
      {
       "id": "ri3",
       "kind": "text",
-      "x": 880,
-      "y": 690,
+      "x": 430,
+      "y": 880,
       "text": "+$433",
       "size": 40,
       "color": "green",
@@ -795,8 +837,8 @@
        {
         "t": 0.4,
         "do": "move",
-        "x": 880,
-        "y": 650,
+        "x": 430,
+        "y": 840,
         "d": 0.7
        },
        {
@@ -879,14 +921,14 @@
       "target": "iv",
       "t": 0.15,
       "do": "move",
-      "x": 165,
+      "x": 225,
       "d": 0.6
      },
      {
       "target": "le",
       "t": 0.15,
       "do": "move",
-      "x": 670,
+      "x": 225,
       "d": 0.6
      }
     ]
@@ -897,8 +939,8 @@
      {
       "id": "li4",
       "kind": "text",
-      "x": 400,
-      "y": 690,
+      "x": 430,
+      "y": 420,
       "text": "+$41",
       "size": 40,
       "color": "blue",
@@ -907,8 +949,8 @@
        {
         "t": 0.35,
         "do": "move",
-        "x": 400,
-        "y": 650,
+        "x": 430,
+        "y": 380,
         "d": 0.7
        },
        {
@@ -921,8 +963,8 @@
      {
       "id": "ri4",
       "kind": "text",
-      "x": 880,
-      "y": 690,
+      "x": 430,
+      "y": 880,
       "text": "+$450",
       "size": 40,
       "color": "green",
@@ -931,8 +973,8 @@
        {
         "t": 0.4,
         "do": "move",
-        "x": 880,
-        "y": 650,
+        "x": 430,
+        "y": 840,
         "d": 0.7
        },
        {
@@ -1015,14 +1057,14 @@
       "target": "iv",
       "t": 0.15,
       "do": "move",
-      "x": 178,
+      "x": 240,
       "d": 0.6
      },
      {
       "target": "le",
       "t": 0.15,
       "do": "move",
-      "x": 688,
+      "x": 240,
       "d": 0.6
      }
     ]
@@ -1033,8 +1075,8 @@
      {
       "id": "li5",
       "kind": "text",
-      "x": 400,
-      "y": 690,
+      "x": 430,
+      "y": 420,
       "text": "+$41",
       "size": 40,
       "color": "blue",
@@ -1043,8 +1085,8 @@
        {
         "t": 0.35,
         "do": "move",
-        "x": 400,
-        "y": 650,
+        "x": 430,
+        "y": 380,
         "d": 0.7
        },
        {
@@ -1057,8 +1099,8 @@
      {
       "id": "ri5",
       "kind": "text",
-      "x": 880,
-      "y": 690,
+      "x": 430,
+      "y": 880,
       "text": "+$468",
       "size": 40,
       "color": "green",
@@ -1067,8 +1109,8 @@
        {
         "t": 0.4,
         "do": "move",
-        "x": 880,
-        "y": 650,
+        "x": 430,
+        "y": 840,
         "d": 0.7
        },
        {
@@ -1151,14 +1193,14 @@
       "target": "iv",
       "t": 0.15,
       "do": "move",
-      "x": 165,
+      "x": 225,
       "d": 0.6
      },
      {
       "target": "le",
       "t": 0.15,
       "do": "move",
-      "x": 670,
+      "x": 225,
       "d": 0.6
      }
     ]
@@ -1170,7 +1212,7 @@
       "id": "tx1",
       "kind": "text",
       "x": 540,
-      "y": 230,
+      "y": 190,
       "text": "SAME $10,000. SAME 5 YEARS.",
       "size": 44,
       "color": "ink",
@@ -1180,7 +1222,7 @@
       "id": "tx2",
       "kind": "text",
       "x": 540,
-      "y": 320,
+      "y": 260,
       "text": "0.4% VS 4%: $10,202 VS $12,167",
       "size": 44,
       "color": "blue",
@@ -1189,8 +1231,8 @@
      {
       "id": "df",
       "kind": "tag",
-      "x": 810,
-      "y": 600,
+      "x": 540,
+      "y": 640,
       "text": "+$1,965",
       "color": "green",
       "size": 40,
@@ -1198,6 +1240,18 @@
      }
     ],
     "anims": [
+     {
+      "target": "c1",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "c2",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
      {
       "target": "lab1",
       "t": 0.03,
@@ -1258,7 +1312,7 @@
       "id": "tx3",
       "kind": "text",
       "x": 540,
-      "y": 230,
+      "y": 190,
       "text": "BUT PRICES ROSE 3% A YEAR",
       "size": 44,
       "color": "red",
@@ -1267,8 +1321,8 @@
      {
       "id": "c3",
       "kind": "counter",
-      "x": 270,
-      "y": 420,
+      "x": 760,
+      "y": 275,
       "size": 44,
       "color": "red",
       "fmt": "WORTH $%d",
@@ -1279,8 +1333,8 @@
      {
       "id": "c4",
       "kind": "counter",
-      "x": 810,
-      "y": 420,
+      "x": 760,
+      "y": 715,
       "size": 44,
       "color": "green",
       "fmt": "WORTH $%d",
@@ -1292,7 +1346,7 @@
       "id": "rt",
       "kind": "tag",
       "x": 540,
-      "y": 600,
+      "y": 640,
       "text": "WHAT IT BUYS TODAY",
       "color": "red",
       "size": 34,
@@ -1379,7 +1433,7 @@
       "id": "tx5",
       "kind": "text",
       "x": 540,
-      "y": 230,
+      "y": 190,
       "text": "SAME $10,000. SAME 5 YEARS.",
       "size": 44,
       "color": "ink",
@@ -1389,7 +1443,7 @@
       "id": "tx6",
       "kind": "text",
       "x": 540,
-      "y": 320,
+      "y": 260,
       "text": "WHAT IT BUYS: $8,800 VS $10,495",
       "size": 42,
       "color": "blue",
@@ -1399,7 +1453,7 @@
       "id": "tx7",
       "kind": "text",
       "x": 540,
-      "y": 540,
+      "y": 575,
       "text": "WHAT RATE DOES YOUR SAVINGS PAY?",
       "size": 38,
       "color": "ink",
@@ -1409,7 +1463,7 @@
       "id": "tx8",
       "kind": "text",
       "x": 540,
-      "y": 600,
+      "y": 625,
       "text": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
       "size": 32,
       "color": "ink",
@@ -1455,13 +1509,12 @@
       "target": "le",
       "t": 0.75,
       "do": "move",
-      "x": 690,
+      "x": 250,
       "d": 0.5
      }
     ]
    }
-  ],
-  "backdrop": "bank"
+  ]
  },
  "publish": {
   "title": "\\$10,000 for 5 Years: 0.4% vs 4% Savings",

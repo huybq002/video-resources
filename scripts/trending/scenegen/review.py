@@ -67,6 +67,10 @@ def review(d, video=None, others=()):
         bd = sg.get('backdrop')
         same = [str(n) for n, o in others if o.get('backdrop') == bd and o.get('palette') == sg.get('palette')]
         add('S10', bool(bd) and not same, 'diorama has its own topic place (backdrop) different from earlier diorama videos', f"backdrop={bd}" + (f"; same as {same[0]}" if same else ''))
+    if silent:
+        lay = sg.get('layout')
+        samel = [str(n) for n, o in others if o.get('layout') == lay and o.get('palette') == sg.get('palette')]
+        add('S11', bool(lay) and not samel, 'diorama arrangement (layout: split, lanes, solo...) differs from earlier diorama videos', f"layout={lay}" + (f"; same as {samel[0]}" if samel else ''))
     add('S9', not pp, 'objects stand where they belong (shopping cart in a supermarket or street, bank in a bank, car on a street)', '; '.join(pp)[:200])
     first = texts(beats[0])
     add('S2', bool(HOOK.search(first)), 'hook in the first beat (number, question or contrast)', first[:90])
