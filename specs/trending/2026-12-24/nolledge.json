@@ -1,0 +1,922 @@
+{
+ "type": "nolledge",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "real-interest-rate",
+  "title": "Your savings rate vs price rises: the real interest rate on 1,000 dollars",
+  "why": "Search results show savings rates and the cost of living leading finance searches; this video shows why a 4 percent rate is only about 1 percent after 3 percent price rises.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=oImxcKc0qak",
+    "views": 3393430
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zIbNJCSCEjk",
+    "views": 2307619
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MAvHgmewRDM",
+    "views": 1809329
+   }
+  ]
+ },
+ "publish": {
+  "title": "Your 4% Savings Account Is Only Growing 1%",
+  "description": "A 4% savings rate sounds great, but prices rise too. Noor saves $1,000 at 4% a year. After ten years the account shows about $1,480, up 48%. If prices rose about 3% a year, the same shopping costs about 34% more, so the account buys only about $1,101 in today's money. That is real growth of about 1% a year.\n\nA 2% account shows about $1,219, but buys only about $907 after the same price rises.\n\nAssumptions (example only): interest compounds once a year, rates stay the same for ten years, price rises average 3% a year. Real rates change; check current offers and deposit insurance in your country.\n\nEducation only. The numbers are examples and not financial advice. Does your savings rate beat price rises?",
+  "hashtags": [
+   "#savings",
+   "#inflation",
+   "#interestrate",
+   "#personalfinance",
+   "#shorts"
+  ]
+ },
+ "scenegen": {
+  "palette": "mc",
+  "lang": "en",
+  "note": "EXAMPLE NUMBERS. 3% A YEAR PRICE RISE ASSUMED. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "A 4 percent savings account with 3 percent price rises grows 1,000 dollars to 1,480 on paper but only to about 1,101 in buying power after ten years; a 2 percent account falls to about 907.",
+    "audience": "US and UK savers who compare advertised savings rates without subtracting price rises.",
+    "metaphor": "A moving walkway: interest walks Noor forward at 4 percent while prices drag the belt back at 3 percent, so she only gains about 1 percent of real ground.",
+    "twist": "The same account shows 48 percent more money yet buys only about 10 percent more; a 2 percent account really shrinks.",
+    "difference": "Walkway and bar race instead of the drawer, phone tiles or two-jar weather scenes; it compares account growth against a shopping cart and ends with a rate-minus-inflation rule."
+   },
+   "cast": [
+    {
+     "name": "Noor",
+     "role": "A saver who compares her account balance with what it can buy",
+     "ids": [
+      "n0",
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n8",
+      "n9",
+      "n10",
+      "n11"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "bk0",
+     "kind": "bank",
+     "purpose": "the bank that pays four percent"
+    },
+    {
+     "id": "c2",
+     "kind": "cash",
+     "purpose": "the account balance after ten years"
+    },
+    {
+     "id": "bt3",
+     "kind": "shapes",
+     "purpose": "the moving walkway pulled back by prices"
+    },
+    {
+     "id": "ct4",
+     "kind": "cart",
+     "purpose": "the same shopping that costs 34 percent more"
+    },
+    {
+     "id": "b5a",
+     "kind": "bar",
+     "purpose": "account growth of 48 percent"
+    },
+    {
+     "id": "b5b",
+     "kind": "bar",
+     "purpose": "price growth of 34 percent"
+    },
+    {
+     "id": "c6",
+     "kind": "cash",
+     "purpose": "buying power of about 1,101"
+    },
+    {
+     "id": "c9",
+     "kind": "cash",
+     "purpose": "buying power of the 2 percent account"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "The 4 percent promise",
+     "beats": [
+      0,
+      1,
+      2
+     ],
+     "goal": "Noor saves 1,000 dollars at 4 percent and sees about 1,480 after ten years",
+     "visual": "A bank, a green balance card and a year counter",
+     "motion": "bank pops, balance counts up, years tick"
+    },
+    {
+     "title": "The walkway",
+     "beats": [
+      3,
+      4
+     ],
+     "goal": "Prices rise 3 percent a year and the same cart costs 34 percent more",
+     "visual": "A moving walkway dragging Noor backward and a red cart counter",
+     "motion": "belt slides back, counter climbs to 134"
+    },
+    {
+     "title": "The race",
+     "beats": [
+      5,
+      6,
+      7
+     ],
+     "goal": "48 percent against 34 percent, buying power 1,101, real growth about 1 percent",
+     "visual": "Two bars racing, a blue buying power card and a big 1 percent",
+     "motion": "bars grow, card counts down, percent pops"
+    },
+    {
+     "title": "The 2 percent account",
+     "beats": [
+      8,
+      9
+     ],
+     "goal": "A 2 percent account shows 1,219 but buys only about 907",
+     "visual": "Bank backdrop then a red buying power card",
+     "motion": "balance counts up, buying power counts down"
+    },
+    {
+     "title": "The rule",
+     "beats": [
+      10,
+      11
+     ],
+     "goal": "Rate minus price rises, then ask the viewer",
+     "visual": "Three stacked words and an example-only tag",
+     "motion": "words pop one after another, tag bursts"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Your bank pays four percent. So why are you not four percent richer?",
+    "set": "bank",
+    "items": [
+     {
+      "id": "n0",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "bk0",
+      "kind": "bank",
+      "x": 760,
+      "y": 900,
+      "s": 1.9,
+      "t": 0.25
+     },
+     {
+      "id": "q0",
+      "kind": "pill",
+      "x": 300,
+      "y": 95,
+      "text": "4% INTEREST",
+      "color": "acc",
+      "size": 36,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "bk0",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "q0",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Say Noor saves one thousand dollars at four percent a year.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n1",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "c1",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "NOOR SAVES",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "4% A YEAR",
+      "color": "green",
+      "t": 0.15
+     },
+     {
+      "id": "t1",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "4% A YEAR",
+      "color": "blue",
+      "size": 34,
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "c1",
+      "t": 0.3,
+      "do": "count",
+      "to": 1000,
+      "d": 1.0
+     },
+     {
+      "target": "c1",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "After ten years, the account shows about fourteen hundred eighty dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n2",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "y2",
+      "kind": "counter",
+      "x": 300,
+      "y": 95,
+      "from": 0,
+      "fmt": "YEAR %d",
+      "sep": "",
+      "size": 48,
+      "pill": true,
+      "w": 330,
+      "t": 0.05
+     },
+     {
+      "id": "c2",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "THE ACCOUNT",
+      "from": 1000,
+      "fmt": "$%d",
+      "sub": "AFTER 10 YEARS",
+      "color": "green",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "y2",
+      "t": 0.1,
+      "do": "count",
+      "to": 10,
+      "d": 1.6
+     },
+     {
+      "target": "c2",
+      "t": 0.2,
+      "do": "count",
+      "to": 1480,
+      "d": 2.4
+     },
+     {
+      "target": "c2",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "But prices rose about three percent a year.",
+    "set": "street",
+    "items": [
+     {
+      "id": "n3",
+      "kind": "figure",
+      "x": 470,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "bt3",
+      "kind": "shapes",
+      "x": 600,
+      "y": 952,
+      "s": 2.0,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -170,
+        "y": -26,
+        "w": 340,
+        "h": 26,
+        "r": 13,
+        "fill": "#4a4f5c"
+       },
+       {
+        "t": "path",
+        "d": "M -140 -20 L -126 -13 L -140 -6",
+        "fill": "none",
+        "stroke": "#ff7a59",
+        "sw": 4
+       },
+       {
+        "t": "path",
+        "d": "M -90 -20 L -76 -13 L -90 -6",
+        "fill": "none",
+        "stroke": "#ff7a59",
+        "sw": 4
+       },
+       {
+        "t": "path",
+        "d": "M -40 -20 L -26 -13 L -40 -6",
+        "fill": "none",
+        "stroke": "#ff7a59",
+        "sw": 4
+       },
+       {
+        "t": "path",
+        "d": "M 10 -20 L 24 -13 L 10 -6",
+        "fill": "none",
+        "stroke": "#ff7a59",
+        "sw": 4
+       },
+       {
+        "t": "path",
+        "d": "M 60 -20 L 74 -13 L 60 -6",
+        "fill": "none",
+        "stroke": "#ff7a59",
+        "sw": 4
+       },
+       {
+        "t": "path",
+        "d": "M 110 -20 L 124 -13 L 110 -6",
+        "fill": "none",
+        "stroke": "#ff7a59",
+        "sw": 4
+       },
+       {
+        "t": "circle",
+        "cx": -160,
+        "cy": -13,
+        "r": 15,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "circle",
+        "cx": 160,
+        "cy": -13,
+        "r": 15,
+        "fill": "#2b2f3a"
+       }
+      ],
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "move",
+        "x": 520,
+        "y": 952,
+        "d": 1.6
+       }
+      ]
+     },
+     {
+      "id": "q3",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "PRICES +3% A YEAR",
+      "color": "red",
+      "size": 34,
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "n3",
+      "t": 0.3,
+      "do": "move",
+      "x": 700,
+      "y": 900,
+      "d": 1.6
+     },
+     {
+      "target": "q3",
+      "t": 0.6,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "So the same shopping costs about thirty-four percent more.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n4",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "wide",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "ct4",
+      "kind": "cart",
+      "x": 780,
+      "y": 900,
+      "s": 1.9,
+      "t": 0.25
+     },
+     {
+      "id": "c4",
+      "kind": "counter",
+      "x": 780,
+      "y": 430,
+      "size": 110,
+      "color": "red",
+      "from": 100,
+      "fmt": "$%d",
+      "sep": ",",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "count",
+        "to": 134,
+        "d": 1.6
+       }
+      ]
+     },
+     {
+      "id": "q4",
+      "kind": "pill",
+      "x": 400,
+      "y": 95,
+      "text": "THE SAME CART: WAS $100",
+      "color": "acc",
+      "size": 34,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "ct4",
+      "t": 0.4,
+      "do": "shake"
+     },
+     {
+      "target": "c4",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Her account grew forty-eight percent, but prices grew thirty-four.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n5",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "b5a",
+      "kind": "bar",
+      "x": 560,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "green",
+      "size": 30,
+      "text": "ACCOUNT +48%",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 290,
+        "d": 1.4
+       }
+      ]
+     },
+     {
+      "id": "b5b",
+      "kind": "bar",
+      "x": 800,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "red",
+      "size": 30,
+      "text": "PRICES +34%",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 210,
+        "d": 1.4
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "b5a",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "In today's money, her account buys only about eleven hundred dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n6",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "c6",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "BUYING POWER",
+      "from": 1480,
+      "fmt": "$%d",
+      "sub": "IN TODAY'S MONEY",
+      "color": "blue",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "c6",
+      "t": 0.3,
+      "do": "count",
+      "to": 1101,
+      "d": 1.8
+     },
+     {
+      "target": "c6",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "That is real growth of only about one percent a year.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n7",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "n7c",
+      "kind": "counter",
+      "x": 780,
+      "y": 500,
+      "size": 130,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%d%",
+      "sep": "",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 1,
+        "d": 0.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t7",
+      "kind": "tag",
+      "x": 780,
+      "y": 640,
+      "text": "4% MINUS 3%",
+      "color": "acc",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Now try a two percent account. After ten years, it shows about twelve hundred nineteen dollars.",
+    "set": "bank",
+    "items": [
+     {
+      "id": "n8",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "c8",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "2% ACCOUNT",
+      "from": 1000,
+      "fmt": "$%d",
+      "sub": "AFTER 10 YEARS",
+      "color": "green",
+      "t": 0.15
+     },
+     {
+      "id": "q8",
+      "kind": "pill",
+      "x": 300,
+      "y": 95,
+      "text": "2% ACCOUNT",
+      "color": "acc",
+      "size": 34,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "c8",
+      "t": 0.3,
+      "do": "count",
+      "to": 1219,
+      "d": 2.2
+     },
+     {
+      "target": "c8",
+      "t": 0.9,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Prices still rose thirty-four percent, so it buys only about nine hundred seven dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n9",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "c9",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "BUYING POWER",
+      "from": 1219,
+      "fmt": "$%d",
+      "sub": "IN TODAY'S MONEY",
+      "color": "red",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "c9",
+      "t": 0.3,
+      "do": "count",
+      "to": 907,
+      "d": 2.0
+     },
+     {
+      "target": "c9",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "So the number that matters is the rate minus price rises.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n10",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "x10",
+      "kind": "text",
+      "x": 700,
+      "y": 420,
+      "text": "RATE",
+      "size": 70,
+      "color": "green",
+      "t": 0.2
+     },
+     {
+      "id": "y10",
+      "kind": "text",
+      "x": 700,
+      "y": 520,
+      "text": "MINUS",
+      "size": 44,
+      "color": "ink",
+      "t": 0.4
+     },
+     {
+      "id": "z10",
+      "kind": "text",
+      "x": 700,
+      "y": 620,
+      "text": "PRICE RISES",
+      "size": 60,
+      "color": "red",
+      "t": 0.6
+     }
+    ],
+    "anims": [
+     {
+      "target": "x10",
+      "t": 0.25,
+      "do": "pop"
+     },
+     {
+      "target": "z10",
+      "t": 0.65,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Example numbers only, not financial advice. Does your savings rate beat price rises?",
+    "set": "living",
+    "items": [
+     {
+      "id": "n11",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "flat",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "q11",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "DOES YOURS BEAT IT?",
+      "color": "acc",
+      "size": 36,
+      "t": 0.1
+     },
+     {
+      "id": "t11",
+      "kind": "tag",
+      "x": 780,
+      "y": 500,
+      "text": "EXAMPLE ONLY",
+      "color": "blue",
+      "size": 36,
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "t11",
+      "t": 0.6,
+      "do": "burst"
+     },
+     {
+      "target": "q11",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   }
+  ]
+ }
+}
