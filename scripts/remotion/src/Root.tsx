@@ -34,7 +34,7 @@ const Explainer: React.FC<Props> = (p) => {
   const frame = useCurrentFrame();
   const fr = (ms: number) => Math.round((ms / 1000) * fps);
   const k = fps / 30; // scenes are authored in 30 fps units; render at higher fps for smoother motion
-  const scenes = p.sceneSet === 'accel' ? [AHook, Expand, Candle, Result, Accel, Donut, Nobel, AOutro] : p.sceneSet === 'bell' ? [BHook, Pair, Gloves, BellIdea, Chsh, BHistory, Delft, BOutro] : p.sceneSet === 'olbers' ? [OHook, LineSight, Shells, OHistory, FiniteAge, Redshift, Combine, OOutro] : p.sceneSet === 'sun' ? [SunHook, Barrier, History, Tunnel, Gamow, Rare, Scale, SunOutro] : [Hook, Node, Ergo, Penrose, Jet, Probe, Outro];
+  const scenes = p.sceneSet === 'accel-teaser' ? [AHook, Candle, Result, Donut, AOutro] : p.sceneSet === 'accel' ? [AHook, Expand, Candle, Result, Accel, Donut, Nobel, AOutro] : p.sceneSet === 'bell' ? [BHook, Pair, Gloves, BellIdea, Chsh, BHistory, Delft, BOutro] : p.sceneSet === 'olbers' ? [OHook, LineSight, Shells, OHistory, FiniteAge, Redshift, Combine, OOutro] : p.sceneSet === 'sun' ? [SunHook, Barrier, History, Tunnel, Gamow, Rare, Scale, SunOutro] : [Hook, Node, Ergo, Penrose, Jet, Probe, Outro];
   const pres = (k: Props['transitions'][number]['kind']): any => k === 'fade' ? fade() : k === 'wipe' ? wipe({direction: 'from-left'}) : k === 'slide-up' ? slide({direction: 'from-bottom'}) : slide({direction: 'from-right'});
   const items: React.ReactNode[] = [];
   p.beats.forEach((b, i) => {

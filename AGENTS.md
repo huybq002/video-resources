@@ -786,3 +786,17 @@ set `summary.voice` after reading the script (automatic order is only a tie-brea
 `narration_tempo` (1.00-1.15, scripts/books/narration_tempo.py, wired in video.py prepare) is an owner-requested,
 opt-in pitch-preserving stretch of the whole narration; timeline ms are scaled with the audio. It is not prosody
 control and never a substitute for choosing a suitable voice.
+
+### Shorts rule (owner 2026-12-16): curiosity-gap teasers, 30-40 s
+
+A YouTube Short (9:16) is NOT a portrait copy of the long video. It is a separate 30-40 s teaser whose job is to
+make the viewer curious enough to open the long video. Each idea therefore ships: long 16:9 VI + EN (full
+explainer) and short 9:16 VI + EN (30-40 s teaser). Short requirements:
+- Hook inside the first 3 s: a surprising, concrete, checkable fact or contradiction (no vague "you won't believe").
+- Open a loop early, keep one question unanswered; show the evidence trail but withhold the final explanation.
+- Fast cadence: a new visual/sound event every 2-3 s, strong riser/impact SFX, bold large text-only captions.
+- Last 3-5 s: cliffhanger + pointer to the long video ("Full explanation in the video above/pinned"). No fake claims,
+  no clickbait that the long video does not answer; every number must match the source ledger.
+- Disclose AI narration as in the long video; same honesty rules, original music, text-only captions.
+- Narration 30-40 s measured on the encoded file; verify with ffprobe, ASR repeat check and viewed frames.
+Earlier full-length portrait renders (100-145 s) are legacy editions and do not satisfy this rule.

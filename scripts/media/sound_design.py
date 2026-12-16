@@ -157,6 +157,9 @@ def build(project,beats,transitions,events=(),intensity=None,bpm=84,chords=None,
     dur=len(v)/SR;starts=[b['startMs']/1000 for b in beats];N=len(beats)
     intensity=intensity or [.45]*N
     music,I=render_score(dur,starts,intensity,bpm,chords,seed=seed)
+    nv=len(v)
+    if len(music)<nv:music=np.pad(music,((0,nv-len(music)),(0,0)));I=np.pad(I,(0,nv-len(I)),mode='edge')
+    music=music[:nv];I=I[:nv]
     sfxb=np.zeros((len(v),2),np.float32);log=[]
     for i,tr in enumerate(transitions):
         bt=starts[i+1];d=tr.get('frames',16)/30
