@@ -18,10 +18,10 @@ export const OHook: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const titleO = prog(f, 3, 14);
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
-      <rect x={0} y={0} width={w} height={h} fill="#ffcf8a" opacity={glow * 0.72}/>
+      <rect x={0} y={0} width={w} height={h} fill="#ffcf8a" opacity={glow * (portrait ? 0.5 : 0.6)}/>
       {Array.from({length: n}, (_, i) => <Star key={i} x={rnd(i, 1) * w} y={rnd(i, 2) * h * 0.86} r={(1.6 + rnd(i, 3) * 3.2) * s} o={(0.55 + 0.45 * Math.sin(f / 11 + i)) * (1 - glow * 0.5)} color={glow > 0.5 ? '#fff6dd' : '#ffe9b8'}/>)}
-      <Label x={cx} y={portrait ? h * 0.2 : h * 0.22} size={(portrait ? 58 : 76) * s} color={glow > 0.6 ? '#2a1606' : C.ink} opacity={titleO}>{L.hookTitle}</Label>
-      <Label x={cx} y={portrait ? h * 0.7 : h * 0.62} size={(portrait ? 36 : 44) * s} color="#2a1606" weight={800} opacity={glow}>{L.hookGlow}</Label>
+      <Label x={cx} y={portrait ? h * 0.2 : h * 0.22} size={(portrait ? 58 : 76) * s} color={C.ink} opacity={titleO}>{L.hookTitle}</Label>
+      {(portrait ? L.hookGlow.split(': ') : [L.hookGlow]).map((ln, j) => <Label key={j} x={cx} y={(portrait ? h * 0.64 + j * 60 * s : h * 0.62)} size={(portrait ? 40 : 44) * s} color={C.ink} weight={800} opacity={glow}>{ln}</Label>)}
     </svg>
   );
 };
@@ -29,7 +29,7 @@ export const OHook: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
 /** 1: line of sight: every ray ends on a star surface, the sky fills. */
 export const LineSight: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const ox = cx, oy = cy + (portrait ? 330 : 270) * s, R = (portrait ? 560 : 520) * s;
+  const ox = cx, oy = cy + (portrait ? 330 : 270) * s, R = (portrait ? 440 : 520) * s;
   const N = Math.floor(lerp(4, 70, prog(f, fps * 1.2, durF * 0.8)));
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
@@ -41,7 +41,7 @@ export const LineSight: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       })}
       <Obs x={ox} y={oy} s={s}/>
       <Label x={cx} y={oy + 80 * s} size={30 * s} color={C.cyan} opacity={prog(f, 30, 48)}>{L.losObs}</Label>
-      <Label x={cx} y={portrait ? h * 0.88 : h * 0.92} size={(portrait ? 30 : 34) * s} color={C.amber} opacity={prog(f, durF * 0.55, durF * 0.55 + 24)}>{L.losNote}</Label>
+      <Label x={cx} y={portrait ? h * 0.76 : h * 0.92} size={(portrait ? 30 : 34) * s} color={C.amber} opacity={prog(f, durF * 0.55, durF * 0.55 + 24)}>{L.losNote}</Label>
     </svg>
   );
 };
