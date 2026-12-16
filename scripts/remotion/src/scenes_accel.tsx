@@ -41,7 +41,7 @@ export const Expand: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <Label x={cx} y={portrait ? h * 0.09 : h * 0.1} size={(portrait ? 42 : 54) * s} opacity={prog(f, 4, 18)}>{L.exTitle}</Label>
       {Array.from({length: 26}, (_, i) => { const a = (rnd(i, 7) - 0.5) * gW, b = (rnd(i, 8) - 0.5) * gW * 0.6; return <Gal key={i} x={gx + (a / 1.9) * k} y={gy + (b / 1.9) * k} r={(5 + rnd(i, 9) * 5) * s} o={0.9}/>; })}
       <circle cx={gx} cy={gy} r={9 * s} fill={C.cyan}/><Label x={gx} y={gy + 34 * s} size={24 * s} color={C.cyan}>{L.exUs}</Label>
-      <Label x={cx} y={portrait ? gy + 330 * s : gy + 280 * s} size={30 * s} color={C.dim} opacity={prog(f, 20, 40)}>{L.exHubble}</Label>
+      <Label x={portrait ? cx : gx} y={portrait ? gy + 330 * s : gy + 300 * s} size={30 * s} color={C.dim} opacity={prog(f, 20, 40)}>{L.exHubble}</Label>
       <line x1={px} y1={py} x2={px + pW} y2={py} stroke="#68789c" strokeWidth={4 * s} opacity={u}/><line x1={px} y1={py} x2={px} y2={py - pH} stroke="#68789c" strokeWidth={4 * s} opacity={u}/>
       <path d={curve(px, py, pW, pH, (v) => Math.sqrt(v) * 0.9 + 0.05, u)} fill="none" stroke={C.cyan} strokeWidth={7 * s}/>
       <Label x={px + pW * 0.62} y={py - pH * 0.98} size={26 * s} color={C.cyan} opacity={u} anchor="middle">{L.exSlow}</Label>
@@ -53,7 +53,7 @@ export const Expand: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
 /** 2: standard candles: same real brightness, dimmer = farther. */
 export const Candle: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const y = cy - (portrait ? 150 : 40) * s, ox = portrait ? cx : cx - 560 * s, oy = portrait ? cy + 400 * s : y, d1 = (portrait ? 330 : 360) * s, d2 = d1 * 2.2;
+  const y = cy - (portrait ? 150 : 40) * s, ox = portrait ? cx : cx - 760 * s, oy = portrait ? cy + 400 * s : y, d1 = (portrait ? 330 : 560) * s, d2 = d1 * 2.2;
   const ex = (d: number) => portrait ? [ox, oy - d] as const : [ox + d, oy] as const;
   const flash = prog(f, fps * 1.2, fps * 1.6) * (1 - prog(f, fps * 1.6, fps * 2.6));
   return (
@@ -84,7 +84,7 @@ export const Result: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <Label x={x0 + W / 2} y={y0 + 50 * s} size={26 * s} color={C.dim} weight={500}>{L.rsX}</Label>
       <Label x={x0 + 10 * s} y={y0 - H - 20 * s} size={26 * s} color={C.dim} weight={500} anchor="start">{L.rsY}</Label>
       <path d={curve(x0, y0, W, H, base, prog(f, 14, 50))} fill="none" stroke={C.cyan} strokeWidth={6 * s} strokeDasharray={`${14 * s} ${12 * s}`}/>
-      <Label x={x0 + W * 0.7} y={y0 - base(0.7) * H + 44 * s} size={26 * s} color={C.cyan} opacity={prog(f, 40, 60)}>{L.rsExp}</Label>
+      <Label x={x0 + W * 0.82} y={y0 - base(0.82) * H + 80 * s} size={26 * s} color={C.cyan} opacity={prog(f, 40, 60)}>{L.rsExp}</Label>
       {Array.from({length: n}, (_, i) => { const z = 0.1 + 0.88 * (i / (n - 1)), jy = (rnd(i, 12) - 0.5) * 0.04; return <circle key={i} cx={x0 + z * W} cy={y0 - (data(z) + jy) * H} r={9 * s} fill={C.amber} opacity={prog(f, fps * 2.2 + i * 3, fps * 2.2 + i * 3 + 10)}/>; })}
       <Label x={x0 + W * 0.42} y={y0 - data(0.42) * H - 44 * s} size={28 * s} color={C.amber} opacity={show}>{L.rsData}</Label>
       <Label x={cx} y={y0 + 100 * s} size={(portrait ? 36 : 44) * s} color={C.amber} weight={800} opacity={prog(f, durF * 0.65, durF * 0.65 + 20)}>{L.rsFar}</Label>
@@ -106,9 +106,9 @@ export const Accel: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <path d={curve(x0, y0, W, H, (v) => Math.pow(v, 0.55) * 0.82 + 0.08, u)} fill="none" stroke={C.cyan} strokeWidth={5 * s} opacity={1 - 0.6 * u2}/>
       <path d={curve(x0, y0, W, H, (v) => v * 0.85 + 0.08, u)} fill="none" stroke={C.violet} strokeWidth={5 * s} opacity={1 - 0.6 * u2}/>
       <path d={curve(x0, y0, W, H, (v) => 0.1 + 0.9 * Math.pow(v, 1.9), u)} fill="none" stroke={C.amber} strokeWidth={9 * s}/>
-      <Label x={x0 + W * 0.98} y={y0 - H * 0.82 - 30 * s} size={24 * s} color={C.cyan} anchor="end" opacity={u}>{L.acDec}</Label>
-      <Label x={x0 + W * 0.98} y={y0 - H * 0.93 - 30 * s} size={24 * s} color={C.violet} anchor="end" opacity={u}>{L.acCoast}</Label>
-      <Label x={x0 + W * 0.04} y={y0 - H * 0.98} size={30 * s} color={C.amber} anchor="start" opacity={u2}>{L.acAcc}</Label>
+      <Label x={x0 + W} y={y0 - H * 0.3} size={26 * s} color={C.cyan} anchor="end" opacity={u}>{`— ${L.acDec}`}</Label>
+      <Label x={x0 + W} y={y0 - H * 0.3 + 38 * s} size={26 * s} color={C.violet} anchor="end" opacity={u}>{`— ${L.acCoast}`}</Label>
+      <Label x={x0 + W} y={y0 - H * 0.3 + 78 * s} size={28 * s} color={C.amber} anchor="end" opacity={u2}>{`— `}{L.acAcc}</Label>
       <Label x={cx} y={y0 + 100 * s} size={30 * s} color={C.ink} weight={700} opacity={u2}>{L.acSigma}</Label>
     </svg>
   );
