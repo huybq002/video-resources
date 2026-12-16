@@ -24,6 +24,23 @@ def texts(beat):
     return ' '.join(out)
 
 
+# objects that only make sense in some places: kind -> allowed sets (beats without `set` use the palette's own background)
+PLACE = {'cart': {'supermarket', 'street'}, 'bank': {'bank'}, 'car': {'street'}, 'house': {'street', 'living', 'apartment'}}
+
+
+def place_problems(beats):
+    bad = []
+    for i, b in enumerate(beats):
+        st = b.get('set')
+        if not st:
+            continue
+        for it in b.get('items', []):
+            ok = PLACE.get(it.get('kind'))
+            if ok and st not in ok:
+                bad.append(f"beat {i}: a {it['kind']} in the '{st}' set (expected {'/'.join(sorted(ok))})")
+    return bad
+
+
 def probe(video):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate',
                         '-show_entries', 'format=duration', '-of', 'json', video], capture_output=True, text=True)
@@ -45,6 +62,8 @@ def review(d, video=None, others=()):
 
     probs = director.problems(sg, list(others), lang)
     add('S1', not probs, 'plan + illustrated nouns + not a reskin', '; '.join(probs)[:200])
+    pp = place_problems(beats)
+    add('S9', not pp, 'objects stand where they belong (shopping cart in a supermarket or street, bank in a bank, car on a street)', '; '.join(pp)[:200])
     first = texts(beats[0])
     add('S2', bool(HOOK.search(first)), 'hook in the first beat (number, question or contrast)', first[:90])
     alltxt = ' '.join(texts(b) for b in beats) + ' ' + sg.get('note', '')
@@ -75,6 +94,7 @@ def review(d, video=None, others=()):
         ('M4', 'each spoken noun is a visible object; the picture explains the idea without the audio'),
         ('M5', 'objects big enough: main prop >= 20% of the stage width, no tiny jar/phone in an empty room'),
         ('M6', 'numbers re-computed by the model script, rounding stated, no real brands/people/news'),
+        ('M8', 'LOGIC REVIEW: for every beat ask "would this happen here?" (setting, props, who is present, scale, time); fix before sending'),
         ('M7', 'listen once: voice not clipped or robotic, music does not cover the voice (the agent cannot hear: owner checks)')):
         add(code, True, what, manual=True)
     return rows

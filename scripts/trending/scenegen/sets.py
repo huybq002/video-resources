@@ -114,6 +114,27 @@ def _stripes(W, fy, col, a=.35):
     return ''.join(f"<rect x='{k}' y='0' width='70' height='{fy:.0f}' fill='{col}' opacity='{a}'/>" for k in range(0, W, 140))
 
 
+def _aisle(x, y, w, rows=3, seed=0):
+    """A supermarket shelf unit: boards with coloured boxes, bottles and cans."""
+    cols = ('#e8503a', '#f3c969', '#7fb0e8', '#6fcf97', '#c9a0ee', '#ff9f68', '#ffffff')
+    out = _r(x, y, w, rows * 96 + 14, '#c98e55', 6, 5)
+    for r in range(rows):
+        by = y + 10 + r * 96
+        out += _r(x + 8, by + 80, w - 16, 8, '#8a5a2b', 3, 3)
+        k, px = 0, x + 16
+        while px < x + w - 40:
+            h = 38 + ((seed + r * 7 + k * 5) % 4) * 9
+            bw = 26 + ((seed + k * 3 + r) % 3) * 8
+            c = cols[(seed + r * 3 + k) % len(cols)]
+            if (k + r + seed) % 3 == 0:
+                out += _r(px, by + 80 - h, bw - 6, h, c, 10, 3)
+            else:
+                out += _r(px, by + 80 - h, bw, h, c, 4, 3)
+            px += bw + 8
+            k += 1
+    return out
+
+
 def room(name, W, H, FY, sign=''):
     f = FY
     cx = W / 2
@@ -185,6 +206,12 @@ def room(name, W, H, FY, sign=''):
         yy = f + (H - f) * .47
         s += ''.join(f"<rect x='{k}' y='{yy:.0f}' width='70' height='10' fill='#ffd23f'/>" for k in range(20, W, 150))
         s += _car(W * .86, f + (H - f) * .36, '#e5483b')
+    elif name == 'supermarket':
+        s += f"<rect width='{W}' height='{f}' fill='#eaf6ee'/>" + _stripes(W, f, '#ffffff', .4)
+        s += _aisle(W * .03, f * .26, W * .3, 3, 1) + _aisle(W * .67, f * .26, W * .3, 3, 4) + _aisle(W * .35, f * .34, W * .3, 2, 2)
+        s += _r(W * .22, f * .06, W * .56, 70, '#2e9e6b', 12, 5) + f"<text x='{cx}' y='{f * .06 + 50:.0f}' text-anchor='middle' font-size='40' font-weight='900' fill='#fff' font-family='Poppins,Arial Black,Arial,sans-serif'>SUPERMARKET</text>"
+        s += _shadow(cx, f - 2, 760)
+        s += _floor(f, W, H, '#e9e4d2', 'tiles', '#00000022')
     elif name == 'bank':
         s += f"<rect width='{W}' height='{f}' fill='#f2eadb'/>"
         for k in range(4):
@@ -214,4 +241,4 @@ def room(name, W, H, FY, sign=''):
     return s
 
 
-NAMES = ('split', 'living', 'apartment', 'office', 'phoneshop', 'restaurant', 'street', 'bank', 'night')
+NAMES = ('split', 'living', 'apartment', 'office', 'phoneshop', 'restaurant', 'street', 'bank', 'night', 'supermarket')

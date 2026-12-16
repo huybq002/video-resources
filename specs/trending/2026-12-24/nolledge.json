@@ -465,7 +465,7 @@
    },
    {
     "say": "So the same shopping costs about thirty-four percent more.",
-    "set": "living",
+    "set": "supermarket",
     "items": [
      {
       "id": "n4",
@@ -510,14 +510,14 @@
       ]
      },
      {
-      "id": "q4",
-      "kind": "pill",
-      "x": 400,
-      "y": 95,
-      "text": "THE SAME CART: WAS $100",
-      "color": "acc",
-      "size": 34,
-      "t": 0.1
+      "id": "t4",
+      "kind": "tag",
+      "x": 780,
+      "y": 600,
+      "text": "WAS $100",
+      "color": "blue",
+      "size": 36,
+      "t": 0.5
      }
     ],
     "anims": [
