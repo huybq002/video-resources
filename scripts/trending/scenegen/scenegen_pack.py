@@ -434,7 +434,7 @@ class Build:
             for i in range(16):
                 dots.append(f"<circle id='m{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(300, CH - 100)}' r='{rnd.choice((3, 4, 5))}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.5'/>")
                 tl(f"tl.to('#m{i}',{{y:{-rnd.randint(140, 320)},x:{rnd.randint(-80, 80)},duration:{rnd.uniform(2.5, 4.5):.1f},repeat:{int(dur / 2.5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
-        if bg == 'room' and self.spec.get('backdrop') not in sets.NAMES:        # sparkles floating in the lamp light
+        if bg == 'room':        # sparkles (also over a topic place: keeps ambient motion) floating in the lamp light
             for i in range(22):
                 dots.append(f"<circle id='d{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(200, FY)}' r='{rnd.choice((3, 4, 5))}' fill='{rnd.choice((P_['ACC'], '#ffffff', P_['RED']))}' opacity='.6'/>")
                 tl(f"tl.to('#d{i}',{{y:{-rnd.randint(60, 200)},x:{rnd.randint(-40, 40)},duration:{rnd.uniform(4, 8):.1f},repeat:{int(dur / 4) + 1},yoyo:true,ease:'sine.inOut'}},0);")
