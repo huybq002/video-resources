@@ -45,6 +45,9 @@ def noun_problems(beats, lang):
     return bad
 
 
+GENERIC = {'text', 'counter', 'tag', 'pill', 'box', 'figure'}
+
+
 def signature(spec):
     """how the picture is put together: kinds used, figure poses, sets, anim verbs (a reskin keeps these and only changes the text)"""
     c = Counter()
@@ -52,7 +55,8 @@ def signature(spec):
         if b.get('set'):
             c['set:' + b['set']] += 1
         for it in b.get('items', []):
-            c['kind:' + it.get('kind', '?')] += 1
+            if it.get('kind') not in GENERIC:      # labels, counters and the figure appear in every video; the drawn props carry the idea
+                c['kind:' + it.get('kind', '?')] += 3      # drawn props weigh more than the 11 shared animation verbs
             for a in it.get('anim', []):
                 c['do:' + a.get('do', '?')] += 1
         for a in b.get('anims', []):
