@@ -384,6 +384,8 @@ class Build:
             step = 48 if self.pal == 'bee' else 60
             svg += (f"<defs><pattern id='g' width='{step}' height='{step}' patternUnits='userSpaceOnUse'><path d='M{step} 0H0V{step}' fill='none' stroke='{P_['FLOOR']}' stroke-width='2'/></pattern></defs>"
                     f"<rect width='{CW}' height='{CH}' fill='{P_['BG']}'/><rect width='{CW}' height='{CH}' fill='url(#g)'/>")
+        elif bg == 'room' and self.spec.get('backdrop') in sets.NAMES:     # topic place (bank, supermarket, office...) instead of the toy room
+            svg += sets.room(self.spec['backdrop'], CW, CH, FY, self.spec.get('sign', '')) + f"<rect width='{CW}' height='{CH}' fill='#ffffff' opacity='{self.spec.get('veil', .62)}'/>"   # soft veil: the place stays readable but the labels and jars stay on top
         elif bg == 'room':      # bright toy room: sky-blue wall, a window with a sun, a shelf, two warm lamps
             svg += (f"<defs><linearGradient id='wall' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#bfe3ff'/><stop offset='1' stop-color='#e9f6ff'/></linearGradient>"
                     f"<linearGradient id='cone' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff2a8' stop-opacity='.75'/><stop offset='1' stop-color='#fff2a8' stop-opacity='0'/></linearGradient></defs>"
@@ -432,7 +434,7 @@ class Build:
             for i in range(16):
                 dots.append(f"<circle id='m{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(300, CH - 100)}' r='{rnd.choice((3, 4, 5))}' fill='{rnd.choice((P_['ACC'], P_['RED'], P_['BLUE'], P_['GREEN']))}' opacity='.5'/>")
                 tl(f"tl.to('#m{i}',{{y:{-rnd.randint(140, 320)},x:{rnd.randint(-80, 80)},duration:{rnd.uniform(2.5, 4.5):.1f},repeat:{int(dur / 2.5) + 1},yoyo:true,ease:'sine.inOut'}},0);")
-        if bg == 'room':        # sparkles floating in the lamp light
+        if bg == 'room' and self.spec.get('backdrop') not in sets.NAMES:        # sparkles floating in the lamp light
             for i in range(22):
                 dots.append(f"<circle id='d{i}' cx='{rnd.randint(40, CW - 40)}' cy='{rnd.randint(200, FY)}' r='{rnd.choice((3, 4, 5))}' fill='{rnd.choice((P_['ACC'], '#ffffff', P_['RED']))}' opacity='.6'/>")
                 tl(f"tl.to('#d{i}',{{y:{-rnd.randint(60, 200)},x:{rnd.randint(-40, 40)},duration:{rnd.uniform(4, 8):.1f},repeat:{int(dur / 4) + 1},yoyo:true,ease:'sine.inOut'}},0);")
@@ -454,6 +456,8 @@ class Build:
                 tl(f"tl.to('#sky{li}',{{x:{drift},duration:{dur:.1f},ease:'none'}},0);")
             self.stg.append(''.join(clouds))
         fl = lk['floor']
+        if bg == 'room' and self.spec.get('backdrop') in sets.NAMES:
+            fl = 'none'                   # the place brings its own floor
         if fl == 'solid':
             self.stg.append(f"<rect x='0' y='{FY}' width='{CW}' height='{CH - FY}' fill='{P_['FLOOR']}' opacity='.7'/><line x1='0' y1='{FY}' x2='{CW}' y2='{FY}' stroke='{P_['INK']}' stroke-width='{P_['SW']}'/>")
         elif fl == 'planks':          # warm wood floor with plank lines and a soft rug

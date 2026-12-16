@@ -63,6 +63,10 @@ def review(d, video=None, others=()):
     probs = director.problems(sg, list(others), lang)
     add('S1', not probs, 'plan + illustrated nouns + not a reskin', '; '.join(probs)[:200])
     pp = place_problems(beats)
+    if silent:      # moneyinmono (dio): each topic needs its own place, never the same toy room twice
+        bd = sg.get('backdrop')
+        same = [str(n) for n, o in others if o.get('backdrop') == bd and o.get('palette') == sg.get('palette')]
+        add('S10', bool(bd) and not same, 'diorama has its own topic place (backdrop) different from earlier diorama videos', f"backdrop={bd}" + (f"; same as {same[0]}" if same else ''))
     add('S9', not pp, 'objects stand where they belong (shopping cart in a supermarket or street, bank in a bank, car on a street)', '; '.join(pp)[:200])
     first = texts(beats[0])
     add('S2', bool(HOOK.search(first)), 'hook in the first beat (number, question or contrast)', first[:90])
