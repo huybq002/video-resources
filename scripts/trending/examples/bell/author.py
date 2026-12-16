@@ -3,7 +3,7 @@ import json,sys
 from pathlib import Path
 SOURCES=['https://arxiv.org/abs/1508.05949','https://en.wikipedia.org/wiki/Bell%27s_theorem','https://en.wikipedia.org/wiki/Bell_test','https://en.wikipedia.org/wiki/Quantum_entanglement','https://en.wikipedia.org/wiki/CHSH_inequality']
 VI=[
-'Hai hạt cách nhau một ki-lô-mét rưỡi, và kết quả đo của chúng vẫn ăn khớp một cách kỳ lạ. Không có tín hiệu nào đi giữa chúng. Vậy chuyện gì đang xảy ra?',
+'Hai hạt cách nhau hơn một ki-lô-mét, và kết quả đo của chúng vẫn ăn khớp một cách kỳ lạ. Không có tín hiệu nào đi giữa chúng. Vậy chuyện gì đang xảy ra?',
 'Hãy tạo ra một cặp hạt vướng víu và gửi mỗi hạt đi một hướng. Đo riêng từng hạt, ta chỉ thấy kết quả ngẫu nhiên, như tung đồng xu. Nhưng khi đặt hai danh sách kết quả cạnh nhau, chúng tương quan với nhau.',
 'Einstein và các đồng nghiệp cho rằng có một lời giải thích đơn giản: mỗi hạt mang sẵn câu trả lời từ lúc xuất phát, như hai chiếc găng tay được bỏ vào hai hộp. Đó là thuyết biến số ẩn, hay hiện thực luận cục bộ: tính chất có sẵn, và không có ảnh hưởng nào nhanh hơn ánh sáng.',
 'Năm 1964, John Bell đã biến cuộc tranh luận triết học thành một phép thử. Ông chứng minh rằng mọi lý thuyết cục bộ và hiện thực luận phải cho các tương quan thỏa một bất đẳng thức. Còn cơ học lượng tử dự đoán rằng bất đẳng thức đó bị vi phạm.',
@@ -12,7 +12,7 @@ VI=[
 'Năm 2015, nhóm ở Delft đóng các kẽ hở cùng lúc. Họ dùng spin của hai electron đặt cách nhau một phẩy ba ki-lô-mét, chọn hướng đo ngẫu nhiên và rất nhanh. Qua hai trăm bốn mươi lăm lần thử, họ đo được S bằng hai phẩy bốn hai, cộng trừ không phẩy hai. Xác suất để một mô hình cục bộ cho kết quả như vậy chỉ là bốn phần trăm.',
 'Kết quả loại bỏ nhiều lớp lý thuyết cục bộ hiện thực luận. Nhưng vướng víu không gửi được tin nhắn nhanh hơn ánh sáng, vì kết quả mỗi bên vẫn ngẫu nhiên. Nó mở đường cho truyền thông an toàn lượng tử, và chứng nhận số ngẫu nhiên. Vũ trụ không cục bộ như ta tưởng.']
 EN=[
-'Two particles, a kilometer and a half apart, and their measurement results still match in a strange way. No signal travels between them. So what is going on?',
+'Two particles, more than a kilometer apart, and their measurement results still match in a strange way. No signal travels between them. So what is going on?',
 'Make an entangled pair and send each particle in a different direction. Measure each one alone and the results look random, like coin flips. But put the two lists side by side and they are correlated.',
 'Einstein and his colleagues thought there was a simple explanation: each particle carries its answer from the start, like two gloves placed in two boxes. That is hidden variables, or local realism: properties are pre-set, and nothing influences anything faster than light.',
 'In 1964, John Bell turned a philosophical argument into an experiment. He proved that any theory that is local and realist must produce correlations that obey an inequality. Quantum mechanics predicts that this inequality is violated.',
