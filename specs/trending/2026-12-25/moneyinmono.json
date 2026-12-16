@@ -1,0 +1,1158 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "raise-lifestyle-creep",
+  "title": "A 10% raise every year, but still saving $300: lifestyle creep in 5 years",
+  "why": "Cost-of-living and savings-rate searches are rising; lifestyle creep is a relatable angle that a silent diorama can show with a room that fills with purchases.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=Uwl3-jBNEd4",
+    "views": 5322174
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nkT_K8l1rEw",
+    "views": 2353715
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714387493612719393",
+    "views": 228000
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714000296061521191",
+    "views": 190700
+   }
+  ]
+ },
+ "publish": {
+  "title": "Why a 10% Raise Does Not Make You Richer",
+  "description": "Kai starts at $3,000 a month and saves $300. Each year he gets a 10% raise and spends all of it. After five years his pay is $4,832 a month, up $1,832, but he still saves only $300 a month.\n\nIf he had saved half of every raise, he would be saving about $1,216 a month: $300 plus half of $1,832.\n\nAssumptions (example only): pay rises 10% a year from $3,000, the whole raise is spent in the spend-it-all case, and half is saved in the other case. Real raises, taxes and costs differ.\n\nEducation only. The numbers are examples and not financial advice. What will you do with your next raise?",
+  "hashtags": [
+   "#lifestylecreep",
+   "#savemoney",
+   "#personalfinance",
+   "#raise",
+   "#shorts"
+  ]
+ },
+ "scenegen": {
+  "palette": "dio",
+  "lang": "en",
+  "silent": true,
+  "note": "EXAMPLE NUMBERS. 10% A YEAR RAISE ASSUMED. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "If every 10 percent raise is spent, pay climbs from 3,000 to 4,832 a month in five years but saving stays at 300; saving half of each raise would give about 1,216 a month.",
+    "audience": "Early-career US and UK workers who expect a raise to make them richer without changing how they spend.",
+    "metaphor": "A room that fills with new things each year: a bag, a phone, a coffee machine, a gift and a television appear as pay rises, while the SAVED counter never moves.",
+    "twist": "Pay grew 61 percent and the room is full of new things, yet monthly saving is the same 300 dollars as on day one.",
+    "difference": "Silent diorama about lifestyle creep with a growing pile of purchases and a pay counter, instead of coin piles, savings jars or weather; it ends with a bar comparison of two raise policies."
+   },
+   "cast": [
+    {
+     "name": "Kai",
+     "role": "A worker who gets a 10 percent raise every year and spends the whole raise",
+     "ids": [
+      "kai"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "c1",
+     "kind": "counter",
+     "purpose": "monthly pay climbing from 3,000 to 4,832"
+    },
+    {
+     "id": "c2",
+     "kind": "counter",
+     "purpose": "monthly saving that stays at 300 then jumps to 1,216"
+    },
+    {
+     "id": "ib",
+     "kind": "suitcase",
+     "purpose": "year one purchase: a trip suitcase"
+    },
+    {
+     "id": "ip",
+     "kind": "phone",
+     "purpose": "year two purchase"
+    },
+    {
+     "id": "ic",
+     "kind": "coffee",
+     "purpose": "year three purchase"
+    },
+    {
+     "id": "ig",
+     "kind": "gift",
+     "purpose": "year four purchase"
+    },
+    {
+     "id": "tv",
+     "kind": "shapes",
+     "purpose": "year five television"
+    },
+    {
+     "id": "bA",
+     "kind": "bar",
+     "purpose": "saving 300 when the raise is all spent"
+    },
+    {
+     "id": "bB",
+     "kind": "bar",
+     "purpose": "saving 1,216 when half of each raise is saved"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "The hook",
+     "beats": [
+      0
+     ],
+     "goal": "Ask if a raise means richer and show pay 3,000 and saved 300",
+     "visual": "A bare room, two counters and a big question",
+     "motion": "counters pop, question shakes"
+    },
+    {
+     "title": "Five raises",
+     "beats": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "goal": "Each year pay rises 10 percent and the whole raise is spent on something new",
+     "visual": "A room that fills with a bag, phone, coffee machine, gift and television",
+     "motion": "items burst in, pay counts up, saved counter only shakes"
+    },
+    {
+     "title": "The result",
+     "beats": [
+      6
+     ],
+     "goal": "Pay is up 1,832 a month but saved is still 300",
+     "visual": "Two big lines of text and Kai looking sad",
+     "motion": "lines pop, items shake"
+    },
+    {
+     "title": "Another way",
+     "beats": [
+      7,
+      8
+     ],
+     "goal": "Save half of each raise and compare 300 with 1,216 a month",
+     "visual": "Items fade, two bars grow and the saved counter climbs",
+     "motion": "bars grow, counter counts to 1,216"
+    },
+    {
+     "title": "The question",
+     "beats": [
+      9
+     ],
+     "goal": "Compare the two results, state the example-only warning and ask the viewer",
+     "visual": "Comparison text and the closing question",
+     "motion": "text pops in order"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "chip",
+      "kind": "counter",
+      "x": 540,
+      "y": 130,
+      "size": 60,
+      "color": "ink",
+      "fmt": "YEAR %d",
+      "sep": "",
+      "from": 0,
+      "life": "all",
+      "t": 0.05
+     },
+     {
+      "id": "h1",
+      "kind": "text",
+      "x": 540,
+      "y": 215,
+      "text": "PAY RAISE = RICHER?",
+      "size": 54,
+      "color": "ink",
+      "t": 0.1
+     },
+     {
+      "id": "c1",
+      "kind": "counter",
+      "x": 270,
+      "y": 330,
+      "size": 44,
+      "color": "blue",
+      "fmt": "PAY $%d/MO",
+      "sep": ",",
+      "from": 3000,
+      "life": "all",
+      "t": 0.3
+     },
+     {
+      "id": "c2",
+      "kind": "counter",
+      "x": 810,
+      "y": 330,
+      "size": 44,
+      "color": "green",
+      "fmt": "SAVED $%d/MO",
+      "sep": ",",
+      "from": 300,
+      "life": "all",
+      "t": 0.4
+     },
+     {
+      "id": "kai",
+      "kind": "figure",
+      "x": 165,
+      "y": 900,
+      "s": 0.75,
+      "pose": "idle",
+      "life": "all",
+      "t": 0.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#6b4a1e",
+      "skin": "tan"
+     }
+    ],
+    "anims": [
+     {
+      "target": "c1",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "c2",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "h1",
+      "t": 0.8,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "ib",
+      "kind": "suitcase",
+      "x": 350,
+      "y": 900,
+      "s": 0.85,
+      "life": "all",
+      "t": 0.3
+     },
+     {
+      "id": "r1",
+      "kind": "text",
+      "x": 270,
+      "y": 480,
+      "text": "+$300 RAISE",
+      "size": 40,
+      "color": "blue",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "move",
+        "x": 270,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "s1",
+      "kind": "text",
+      "x": 810,
+      "y": 480,
+      "text": "-$300 SPENT",
+      "size": 40,
+      "color": "red",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.45,
+        "do": "move",
+        "x": 810,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.85,
+        "do": "fade",
+        "d": 0.15
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 1,
+      "d": 0.5
+     },
+     {
+      "target": "c1",
+      "t": 0.2,
+      "do": "count",
+      "to": 3300,
+      "d": 1.0
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "shake"
+     },
+     {
+      "target": "ib",
+      "t": 0.35,
+      "do": "burst"
+     },
+     {
+      "target": "kai",
+      "t": 0.15,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "kai",
+      "t": 0.6,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "kai",
+      "t": 0.2,
+      "do": "move",
+      "x": 205,
+      "d": 0.6
+     },
+     {
+      "target": "c1",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "ip",
+      "kind": "phone",
+      "x": 495,
+      "y": 900,
+      "s": 0.85,
+      "life": "all",
+      "t": 0.3,
+      "text": "NEW"
+     },
+     {
+      "id": "r2",
+      "kind": "text",
+      "x": 270,
+      "y": 480,
+      "text": "+$330 RAISE",
+      "size": 40,
+      "color": "blue",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "move",
+        "x": 270,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "s2",
+      "kind": "text",
+      "x": 810,
+      "y": 480,
+      "text": "-$330 SPENT",
+      "size": 40,
+      "color": "red",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.45,
+        "do": "move",
+        "x": 810,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.85,
+        "do": "fade",
+        "d": 0.15
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "c1",
+      "t": 0.2,
+      "do": "count",
+      "to": 3630,
+      "d": 1.0
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "shake"
+     },
+     {
+      "target": "ip",
+      "t": 0.35,
+      "do": "burst"
+     },
+     {
+      "target": "kai",
+      "t": 0.15,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "kai",
+      "t": 0.6,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "kai",
+      "t": 0.2,
+      "do": "move",
+      "x": 165,
+      "d": 0.6
+     },
+     {
+      "target": "c1",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "ic",
+      "kind": "coffee",
+      "x": 640,
+      "y": 900,
+      "s": 0.85,
+      "life": "all",
+      "t": 0.3
+     },
+     {
+      "id": "r3",
+      "kind": "text",
+      "x": 270,
+      "y": 480,
+      "text": "+$363 RAISE",
+      "size": 40,
+      "color": "blue",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "move",
+        "x": 270,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "s3",
+      "kind": "text",
+      "x": 810,
+      "y": 480,
+      "text": "-$363 SPENT",
+      "size": 40,
+      "color": "red",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.45,
+        "do": "move",
+        "x": 810,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.85,
+        "do": "fade",
+        "d": 0.15
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 3,
+      "d": 0.5
+     },
+     {
+      "target": "c1",
+      "t": 0.2,
+      "do": "count",
+      "to": 3993,
+      "d": 1.0
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "shake"
+     },
+     {
+      "target": "ic",
+      "t": 0.35,
+      "do": "burst"
+     },
+     {
+      "target": "kai",
+      "t": 0.15,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "kai",
+      "t": 0.6,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "kai",
+      "t": 0.2,
+      "do": "move",
+      "x": 205,
+      "d": 0.6
+     },
+     {
+      "target": "c1",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "ig",
+      "kind": "gift",
+      "x": 785,
+      "y": 900,
+      "s": 0.85,
+      "life": "all",
+      "t": 0.3
+     },
+     {
+      "id": "r4",
+      "kind": "text",
+      "x": 270,
+      "y": 480,
+      "text": "+$399 RAISE",
+      "size": 40,
+      "color": "blue",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "move",
+        "x": 270,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "s4",
+      "kind": "text",
+      "x": 810,
+      "y": 480,
+      "text": "-$399 SPENT",
+      "size": 40,
+      "color": "red",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.45,
+        "do": "move",
+        "x": 810,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.85,
+        "do": "fade",
+        "d": 0.15
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 4,
+      "d": 0.5
+     },
+     {
+      "target": "c1",
+      "t": 0.2,
+      "do": "count",
+      "to": 4392,
+      "d": 1.0
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "shake"
+     },
+     {
+      "target": "ig",
+      "t": 0.35,
+      "do": "burst"
+     },
+     {
+      "target": "kai",
+      "t": 0.15,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "kai",
+      "t": 0.6,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "kai",
+      "t": 0.2,
+      "do": "move",
+      "x": 165,
+      "d": 0.6
+     },
+     {
+      "target": "c1",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "tv",
+      "kind": "shapes",
+      "x": 925,
+      "y": 900,
+      "s": 0.85,
+      "life": "all",
+      "t": 0.3,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -80,
+        "y": -110,
+        "w": 160,
+        "h": 100,
+        "r": 8,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -70,
+        "y": -100,
+        "w": 140,
+        "h": 80,
+        "r": 4,
+        "fill": "#8fd3ff"
+       },
+       {
+        "t": "rect",
+        "x": -10,
+        "y": -10,
+        "w": 20,
+        "h": 10,
+        "r": 2,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -40,
+        "y": -4,
+        "w": 80,
+        "h": 6,
+        "r": 3,
+        "fill": "#2b2f3a"
+       }
+      ]
+     },
+     {
+      "id": "r5",
+      "kind": "text",
+      "x": 270,
+      "y": 480,
+      "text": "+$440 RAISE",
+      "size": 40,
+      "color": "blue",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "move",
+        "x": 270,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "s5",
+      "kind": "text",
+      "x": 810,
+      "y": 480,
+      "text": "-$440 SPENT",
+      "size": 40,
+      "color": "red",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.45,
+        "do": "move",
+        "x": 810,
+        "y": 430,
+        "d": 0.7
+       },
+       {
+        "t": 0.85,
+        "do": "fade",
+        "d": 0.15
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 5,
+      "d": 0.5
+     },
+     {
+      "target": "c1",
+      "t": 0.2,
+      "do": "count",
+      "to": 4832,
+      "d": 1.0
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "shake"
+     },
+     {
+      "target": "tv",
+      "t": 0.35,
+      "do": "burst"
+     },
+     {
+      "target": "kai",
+      "t": 0.15,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "kai",
+      "t": 0.6,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "kai",
+      "t": 0.2,
+      "do": "move",
+      "x": 205,
+      "d": 0.6
+     },
+     {
+      "target": "c1",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "d": 5.5,
+    "items": [
+     {
+      "id": "h6",
+      "kind": "text",
+      "x": 540,
+      "y": 440,
+      "text": "PAY +$1,832 A MONTH",
+      "size": 46,
+      "color": "blue",
+      "t": 0.1
+     },
+     {
+      "id": "h6b",
+      "kind": "text",
+      "x": 540,
+      "y": 510,
+      "text": "SAVED: STILL $300",
+      "size": 46,
+      "color": "red",
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "h6",
+      "t": 0.15,
+      "do": "pop"
+     },
+     {
+      "target": "h6b",
+      "t": 0.45,
+      "do": "pop"
+     },
+     {
+      "target": "h6b",
+      "t": 0.7,
+      "do": "shake"
+     },
+     {
+      "target": "kai",
+      "t": 0.4,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "c2",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "ib",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "tv",
+      "t": 0.8,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "d": 5.5,
+    "items": [
+     {
+      "id": "h7",
+      "kind": "text",
+      "x": 540,
+      "y": 440,
+      "text": "WHAT IF HE SAVED",
+      "size": 44,
+      "color": "ink",
+      "t": 0.1
+     },
+     {
+      "id": "h7b",
+      "kind": "text",
+      "x": 540,
+      "y": 510,
+      "text": "HALF OF EACH RAISE?",
+      "size": 44,
+      "color": "green",
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "h6",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "h6b",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "h7",
+      "t": 0.15,
+      "do": "pop"
+     },
+     {
+      "target": "h7b",
+      "t": 0.4,
+      "do": "pop"
+     },
+     {
+      "target": "kai",
+      "t": 0.3,
+      "do": "pose",
+      "to": "think"
+     },
+     {
+      "target": "kai",
+      "t": 0.5,
+      "do": "move",
+      "x": 215,
+      "d": 0.6
+     },
+     {
+      "target": "ib",
+      "t": 0.65,
+      "do": "fade",
+      "d": 0.4
+     },
+     {
+      "target": "tv",
+      "t": 0.7,
+      "do": "fade",
+      "d": 0.4
+     },
+     {
+      "target": "ig",
+      "t": 0.7,
+      "do": "fade",
+      "d": 0.4
+     },
+     {
+      "target": "ic",
+      "t": 0.75,
+      "do": "fade",
+      "d": 0.4
+     },
+     {
+      "target": "ip",
+      "t": 0.8,
+      "do": "fade",
+      "d": 0.4
+     }
+    ]
+   },
+   {
+    "d": 6,
+    "items": [
+     {
+      "id": "bA",
+      "kind": "bar",
+      "x": 560,
+      "y": 900,
+      "w": 150,
+      "h": 30,
+      "color": "red",
+      "size": 30,
+      "text": "SPEND ALL $300",
+      "life": "all",
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 74,
+        "d": 1.0
+       }
+      ]
+     },
+     {
+      "id": "bB",
+      "kind": "bar",
+      "x": 860,
+      "y": 900,
+      "w": 150,
+      "h": 30,
+      "color": "green",
+      "size": 30,
+      "text": "SAVE HALF $1,216",
+      "life": "all",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 300,
+        "d": 1.6
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "h7",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "h7b",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "c2",
+      "t": 0.3,
+      "do": "count",
+      "to": 1216,
+      "d": 1.8
+     },
+     {
+      "target": "c2",
+      "t": 0.8,
+      "do": "pop"
+     },
+     {
+      "target": "kai",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "bB",
+      "t": 0.9,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "d": 6.5,
+    "items": [
+     {
+      "id": "h9",
+      "kind": "text",
+      "x": 540,
+      "y": 215,
+      "text": "$300 VS $1,216 A MONTH",
+      "size": 50,
+      "color": "ink",
+      "t": 0.1
+     },
+     {
+      "id": "h9c",
+      "kind": "text",
+      "x": 540,
+      "y": 430,
+      "text": "WHAT WILL YOU DO WITH YOUR NEXT RAISE?",
+      "size": 36,
+      "color": "ink",
+      "t": 0.5
+     },
+     {
+      "id": "h9d",
+      "kind": "text",
+      "x": 540,
+      "y": 500,
+      "text": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+      "size": 32,
+      "color": "ink",
+      "t": 0.7
+     }
+    ],
+    "anims": [
+     {
+      "target": "h9",
+      "t": 0.15,
+      "do": "pop"
+     },
+     {
+      "target": "bB",
+      "t": 0.3,
+      "do": "pop"
+     },
+     {
+      "target": "kai",
+      "t": 0.5,
+      "do": "move",
+      "x": 165,
+      "d": 0.5
+     },
+     {
+      "target": "kai",
+      "t": 0.3,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "h9c",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "h9d",
+      "t": 0.8,
+      "do": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}
