@@ -20,7 +20,7 @@ class SpecTest(unittest.TestCase):
         self.assertEqual({t['pack'] for t in CFG['types'].values()}, {'diorama', 'nolledge', 'bee', 'taichinh'})
 
     def test_rejects_bad_specs(self):
-        f = next((ROOT / 'specs' / 'trending').glob('*/bee.json'))
+        f = next(p for p in sorted((ROOT / 'specs' / 'trending').glob('*/bee.json')) if 'script' in json.loads(p.read_text(encoding='utf-8')))
         s = json.loads(f.read_text(encoding='utf-8'))
         bad = copy.deepcopy(s); bad['script']['beats'][1]['scene'] = 'nope'
         self.assertTrue(specs.validate('bee', CFG['types']['bee'], bad))
@@ -30,7 +30,7 @@ class SpecTest(unittest.TestCase):
         self.assertTrue(specs.validate('bee', CFG['types']['bee'], bad))
         bad = copy.deepcopy(s); bad['script']['beats'][-1]['scene'] = 'phone_tag'
         self.assertTrue(specs.validate('bee', CFG['types']['bee'], bad))
-        g = json.loads(next((ROOT / 'specs' / 'trending').glob('*/nolledge.json')).read_text(encoding='utf-8'))
+        g = next(x for x in (json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT / 'specs' / 'trending').glob('*/nolledge.json'))) if 'cues' in x)
         bad = copy.deepcopy(g); bad['cues'][-1]['at'] = 46
         self.assertTrue(specs.validate('nolledge', CFG['types']['nolledge'], bad))
         bad = copy.deepcopy(g); bad['cues'][2]['at'] = 1
