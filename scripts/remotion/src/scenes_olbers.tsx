@@ -49,9 +49,9 @@ export const LineSight: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
 /** 2: shells: x4 stars, /4 brightness each: equal light per shell, summed to infinity. */
 export const Shells: React.FC<{} & SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const ox = portrait ? cx : cx - 360 * s, oy = portrait ? cy - 60 * s : cy + 40 * s, R1 = (portrait ? 150 : 180) * s, R2 = R1 * 2;
+  const ox = portrait ? cx : cx - 360 * s, oy = portrait ? cy - 60 * s : cy + 80 * s, R1 = (portrait ? 150 : 140) * s, R2 = R1 * 2;
   const k1 = prog(f, 20, 45), k2 = prog(f, fps * 2.0, fps * 3.0), nb = Math.floor(lerp(2, 9, prog(f, durF * 0.55, durF * 0.9)));
-  const bx = portrait ? cx - 220 * s : cx + 340 * s, by = portrait ? cy + 470 * s : cy + 250 * s, bw = 56 * s, bh = (portrait ? 40 : 52) * s;
+  const bx = portrait ? cx - 220 * s : cx + 340 * s, by = portrait ? cy + 470 * s : cy + 250 * s, bw = 56 * s, bh = (portrait ? 40 : 66) * s;
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
       <Label x={cx} y={portrait ? h * 0.09 : h * 0.1} size={(portrait ? 42 : 54) * s} opacity={prog(f, 4, 18)}>{L.shTitle}</Label>
@@ -95,7 +95,7 @@ export const OHistory: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
 /** 4: finite age: the light horizon grows; only stars inside it are visible. */
 export const FiniteAge: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
   const {s, cx, cy, portrait} = layout(w, h);
-  const Rm = (portrait ? 430 : 400) * s, r = Rm * prog(f, fps * 1.5, durF * 0.78), oy = cy + (portrait ? 20 : 20) * s;
+  const Rm = (portrait ? 430 : 300) * s, r = Rm * prog(f, fps * 1.5, durF * 0.78), oy = cy + (portrait ? 20 : -10) * s;
   const yrs = 13.8 * prog(f, fps * 1.5, durF * 0.78);
   return (
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
@@ -104,9 +104,9 @@ export const FiniteAge: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
       <circle cx={cx} cy={oy} r={Math.max(r, 1)} fill="none" stroke={C.cyan} strokeWidth={4 * s} opacity={0.85}/>
       {Array.from({length: 90}, (_, i) => { const a = rnd(i, 11) * Math.PI * 2, d = Math.sqrt(rnd(i, 12)) * Rm * 1.25, x = cx + Math.cos(a) * d, y = oy + Math.sin(a) * d * 0.94, inside = d < r; return <Star key={i} x={x} y={y} r={(2.5 + rnd(i, 13) * 3.5) * s} o={inside ? 1 : 0.18} color={inside ? '#ffe9b8' : '#6a7490'}/>; })}
       <circle cx={cx} cy={oy} r={8 * s} fill={C.ink}/>
-      <Label x={cx} y={oy + Rm * 1.32 + 20 * s} size={(portrait ? 46 : 60) * s} color={C.cyan} opacity={prog(f, 20, 40)}>{`${dec(L, yrs, 1)} ${L.faUnit}`}</Label>
-      <Label x={cx} y={oy + Rm * 1.32 + 70 * s} size={26 * s} color={C.dim} weight={500} opacity={prog(f, fps * 3, fps * 3.8)}>{L.faNote}</Label>
-      <Label x={cx} y={oy - Rm * 1.28 - 8 * s} size={28 * s} color={C.dim} opacity={prog(f, durF * 0.8, durF * 0.8 + 20)}>{L.faBeyond}</Label>
+      <Label x={portrait ? cx : cx + Rm * 1.55} anchor={portrait ? 'middle' : 'start'} y={portrait ? oy + Rm * 1.32 + 20 * s : oy} size={(portrait ? 46 : 60) * s} color={C.cyan} opacity={prog(f, 20, 40)}>{`${dec(L, yrs, 1)} ${L.faUnit}`}</Label>
+      <Label x={portrait ? cx : cx + Rm * 1.55} anchor={portrait ? 'middle' : 'start'} y={portrait ? oy + Rm * 1.32 + 70 * s : oy + 50 * s} size={26 * s} color={C.dim} weight={500} opacity={prog(f, fps * 3, fps * 3.8)}>{L.faNote}</Label>
+      <Label x={cx} y={portrait ? oy - Rm * 1.28 - 8 * s : oy + Rm * 1.28 + 18 * s} size={28 * s} color={C.dim} opacity={prog(f, durF * 0.8, durF * 0.8 + 20)}>{L.faBeyond}</Label>
     </svg>
   );
 };
@@ -143,7 +143,7 @@ export const Combine: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
     <svg width={w} height={h} style={{position: 'absolute', inset: 0}}>
       <Label x={cx} y={portrait ? h * 0.09 : h * 0.1} size={(portrait ? 42 : 54) * s} opacity={prog(f, 4, 18)}>{L.cbTitle}</Label>
       {card(portrait ? cx : cx - 300 * s, y1, L.cbAge, C.cyan, 16)}
-      <Label x={portrait ? cx : cx + 0 * s} y={portrait ? y1 + 130 * s : y1 - 90 * s} size={50 * s} color={C.ink} opacity={prog(f, 30, 44)}>+</Label>
+      <Label x={cx} y={portrait ? y1 + 150 * s : y1 + 16 * s} size={50 * s} color={C.ink} opacity={prog(f, 30, 44)}>+</Label>
       {card(portrait ? cx : cx + 300 * s, portrait ? y1 + 260 * s : y1, L.cbRed, C.amber, 30)}
       <Label x={cx} y={by - 90 * s} size={30 * s} color={C.dim} opacity={prog(f, durF * 0.4, durF * 0.4 + 20)}>{L.cbStatic}</Label>
       <rect x={bx} y={by - bh / 2} width={bw} height={bh} rx={bh / 2} fill="#1c2540" opacity={prog(f, durF * 0.4, durF * 0.4 + 20)}/>
