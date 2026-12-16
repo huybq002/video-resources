@@ -2,14 +2,6 @@
  "_note": "Ideas waiting to be built (owner 2026-12-16). Build one at a time with the director workflow, review with review.py, then send.",
  "pending": [
   {
-   "id": "nol-no-spend",
-   "type": "nolledge",
-   "lang": "en",
-   "title": "No-spend month: what four small habits save in 30 days",
-   "metaphor": "Month calendar with crossed-out days while the wallet fills",
-   "note": "Compute with a model script; pick 4 generic habits, example prices, not financial advice"
-  },
-  {
    "id": "tc-emergency-fund",
    "type": "taichinh",
    "lang": "vi",
