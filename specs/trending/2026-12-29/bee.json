@@ -1,0 +1,850 @@
+{
+ "type": "bee",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "bnpl-late-fee-vn",
+  "title": "Mua trước trả sau món 3 triệu: đúng hạn đắt thêm 3%, lỡ một kỳ đắt thêm 4,7%",
+  "why": "Mua trước trả sau và trả góp là chủ đề tài chính cá nhân được tìm nhiều; video đo phí và tiền phạt trễ hạn trên một món ba triệu bằng các cột kỳ trả.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=6ym7XCaoHPo",
+    "views": 32193
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ez3xB-IewUA",
+    "views": 215238
+   }
+  ]
+ },
+ "publish": {
+  "title": "Mua trước trả sau 3 triệu: lỡ hạn 1 kỳ đắt thêm 4,7%",
+  "description": "Nam mua điện thoại 3 triệu bằng mua trước trả sau, chia 3 kỳ, mỗi kỳ 1 triệu gốc.\n\nGiả định phí 1,5% mỗi tháng trên dư nợ: kỳ 1 trả 1.045.000đ, kỳ 2 trả 1.030.000đ, kỳ 3 trả 1.015.000đ. Tổng 3.090.000đ, đắt hơn giá gốc khoảng 3%.\n\nNếu lỡ hạn kỳ 2 và bị phạt 5% kỳ đó (51.500đ), tổng thành 3.141.500đ, đắt hơn khoảng 4,7%.\n\nGiả định (chỉ là ví dụ): phí 1,5%/tháng trên dư nợ, phạt trễ hạn 5% số phải trả của kỳ. Mức phí và phạt thật khác nhau ở mỗi nơi, hãy đọc kỹ điều khoản.\n\nChỉ để học tập. Số liệu là ví dụ, không phải lời khuyên tài chính. Bấm theo dõi để học thêm nhiều điều hay.",
+  "hashtags": [
+   "#taichinhcanhan",
+   "#muatruoctrasau",
+   "#tieudungthongminh",
+   "#quanlytaichinh",
+   "#shorts"
+  ]
+ },
+ "scenegen": {
+  "palette": "bee",
+  "lang": "vi",
+  "note": "Ví dụ. Phí 1,5%/tháng, phạt 5% là giả định. Không phải lời khuyên.",
+  "plan": {
+   "analysis": {
+    "insight": "Một món ba triệu chia ba kỳ với phí 1,5 phần trăm một tháng trên dư nợ tổng cộng 3.090.000 đồng nếu đúng hạn (đắt hơn 3 phần trăm), và 3.141.500 đồng nếu lỡ kỳ hai với phạt 5 phần trăm (đắt hơn 4,7 phần trăm).",
+    "audience": "Người Việt trẻ hay dùng mua trước trả sau và chưa tính phí hay tiền phạt trễ hạn.",
+    "metaphor": "Ba bậc thang nợ mỗi tháng một bậc: bậc đúng hạn thấp dần, còn bậc lỡ hạn cao thêm một khối đỏ.",
+    "twist": "Trả đúng hạn chỉ đắt thêm khoảng 3 phần trăm, nhưng một kỳ lỡ hạn đẩy lên 4,7 phần trăm, và ba khoản cùng lúc là ba ngày hạn phải nhớ.",
+    "difference": "Khác video trả góp điện thoại hai mươi triệu: món ba triệu, phí giảm theo dư nợ, ba cột kỳ trả mọc lần lượt, một kỳ lỡ hạn bị phạt và ba lịch hạn thay cho một đường lãi."
+   },
+   "cast": [
+    {
+     "name": "Nam",
+     "role": "Người mua điện thoại ba triệu bằng mua trước trả sau",
+     "ids": [
+      "n0",
+      "n7",
+      "n9",
+      "n13"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "ph0",
+     "kind": "phone",
+     "purpose": "chiếc điện thoại ba triệu"
+    },
+    {
+     "id": "b1",
+     "kind": "bar",
+     "purpose": "số phải trả kỳ một"
+    },
+    {
+     "id": "b2",
+     "kind": "bar",
+     "purpose": "số phải trả kỳ hai"
+    },
+    {
+     "id": "b3",
+     "kind": "bar",
+     "purpose": "số phải trả kỳ ba"
+    },
+    {
+     "id": "n5",
+     "kind": "counter",
+     "purpose": "tổng phải trả nếu đúng hạn"
+    },
+    {
+     "id": "cl7",
+     "kind": "calendar",
+     "purpose": "lịch quá hạn kỳ hai"
+    },
+    {
+     "id": "n8",
+     "kind": "counter",
+     "purpose": "tổng khi lỡ một kỳ"
+    },
+    {
+     "id": "c9a",
+     "kind": "calendar",
+     "purpose": "ba ngày hạn mỗi tháng"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "hai mẹo tránh phí phạt"
+    },
+    {
+     "id": "rc10",
+     "kind": "receipt",
+     "purpose": "hoá đơn phí"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Món ba triệu trả sau",
+     "beats": [
+      0,
+      1,
+      2
+     ],
+     "goal": "Nam mua điện thoại ba triệu chia ba kỳ, phí 1,5 phần trăm giả định",
+     "visual": "Điện thoại, bộ đếm ba triệu và thẻ phí",
+     "motion": "điện thoại bật lên, bộ đếm chạy"
+    },
+    {
+     "title": "Ba kỳ trả",
+     "beats": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "goal": "Ba kỳ đúng hạn tổng 3.090.000, đắt hơn 3 phần trăm",
+     "visual": "Ba cột kỳ trả mọc lần lượt và tổng",
+     "motion": "cột mọc, tổng chạy lên"
+    },
+    {
+     "title": "Lỡ hạn một kỳ",
+     "beats": [
+      7,
+      8,
+      9
+     ],
+     "goal": "Phạt 5 phần trăm nâng tổng lên 3.141.500; ba khoản là ba ngày hạn",
+     "visual": "Lịch quá hạn, thẻ phạt đỏ và ba lịch",
+     "motion": "lịch rung, thẻ nổ ra"
+    },
+    {
+     "title": "Hai mẹo nhỏ",
+     "beats": [
+      10,
+      11
+     ],
+     "goal": "Hỏi rõ phí phạt và đặt nhắc lịch trước hạn",
+     "visual": "Danh sách ba dòng, hoá đơn và lịch",
+     "motion": "danh sách hiện từng dòng"
+    },
+    {
+     "title": "Kết thúc video",
+     "beats": [
+      12,
+      13
+     ],
+     "goal": "Nhắc đây chỉ là ví dụ và kêu gọi theo dõi",
+     "visual": "Hộp quà rồi con heo đất",
+     "motion": "quà nổ ra, heo đất nổ ra"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Mua trước trả sau, món đồ ba triệu. Rẻ thật hay chỉ là trả chậm?",
+    "caption": "MUA TRƯỚC TRẢ SAU: RẺ THẬT?",
+    "items": [
+     {
+      "id": "n0",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "red",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "ph0",
+      "kind": "phone",
+      "x": 680,
+      "y": 900,
+      "s": 1.3,
+      "text": "3 TRIỆU",
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "ph0",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "ph0",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ],
+    "sub": "VÍ DỤ MINH HOẠ"
+   },
+   {
+    "say": "Nam mua chiếc điện thoại ba triệu đồng, chia ba kỳ, mỗi kỳ một triệu gốc.",
+    "caption": "ĐIỆN THOẠI 3 TRIỆU, CHIA 3 KỲ",
+    "items": [
+     {
+      "id": "ph1",
+      "kind": "phone",
+      "x": 330,
+      "y": 900,
+      "s": 1.1,
+      "text": "3 TRIỆU",
+      "t": 0.1
+     },
+     {
+      "id": "n1",
+      "kind": "counter",
+      "x": 680,
+      "y": 560,
+      "size": 76,
+      "color": "ink",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 3000000,
+        "d": 1.2
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t1",
+      "kind": "tag",
+      "x": 700,
+      "y": 700,
+      "text": "3 KỲ × 1 TRIỆU GỐC",
+      "color": "blue",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Giả sử phí chuyển đổi là một phẩy năm phần trăm mỗi tháng trên dư nợ.",
+    "caption": "GIẢ ĐỊNH: PHÍ 1,5%/THÁNG",
+    "items": [
+     {
+      "id": "t2",
+      "kind": "tag",
+      "x": 540,
+      "y": 520,
+      "text": "PHÍ 1,5% MỖI THÁNG",
+      "color": "red",
+      "size": 54,
+      "t": 0.2
+     },
+     {
+      "id": "t2b",
+      "kind": "tag",
+      "x": 540,
+      "y": 680,
+      "text": "TÍNH TRÊN DƯ NỢ · LÀ GIẢ ĐỊNH",
+      "color": "acc",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "t2",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Kỳ một, Nam trả một triệu không trăm bốn mươi lăm nghìn.",
+    "caption": "KỲ 1: 1.045.000đ",
+    "items": [
+     {
+      "id": "b1",
+      "kind": "bar",
+      "x": 560,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "blue",
+      "size": 28,
+      "text": "KỲ 1",
+      "life": "all",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 260,
+        "d": 1.2
+       }
+      ]
+     },
+     {
+      "id": "n3",
+      "kind": "counter",
+      "x": 560,
+      "y": 470,
+      "size": 62,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "count",
+        "to": 1045000,
+        "d": 1.2
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Kỳ hai, dư nợ giảm nên phí còn ba mươi nghìn, Nam trả một triệu không trăm ba mươi nghìn.",
+    "caption": "KỲ 2: 1.030.000đ",
+    "items": [
+     {
+      "id": "b2",
+      "kind": "bar",
+      "x": 730,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "blue",
+      "size": 28,
+      "text": "KỲ 2",
+      "life": "all",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 250,
+        "d": 1.2
+       }
+      ]
+     },
+     {
+      "id": "n4",
+      "kind": "counter",
+      "x": 730,
+      "y": 470,
+      "size": 58,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "count",
+        "to": 1030000,
+        "d": 1.2
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Kỳ ba còn mười lăm nghìn phí, tổng cộng ba triệu không trăm chín mươi nghìn.",
+    "caption": "TỔNG: 3.090.000đ",
+    "items": [
+     {
+      "id": "b3",
+      "kind": "bar",
+      "x": 900,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "blue",
+      "size": 28,
+      "text": "KỲ 3",
+      "life": "all",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 240,
+        "d": 1.2
+       }
+      ]
+     },
+     {
+      "id": "n5",
+      "kind": "counter",
+      "x": 700,
+      "y": 330,
+      "size": 84,
+      "color": "ink",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 3090000,
+        "d": 1.6
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "n5",
+      "t": 0.9,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Nếu trả đúng hạn, Nam chỉ trả đắt hơn khoảng ba phần trăm so với giá gốc.",
+    "caption": "ĐÚNG HẠN: ĐẮT HƠN ~3%",
+    "items": [
+     {
+      "id": "n6",
+      "kind": "counter",
+      "x": 540,
+      "y": 520,
+      "size": 150,
+      "color": "green",
+      "from": 0,
+      "fmt": "+%d%",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 3,
+        "d": 1.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t6",
+      "kind": "tag",
+      "x": 540,
+      "y": 700,
+      "text": "SO VỚI GIÁ GỐC 3 TRIỆU",
+      "color": "acc",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "b1",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "b2",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "b3",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "n6",
+      "t": 0.9,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Giờ giả sử Nam lỡ hạn kỳ hai. Phạt năm phần trăm kỳ đó, thêm năm mươi mốt nghìn năm trăm.",
+    "caption": "LỠ HẠN KỲ 2: PHẠT 5%",
+    "items": [
+     {
+      "id": "n7",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "red",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "cl7",
+      "kind": "calendar",
+      "x": 520,
+      "y": 900,
+      "s": 1.4,
+      "text": "QUÁ HẠN",
+      "t": 0.25
+     },
+     {
+      "id": "t7",
+      "kind": "tag",
+      "x": 700,
+      "y": 640,
+      "text": "PHẠT +51.500đ",
+      "color": "red",
+      "size": 38,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "cl7",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "t7",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Tổng thành ba triệu một trăm bốn mươi mốt nghìn năm trăm, đắt hơn bốn phẩy bảy phần trăm.",
+    "caption": "LỠ 1 KỲ: 3.141.500đ (+4,7%)",
+    "items": [
+     {
+      "id": "n8",
+      "kind": "counter",
+      "x": 540,
+      "y": 470,
+      "size": 84,
+      "color": "red",
+      "from": 3090000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 3141500,
+        "d": 1.6
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t8",
+      "kind": "tag",
+      "x": 540,
+      "y": 640,
+      "text": "ĐẮT HƠN GIÁ GỐC ~4,7%",
+      "color": "red",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "t8",
+      "t": 0.85,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Có ba khoản như vậy, mỗi tháng Nam phải nhớ ba ngày hạn, quên một ngày là bị phạt.",
+    "caption": "3 KHOẢN = 3 NGÀY HẠN",
+    "items": [
+     {
+      "id": "n9",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "shock",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "red",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "c9a",
+      "kind": "calendar",
+      "x": 470,
+      "y": 900,
+      "s": 1.0,
+      "text": "5",
+      "t": 0.2
+     },
+     {
+      "id": "c9b",
+      "kind": "calendar",
+      "x": 660,
+      "y": 900,
+      "s": 1.0,
+      "text": "15",
+      "t": 0.35
+     },
+     {
+      "id": "c9c",
+      "kind": "calendar",
+      "x": 850,
+      "y": 900,
+      "s": 1.0,
+      "text": "25",
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "c9a",
+      "t": 0.7,
+      "do": "shake"
+     },
+     {
+      "target": "c9b",
+      "t": 0.78,
+      "do": "shake"
+     },
+     {
+      "target": "c9c",
+      "t": 0.86,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo một: hỏi rõ phí và tiền phạt trước khi bấm mua.",
+    "caption": "1. HỎI RÕ PHÍ VÀ TIỀN PHẠT",
+    "items": [
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 680,
+      "y": 900,
+      "s": 0.95,
+      "items": [
+       "Hỏi rõ phí và tiền phạt",
+       "Đặt nhắc lịch trước hạn",
+       "Chỉ mua thứ đã định mua"
+      ],
+      "n": 0,
+      "size": 30,
+      "life": "all",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1,
+        "d": 0.5
+       }
+      ]
+     },
+     {
+      "id": "rc10",
+      "kind": "receipt",
+      "x": 250,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "rc10",
+      "t": 0.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo hai: đặt nhắc lịch trước hạn hai ngày, và chỉ mua thứ mình đã định mua.",
+    "caption": "2. NHẮC LỊCH TRƯỚC HẠN 2 NGÀY",
+    "items": [
+     {
+      "id": "cl11",
+      "kind": "calendar",
+      "x": 250,
+      "y": 900,
+      "s": 1.0,
+      "text": "2",
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 3,
+      "d": 0.9
+     },
+     {
+      "target": "cl11",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "cl11",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Phí và tiền phạt chỉ là giả định để minh hoạ, không phải lời khuyên tài chính.",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
+    "items": [
+     {
+      "id": "g12",
+      "kind": "gift",
+      "x": 270,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "cl11",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "g12",
+      "t": 0.35,
+      "do": "pop"
+     },
+     {
+      "target": "g12",
+      "t": 0.6,
+      "do": "shake"
+     }
+    ],
+    "sub": "GIẢ ĐỊNH · KHÔNG PHẢI LỜI KHUYÊN"
+   },
+   {
+    "say": "Bấm theo dõi để học thêm nhiều điều hay.",
+    "caption": "BẤM THEO DÕI",
+    "items": [
+     {
+      "id": "n13",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "red",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "pg13",
+      "kind": "piggy",
+      "x": 640,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "g12",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "pg13",
+      "t": 0.5,
+      "do": "burst"
+     },
+     {
+      "target": "pg13",
+      "t": 0.7,
+      "do": "shake"
+     },
+     {
+      "target": "n13",
+      "t": 0.8,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "pg13",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}
