@@ -1,0 +1,925 @@
+{
+ "type": "bee",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "rule-of-72-vn",
+  "title": "Quy tắc 72: tính nhẩm bao lâu tiền gấp đôi",
+  "why": "Cách tính nhẩm nhanh thời gian tiền gấp đôi là chủ đề kiến thức tài chính cơ bản được tìm nhiều; video này dạy phép chia 72 và kiểm tra lại bằng số liệu.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=6ym7XCaoHPo",
+    "views": 32193
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ez3xB-IewUA",
+    "views": 215238
+   }
+  ]
+ },
+ "publish": {
+  "title": "Quy tắc 72: tiền gấp đôi sau bao lâu? Chỉ một phép chia",
+  "description": "Muốn biết bao lâu tiền gấp đôi? Lấy 72 chia cho lãi suất mỗi năm.\n\n72 ÷ 4 = 18 năm. 72 ÷ 8 = 9 năm. 72 ÷ 12 = 6 năm.\n\nKiểm tra: 100 triệu đồng lãi 8% một năm (lãi kép mỗi năm), sau 9 năm thành khoảng 199,9 triệu.\n\nLưu ý: đây là cách tính nhẩm xấp xỉ, khá sát khi lãi từ 6% đến 12%. Lãi cao thường đi cùng rủi ro cao.\n\nChỉ để học tập. Lãi suất trong video là ví dụ, không phải lời khuyên tài chính. Bấm theo dõi để học thêm nhiều điều hay.",
+  "hashtags": [
+   "#taichinhcanhan",
+   "#quytac72",
+   "#laikep",
+   "#quanlytaichinh",
+   "#shorts"
+  ]
+ },
+ "scenegen": {
+  "palette": "bee",
+  "lang": "vi",
+  "note": "Ví dụ. Lãi suất chỉ để minh hoạ. Không phải lời khuyên tài chính.",
+  "plan": {
+   "analysis": {
+    "insight": "Quy tắc 72: lấy 72 chia lãi suất mỗi năm ra số năm tiền gấp đôi, nên 4 phần trăm cần 18 năm, 8 phần trăm cần 9 năm, 12 phần trăm cần 6 năm; kiểm tra 100 triệu lãi 8 phần trăm sau 9 năm là khoảng 199,9 triệu.",
+    "audience": "Người Việt gửi tiết kiệm hoặc đầu tư nhỏ, muốn một cách tính nhẩm nhanh thời gian tiền gấp đôi.",
+    "metaphor": "Một phép chia nhớ được: tháp đồng xu nhân đôi, và ba cột năm 18, 9, 6 cho thấy lãi cao làm thời gian gấp đôi ngắn lại.",
+    "twist": "Chỉ cần một phép chia trong đầu là ra câu trả lời, và gấp đôi lãi suất thì thời gian gấp đôi còn một nửa.",
+    "difference": "Khác video lãi suất và lạm phát: không so sức mua với giá cả mà dạy một phép tính nhẩm; dùng tháp đồng xu nhân đôi, ba cột số năm, cái cân lãi và rủi ro, không dùng giỏ hàng hay cột kỳ trả."
+   },
+   "cast": [
+    {
+     "name": "Lan",
+     "role": "Người có một trăm triệu muốn biết bao lâu tiền gấp đôi",
+     "ids": [
+      "n0",
+      "n6",
+      "n9",
+      "n13"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "co0",
+     "kind": "coin",
+     "purpose": "đồng xu tiền"
+    },
+    {
+     "id": "s2",
+     "kind": "stack",
+     "purpose": "tháp tiền gấp đôi ở lãi 4 phần trăm"
+    },
+    {
+     "id": "s3",
+     "kind": "stack",
+     "purpose": "tháp tiền gấp đôi ở lãi 8 phần trăm"
+    },
+    {
+     "id": "s4",
+     "kind": "stack",
+     "purpose": "tháp tiền gấp đôi ở lãi 12 phần trăm"
+    },
+    {
+     "id": "ba",
+     "kind": "bar",
+     "purpose": "cột 18 năm"
+    },
+    {
+     "id": "bb",
+     "kind": "bar",
+     "purpose": "cột 9 năm"
+    },
+    {
+     "id": "bc",
+     "kind": "bar",
+     "purpose": "cột 6 năm"
+    },
+    {
+     "id": "n6c",
+     "kind": "counter",
+     "purpose": "một trăm triệu thành 199,9 triệu"
+    },
+    {
+     "id": "ml",
+     "kind": "magnifier",
+     "purpose": "kính lúp chỉ ra đây là xấp xỉ"
+    },
+    {
+     "id": "sc9",
+     "kind": "scale",
+     "purpose": "cái cân lãi và rủi ro"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "ba mẹo nhớ"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Một phép chia",
+     "beats": [
+      0,
+      1
+     ],
+     "goal": "Giới thiệu quy tắc 72 chia lãi suất",
+     "visual": "Đồng xu và dòng chữ 72 chia lãi",
+     "motion": "đồng xu bật lên, chữ nổ ra"
+    },
+    {
+     "title": "Ba mức lãi",
+     "beats": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "goal": "Lãi 4, 8, 12 phần trăm cần 18, 9, 6 năm",
+     "visual": "Tháp tiền nhân đôi và ba cột năm",
+     "motion": "tháp thêm khối, cột mọc"
+    },
+    {
+     "title": "Kiểm tra lại",
+     "beats": [
+      6,
+      7,
+      8,
+      9
+     ],
+     "goal": "Kiểm tra 199,9 triệu, nói rõ xấp xỉ và rủi ro",
+     "visual": "Bộ đếm, hai số năm, kính lúp và cái cân",
+     "motion": "bộ đếm chạy, cân nghiêng"
+    },
+    {
+     "title": "Hai mẹo nhỏ",
+     "beats": [
+      10,
+      11
+     ],
+     "goal": "Tính nhanh và bắt đầu sớm",
+     "visual": "Danh sách ba dòng và tháp nhiều khối",
+     "motion": "danh sách hiện dần"
+    },
+    {
+     "title": "Kết thúc video",
+     "beats": [
+      12,
+      13
+     ],
+     "goal": "Nhắc đây chỉ là ví dụ và kêu gọi theo dõi",
+     "visual": "Hộp quà rồi con heo đất",
+     "motion": "quà nổ ra, heo đất nổ ra"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Muốn biết bao lâu tiền sẽ gấp đôi? Chỉ cần một phép chia.",
+    "caption": "BAO LÂU TIỀN GẤP ĐÔI?",
+    "items": [
+     {
+      "id": "n0",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "co0",
+      "kind": "coin",
+      "x": 680,
+      "y": 900,
+      "s": 1.4,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "co0",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "co0",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ],
+    "sub": "VÍ DỤ MINH HOẠ"
+   },
+   {
+    "say": "Quy tắc bảy mươi hai: lấy bảy mươi hai chia cho lãi suất mỗi năm.",
+    "caption": "72 ÷ LÃI SUẤT = SỐ NĂM",
+    "items": [
+     {
+      "id": "t1",
+      "kind": "tag",
+      "x": 540,
+      "y": 430,
+      "text": "72 ÷ LÃI = SỐ NĂM",
+      "color": "blue",
+      "size": 64,
+      "t": 0.2
+     },
+     {
+      "id": "t1b",
+      "kind": "tag",
+      "x": 540,
+      "y": 620,
+      "text": "SỐ NĂM TIỀN GẤP ĐÔI",
+      "color": "acc",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "t1",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Lan có một trăm triệu. Lãi bốn phần trăm: bảy mươi hai chia bốn là mười tám năm.",
+    "caption": "LÃI 4%: 72 ÷ 4 = 18 NĂM",
+    "items": [
+     {
+      "id": "s2",
+      "kind": "stack",
+      "x": 420,
+      "y": 900,
+      "s": 1.6,
+      "cols": 1,
+      "n": 1,
+      "to": 2,
+      "color": "acc",
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "grow",
+        "to": 2,
+        "d": 0.8
+       }
+      ]
+     },
+     {
+      "id": "n2",
+      "kind": "counter",
+      "x": 700,
+      "y": 520,
+      "size": 110,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%d NĂM",
+      "sep": ".",
+      "t": 0.25,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 18,
+        "d": 1.4
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t2",
+      "kind": "tag",
+      "x": 700,
+      "y": 680,
+      "text": "LÃI 4% MỖI NĂM",
+      "color": "blue",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Lãi tám phần trăm: bảy mươi hai chia tám là chín năm.",
+    "caption": "LÃI 8%: 72 ÷ 8 = 9 NĂM",
+    "items": [
+     {
+      "id": "s3",
+      "kind": "stack",
+      "x": 420,
+      "y": 900,
+      "s": 1.6,
+      "cols": 1,
+      "n": 1,
+      "to": 2,
+      "color": "acc",
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "grow",
+        "to": 2,
+        "d": 0.8
+       }
+      ]
+     },
+     {
+      "id": "n3",
+      "kind": "counter",
+      "x": 700,
+      "y": 520,
+      "size": 110,
+      "color": "green",
+      "from": 0,
+      "fmt": "%d NĂM",
+      "sep": ".",
+      "t": 0.25,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 9,
+        "d": 1.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t3",
+      "kind": "tag",
+      "x": 700,
+      "y": 680,
+      "text": "LÃI 8% MỖI NĂM",
+      "color": "green",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Lãi mười hai phần trăm: chỉ sáu năm là gấp đôi.",
+    "caption": "LÃI 12%: 72 ÷ 12 = 6 NĂM",
+    "items": [
+     {
+      "id": "s4",
+      "kind": "stack",
+      "x": 420,
+      "y": 900,
+      "s": 1.6,
+      "cols": 1,
+      "n": 1,
+      "to": 2,
+      "color": "acc",
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "grow",
+        "to": 2,
+        "d": 0.8
+       }
+      ]
+     },
+     {
+      "id": "n4",
+      "kind": "counter",
+      "x": 700,
+      "y": 520,
+      "size": 110,
+      "color": "red",
+      "from": 0,
+      "fmt": "%d NĂM",
+      "sep": ".",
+      "t": 0.25,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 6,
+        "d": 0.8
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t4",
+      "kind": "tag",
+      "x": 700,
+      "y": 680,
+      "text": "LÃI 12% MỖI NĂM",
+      "color": "red",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Lãi càng cao, thời gian gấp đôi càng ngắn: mười tám, chín, rồi sáu năm.",
+    "caption": "LÃI CAO = GẤP ĐÔI NHANH HƠN",
+    "items": [
+     {
+      "id": "ba",
+      "kind": "bar",
+      "x": 520,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "blue",
+      "size": 28,
+      "text": "LÃI 4%",
+      "life": "all",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 270,
+        "d": 1.2
+       }
+      ]
+     },
+     {
+      "id": "bb",
+      "kind": "bar",
+      "x": 700,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "green",
+      "size": 28,
+      "text": "LÃI 8%",
+      "life": "all",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "grow",
+        "to": 135,
+        "d": 1.2
+       }
+      ]
+     },
+     {
+      "id": "bc",
+      "kind": "bar",
+      "x": 880,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "red",
+      "size": 28,
+      "text": "LÃI 12%",
+      "life": "all",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "grow",
+        "to": 90,
+        "d": 1.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "ba",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ],
+    "sub": "18 · 9 · 6 NĂM"
+   },
+   {
+    "say": "Thử lại: một trăm triệu lãi tám phần trăm, sau chín năm thành khoảng một trăm chín mươi chín triệu chín.",
+    "caption": "KIỂM TRA: 100 TRIỆU → ~199,9 TRIỆU",
+    "items": [
+     {
+      "id": "n6",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "think",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "n6c",
+      "kind": "counter",
+      "x": 650,
+      "y": 520,
+      "size": 62,
+      "color": "green",
+      "from": 100000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 199900463,
+        "d": 2.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t6",
+      "kind": "tag",
+      "x": 720,
+      "y": 680,
+      "text": "LÃI 8% SAU 9 NĂM",
+      "color": "blue",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "ba",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "bb",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "bc",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     }
+    ]
+   },
+   {
+    "say": "Lãi gấp đôi thì thời gian còn một nửa: bốn phần trăm cần mười tám năm, tám phần trăm chín năm.",
+    "caption": "LÃI GẤP ĐÔI = THỜI GIAN CÒN MỘT NỬA",
+    "items": [
+     {
+      "id": "n7a",
+      "kind": "counter",
+      "x": 340,
+      "y": 500,
+      "size": 88,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%d NĂM",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 18,
+        "d": 1.4
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t7",
+      "kind": "tag",
+      "x": 330,
+      "y": 640,
+      "text": "4% → 18 NĂM",
+      "color": "blue",
+      "size": 30,
+      "t": 0.4
+     },
+     {
+      "id": "n7b",
+      "kind": "counter",
+      "x": 780,
+      "y": 500,
+      "size": 88,
+      "color": "green",
+      "from": 0,
+      "fmt": "%d NĂM",
+      "sep": ".",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 9,
+        "d": 1.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t7b",
+      "kind": "tag",
+      "x": 790,
+      "y": 740,
+      "text": "8% → 9 NĂM",
+      "color": "green",
+      "size": 30,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "n7b",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Quy tắc chỉ là xấp xỉ, khá sát khi lãi từ sáu đến mười hai phần trăm.",
+    "caption": "CHỈ LÀ XẤP XỈ",
+    "items": [
+     {
+      "id": "ml",
+      "kind": "magnifier",
+      "x": 540,
+      "y": 900,
+      "s": 1.6,
+      "text": "≈",
+      "t": 0.2
+     },
+     {
+      "id": "t8",
+      "kind": "tag",
+      "x": 540,
+      "y": 520,
+      "text": "KHÁ SÁT KHI LÃI 6–12%",
+      "color": "acc",
+      "size": 36,
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "ml",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "ml",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Nhưng lãi cao thường đi cùng rủi ro cao, còn lãi tiết kiệm thường thấp hơn.",
+    "caption": "LÃI CAO THƯỜNG RỦI RO CAO",
+    "items": [
+     {
+      "id": "n9",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "sc9",
+      "kind": "scale",
+      "x": 680,
+      "y": 900,
+      "s": 1.3,
+      "left": "RỦI RO",
+      "right": "LÃI",
+      "tilt": 0,
+      "t": 0.25
+     },
+     {
+      "id": "t9",
+      "kind": "tag",
+      "x": 680,
+      "y": 560,
+      "text": "LÃI CAO ⇄ RỦI RO CAO",
+      "color": "red",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "sc9",
+      "t": 0.6,
+      "do": "tilt",
+      "deg": -8,
+      "d": 0.8
+     }
+    ]
+   },
+   {
+    "say": "Mẹo một: tính nhanh bằng bảy mươi hai chia lãi suất.",
+    "caption": "1. 72 CHIA LÃI SUẤT",
+    "items": [
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 680,
+      "y": 900,
+      "s": 0.95,
+      "items": [
+       "72 chia lãi suất",
+       "Bắt đầu sớm",
+       "So rủi ro với lãi"
+      ],
+      "n": 0,
+      "size": 30,
+      "life": "all",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1,
+        "d": 0.5
+       }
+      ]
+     },
+     {
+      "id": "cl10",
+      "kind": "calendar",
+      "x": 250,
+      "y": 900,
+      "s": 1.0,
+      "text": "72",
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "cl10",
+      "t": 0.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo hai: bắt đầu sớm để có thêm nhiều lần gấp đôi.",
+    "caption": "2. BẮT ĐẦU SỚM",
+    "items": [
+     {
+      "id": "s11",
+      "kind": "stack",
+      "x": 250,
+      "y": 900,
+      "s": 1.6,
+      "cols": 1,
+      "n": 1,
+      "to": 4,
+      "color": "acc",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "grow",
+        "to": 4,
+        "d": 0.8
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 3,
+      "d": 0.9
+     },
+     {
+      "target": "cl10",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     }
+    ]
+   },
+   {
+    "say": "Lãi suất chỉ là ví dụ, không phải lời khuyên tài chính.",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
+    "items": [
+     {
+      "id": "g12",
+      "kind": "gift",
+      "x": 270,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "s11",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "g12",
+      "t": 0.35,
+      "do": "pop"
+     },
+     {
+      "target": "g12",
+      "t": 0.6,
+      "do": "shake"
+     }
+    ],
+    "sub": "LÃI SUẤT VÍ DỤ · KHÔNG PHẢI LỜI KHUYÊN"
+   },
+   {
+    "say": "Bấm theo dõi để học thêm nhiều điều hay.",
+    "caption": "BẤM THEO DÕI",
+    "items": [
+     {
+      "id": "n13",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "pg13",
+      "kind": "piggy",
+      "x": 640,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "g12",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "pg13",
+      "t": 0.5,
+      "do": "burst"
+     },
+     {
+      "target": "pg13",
+      "t": 0.7,
+      "do": "shake"
+     },
+     {
+      "target": "n13",
+      "t": 0.8,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "pg13",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   }
+  ]
+ }
+}
