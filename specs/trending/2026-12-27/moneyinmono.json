@@ -1,0 +1,1066 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "daily-six-dollars-towers",
+  "title": "The same $6 a day: spent on coffee vs invested for 10 years",
+  "why": "Small daily spending versus small daily investing is a steady money-explainer search; this version builds both as block towers so the growth gap is visible, not just stated.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=Uwl3-jBNEd4",
+    "views": 5322174
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nkT_K8l1rEw",
+    "views": 2353715
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714387493612719393",
+    "views": 228000
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714000296061521191",
+    "views": 190700
+   }
+  ]
+ },
+ "scenegen": {
+  "layout": "towers",
+  "backdrop": "restaurant",
+  "palette": "dio",
+  "lang": "en",
+  "silent": true,
+  "note": "EXAMPLE NUMBERS. 7% A YEAR ASSUMED. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "A daily 6 dollars is 21,900 dollars over ten years whether it buys coffee or goes into a fund; at an example 7 percent the fund side reaches 31,588 dollars, 9,688 more than was put in.",
+    "audience": "US and UK 20 to 35 year olds who feel small daily spending is too small to matter and small saving is too small to matter either.",
+    "metaphor": "Two block towers built from the same daily 6 dollars: Max spends his and the tower only grows by what he paid; Zoe invests hers and the tower grows faster than the money she added.",
+    "twist": "Both people hand over exactly the same money, yet only one tower grows by more than the cash that went in.",
+    "difference": "Silent diorama in a cafe with two growing block towers, a coffee cup and a piggy bank prop, a tilting spend tower at the end and a 1,500 dollar block scale, not jars, weather or a filling room."
+   },
+   "cast": [
+    {
+     "name": "Max",
+     "role": "Buys one coffee a day for 6 dollars",
+     "ids": [
+      "mx"
+     ]
+    },
+    {
+     "name": "Zoe",
+     "role": "Puts the same 6 dollars a day into an index fund",
+     "ids": [
+      "zo"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "ic",
+     "kind": "coffee",
+     "purpose": "Max daily coffee"
+    },
+    {
+     "id": "pg",
+     "kind": "piggy",
+     "purpose": "Zoe savings"
+    },
+    {
+     "id": "tw1",
+     "kind": "stack",
+     "purpose": "tower of money Max has spent"
+    },
+    {
+     "id": "tw2",
+     "kind": "stack",
+     "purpose": "tower of money Zoe has grown"
+    },
+    {
+     "id": "chip",
+     "kind": "counter",
+     "purpose": "year counter 0 to 10"
+    },
+    {
+     "id": "c1",
+     "kind": "counter",
+     "purpose": "Max total spent"
+    },
+    {
+     "id": "c2",
+     "kind": "counter",
+     "purpose": "Zoe balance"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Same six dollars",
+     "beats": [
+      0
+     ],
+     "goal": "Introduce the daily 6 dollars and the two uses",
+     "visual": "Cafe, two labelled people with a coffee cup and a piggy bank, two empty tower bases",
+     "motion": "labels drop in, props pop, people cheer"
+    },
+    {
+     "title": "Ten years of towers",
+     "beats": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "goal": "Show both towers rising every two years, spend tower slower",
+     "visual": "Two block towers of different height with live money counters",
+     "motion": "blocks drop one by one, counters count up, cup shakes"
+    },
+    {
+     "title": "The growth gap",
+     "beats": [
+      6
+     ],
+     "goal": "Name the 9,688 dollar difference from growth",
+     "visual": "Counters fade, comparison text, green badge, spend tower tilts",
+     "motion": "tower tilts and shakes, badge bursts"
+    },
+    {
+     "title": "Assumptions shown",
+     "beats": [
+      7
+     ],
+     "goal": "State the example rate and how it was added",
+     "visual": "Red and green lines plus a blue assumption tag",
+     "motion": "tower bursts, Zoe cheers"
+    },
+    {
+     "title": "Your six dollars",
+     "beats": [
+      8
+     ],
+     "goal": "End card with a question and the disclaimer",
+     "visual": "Two-line end card above the two towers",
+     "motion": "tower pops, Max shrugs"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "chip",
+      "kind": "counter",
+      "x": 540,
+      "y": 75,
+      "size": 60,
+      "color": "ink",
+      "fmt": "YEAR %d",
+      "sep": "",
+      "from": 0,
+      "life": "all",
+      "t": 0.05
+     },
+     {
+      "id": "h0",
+      "kind": "text",
+      "x": 540,
+      "y": 165,
+      "text": "$6 A DAY. TWO WAYS TO USE IT.",
+      "size": 42,
+      "color": "ink",
+      "t": 0.06
+     },
+     {
+      "id": "lab1",
+      "kind": "box",
+      "x": 300,
+      "y": 292,
+      "w": 340,
+      "h": 96,
+      "text": "MAX: COFFEE",
+      "color": "red",
+      "size": 40,
+      "life": "all",
+      "t": 0.12
+     },
+     {
+      "id": "lab2",
+      "kind": "box",
+      "x": 790,
+      "y": 292,
+      "w": 340,
+      "h": 96,
+      "text": "ZOE: INVESTS",
+      "color": "green",
+      "size": 40,
+      "life": "all",
+      "t": 0.2
+     },
+     {
+      "id": "mx",
+      "kind": "figure",
+      "x": 190,
+      "y": 900,
+      "s": 0.9,
+      "pose": "idle",
+      "life": "all",
+      "t": 0.3,
+      "style": "kid",
+      "hoodie": "red",
+      "hairstyle": "flat",
+      "hair": "#2b1d10",
+      "skin": "tan"
+     },
+     {
+      "id": "zo",
+      "kind": "figure",
+      "x": 905,
+      "y": 900,
+      "s": 0.9,
+      "pose": "idle",
+      "life": "all",
+      "t": 0.4,
+      "style": "kid",
+      "hoodie": "green",
+      "hairstyle": "bowl",
+      "hair": "#4a2a14",
+      "skin": "light"
+     },
+     {
+      "id": "ic",
+      "kind": "coffee",
+      "x": 335,
+      "y": 900,
+      "s": 0.7,
+      "life": "all",
+      "t": 0.45
+     },
+     {
+      "id": "pg",
+      "kind": "piggy",
+      "x": 740,
+      "y": 900,
+      "s": 0.7,
+      "life": "all",
+      "t": 0.5
+     },
+     {
+      "id": "tw1",
+      "kind": "stack",
+      "x": 470,
+      "y": 900,
+      "s": 1.3,
+      "cols": 2,
+      "n": 0,
+      "to": 15,
+      "color": "red",
+      "life": "all",
+      "t": 0.55
+     },
+     {
+      "id": "tw2",
+      "kind": "stack",
+      "x": 620,
+      "y": 900,
+      "s": 1.3,
+      "cols": 2,
+      "n": 0,
+      "to": 21,
+      "color": "acc",
+      "life": "all",
+      "t": 0.6
+     },
+     {
+      "id": "c1",
+      "kind": "counter",
+      "x": 300,
+      "y": 400,
+      "size": 40,
+      "color": "red",
+      "fmt": "SPENT $%d",
+      "sep": ",",
+      "from": 0,
+      "life": "all",
+      "t": 0.65
+     },
+     {
+      "id": "c2",
+      "kind": "counter",
+      "x": 790,
+      "y": 400,
+      "size": 40,
+      "color": "green",
+      "fmt": "GROWN $%d",
+      "sep": ",",
+      "from": 0,
+      "life": "all",
+      "t": 0.7
+     },
+     {
+      "id": "bl",
+      "kind": "text",
+      "x": 540,
+      "y": 1010,
+      "text": "1 BLOCK = $1,500",
+      "size": 32,
+      "color": "ink",
+      "life": "all",
+      "t": 0.75
+     }
+    ],
+    "anims": [
+     {
+      "target": "ic",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "mx",
+      "t": 0.7,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "zo",
+      "t": 0.8,
+      "do": "pose",
+      "to": "think"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [],
+    "anims": [
+     {
+      "target": "h0",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "ic",
+      "t": 0.06,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 0.08,
+      "do": "pop"
+     },
+     {
+      "target": "tw1",
+      "t": 0.25,
+      "do": "grow",
+      "to": 3,
+      "d": 1.4
+     },
+     {
+      "target": "tw2",
+      "t": 0.3,
+      "do": "grow",
+      "to": 3,
+      "d": 1.6
+     },
+     {
+      "target": "c1",
+      "t": 0.35,
+      "do": "count",
+      "to": 4380,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.35,
+      "do": "count",
+      "to": 4687,
+      "d": 1.6
+     },
+     {
+      "target": "c2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "ic",
+      "t": 0.9,
+      "do": "shake"
+     },
+     {
+      "target": "zo",
+      "t": 0.95,
+      "do": "pop"
+     },
+     {
+      "target": "mx",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "zo",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "mx",
+      "t": 0.15,
+      "do": "move",
+      "x": 205,
+      "d": 0.6
+     },
+     {
+      "target": "zo",
+      "t": 0.15,
+      "do": "move",
+      "x": 895,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 4,
+      "d": 0.5
+     },
+     {
+      "target": "ic",
+      "t": 0.06,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 0.08,
+      "do": "pop"
+     },
+     {
+      "target": "tw1",
+      "t": 0.25,
+      "do": "grow",
+      "to": 6,
+      "d": 1.4
+     },
+     {
+      "target": "tw2",
+      "t": 0.3,
+      "do": "grow",
+      "to": 7,
+      "d": 1.6
+     },
+     {
+      "target": "c1",
+      "t": 0.35,
+      "do": "count",
+      "to": 8760,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.35,
+      "do": "count",
+      "to": 10076,
+      "d": 1.6
+     },
+     {
+      "target": "c2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "ic",
+      "t": 0.9,
+      "do": "shake"
+     },
+     {
+      "target": "zo",
+      "t": 0.95,
+      "do": "pop"
+     },
+     {
+      "target": "mx",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "zo",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "mx",
+      "t": 0.15,
+      "do": "move",
+      "x": 190,
+      "d": 0.6
+     },
+     {
+      "target": "zo",
+      "t": 0.15,
+      "do": "move",
+      "x": 905,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 6,
+      "d": 0.5
+     },
+     {
+      "target": "ic",
+      "t": 0.06,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 0.08,
+      "do": "pop"
+     },
+     {
+      "target": "tw1",
+      "t": 0.25,
+      "do": "grow",
+      "to": 9,
+      "d": 1.4
+     },
+     {
+      "target": "tw2",
+      "t": 0.3,
+      "do": "grow",
+      "to": 11,
+      "d": 1.6
+     },
+     {
+      "target": "c1",
+      "t": 0.35,
+      "do": "count",
+      "to": 13140,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.35,
+      "do": "count",
+      "to": 16272,
+      "d": 1.6
+     },
+     {
+      "target": "c2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "ic",
+      "t": 0.9,
+      "do": "shake"
+     },
+     {
+      "target": "zo",
+      "t": 0.95,
+      "do": "pop"
+     },
+     {
+      "target": "mx",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "zo",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "mx",
+      "t": 0.15,
+      "do": "move",
+      "x": 205,
+      "d": 0.6
+     },
+     {
+      "target": "zo",
+      "t": 0.15,
+      "do": "move",
+      "x": 895,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 8,
+      "d": 0.5
+     },
+     {
+      "target": "ic",
+      "t": 0.06,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 0.08,
+      "do": "pop"
+     },
+     {
+      "target": "tw1",
+      "t": 0.25,
+      "do": "grow",
+      "to": 12,
+      "d": 1.4
+     },
+     {
+      "target": "tw2",
+      "t": 0.3,
+      "do": "grow",
+      "to": 16,
+      "d": 1.6
+     },
+     {
+      "target": "c1",
+      "t": 0.35,
+      "do": "count",
+      "to": 17520,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.35,
+      "do": "count",
+      "to": 23396,
+      "d": 1.6
+     },
+     {
+      "target": "c2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "ic",
+      "t": 0.9,
+      "do": "shake"
+     },
+     {
+      "target": "zo",
+      "t": 0.95,
+      "do": "pop"
+     },
+     {
+      "target": "mx",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "zo",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "mx",
+      "t": 0.15,
+      "do": "move",
+      "x": 190,
+      "d": 0.6
+     },
+     {
+      "target": "zo",
+      "t": 0.15,
+      "do": "move",
+      "x": 905,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 10,
+      "d": 0.5
+     },
+     {
+      "target": "ic",
+      "t": 0.06,
+      "do": "pop"
+     },
+     {
+      "target": "pg",
+      "t": 0.08,
+      "do": "pop"
+     },
+     {
+      "target": "tw1",
+      "t": 0.25,
+      "do": "grow",
+      "to": 15,
+      "d": 1.4
+     },
+     {
+      "target": "tw2",
+      "t": 0.3,
+      "do": "grow",
+      "to": 21,
+      "d": 1.6
+     },
+     {
+      "target": "c1",
+      "t": 0.35,
+      "do": "count",
+      "to": 21900,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.35,
+      "do": "count",
+      "to": 31588,
+      "d": 1.6
+     },
+     {
+      "target": "c2",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "ic",
+      "t": 0.9,
+      "do": "shake"
+     },
+     {
+      "target": "zo",
+      "t": 0.95,
+      "do": "pop"
+     },
+     {
+      "target": "mx",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "zo",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "mx",
+      "t": 0.15,
+      "do": "move",
+      "x": 205,
+      "d": 0.6
+     },
+     {
+      "target": "zo",
+      "t": 0.15,
+      "do": "move",
+      "x": 895,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5.5,
+    "items": [
+     {
+      "id": "tx1",
+      "kind": "text",
+      "x": 540,
+      "y": 190,
+      "text": "10 YEARS. SAME $6 A DAY.",
+      "size": 44,
+      "color": "ink",
+      "t": 0.1
+     },
+     {
+      "id": "tx2",
+      "kind": "text",
+      "x": 540,
+      "y": 255,
+      "text": "SPENT $21,900 VS GROWN $31,588",
+      "size": 42,
+      "color": "blue",
+      "t": 0.3
+     },
+     {
+      "id": "df",
+      "kind": "tag",
+      "x": 540,
+      "y": 385,
+      "text": "+$9,688 FROM GROWTH",
+      "color": "green",
+      "size": 38,
+      "t": 0.55
+     }
+    ],
+    "anims": [
+     {
+      "target": "lab1",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "lab2",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "c1",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "c2",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "tw1",
+      "t": 0.45,
+      "do": "tilt",
+      "deg": 8,
+      "d": 0.8
+     },
+     {
+      "target": "tw1",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "tw2",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "zo",
+      "t": 0.4,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "mx",
+      "t": 0.4,
+      "do": "pose",
+      "to": "shock"
+     },
+     {
+      "target": "df",
+      "t": 0.75,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "d": 6,
+    "items": [
+     {
+      "id": "tx3",
+      "kind": "text",
+      "x": 540,
+      "y": 190,
+      "text": "MAX GOT 3,650 COFFEES.",
+      "size": 44,
+      "color": "red",
+      "t": 0.1
+     },
+     {
+      "id": "tx4",
+      "kind": "text",
+      "x": 540,
+      "y": 255,
+      "text": "ZOE'S $6 A DAY BECAME $31,588.",
+      "size": 38,
+      "color": "green",
+      "t": 0.3
+     },
+     {
+      "id": "ass",
+      "kind": "tag",
+      "x": 540,
+      "y": 385,
+      "text": "7% A YEAR, MONTHLY ADDS",
+      "color": "blue",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "tx1",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "tx2",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "df",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "mx",
+      "t": 0.3,
+      "do": "pose",
+      "to": "think"
+     },
+     {
+      "target": "zo",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "tw2",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "d": 6.5,
+    "items": [
+     {
+      "id": "tx5",
+      "kind": "text",
+      "x": 540,
+      "y": 190,
+      "text": "SAME $6 A DAY. SAME 10 YEARS.",
+      "size": 44,
+      "color": "ink",
+      "t": 0.12
+     },
+     {
+      "id": "tx6",
+      "kind": "text",
+      "x": 540,
+      "y": 255,
+      "text": "ONE TOWER SPENT. ONE TOWER GROWN.",
+      "size": 40,
+      "color": "blue",
+      "t": 0.35
+     },
+     {
+      "id": "tx7",
+      "kind": "text",
+      "x": 540,
+      "y": 340,
+      "text": "WHAT IS YOUR $6 A DAY DOING?",
+      "size": 38,
+      "color": "ink",
+      "t": 0.55
+     },
+     {
+      "id": "tx8",
+      "kind": "text",
+      "x": 540,
+      "y": 395,
+      "text": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+      "size": 32,
+      "color": "ink",
+      "t": 0.75
+     }
+    ],
+    "anims": [
+     {
+      "target": "tx3",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "tx4",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "ass",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "zo",
+      "t": 0.4,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "mx",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "tw2",
+      "t": 0.8,
+      "do": "pop"
+     }
+    ]
+   }
+  ]
+ },
+ "publish": {
+  "title": "The Same $6 a Day: Coffee vs Investing for 10 Years",
+  "description": "Same \\$6 a day. Same 10 years. Two very different towers.\n\nSpend it on a daily coffee and you hand over about \\$21,900. Put the same \\$6 a day into a fund that earns 7% a year and it could grow to about \\$31,588: roughly \\$9,688 more than you put in.\n\nAssumptions (example only): \\$6 a day is added monthly (about \\$182 a month), a steady 7% a year return, no fees or taxes. Real returns vary and can be negative.\n\nEducation only. The numbers are examples and not financial advice. What is your \\$6 a day doing?",
+  "hashtags": [
+   "#investing",
+   "#personalfinance",
+   "#compoundinterest",
+   "#moneytips",
+   "#shorts"
+  ]
+ }
+}
