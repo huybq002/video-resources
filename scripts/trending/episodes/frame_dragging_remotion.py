@@ -16,6 +16,7 @@ LABELS={'en':{'hookTitle':'Standing still is impossible','hookSub':'The ship is 
  'nodeTitle':'Lense–Thirring (1918): quỹ đạo bị kéo lệch','nodeMarker':'đường nút quỹ đạo','nodeNote':'Vật bắt đầu quay → đường nút trôi theo chiều quay (đã phóng đại)',
  'ergoTitle':'Ergosphere: không gì đứng yên','ergoName':'ergosphere','ergoStill':'ở ngoài: giữ được vị trí','ergoInside':'Bên trong: mọi vật và cả ánh sáng bị cuốn quay theo','ergoFar':'Xa hố đen, sức kéo yếu dần',
  'probeTitle':'Trái Đất kéo cực yếu: Gravity Probe B','probeStar':'sao dẫn đường IM Pegasi','probeGyro':'hướng con quay','probePred':'dự đoán −39,2','probeMeas':'đo được','probeUnit':'mili-giây cung mỗi năm (độ lớn)','probeErr':'sai số ≈ 19%','decimal':',','penTitle':'Quá trình Penrose (1969)','penIn':'① Vật lao vào ergosphere','penFall':'② Một mảnh rơi vào với năng lượng âm','penOut':'③ Mảnh kia bay ra với nhiều năng lượng hơn lúc đầu','penCap':'Lý tưởng nhất: tối đa ≈ 20,7% khối lượng (lý thuyết)','jetTitle':'Blandford–Znajek (1977): tia phản lực','jetBZ':'Từ trường rút năng lượng quay của hố đen','jetM87':'Tia của M87: vị trí lắc theo chu kỳ ≈ 11 năm','gpbSpec':'4 con quay · quỹ đạo cực 642 km · 2004–2005','lageos':'LAGEOS / LARES: khớp lý thuyết trong ≈ 5%','outroTitle':'Mọi thứ đều quay theo'}}
+CFG={}  # episodes may set labels={'vi':{},'en':{}}, trans=[...], sceneSet='sun'
 def phrases(timeline,maxwords=9):
     """Split each sentence into near-equal chunks (never a 1-2 word orphan) so captions read as phrases."""
     import math
@@ -42,7 +43,9 @@ def build(project,lang='vi',fmt='youtube'):
            {'kind':'slide-left','frames':14,'reason':'From energy extraction in theory to its astrophysical consequence: jets.'},
            {'kind':'slide-up','frames':16,'reason':'Scale change from a supermassive black hole to the weak effect around Earth.'},
            {'kind':'fade','frames':20,'reason':'Return to the black hole for the closing image.'}][:max(0,len(beats)-1)]
-    props={'width':w,'height':h,'fps':FPS,'durationMs':t['durationMs'],'beats':beats,'phrases':phrases(t),'labels':LABELS[lang],'transitions':trans}
+    if CFG.get('trans'):trans=CFG['trans'][:max(0,len(beats)-1)]
+    props={'width':w,'height':h,'fps':FPS,'durationMs':t['durationMs'],'beats':beats,'phrases':phrases(t),'labels':(CFG.get('labels') or LABELS)[lang],'transitions':trans}
+    if CFG.get('sceneSet'):props['sceneSet']=CFG['sceneSet']
     pp=project/'remotion-props.json';pp.write_text(json.dumps(props,ensure_ascii=False,indent=2)+'\n');return pp,props
 def render(project,lang='vi',fmt='youtube',frames=None):
     project=Path(project).resolve();pp,props=build(project,lang,fmt);silent=project/'picture-remotion.mp4'

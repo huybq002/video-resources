@@ -4,5 +4,6 @@ export type Props = {
   beats: {startMs: number; endMs: number}[];
   phrases: Phrase[];
   labels: Record<string, string>;
+  sceneSet?: string;
   transitions: {kind: 'fade' | 'slide-left' | 'slide-up' | 'wipe'; frames: number; reason: string}[];
 };

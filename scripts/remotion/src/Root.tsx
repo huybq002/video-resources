@@ -6,6 +6,7 @@ import {slide} from '@remotion/transitions/slide';
 import {wipe} from '@remotion/transitions/wipe';
 import {C, Stars} from './common';
 import {Ergo, Hook, Jet, Node, Outro, Penrose, Probe} from './scenes';
+import {Barrier, Gamow, History, Rare, Scale, SunHook, SunOutro, Tunnel} from './scenes_sun';
 import type {Props} from './types';
 
 const Captions: React.FC<{p: Props}> = ({p}) => {
@@ -30,7 +31,7 @@ const Explainer: React.FC<Props> = (p) => {
   const frame = useCurrentFrame();
   const fr = (ms: number) => Math.round((ms / 1000) * fps);
   const k = fps / 30; // scenes are authored in 30 fps units; render at higher fps for smoother motion
-  const scenes = [Hook, Node, Ergo, Penrose, Jet, Probe, Outro];
+  const scenes = p.sceneSet === 'sun' ? [SunHook, Barrier, History, Tunnel, Gamow, Rare, Scale, SunOutro] : [Hook, Node, Ergo, Penrose, Jet, Probe, Outro];
   const pres = (k: Props['transitions'][number]['kind']): any => k === 'fade' ? fade() : k === 'wipe' ? wipe({direction: 'from-left'}) : k === 'slide-up' ? slide({direction: 'from-bottom'}) : slide({direction: 'from-right'});
   const items: React.ReactNode[] = [];
   p.beats.forEach((b, i) => {
