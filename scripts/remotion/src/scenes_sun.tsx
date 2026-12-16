@@ -107,7 +107,7 @@ export const Tunnel: React.FC<SceneProps> = ({f, w, h, fps, L}) => {
       <path d={env(-1)} fill="none" stroke={C.dim} strokeWidth={2} strokeDasharray="6 8" opacity={0.7}/><path d={env(1)} fill="none" stroke={C.dim} strokeWidth={2} strokeDasharray="6 8" opacity={0.7}/>
       <path d={path} fill="none" stroke={C.cyan} strokeWidth={6} strokeLinecap="round"/>
       <Label x={x0 + W * 0.2} y={yc + 190 * s} size={30 * s} color={C.cyan} opacity={prog(f, 30, 50)}>{L.tunWave}</Label>
-      <Label x={x0 + W * 0.84} y={yc + 190 * s} size={30 * s} color={C.amber} opacity={prog(f, fps * 2.6, fps * 3.4)}>{L.tunOut}</Label>
+      <Label x={portrait ? x0 + W : x0 + W * 0.84} anchor={portrait ? 'end' : 'middle'} y={yc + 190 * s} size={(portrait ? 26 : 30) * s} color={C.amber} opacity={prog(f, fps * 2.6, fps * 3.4)}>{L.tunOut}</Label>
       {Array.from({length: 5}, (_, i) => { const t = ((f / fps) * 0.9 + i / 5) % 1; return <circle key={i} cx={bx1 + 60 * s + t * (W / 2 - 170 * s)} cy={yc + 30 * s * Math.sin(i * 3 + f / 30)} r={9 * s} fill={C.amber} opacity={Math.sin(t * Math.PI) * out * 5 * prog(f, fps * 2.6, fps * 3.4)}/>; })}
     </svg>
   );
@@ -148,8 +148,8 @@ export const Gamow: React.FC<SceneProps> = ({f, w, h, fps, L, durF}) => {
         <circle cx={X(pk)} cy={yb - (g(pk) / gm) * H} r={(12 + 5 * pulse) * s} fill={C.amber}/>
         <Label x={X(pk) + 18 * s} y={yb - H - 14 * s} size={34 * s} color={C.amber} anchor="start">{L.gamPeak}</Label>
       </g>
-      <Label x={x0 + W * 0.6} y={yb - H * 0.72} size={26 * s} color={C.cyan} anchor="start" opacity={prog(f, 40, 60)}>{L.gamMB}</Label>
-      <Label x={x0 + W * 0.6} y={yb - H * 0.72 + 38 * s} size={26 * s} color={C.violet} anchor="start" opacity={prog(f, 50, 70)}>{L.gamTun}</Label>
+      <Label x={portrait ? x0 + W : x0 + W * 0.6} y={yb - H * 0.72} size={(portrait ? 22 : 26) * s} color={C.cyan} anchor={portrait ? 'end' : 'start'} opacity={prog(f, 40, 60)}>{L.gamMB}</Label>
+      <Label x={portrait ? x0 + W : x0 + W * 0.6} y={yb - H * 0.72 + 34 * s} size={(portrait ? 22 : 26) * s} color={C.violet} anchor={portrait ? 'end' : 'start'} opacity={prog(f, 50, 70)}>{L.gamTun}</Label>
       <Label x={cx} y={yb + 130 * s} size={24 * s} color={C.dim} weight={500} opacity={prog(f, durF * 0.6, durF * 0.6 + 20)}>{L.gamNote}</Label>
     </svg>
   );
