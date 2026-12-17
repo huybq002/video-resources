@@ -61,3 +61,10 @@ diagram) for scenes our SVG compiler cannot draw. It is not a drop-in: each scen
 owner's text-only rule (2026-12-07) unless the author removes them; Fern-class 3D costs ~12 min per 24 s per aspect.
 If adopted: pin SHA 87e202f in a lock file, render to silent MP4 clips, composite under our narration/captions, and pass
 our encoded-frame review. Needs an owner decision; nothing here is wired into production.
+
+### 60 fps check (2026-12-17, owner request)
+`render-video.mjs --fps 60` works (frames are a pure function of t). 16:9, 24 s, no audio: Kurzgesagt 112 s, Vox 155 s
+to render; both ffprobe 1920x1080, 60/1, 1440 frames. mpdecimate kept 1423 and 1392 of 1440 frames (a few static
+holds), freezedetect found no frozen interval >= 0.5 s. Cost scales with frame count: Fern-class 3D would be ~24 min
+per 24 s per aspect (extrapolated from 1 fps, not rendered). Playback smoothness was not viewed in motion.
+Project pipelines (scripts/books/video.py, HyperFrames) still render at 30 fps; unchanged.
