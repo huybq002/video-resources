@@ -921,5 +921,31 @@
     ]
    }
   ]
- }
+ },
+ "facts": [
+  {
+   "claim": "rule of 72 at 4%",
+   "expr": "72/4",
+   "value": 18,
+   "tol": 0.005
+  },
+  {
+   "claim": "at 8%",
+   "expr": "72/8",
+   "value": 9,
+   "tol": 0.005
+  },
+  {
+   "claim": "at 12%",
+   "expr": "72/12",
+   "value": 6,
+   "tol": 0.005
+  },
+  {
+   "claim": "100M at 8% for 9 years",
+   "expr": "1e8*1.08**9",
+   "value": 199900463,
+   "tol": 0.005
+  }
+ ]
 }

@@ -192,6 +192,17 @@ class SceneGenTest(unittest.TestCase):
 
 
 class ReviewTest(unittest.TestCase):
+    def test_facts_gate_recomputes_numbers(self):
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scenegen'))
+        import review
+        ok = {'facts': [{'claim': 'a', 'expr': '6*365*10', 'value': 21900}, {'claim': 'b', 'expr': '72/4', 'value': 18}, {'claim': 'c', 'expr': '1e4*1.04**5', 'value': 12167}]}
+        self.assertEqual(review.facts_problems(ok), [])
+        ok['facts'][1]['value'] = 19
+        self.assertEqual(len(review.facts_problems(ok)), 1)
+        self.assertEqual(len(review.facts_problems({})), 1)
+        ok['facts'][0]['expr'] = '__import__("os")'
+        self.assertTrue(any('claim' in x or 'a:' in x for x in review.facts_problems(ok)))
+
     def test_publish_review_flags_missing_package_and_disclaimer(self):
         sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'scenegen'))
         import review

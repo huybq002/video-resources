@@ -59,7 +59,7 @@ LOOKS = {
 }
 DEFS = {'shapes': 1.0, 'cup': 1.5, 'cart': 1.4, 'bank': 1.4, 'wallet': 1.5, 'sprout': 1.5, 'figure': 1.4, 'house': 1.6, 'car': 1.6, 'tree': 1.3, 'bag': 1.5, 'bucket': 1.4, 'coin': 1.5, 'stack': 1.5, 'clock': 1.4, 'scale': 1.3, 'road': 1.2, 'ladder': 1.3, 'piggy': 1.4, 'gift': 1.5, 'phone': 1.5, 'calendar': 1.5, 'card': 1.4, 'chart': 1.0, 'magnifier': 1.5, 'checklist': 1.2, 'pie': 1.2, 'receipt': 1.4, 'cash': 1.3, 'pill': 1.0, 'coffee': 1.5, 'suitcase': 1.4}
 KINDS = {'shapes', 'cup', 'cart', 'bank', 'wallet', 'sprout', 'scale', 'road', 'ladder', 'piggy', 'gift', 'phone', 'calendar', 'card', 'chart', 'magnifier', 'checklist', 'pie', 'receipt', 'text', 'box', 'circle', 'coin', 'stack', 'bar', 'figure', 'house', 'car', 'tree', 'bucket', 'bag', 'arrow', 'tag', 'counter', 'clock', 'cash', 'pill', 'coffee', 'suitcase'}
-DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt'}
+DOS = {'burst', 'pose', 'pop', 'shake', 'move', 'scale', 'fade', 'grow', 'count', 'tilt', 'sweep'}
 COLORS = {'ink', 'acc', 'red', 'blue', 'green', 'paper', 'sub', 'fig'}
 P = PAL['cream']
 
@@ -109,6 +109,10 @@ def draw(it):
     if k == 'shapes':      # an idea-specific object drawn from primitives (see shapes_svg)
         return shapes_svg(it.get('shapes') or [], INK, sw)
     if k == 'text':
+        if it.get('sweep'):         # Vox-style highlight sweep: a marker bar behind the words that wipes across on a `sweep` anim
+            sz = it.get('size', 56); tw = len(str(it['text'])) * sz * .6
+            return (f"<rect class='sw' x='{-tw / 2 - 12:.0f}' y='{-sz * .82:.0f}' width='0' height='{sz * 1.05:.0f}' rx='8' fill='{P['ACC']}' opacity='.65' data-w='{tw + 24:.0f}'/>"
+                    f"<text class='in' x='0' y='0' text-anchor='middle' font-size='{sz}' fill='{col(it.get('color'))}' {FONT}>{it['text']}</text>")
         return f"<text class='in' x='0' y='0' text-anchor='middle' font-size='{it.get('size', 56)}' fill='{col(it.get('color'))}' {FONT}>{it['text']}</text>"
     if k == 'box':
         w, h = it.get('w', 300), it.get('h', 120)
@@ -688,6 +692,8 @@ class Build:
         if do == 'pop':
             amp = 1.1 if it['kind'] in ('figure', 'cash', 'pill', 'counter') else 1.3     # big objects hop a little so they never swallow their neighbours
             tl(f"tl.to('#{eid} .sc',{{scale:{s0 * amp:.3f},duration:.18,ease:'power2.out'}},{base}).to('#{eid} .sc',{{scale:{s0},duration:.3,ease:'back.out(3)'}},{t + .18:.3f});")
+        elif do == 'sweep' and it['kind'] == 'text':
+            tl(f"tl.to('#{eid} .sw',{{attr:{{width:document.querySelector('#{eid} .sw').dataset.w}},duration:{d},ease:'power2.out'}},{base});")
         elif do == 'shake':
             tl(f"tl.to('#{eid}',{{x:'+=14',duration:.06,repeat:7,yoyo:true}},{base});")
         elif do == 'move':

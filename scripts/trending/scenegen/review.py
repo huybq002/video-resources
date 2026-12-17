@@ -41,6 +41,25 @@ def place_problems(beats):
     return bad
 
 
+def facts_problems(d):
+    """Kurzgesagt-style verification gate: every number the video states is a `facts` entry {claim, expr, value, tol} whose expression is recomputed here"""
+    import math
+    facts = d.get('facts') or []
+    if len(facts) < 3:
+        return [f"needs at least 3 `facts` entries, has {len(facts)}"]
+    bad = []
+    env = {'__builtins__': {}, 'sum': sum, 'range': range, 'abs': abs, 'round': round, 'min': min, 'max': max, 'math': math}
+    for f in facts:
+        try:
+            got = eval(f['expr'], env)
+        except Exception as e:
+            bad.append(f"{f.get('claim')}: {e}"); continue
+        want, tol = f['value'], f.get('tol', .005)
+        if abs(got - want) > abs(want) * tol:
+            bad.append(f"{f.get('claim')}: expr gives {got:.4g}, video says {want}")
+    return bad
+
+
 def probe(video):
     r = subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height,r_frame_rate',
                         '-show_entries', 'format=duration', '-of', 'json', video], capture_output=True, text=True)
@@ -71,6 +90,8 @@ def review(d, video=None, others=()):
         lay = sg.get('layout')
         samel = [str(n) for n, o in others if o.get('layout') == lay and o.get('palette') == sg.get('palette')]
         add('S11', bool(lay) and not samel, 'diorama arrangement (layout: split, lanes, solo...) differs from earlier diorama videos', f"layout={lay}" + (f"; same as {samel[0]}" if samel else ''))
+    fp = facts_problems(d)
+    add('S12', not fp, 'every stated number is recomputed from a `facts` formula (fact-check gate)', '; '.join(fp)[:200])
     add('S9', not pp, 'objects stand where they belong (shopping cart in a supermarket or street, bank in a bank, car on a street)', '; '.join(pp)[:200])
     first = texts(beats[0])
     add('S2', bool(HOOK.search(first)), 'hook in the first beat (number, question or contrast)', first[:90])

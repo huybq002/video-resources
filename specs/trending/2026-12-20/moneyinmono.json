@@ -1526,5 +1526,37 @@
    "#compoundinterest",
    "#shorts"
   ]
- }
+ },
+ "facts": [
+  {
+   "claim": "0.4% for 5 years: $10,202",
+   "expr": "10000*1.004**5",
+   "value": 10202,
+   "tol": 0.005
+  },
+  {
+   "claim": "4% for 5 years: $12,167",
+   "expr": "10000*1.04**5",
+   "value": 12167,
+   "tol": 0.005
+  },
+  {
+   "claim": "gap $1,965",
+   "expr": "10000*1.04**5-10000*1.004**5",
+   "value": 1965,
+   "tol": 0.005
+  },
+  {
+   "claim": "0.4% account buys $8,800 after 3% prices",
+   "expr": "10000*1.004**5/1.03**5",
+   "value": 8800,
+   "tol": 0.005
+  },
+  {
+   "claim": "4% account buys $10,495",
+   "expr": "10000*1.04**5/1.03**5",
+   "value": 10495,
+   "tol": 0.005
+  }
+ ]
 }

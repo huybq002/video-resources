@@ -858,5 +858,31 @@
     "sub": "để học thêm nhiều điều hay"
    }
   ]
- }
+ },
+ "facts": [
+  {
+   "claim": "100M at 5% for 5 years",
+   "expr": "1e8*1.05**5",
+   "value": 127628156,
+   "tol": 0.005
+  },
+  {
+   "claim": "item price after 4% x5",
+   "expr": "1e7*1.04**5",
+   "value": 12166529,
+   "tol": 0.005
+  },
+  {
+   "claim": "items bought",
+   "expr": "1e8*1.05**5/(1e7*1.04**5)",
+   "value": 10.49,
+   "tol": 0.005
+  },
+  {
+   "claim": "3% account",
+   "expr": "1e8*1.03**5",
+   "value": 115927407,
+   "tol": 0.005
+  }
+ ]
 }

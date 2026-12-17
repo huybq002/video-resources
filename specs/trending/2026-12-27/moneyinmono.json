@@ -907,7 +907,8 @@
       "text": "MAX GOT 3,650 COFFEES.",
       "size": 44,
       "color": "red",
-      "t": 0.1
+      "t": 0.1,
+      "sweep": true
      },
      {
       "id": "tx4",
@@ -965,6 +966,12 @@
       "target": "tw2",
       "t": 0.6,
       "do": "burst"
+     },
+     {
+      "target": "tx3",
+      "t": 0.3,
+      "do": "sweep",
+      "d": 0.8
      }
     ]
    },
@@ -1062,5 +1069,31 @@
    "#moneytips",
    "#shorts"
   ]
- }
+ },
+ "facts": [
+  {
+   "claim": "$6 a day for 10 years",
+   "expr": "6*365*10",
+   "value": 21900,
+   "tol": 0.005
+  },
+  {
+   "claim": "FV at 7% monthly adds",
+   "expr": "sum(182.5*(1+.07/12)**k for k in range(0,120))",
+   "value": 31588,
+   "tol": 0.005
+  },
+  {
+   "claim": "growth",
+   "expr": "sum(182.5*(1+.07/12)**k for k in range(0,120))-21900",
+   "value": 9688,
+   "tol": 0.005
+  },
+  {
+   "claim": "coffees",
+   "expr": "365*10",
+   "value": 3650,
+   "tol": 0.005
+  }
+ ]
 }

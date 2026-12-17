@@ -1206,5 +1206,25 @@
   ],
   "backdrop": "apartment",
   "layout": "solo"
- }
+ },
+ "facts": [
+  {
+   "claim": "pay after five 10% raises: $4,832",
+   "expr": "3000*1.1**5",
+   "value": 4832,
+   "tol": 0.005
+  },
+  {
+   "claim": "extra pay a month: $1,832",
+   "expr": "3000*1.1**5-3000",
+   "value": 1832,
+   "tol": 0.005
+  },
+  {
+   "claim": "save half of each raise plus the old $300: $1,216",
+   "expr": "300+(3000*1.1**5-3000)/2",
+   "value": 1216,
+   "tol": 0.005
+  }
+ ]
 }
