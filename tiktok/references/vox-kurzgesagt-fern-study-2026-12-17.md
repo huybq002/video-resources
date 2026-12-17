@@ -35,8 +35,8 @@ re-trigger the approval fingerprint (`skill_hash.py`) for little gain.
 - Nothing is wired into compose/render automatically; no existing production, narration or approval changes.
 
 ## Not integrated / open
-- Upstream runtime, readcheck and `tts_align.py` untried. Evaluate in an isolated directory with the owner's OK to
-  `npm install`; compare readcheck to our caption/layout gates before any adoption. Pin by the SHA above.
+- Upstream runtime and readcheck were tried (see trial below); `tts_align.py`, `build-film` and `npm test` are untried.
+  Compare readcheck to our caption/layout gates before any adoption. Pin by the SHA above.
 - Presets are inspiration-level; each video still needs its own scene research and encoded review (AGENTS.md gates).
 - No evidence of audience performance for any of these looks.
 
