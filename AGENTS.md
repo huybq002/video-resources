@@ -825,3 +825,11 @@ YouTube-performance research (before scripting each idea):
   open loops paid off at the end, end-screen/pinned-comment link between Short and long video, chapters,
   searchable description first two lines, 3-5 tags + 1-3 hashtags.
 - Report per video which of these were applied, and state that retention/CTR results are unknown until published.
+
+### Vox / Kurzgesagt / Fern style study (2026-12-17)
+
+Read tiktok/references/vox-kurzgesagt-fern-study-2026-12-17.md. Three doorlessai/explainer-video (MIT, SHA 87e202f)
+style cards were read, not run. Adopted only as data: `scripts/trending/style_presets.py` (editorial-map,
+flat-vector-cosmos, reconstruction-plan; palette/type/shot grammar; skeleton color_direction plan; 4 tests pass).
+Upstream Three.js runtime NOT adopted or installed; Kurzgesagt look only for diagram mode, Fern only the timed
+clock/ruler/plan grammar (fiction policy). No render, approval or schedule change.
