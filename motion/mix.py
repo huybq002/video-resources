@@ -94,7 +94,10 @@ def main():
     with wave.open(str(wav), "wb") as w:          # our own writer: scripts/media/score.py writes at its own rate
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix, -1, 1) * 32767).astype(np.int16).tobytes())
     video = film_dir / "out" / "video.mp4"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(wav), "-vf", "scale=1920:1080:flags=lanczos,unsharp=5:5:0.5:5:5:0.0", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)], check=True)
+    # keep the picture's own shape: landscape -> 1920x1080, portrait (9:16) -> 1080x1920
+    _wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", str(video)], capture_output=True, text=True).stdout.strip().split(",")
+    OUTW, OUTH = (1080, 1920) if int(_wh[1]) > int(_wh[0]) else (1920, 1080)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(video), "-i", str(wav), "-vf", f"scale={OUTW}:{OUTH}:flags=lanczos,unsharp=5:5:0.5:5:5:0.0", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.89", "-ar", "48000", "-c:a", "aac", "-b:a", "192k", "-shortest", str(out)], check=True)
     print("film", out)
 
 

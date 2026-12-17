@@ -1,0 +1,108 @@
+{
+  "genre": "explainer",
+  "content_id": "magnetar-2026-12-07",
+  "language": "en",
+  "title": "Magnetars — The Universe’s Magnetic Monsters",
+  "caption": "Science explainer; credited NASA artwork and original models; AI narration.",
+  "sources": [
+    "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "https://www.nasa.gov/universe/nasas-fermi-satellite-finds-hints-of-starquakes-in-magnetar-storm/",
+    "https://www.nasa.gov/vision/universe/watchtheskies/swift_nsu_0205.html",
+    "https://www.nasa.gov/universe/nasa-missions-help-pinpoint-the-source-of-a-unique-x-ray-radio-burst/",
+    "https://science.nasa.gov/photojournal/a-magnetar-loses-mass-artists-concept/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain the small remnant, extraordinary field, stored energy and observed outbursts.",
+    "resolution": "A compact neutron star stores magnetic energy; rearrangements can release radiation. Observed giant flares and a Galactic FRB connect the model to evidence, with limits.",
+    "voice_direction": "One curious, clear science narrator. Measured pauses around dates and scale; no horror performance or shouting."
+  },
+  "beats": [
+    {
+      "narration": "A star only the size of a city carries an astonishing magnetic field. How does the universe build a monster like that?",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Meet the magnetar, a kind of neutron star. It is not a black hole, but an extraordinarily dense stellar remnant.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "When a massive star runs out of fuel, its core can collapse while the outer layers explode in a supernova.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Some collapsing cores become neutron stars: more than the mass of our Sun packed into a sphere roughly twenty kilometers across.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Not every neutron star is a magnetar. The distinction is an exceptionally powerful magnetic field, with an immense store of energy.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "A typical magnetar can have a magnetic field about a thousand times stronger than that of an ordinary neutron star.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Those glowing loops in illustrations represent the magnetic field. They are a visual guide, not luminous wires hanging in space.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In that environment, the magnetic field guides charged material. These curves illustrate that connection; they are not planetary orbits.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The crust and magnetic field are closely coupled. As the field changes, stress can build within the crust.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "So a magnetar is more than an enormous magnet. It is an energy reservoir capable of violent releases.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "How violent can a magnetar become? Start with a stressed crust and the energy stored in its magnetic field.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Crustal motion can accompany a rearrangement of the field, releasing X-rays and gamma rays. The detailed trigger remains under investigation.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "On December twenty-seventh, two thousand four, a giant magnetar flare reached Earth. Its source was SGR eighteen-oh-six, minus twenty.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In roughly a tenth of a second, it released energy comparable to over a hundred thousand years of sunlight, according to NASA estimates.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Satellites detected the radiation, and Earth’s ionosphere was disturbed. This was arriving radiation, not the distant star pulling Earth toward it.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Another clue arrived on April twenty-eighth, twenty twenty: an extremely short radio flash from a magnetar in our own Milky Way.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The radio flash accompanied X-rays from SGR nineteen-thirty-five, plus twenty-one-fifty-four. Independent instruments detected the event across different wavelengths.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "That showed magnetars can produce fast radio bursts. It did not prove that every fast radio burst has the same origin.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "We study these objects through the light and signals reaching our telescopes. Close-up artwork is a model, not a photograph of the surface.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The magnetic monster need not be enormous in size. A small, dense stellar core can turn magnetic energy into signals that travel across the galaxy.",
+      "pause_after_ms": 320
+    }
+  ]
+}

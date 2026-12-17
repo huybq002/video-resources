@@ -1,0 +1,79 @@
+{
+  "genre": "explainer",
+  "content_id": "sleep-paralysis-rem-overlap-2026-12-02",
+  "language": "vi",
+  "title": "Bóng đè: đã tỉnh, vì sao chưa cử động được? — 1/2",
+  "caption": "Giải thích có nguồn y khoa; không thay thế chẩn đoán. Phòng ngủ và trải nghiệm chủ quan là minh họa gốc, không phải ca bệnh hay ảnh chụp não. Có giọng kể AI.",
+  "sources": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://medlineplus.gov/ency/article/000801.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958367/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116464/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6208952/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Hải Đăng",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain REM muscle atonia overlapping waking awareness; distinguish perceived presence from an observed intruder.",
+    "resolution": "Identify waking awareness overlapping REM atonia and answer why the hand cannot move.",
+    "voice_direction": "One calm explanatory storyteller, no horror performance or shouted dialogue. Natural pace and measured punctuation."
+  },
+  "beats": [
+    {
+      "narration": "Bạn đã tỉnh. Vì sao bàn tay vẫn không nhúc nhích?",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Hãy hình dung bạn nhận ra căn phòng quen thuộc, nghe được tiếng đồng hồ, rồi cố quay người. Bạn biết mình muốn cử động. Nhưng cánh tay vẫn nằm yên trên chăn.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Một số người còn cảm thấy ngực bị đè nặng, hoặc có ai đứng cạnh giường. Trải nghiệm có thể rất đáng sợ. Tuy nhiên, cảm giác có một người ở đó không chứng minh căn phòng thật sự có người.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Hiện tượng này gọi là bóng đè. Nó có thể xảy ra lúc vừa thức dậy, hoặc khi đang chìm vào giấc ngủ. Không phải lần nào cũng có bóng đen, và không phải ai cũng có ảo giác.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Để hiểu nó, đừng hình dung toàn bộ bộ não bật lên cùng một lúc. Giấc ngủ có nhiều trạng thái, và các thành phần của ngủ với thức đôi khi có thể chồng lấn trong một thời gian ngắn.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Trong đêm, chúng ta đi qua giấc ngủ không REM và giấc ngủ REM nhiều lần. REM là giai đoạn có chuyển động mắt nhanh, thường gắn với những giấc mơ sống động. Nó không đồng nghĩa với ngủ sâu.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Trong REM, trương lực của nhiều cơ vận động chủ ý giảm mạnh. Hệ thần kinh duy trì sự ức chế này, thay vì để cơ thể thực hiện mọi động tác đang diễn ra trong giấc mơ.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Vì thế, mơ thấy mình chạy không nhất thiết khiến đôi chân chạy theo. Nhưng đây là lời giải thích đơn giản về một cơ chế phức tạp, không phải cơ thể bị tắt hoàn toàn.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Khi bóng đè xảy ra, ý thức về xung quanh đã xuất hiện trong khi trạng thái giảm trương lực cơ của REM vẫn còn. Hai quá trình không chuyển trạng thái cùng một nhịp.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Bạn cố nhấc tay, nhưng ý muốn ấy chưa trở thành cử động như mong đợi. Hình minh họa dùng một cổng đóng để giải thích sự ức chế; trong cơ thể không có một chiếc khóa thật.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Cơ hoành vẫn hoạt động để duy trì hô hấp, dù những cơ hỗ trợ hô hấp có thể bị ảnh hưởng. Cảm giác khó thở hoặc nặng ngực có thể xuất hiện; nó không có nghĩa một vật thể đang ngồi lên ngực bạn.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Các cơn thường ngắn, từ vài giây đến vài phút, rồi khả năng cử động trở lại. Thời gian cảm nhận có thể dài hơn điều bạn mong đợi, nhất là khi đang sợ.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Mấu chốt là sự chồng lấn giữa ý thức đang thức và trạng thái cơ của REM. Đó là cách khoa học giải thích vì sao bạn có thể nhận ra căn phòng nhưng tạm thời chưa cử động được.",
+      "pause_after_ms": 240
+    }
+  ]
+}

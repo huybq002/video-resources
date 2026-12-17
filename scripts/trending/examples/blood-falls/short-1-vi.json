@@ -1,0 +1,65 @@
+{
+  "genre": "explainer",
+  "content_id": "blood-falls-2026-12-04",
+  "language": "vi",
+  "title": "Vệt đỏ giữa băng trắng",
+  "caption": "Minh họa khoa học nguyên bản, giọng AI; nguồn và giới hạn trong mô tả.",
+  "sources": [
+    "https://doi.org/10.1017/jog.2017.16",
+    "https://doi.org/10.3389/fspas.2022.843174"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain both liquid brine and the red surface deposit.",
+    "resolution": "Brine stays liquid through salinity and local freezing heat; oxidation creates iron-bearing colored particles at the outlet.",
+    "voice_direction": "One clear measured narrator, curious without horror."
+  },
+  "beats": [
+    {
+      "narration": "Giữa băng trắng, vì sao lại có một vệt đỏ như máu?",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Đây là Blood Falls, ở đầu sông băng Taylor, Nam Cực. Màu đỏ cam phủ lên băng thành một chiếc quạt loang, không phải dòng máu.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Điều kỳ lạ hơn nằm bên dưới: trong một sông băng lạnh giá, nước mặn vẫn tồn tại ở thể lỏng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nước ấy giàu muối và sắt hòa tan. Khi thoát ra ngoài, nó đem theo những thành phần từng nằm khuất dưới băng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nhưng đừng hình dung một hồ đỏ khổng lồ được nhìn thấy trực tiếp. Các nhà nghiên cứu phải lần dấu nước bằng tín hiệu xuyên băng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nghiên cứu năm hai nghìn không trăm mười bảy dùng radar để lập bản đồ một vùng nước mặn nằm trong sông băng, phía sau cửa thoát.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Từ dữ liệu đó, nhóm suy ra nước có áp lực đi vào các khe nứt, rồi theo đường dẫn ra mép băng. Đây là mô hình giải thích, không phải ảnh chụp xuyên lòng đất.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Vì sao nước không đông cứng hết? Muối làm hạ nhiệt độ đóng băng; nước rất mặn không đóng băng giống nước ngọt.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Khi một phần nước đóng băng, nó còn giải phóng nhiệt ra xung quanh. Nhiệt ấy, cùng độ mặn cao, giúp duy trì đường nước lỏng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Vậy nửa đầu câu đố đã rõ: không cần máu hay một dòng sông ấm, vẫn có nước mặn đi qua băng lạnh để tới bề mặt.",
+      "pause_after_ms": 250
+    }
+  ]
+}

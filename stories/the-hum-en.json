@@ -1,0 +1,184 @@
+{
+ "id": "the-hum-en",
+ "title": "The Hum: What We Actually Know",
+ "lang": "en",
+ "style": "B3",
+ "idea": "Explainer on the Hum, using documented cases (Taos, Windsor, West Seattle, Kokomo) and the main explanations, and saying plainly that most cases remain unexplained.",
+ "topic": "mystery",
+ "keyword": "the hum mystery explained",
+ "format": "character",
+ "duration_min": 1.6,
+ "mood": "mystery",
+ "narrator": {
+  "name": "Narrator",
+  "gender": "female"
+ },
+ "cast": [
+  {
+   "id": "dana",
+   "name": "Dana",
+   "gender": "female",
+   "look": "woman in a yellow cardigan, short curly hair, tired eyes"
+  },
+  {
+   "id": "omar",
+   "name": "Omar",
+   "gender": "male",
+   "look": "her neighbour, blue shirt, short dark hair, always holding a mug"
+  },
+  {
+   "id": "lin",
+   "name": "Doctor Lin",
+   "gender": "female",
+   "look": "ear doctor, white coat, long dark hair, a small penlight"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "The Hum",
+   "place": "A quiet kitchen at midnight, a humming fridge and a dark window",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "A steady low hum that only some people can hear.",
+     "emote": "think"
+    },
+    {
+     "who": "dana",
+     "t": "Do you hear that? Low. Never stops.",
+     "emote": "worry"
+    },
+    {
+     "who": "omar",
+     "t": "I hear nothing, Dana. Maybe the fridge.",
+     "emote": "doubt"
+    },
+    {
+     "who": "narrator",
+     "t": "It's called the Hum. People report it in Australia, Canada, the United Kingdom and the United States.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "In Taos, New Mexico, a study found that at least two percent of people could hear it.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Case: Windsor",
+   "place": "A town street at night, one streetlamp and a distant factory",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Windsor, Ontario, late twenty eleven. Residents report a low droning vibration.",
+     "emote": "worry"
+    },
+    {
+     "who": "omar",
+     "t": "Twenty-two thousand reports in a single evening?",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "The sound was estimated to come from an industrial island across the river, home to a steel mill.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "And then?",
+     "emote": "doubt"
+    },
+    {
+     "who": "narrator",
+     "t": "In April twenty twenty, the blast furnaces were shut down. The noise went away.",
+     "emote": "relief"
+    },
+    {
+     "who": "narrator",
+     "t": "West Seattle's hum was traced to a pump unloading ships. New silencers, and the reports stopped.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Case: the ear",
+   "place": "A small clinic room with a hearing chart on the wall",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "But not every hum has a machine behind it.",
+     "emote": "think"
+    },
+    {
+     "who": "dana",
+     "t": "So it's all in my head?",
+     "emote": "sad"
+    },
+    {
+     "who": "lin",
+     "t": "Our ears make small sounds of their own. Many people with normal hearing have them, and most never notice.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "In two thousand nine, a British hearing specialist said about a third of cases had a physical source.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "The rest came from tuning in too closely to quiet background sounds. And most cases stayed unexplained.",
+     "emote": "think"
+    },
+    {
+     "who": "lin",
+     "t": "The sound is real to you.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Still open",
+   "place": "The same quiet kitchen at midnight, the dark window behind them",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "In Kokomo, Indiana, two machines were found and fixed. Reports of the hum kept coming.",
+     "emote": "worry"
+    },
+    {
+     "who": "omar",
+     "t": "So there's no single answer?",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Researchers say the same. The Hum does not appear to be one single phenomenon.",
+     "emote": "calm"
+    },
+    {
+     "who": "dana",
+     "t": "Then tonight, I'll just listen.",
+     "emote": "relief"
+    },
+    {
+     "who": "narrator",
+     "t": "Have you ever heard a sound that nobody else could?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

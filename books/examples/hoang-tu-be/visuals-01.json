@@ -1,0 +1,49 @@
+{
+  "beats": [
+    {
+      "set": "prince_plane",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_drawing",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_box",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_planet",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_baobab",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_sunset",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_rose",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_globe",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_departure",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+{
+ "id": "di-tim-le-song-vi",
+ "title": "Đi tìm lẽ sống của Viktor Frankl: tóm tắt cả cuốn sách",
+ "lang": "vi",
+ "style": "B1",
+ "idea": "Chapter-faithful summary of Viktor Frankl's Man's Search for Meaning (Vietnamese edition, NXB Tre 2011): three stages of camp life, logotherapy, tragic optimism, and a short note on the criticism.",
+ "topic": "book summary",
+ "keyword": "di tim le song tom tat",
+ "format": "explainer",
+ "duration_min": 4.5,
+ "mood": "warm",
+ "narrator": {
+  "name": "Người kể",
+  "gender": "male"
+ },
+ "cast": [
+  {
+   "id": "reader",
+   "name": "Reader",
+   "gender": "female",
+   "look": "a quiet reader, grey cardigan, short dark hair, an open book under one arm"
+  }
+ ],
+ "scenes": [
+  {
+   "id": 1,
+   "title": "Mở đầu",
+   "place": "A closed iron gate at dusk, a long empty road beyond it",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Ba năm, bốn trại tập trung. Rồi ông viết về lẽ sống.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Viktor Frankl, bác sĩ tâm thần người Vienna, viết Đi tìm lẽ sống chỉ trong chín ngày.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Sách đã bán hơn mười hai triệu bản. Nó hỏi một điều: con người sống vì điều gì?",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Cấu trúc sách",
+   "place": "A quiet reading room with one lamp, a desk and an open book",
+   "mood": "warm",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Sách có hai phần. Phần một kể trải nghiệm trong trại.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Phần hai giải thích điều ông rút ra, gọi là liệu pháp ý nghĩa.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Cuối sách có thêm một tái bút về sự lạc quan trong bi kịch.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Giai đoạn một: sốc",
+   "place": "A cold night at a locked gate, one floodlight and bare fences",
+   "mood": "tense",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Frankl chia phản ứng của người tù thành ba giai đoạn: lúc mới vào trại, lúc đã quen trại,",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "và sau khi được tự do.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Đầu tiên là cú sốc. Ai cũng bám vào ảo tưởng rằng phút cuối mình sẽ được ân xá.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Từng ảo tưởng bị tước đi, cho đến khi chỉ còn lại thân thể trần trụi.",
+     "emote": "sad"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Giai đoạn hai: vô cảm",
+   "place": "A grey muddy road under heavy cloud, tools stacked at the edge",
+   "mood": "sad",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Rồi đến vô cảm. Cảm xúc chai sạn, như một chiếc vỏ bảo vệ cần thiết.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Mọi sức lực dồn vào một việc: qua được hôm nay.",
+     "emote": "tired"
+    },
+    {
+     "who": "narrator",
+     "t": "Người tù mơ về bánh mì, một điếu thuốc, một lần tắm nước nóng.",
+     "emote": "tired"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông viết rằng những cú đánh không đau bằng sự nhục mạ,",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "bằng việc bị đối xử như không còn là con người.",
+     "emote": "sad"
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Đời sống bên trong",
+   "place": "A courtyard at dusk with one window glowing and a small tree",
+   "mood": "warm",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Nhưng ngay giữa trại, đời sống bên trong vẫn còn.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Trên đường đi làm trong giá rét, ông nghĩ về vợ và trò chuyện với bà trong tâm trí.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông hiểu rằng tình yêu không cần thể xác có mặt.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Ngay cả khi không biết vợ còn sống hay không, tình yêu ấy vẫn nguyên vẹn.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Người tù còn thấy cái đẹp: một buổi hoàng hôn, một con chim đậu trước mặt.",
+     "emote": "joy"
+    },
+    {
+     "who": "narrator",
+     "t": "Và cả hài hước, thứ ông gọi là vũ khí tinh thần.",
+     "emote": "joy"
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Hy vọng và tương lai",
+   "place": "A dim room at night, a calendar on the wall and a closed door",
+   "mood": "sad",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Frankl cho rằng người tù sống nhờ hướng về tương lai.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ai mất niềm tin vào tương lai thì coi như đã gục.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông kể về một người tù tin rằng mình sẽ được tự do vào một ngày cụ thể.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Ngày ấy trôi qua mà không có gì xảy ra, ông ngã bệnh rồi mất.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Tuần từ Giáng sinh đến năm mới, số người chết tăng vọt,",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "vì nhiều người đã tin sẽ được về nhà dịp Giáng sinh.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Nhưng chính ông cũng nói: giữ được mạng sống đã là một điều vô cùng may mắn.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Quyền chọn thái độ",
+   "place": "A wheat field at sunset, a narrow path and distant hills",
+   "mood": "hopeful",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Người ta có thể lấy đi của một người mọi thứ, chỉ trừ một điều:",
+     "emote": "proud",
+     "card": "Chọn thái độ sống"
+    },
+    {
+     "who": "narrator",
+     "t": "sự tự do chọn thái độ sống trong bất kỳ hoàn cảnh nào.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Có những người đi qua các dãy lều, an ủi người khác, chia cả mẩu bánh mì cuối cùng.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Họ rất ít, nhưng đủ để chứng minh.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Người tù trở thành người như thế nào là do quyết định bên trong, không chỉ do hoàn cảnh.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông cũng thấy chỉ có hai loại người: người tử tế và người không tử tế.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Cả hai có ở mọi nhóm, kể cả trong số lính canh.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "title": "Giai đoạn ba: sau tự do",
+   "place": "A wide meadow full of flowers under a bright morning sky",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Lá cờ trắng được kéo lên, nhưng không ai điên lên vì vui. Tự do nghe như một từ đã mất nghĩa.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Một người hỏi bạn: hôm nay anh có vui không? Câu trả lời là: thật sự là không.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Cơ thể hồi phục trước, rồi mới đến tâm trí.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Có người cho rằng vì từng bị đối xử bất công nên mình có quyền làm sai.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl viết rằng phải dẫn họ trở lại với điều này: không ai có quyền làm sai,",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "ngay cả khi đã chịu bất công.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Rồi đến cay đắng, khi người ngoài chỉ nhún vai. Và vỡ mộng, khi trở về mà không còn ai chờ.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Vài ngày sau khi được tự do, ông đi qua một đồng cỏ đầy hoa, quỳ xuống,",
+     "emote": "relief"
+    },
+    {
+     "who": "narrator",
+     "t": "và cảm thấy cuộc đời mới của mình bắt đầu.",
+     "emote": "relief"
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "title": "Phần hai: ý chí tìm ý nghĩa",
+   "place": "A bright study with a chalkboard, a chair and a stack of papers",
+   "mood": "warm",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Freud nhấn vào khoái lạc.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Adler nhấn vào quyền lực.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl cho rằng động lực chính của con người là ý chí đi tìm ý nghĩa.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông gọi lý thuyết ấy là liệu pháp ý nghĩa, từ chữ logos trong tiếng Hy Lạp, nghĩa là ý nghĩa.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Khi việc tìm ý nghĩa bị chặn lại, ông gọi đó là trạng thái tồn tại chân không: chán nản,",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "trống rỗng, nghiện ngập.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông kể cả những người chỉ thấy trống rỗng vào ngày chủ nhật, khi tuần bận rộn kết thúc.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "title": "Đảo ngược câu hỏi",
+   "place": "A modern street in daylight with three paths leading away",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Ông đảo ngược câu hỏi quen thuộc. Đừng hỏi cuộc sống cho ta điều gì.",
+     "emote": "calm",
+     "card": "Cuộc sống đang hỏi bạn"
+    },
+    {
+     "who": "narrator",
+     "t": "Hãy hiểu rằng cuộc sống đang hỏi ta mỗi ngày, và ta trả lời bằng hành động.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Không có ý nghĩa chung chung.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Như không có nước cờ hay nhất trên đời, chỉ có nước hay nhất cho thế cờ trước mặt.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Có ba con đường: làm một việc hoặc tạo ra một thứ.",
+     "emote": "calm",
+     "card": "Ba con đường"
+    },
+    {
+     "who": "narrator",
+     "t": "Trải nghiệm một điều gì đó, hoặc yêu một ai đó.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Và thái độ của ta trước nỗi đau không thể tránh.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "title": "Về đau khổ",
+   "place": "A small room at night, a photograph on the table and a candle",
+   "mood": "sad",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Frankl nói rõ: không cần đau khổ mới tìm được ý nghĩa.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Nếu tránh được thì hãy loại bỏ nguyên nhân, vì chịu khổ không cần thiết là khùng điên hơn là anh hùng.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Nhưng nếu nỗi đau không tránh được, ta vẫn chọn được cách đối diện.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông kể về một bác sĩ góa vợ, hai năm không vượt qua nổi nỗi mất.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl chỉ hỏi: nếu ông mất trước, vợ ông sẽ ra sao?",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Người ấy hiểu rằng mình đang gánh nỗi đau thay vợ, và ra về thanh thản.",
+     "emote": "relief"
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "title": "Vượt lên chính mình",
+   "place": "A courtyard at dusk with a bench and two paths crossing",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Ý nghĩa đến từ việc hướng về điều gì đó ngoài bản thân: một công việc, một người.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông gọi đó là sự vượt lên cái tôi hạn hẹp.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Hạnh phúc không thể đuổi bắt, nó phải tự sinh ra.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông đưa ra một châm ngôn: hãy sống như thể bạn đang sống lần thứ hai,",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "và sắp phạm sai lầm như lần đầu.",
+     "emote": "think"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông cũng đề nghị bổ sung cho Tượng Nữ thần Tự do một Tượng Thần Trách nhiệm,",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "vì tự do chỉ là một nửa sự thật.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "title": "Một kỹ thuật: ý định nghịch lý",
+   "place": "A clinic room in daylight with a window and a plain desk",
+   "mood": "warm",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Nỗi sợ làm điều ta sợ thành sự thật. Một bác sĩ trẻ sợ đổ mồ hôi nên càng đổ nhiều.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Frankl bảo anh tự nhủ: lần sau mình sẽ đổ mồ hôi gấp mười lần.",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "Sau bốn năm khổ sở, anh hết chỉ sau một tuần.",
+     "emote": "surprise"
+    },
+    {
+     "who": "narrator",
+     "t": "Chính ông nói đây không phải phương thuốc chữa bách bệnh.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "title": "Tái bút: lạc quan trong bi kịch",
+   "place": "A farm at sunrise, a full barn and a long road behind it",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Đó là nói có với cuộc sống bất chấp đau đớn, tội lỗi và cái chết.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Đau đớn có thể thành trưởng thành.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Tội lỗi thành cơ hội đổi thay.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Cái chết, vì ngắn ngủi, thành lời nhắc hành động có trách nhiệm.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Quá khứ không mất.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Việc đã làm, người đã yêu, và nỗi đau đã chịu bằng can đảm đều được cất như một kho thóc đầy.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Nhưng lạc quan không thể ra lệnh. Con người cần một lý do để hạnh phúc.",
+     "emote": "think"
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "title": "Tranh luận",
+   "place": "A grey meeting room with many chairs and a long table",
+   "mood": "mystery",
+   "value": "-",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Cuốn sách cũng bị phê bình.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Một số học giả cho rằng ý thái độ tích cực giúp sống sót có thể bị hiểu sai.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Như thể người đã chết là do bỏ cuộc.",
+     "emote": "worry"
+    },
+    {
+     "who": "narrator",
+     "t": "Một số sử gia nghi ngờ vài chi tiết trong lời kể của ông.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Những người khác đã bác bỏ các nghi ngờ đó.",
+     "emote": "calm"
+    },
+    {
+     "who": "narrator",
+     "t": "Dù vậy, năm một chín chín một, sách được xếp vào mười cuốn có ảnh hưởng nhất nước Mỹ.",
+     "emote": "calm"
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "title": "Kết",
+   "place": "A wheat field at sunset, an open gate and a single path ahead",
+   "mood": "hopeful",
+   "value": "+",
+   "lines": [
+    {
+     "who": "narrator",
+     "t": "Sau chiến tranh, ông biết vợ, cha mẹ và em trai đều đã mất trong trại.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Ông chọn ở lại Vienna, tiếp tục làm việc, và chọn hòa giải thay vì trả thù.",
+     "emote": "sad"
+    },
+    {
+     "who": "narrator",
+     "t": "Từ Auschwitz, ta biết con người có khả năng gì. Và từ Hiroshima, ta biết điều gì đang bị đe dọa.",
+     "emote": "calm",
+     "card": "Auschwitz và Hiroshima"
+    },
+    {
+     "who": "narrator",
+     "t": "Có lần được hỏi ý nghĩa cuộc đời mình trong một câu, ông viết:",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "giúp người khác tìm ra ý nghĩa cuộc sống của họ.",
+     "emote": "proud"
+    },
+    {
+     "who": "narrator",
+     "t": "Hôm nay, cuộc sống đang hỏi bạn điều gì?",
+     "emote": "think"
+    }
+   ]
+  }
+ ]
+}

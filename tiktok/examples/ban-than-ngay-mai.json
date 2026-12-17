@@ -1,0 +1,201 @@
+{
+  "genre": "storytelling",
+  "category": "situational-comedy",
+  "fiction": true,
+  "topic_id": "ban-than-ngay-mai",
+  "title": "Tôi thuê chính mình của ngày mai",
+  "caption": "Nếu có thể thuê chính mình của ngày mai, bạn sẽ làm việc gì trước? Truyện hài giả tưởng hư cấu, kịch bản và minh họa nguyên bản; giọng đọc AI (VieNeu). #KeChuyen #HaiTinhHuong #NgayMai",
+  "beats": [
+    {
+      "stage": "hook",
+      "narration": "Tôi phát hiện một ứng dụng cho thuê chính mình của ngày mai. Thấy quảng cáo cam kết người này hiểu toàn bộ công việc của mình, tôi đặt ngay một ca. Cuối cùng, tôi cũng tìm được đồng nghiệp không cần hướng dẫn.",
+      "captions": [
+        "Thuê mình của ngày mai",
+        "Khỏi cần hướng dẫn!"
+      ],
+      "shot": {
+        "place": "Phòng làm việc buổi sáng",
+        "framing": "wide",
+        "action": "Nhân vật nhìn đồng hồ và mở cổng thời gian cạnh bàn",
+        "emotion": "hào hứng",
+        "props": [
+          "bàn máy tính",
+          "đồng hồ",
+          "cổng thời gian"
+        ]
+      }
+    },
+    {
+      "stage": "setup",
+      "narration": "Đúng giờ, một người giống hệt tôi bước ra. Chỉ khác là cậu ta đeo kính, cầm cà phê và nhìn tôi bằng ánh mắt rất thất vọng. Cậu bảo: biết ngay hôm nay ông lại định trốn việc.",
+      "captions": [
+        "Giống hệt mình…",
+        "Nhưng có vẻ thất vọng"
+      ],
+      "shot": {
+        "place": "Cổng sáng trong phòng",
+        "framing": "medium",
+        "action": "Hai phiên bản gặp nhau, người tương lai đưa cốc và nhìn bản hiện tại",
+        "emotion": "ngượng",
+        "props": [
+          "cổng thời gian",
+          "cốc cà phê"
+        ]
+      }
+    },
+    {
+      "stage": "escalation",
+      "narration": "Tôi giao hết email, báo cáo và cuộc họp. Rồi tôi lên giường nghỉ. Năm phút sau, bản ngày mai gõ cửa, hỏi mật khẩu máy tính. Tôi nhắc cậu là tôi cơ mà. Cậu đáp: đúng, nên tôi cũng quên.",
+      "captions": [
+        "Giao hết việc rồi nghỉ",
+        "Cả hai đều quên mật khẩu"
+      ],
+      "shot": {
+        "place": "Bàn làm việc và cửa phòng",
+        "framing": "wide",
+        "action": "Bản tương lai đứng cạnh máy khóa, bản hiện tại phản ứng",
+        "emotion": "bối rối",
+        "props": [
+          "máy tính khóa",
+          "cửa",
+          "gối"
+        ]
+      }
+    },
+    {
+      "stage": "escalation",
+      "narration": "Đến trưa, điện thoại báo có một hợp đồng mới. Bản ngày mai vừa thuê bản ngày kia làm giúp. Cậu giải thích: tôi học cách tối ưu công việc từ ông đấy. Tôi nghe mà không biết nên tự hào hay xin lỗi.",
+      "captions": [
+        "Ngày mai thuê ngày kia",
+        "Học tối ưu từ tôi!"
+      ],
+      "shot": {
+        "place": "Phòng làm việc có hai cổng",
+        "framing": "medium",
+        "action": "Phiên bản thứ ba xuất hiện với tập hồ sơ, hai người nhìn nhau",
+        "emotion": "sững sờ",
+        "props": [
+          "hai cổng",
+          "hợp đồng",
+          "hồ sơ"
+        ]
+      }
+    },
+    {
+      "stage": "escalation",
+      "narration": "Bản ngày kia lại thuê người của tuần sau. Phòng tôi bắt đầu giống buổi họp mặt gia đình, nếu cả gia đình đều là tôi và đều không muốn làm báo cáo. Ai cũng đang rất bận giao việc cho người đến sau.",
+      "captions": [
+        "Cả phòng đều là tôi",
+        "Báo cáo vẫn chưa ai làm"
+      ],
+      "shot": {
+        "place": "Phòng đầy các phiên bản",
+        "framing": "wide",
+        "action": "Nhiều bản sao chỉ tập hồ sơ qua lại, chiếc bàn vẫn trống",
+        "emotion": "hoang mang",
+        "props": [
+          "các cổng",
+          "hồ sơ",
+          "bàn trống"
+        ]
+      }
+    },
+    {
+      "stage": "escalation",
+      "narration": "Rồi một bản tóc bạc bước ra, cầm hóa đơn. Tôi hỏi có phải tương lai mình giàu lắm không. Ông bảo chưa biết, nhưng ông phải làm thêm để trả tiền thuê tất cả chúng tôi. Không khí trong phòng lập tức trưởng thành.",
+      "captions": [
+        "Tương lai có giàu không?",
+        "Đang làm thêm trả nợ"
+      ],
+      "shot": {
+        "place": "Cổng thời gian cạnh bàn",
+        "framing": "close-up",
+        "action": "Bản lớn tuổi giơ hóa đơn dài, hiện tại nhìn số giấy kéo xuống",
+        "emotion": "lo lắng",
+        "props": [
+          "hóa đơn dài",
+          "cổng",
+          "kính"
+        ]
+      }
+    },
+    {
+      "stage": "escalation",
+      "narration": "Tôi mở ứng dụng để hủy. Nó yêu cầu chữ ký của toàn bộ nhân sự đang tham gia. Tất cả các bản tôi đồng ý ngay, với điều kiện có người khác điền biểu mẫu. Tôi bắt đầu nhớ cuộc đời chỉ có một mình trì hoãn.",
+      "captions": [
+        "Hủy cần đủ chữ ký",
+        "Ai sẽ điền biểu mẫu?"
+      ],
+      "shot": {
+        "place": "Màn hình hợp đồng trên bàn",
+        "framing": "insert",
+        "action": "Các ô chữ ký trống nối dài, nhiều bàn tay đẩy bút sang nhau",
+        "emotion": "bất lực",
+        "props": [
+          "biểu mẫu",
+          "bút",
+          "ô chữ ký"
+        ]
+      }
+    },
+    {
+      "stage": "escalation",
+      "narration": "Cuối cùng tôi tự ngồi xuống làm báo cáo. Cả phòng đứng sau hướng dẫn. Bản ngày mai bảo đoạn này nên ngắn hơn. Bản tuần sau bảo tiêu đề chưa ổn. Bản tóc bạc khuyên tôi lưu file, vì ông nhớ là tôi sắp mất điện.",
+      "captions": [
+        "Tôi làm, cả phòng góp ý",
+        "Nhớ lưu file!"
+      ],
+      "shot": {
+        "place": "Bàn máy tính",
+        "framing": "medium",
+        "action": "Hiện tại gõ bàn phím, các bản tương lai chỉ trỏ rồi đèn chớp nhẹ",
+        "emotion": "căng thẳng",
+        "props": [
+          "máy tính",
+          "bàn phím",
+          "đèn",
+          "các phiên bản"
+        ]
+      }
+    },
+    {
+      "stage": "twist",
+      "narration": "Báo cáo vừa gửi xong, các cổng đóng lại. Tôi thở phào, xóa ứng dụng và tự hứa từ nay làm việc đúng hạn. Đúng lúc đó, điện thoại rung. Một người vừa đặt thuê tôi cho ngày mai. Người thuê là chính tôi của hôm qua.",
+      "captions": [
+        "Cuối cùng cũng xong!",
+        "Bạn có một hợp đồng mới"
+      ],
+      "shot": {
+        "place": "Phòng trở lại yên tĩnh",
+        "framing": "close-up",
+        "action": "Mọi cổng tắt, điện thoại sáng lại, nụ cười của nhân vật khựng",
+        "emotion": "sốc",
+        "props": [
+          "điện thoại",
+          "bàn",
+          "cổng tắt"
+        ]
+      }
+    },
+    {
+      "stage": "closing",
+      "narration": "Tôi nhìn thời gian bắt đầu ca làm. Còn đúng năm phút. Hóa ra lý do sáng nay bản ngày mai nhìn tôi thất vọng, là vì cậu ấy vừa thức trắng làm xong báo cáo này. Tôi pha một cốc cà phê rồi bước vào cổng.",
+      "captions": [
+        "Còn năm phút đến ca",
+        "Giờ hiểu ánh mắt ấy rồi"
+      ],
+      "shot": {
+        "place": "Cổng mở trước bình minh",
+        "framing": "wide",
+        "action": "Nhân vật đeo kính, cầm cốc đi vào cổng, tái hiện dáng người ở cảnh hai",
+        "emotion": "cam chịu",
+        "props": [
+          "cà phê",
+          "kính",
+          "cổng sáng",
+          "đồng hồ"
+        ]
+      }
+    }
+  ]
+}

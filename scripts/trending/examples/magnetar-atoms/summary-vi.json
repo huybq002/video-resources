@@ -1,0 +1,111 @@
+{
+  "genre": "explainer",
+  "content_id": "magnetar-atoms-2026-12-07",
+  "language": "vi",
+  "title": "Sao từ — Quái vật từ trường của vũ trụ",
+  "caption": "Giải thích khoa học; hình NASA và mô hình nguyên bản; giọng AI.",
+  "sources": [
+    "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "https://www.nasa.gov/universe/nasas-fermi-satellite-finds-hints-of-starquakes-in-magnetar-storm/",
+    "https://www.nasa.gov/vision/universe/watchtheskies/swift_nsu_0205.html",
+    "https://www.nasa.gov/universe/nasa-missions-help-pinpoint-the-source-of-a-unique-x-ray-radio-burst/",
+    "https://science.nasa.gov/photojournal/a-magnetar-loses-mass-artists-concept/",
+    "https://arxiv.org/html/astro-ph/0009333",
+    "https://www.kioxia.com/en-jp/rd/technology/nand-flash.html",
+    "https://www.magtek.com/content/documentationfiles/d99800004.pdf"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain the small remnant, extraordinary field, stored energy and observed outbursts.",
+    "resolution": "Distinguish magnetic recording from charge-based flash, explain transverse confinement of ground-state hydrogen, and resolve the imaginary approach with physical limits.",
+    "voice_direction": "One curious, clear science narrator. Measured pauses around dates and scale; no horror performance or shouting."
+  },
+  "beats": [
+    {
+      "narration": "Đưa thẻ ATM hay điện thoại lại gần sao từ, chuyện gì sẽ xảy ra? Điều lạ nhất không phải mất dữ liệu, mà là vật chất có thể đổi cấu trúc.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Đó là sao từ, một loại sao neutron. Nó không phải hố đen, mà là phần lõi cực đặc còn lại của một ngôi sao.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Khi một sao nặng cạn nhiên liệu, lõi của nó có thể sụp đổ. Vật chất bên ngoài bị thổi tung trong vụ nổ siêu tân tinh.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Trong một số trường hợp, lõi còn lại thành sao neutron: khối lượng hơn Mặt Trời, nén vào đường kính chỉ khoảng hai mươi kilômét.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Dải từ trên thẻ lưu dữ liệu bằng những vùng từ hóa. Một từ trường đủ mạnh có thể làm thay đổi cách ghi ấy; thẻ chip là một cơ chế khác.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Điện thoại lại lưu ảnh và tin nhắn trong bộ nhớ flash, bằng điện tích. Vì vậy, không thể nói từ trường xóa điện thoại giống hệt xóa dải từ.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Nhưng trong từ trường cực mạnh, câu hỏi đi sâu hơn bộ nhớ. Nó tác động đến trạng thái của electron, và cách electron phân bố quanh hạt nhân.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Hãy lấy nguyên tử hiđrô ở trạng thái cơ bản. Khi không có từ trường, đám mây xác suất electron có đối xứng cầu; electron không phải viên bi chạy trên vòng tròn.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Trong trường đủ mạnh, electron bị giam chặt hơn theo phương vuông góc với đường sức. Đám mây trở nên hẹp ngang, thuôn theo hướng từ trường.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đây là mô hình lượng tử, không phải nguyên tử bị kéo như kẹo. Không phải mọi đám mây electron ban đầu đều hình cầu; trạng thái và điều kiện vật chất rất quan trọng.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Sao từ bùng phát mạnh đến đâu? Hãy bắt đầu với một vết nứt trong lớp vỏ và từ trường đang tích trữ năng lượng.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Một dịch chuyển của vỏ có thể đi cùng sự tái sắp xếp từ trường, phóng ra tia X và tia gamma. Chi tiết kích hoạt vẫn đang được nghiên cứu.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Ngày hai mươi bảy tháng mười hai, năm hai nghìn không trăm lẻ bốn, Trái Đất nhận được một vụ bùng phát khổng lồ từ sao từ.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Trong khoảng một phần mười giây, nó giải phóng năng lượng tương đương hơn một trăm nghìn năm phát sáng của Mặt Trời, theo ước tính được NASA mô tả.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Bức xạ đến được ghi nhận bởi vệ tinh và làm xáo trộn tầng điện ly Trái Đất. Ngôi sao ở rất xa; nó không hút Trái Đất về phía mình.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Một manh mối khác xuất hiện ngày hai mươi tám tháng tư, năm hai nghìn không trăm hai mươi: một chớp vô tuyến cực ngắn trong Ngân Hà.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Chớp ấy đi cùng tín hiệu tia X từ sao từ S G R, một chín ba năm, cộng hai một năm bốn. Nhiều thiết bị độc lập đã bắt được sự kiện.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Điều đó cho thấy sao từ có thể tạo ra chớp vô tuyến nhanh. Nó chưa chứng minh mọi chớp vô tuyến nhanh đều có cùng một nguồn gốc.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Chúng ta tìm hiểu chúng bằng ánh sáng và tín hiệu đến được kính thiên văn. Tranh cận cảnh là mô hình, không phải ảnh chụp bề mặt.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Vậy thẻ mất cách ghi từ và nguyên tử đổi cấu trúc là hai hiện tượng khác nhau. Gần sao từ, bức xạ, nhiệt và hấp dẫn cũng khiến chuyến thử điện thoại ấy không thể thực hiện.",
+      "pause_after_ms": 320
+    }
+  ]
+}

@@ -1,0 +1,429 @@
+{
+  "genre": "explainer",
+  "content_id": "time-compression-revision-2026-12-04",
+  "language": "en",
+  "title": "Does age take time away?",
+  "caption": "Original illustrative story and diagrams; AI narration; scientific sources and limits in description.",
+  "sources": [
+    "https://link.springer.com/article/10.3758/s13423-025-02833-z",
+    "https://link.springer.com/article/10.3758/s13421-026-01879-1",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0195397"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "behavioral-psychology",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2200,
+    "hook_payoff": "Distinguish time passing now from a duration reconstructed later.",
+    "resolution": "Subjective time involves attention, encoding and reconstructing experience; age is not a universal accelerator, and a counted-memory-only explanation is not established.",
+    "voice_direction": "One curious storyteller; patient discomfort, absorbed surprise, clear evidence, warmth in small lived details and a quiet resolved ending. No shouting, fake laughter or guaranteed per-line emotion."
+  },
+  "beats": [
+    {
+      "narration": "But why is the feeling of years rushing past so often linked to growing older? Does age automatically take time away from us?",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Reopen the personal age question with a small pause before the question.",
+        "segments": [
+          {
+            "text": "But why is the feeling of years rushing past so often linked to growing older?",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Does age automatically take time away from us?",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Many first experiences in childhood are easy to distinguish: a new classroom, riding alone, an unfamiliar place. Adulthood can bring greater familiarity.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Warm first experiences; familiarity is an observation, not a diagnosis.",
+        "segments": [
+          {
+            "text": "Many first experiences in childhood are easy to distinguish: a new classroom, riding alone, an unfamiliar place.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Adulthood can bring greater familiarity.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "That is a plausible account of experience, but it does not prove the cause of every age-related change. Findings also depend on the interval being judged.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Careful turn: plausible does not mean every cause is proven.",
+        "segments": [
+          {
+            "text": "That is a plausible account of experience, but it does not prove the cause of every age-related change.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Findings also depend on the interval being judged.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "A study of one hundred and twenty people, aged twenty to ninety-one, linked older age with faster perceived passage of the previous decade.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Measured research narration; give the sample and age range room to be heard.",
+        "segments": [
+          {
+            "text": "A study of one hundred and twenty people, aged twenty to ninety-one, linked older age with faster perceived passage of the previous decade.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Yet that feeling was not associated with the number of autobiographical memories retrieved. Older participants even reported more vivid recollections.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Stress the counterevidence without scolding the viewer.",
+        "segments": [
+          {
+            "text": "Yet that feeling was not associated with the number of autobiographical memories retrieved.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Older participants even reported more vivid recollections.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Ability to remember new information was associated with the effect. But this was correlational evidence, not proof that changing your routine makes time slow down.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Clear association versus causation contrast; pause before the limit.",
+        "segments": [
+          {
+            "text": "Ability to remember new information was associated with the effect.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "But this was correlational evidence, not proof that changing your routine makes time slow down.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "We should therefore avoid assuming older people have fewer memories, or that age is a fixed accelerator. Subjective time has several components.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "A gentle correction and relief from a deterministic age story.",
+        "segments": [
+          {
+            "text": "We should therefore avoid assuming older people have fewer memories, or that age is a fixed accelerator.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Subjective time has several components.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Nor is routine an enemy. It helps us work, rest, and care for others. Every day does not need to become an adventure.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Warm respect for everyday care and routine.",
+        "segments": [
+          {
+            "text": "Nor is routine an enemy.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "It helps us work, rest, and care for others.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Every day does not need to become an adventure.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Linh does not abandon her work to race the calendar. One afternoon, she walks home through a park and pauses beside the flowers.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "A small, concrete invitation; let the discovery of flowers breathe.",
+        "segments": [
+          {
+            "text": "Linh does not abandon her work to race the calendar.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "One afternoon, she walks home through a park and pauses beside the flowers.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "At the weekend, she tries making a crooked bowl. When the clay first collapses, she laughs. One concrete detail differs from the preceding days.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "A light human mishap; a smile in intention, never fake inserted laughter.",
+        "segments": [
+          {
+            "text": "At the weekend, she tries making a crooked bowl.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "When the clay first collapses, she laughs.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "One concrete detail differs from the preceding days.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "At dinner with a friend, she puts her phone away. Their conversation does not change the clock; it has a better chance of receiving her attention.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "Intimate attention to the friend, with a quiet pause around the phone.",
+        "segments": [
+          {
+            "text": "At dinner with a friend, she puts her phone away.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Their conversation does not change the clock; it has a better chance of receiving her attention.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "That evening, Linh writes down one detail she wants to remember. It marks her experience; it is not a proven way to extend life or treat memory problems.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Quiet night reflection; distinguish marking experience from a medical promise.",
+        "segments": [
+          {
+            "text": "That evening, Linh writes down one detail she wants to remember.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "It marks her experience; it is not a proven way to extend life or treat memory problems.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "At month’s end, she opens the notebook. Between work entries are the flowering path, the crooked bowl, and dinner. That month has distinctive places to return to.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "An earned return to earlier details: flowers, bowl, dinner.",
+        "segments": [
+          {
+            "text": "At month’s end, she opens the notebook.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Between work entries are the flowering path, the crooked bowl, and dinner.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "That month has distinctive places to return to.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Why can time seem faster as we grow older? Part of the answer lies in attention, encoding, and remembering. Age alone is not the whole explanation.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Confident but bounded answer to the opening question.",
+        "segments": [
+          {
+            "text": "Why can time seem faster as we grow older?",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Part of the answer lies in attention, encoding, and remembering.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Age alone is not the whole explanation.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "We cannot promise to stop a year from passing. But among familiar days, we can make room for something we truly want to remember.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "A restrained, warm ending with silence after the final thought.",
+        "segments": [
+          {
+            "text": "We cannot promise to stop a year from passing.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "But among familiar days, we can make room for something we truly want to remember.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "delivery": {
+    "version": 1,
+    "basis": "Owner explicitly requested rhythmic, emotionally directed narration. Same selected voice identities; measured pauses, not asserted emotion."
+  }
+}

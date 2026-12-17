@@ -1,0 +1,421 @@
+{
+  "genre": "explainer",
+  "content_id": "time-compression-revision-2026-12-04",
+  "language": "vi",
+  "title": "Tuổi tác có lấy mất thời gian?",
+  "caption": "Original illustrative story and diagrams; AI narration; scientific sources and limits in description.",
+  "sources": [
+    "https://link.springer.com/article/10.3758/s13423-025-02833-z",
+    "https://link.springer.com/article/10.3758/s13421-026-01879-1",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0195397"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Thanh Bình",
+  "voice_profile": "behavioral-psychology",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2200,
+    "hook_payoff": "Distinguish time passing now from a duration reconstructed later.",
+    "resolution": "Subjective time involves attention, encoding and reconstructing experience; age is not a universal accelerator, and a counted-memory-only explanation is not established.",
+    "voice_direction": "One curious storyteller; patient discomfort, absorbed surprise, clear evidence, warmth in small lived details and a quiet resolved ending. No shouting, fake laughter or guaranteed per-line emotion."
+  },
+  "beats": [
+    {
+      "narration": "Nhưng tại sao cảm giác năm tháng vụt qua thường được gắn với việc lớn tuổi? Liệu tuổi tác có tự động lấy bớt thời gian của chúng ta?",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Reopen the personal age question with a small pause before the question.",
+        "segments": [
+          {
+            "text": "Nhưng tại sao cảm giác năm tháng vụt qua thường được gắn với việc lớn tuổi?",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Liệu tuổi tác có tự động lấy bớt thời gian của chúng ta?",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Những lần đầu của tuổi nhỏ rất dễ nhận ra: lớp học mới, tự đi xe, một nơi chưa biết. Khi trưởng thành, nhiều việc trở nên quen thuộc hơn.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Warm first experiences; familiarity is an observation, not a diagnosis.",
+        "segments": [
+          {
+            "text": "Những lần đầu của tuổi nhỏ rất dễ nhận ra: lớp học mới, tự đi xe, một nơi chưa biết.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Khi trưởng thành, nhiều việc trở nên quen thuộc hơn.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Đó là một cách giải thích hợp lý về trải nghiệm, nhưng chưa đủ chứng minh nguyên nhân của mọi thay đổi theo tuổi. Kết quả còn tùy quãng thời gian được hỏi.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Careful turn: plausible does not mean every cause is proven.",
+        "segments": [
+          {
+            "text": "Đó là một cách giải thích hợp lý về trải nghiệm, nhưng chưa đủ chứng minh nguyên nhân của mọi thay đổi theo tuổi.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Kết quả còn tùy quãng thời gian được hỏi.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Một nghiên cứu trên một trăm hai mươi người, từ hai mươi đến chín mươi mốt tuổi, ghi nhận tuổi cao hơn đi cùng cảm giác mười năm qua trôi nhanh hơn.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Measured research narration; give the sample and age range room to be heard.",
+        "segments": [
+          {
+            "text": "Một nghiên cứu trên một trăm hai mươi người, từ hai mươi đến chín mươi mốt tuổi, ghi nhận tuổi cao hơn đi cùng cảm giác mười năm qua trôi nhanh hơn.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Nhưng nhóm nghiên cứu không tìm thấy mối liên hệ tương tự giữa cảm giác ấy và số kỷ niệm tự truyện được kể lại. Người lớn tuổi còn báo cáo ký ức sống động hơn.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Stress the counterevidence without scolding the viewer.",
+        "segments": [
+          {
+            "text": "Nhưng nhóm nghiên cứu không tìm thấy mối liên hệ tương tự giữa cảm giác ấy và số kỷ niệm tự truyện được kể lại.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Người lớn tuổi còn báo cáo ký ức sống động hơn.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Khả năng ghi nhớ thông tin mới có liên hệ trong nghiên cứu này. Tuy nhiên, đó là dữ liệu tương quan, không chứng minh chỉ cần đổi lịch sinh hoạt là thời gian sẽ chậm lại.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Clear association versus causation contrast; pause before the limit.",
+        "segments": [
+          {
+            "text": "Khả năng ghi nhớ thông tin mới có liên hệ trong nghiên cứu này.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Tuy nhiên, đó là dữ liệu tương quan, không chứng minh chỉ cần đổi lịch sinh hoạt là thời gian sẽ chậm lại.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Vì vậy, không nên kết luận người lớn tuổi ít kỷ niệm hơn, hay tuổi tác là một nút tăng tốc cố định. Cảm nhận thời gian có nhiều thành phần.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "A gentle correction and relief from a deterministic age story.",
+        "segments": [
+          {
+            "text": "Vì vậy, không nên kết luận người lớn tuổi ít kỷ niệm hơn, hay tuổi tác là một nút tăng tốc cố định.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Cảm nhận thời gian có nhiều thành phần.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-3%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Và lịch trình quen thuộc không phải kẻ thù. Nó giúp ta làm việc, nghỉ ngơi và chăm sóc người khác. Không cần biến mỗi ngày thành một cuộc phiêu lưu.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Warm respect for everyday care and routine.",
+        "segments": [
+          {
+            "text": "Và lịch trình quen thuộc không phải kẻ thù.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Nó giúp ta làm việc, nghỉ ngơi và chăm sóc người khác.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Không cần biến mỗi ngày thành một cuộc phiêu lưu.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Linh không bỏ công việc để chạy đua với lịch. Một chiều, cô chọn đường về qua công viên, dừng lại bên giàn hoa đang nở.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "A small, concrete invitation; let the discovery of flowers breathe.",
+        "segments": [
+          {
+            "text": "Linh không bỏ công việc để chạy đua với lịch.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Một chiều, cô chọn đường về qua công viên, dừng lại bên giàn hoa đang nở.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Cuối tuần, cô thử nặn một chiếc bát méo. Lần đầu đất sét đổ xuống, cô bật cười. Một chi tiết cụ thể đã khác với những ngày trước.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "A light human mishap; a smile in intention, never fake inserted laughter.",
+        "segments": [
+          {
+            "text": "Cuối tuần, cô thử nặn một chiếc bát méo.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Lần đầu đất sét đổ xuống, cô bật cười.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Một chi tiết cụ thể đã khác với những ngày trước.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Trong bữa tối với một người bạn, cô cất điện thoại. Câu chuyện không làm chiếc đồng hồ đổi tốc độ; nó có cơ hội được chú ý đầy đủ hơn.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "Intimate attention to the friend, with a quiet pause around the phone.",
+        "segments": [
+          {
+            "text": "Trong bữa tối với một người bạn, cô cất điện thoại.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Câu chuyện không làm chiếc đồng hồ đổi tốc độ; nó có cơ hội được chú ý đầy đủ hơn.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Tối đó, Linh ghi lại một chi tiết mình muốn nhớ. Đây là cách cô giữ dấu cho trải nghiệm, không phải phương pháp đã được chứng minh để kéo dài tuổi thọ hay chữa trí nhớ.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "Quiet night reflection; distinguish marking experience from a medical promise.",
+        "segments": [
+          {
+            "text": "Tối đó, Linh ghi lại một chi tiết mình muốn nhớ.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "Đây là cách cô giữ dấu cho trải nghiệm, không phải phương pháp đã được chứng minh để kéo dài tuổi thọ hay chữa trí nhớ.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Về cuối tháng, cô mở cuốn sổ. Giữa những trang công việc vẫn có con đường hoa, chiếc bát méo và bữa tối. Tháng ấy có những điểm riêng để tìm về.",
+      "pause_after_ms": 260,
+      "delivery": {
+        "intent": "An earned return to earlier details: flowers, bowl, dinner.",
+        "segments": [
+          {
+            "text": "Về cuối tháng, cô mở cuốn sổ.",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Giữa những trang công việc vẫn có con đường hoa, chiếc bát méo và bữa tối.",
+            "pause_after_ms": 310,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          },
+          {
+            "text": "Tháng ấy có những điểm riêng để tìm về.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "+2%",
+              "pitch": "+2Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Vì sao thời gian có vẻ nhanh hơn khi ta lớn lên? Một phần câu trả lời nằm ở sự chú ý, cách ghi nhớ và cách hồi tưởng; tuổi tác không phải lời giải duy nhất.",
+      "pause_after_ms": 450,
+      "delivery": {
+        "intent": "Confident but bounded answer to the opening question.",
+        "segments": [
+          {
+            "text": "Vì sao thời gian có vẻ nhanh hơn khi ta lớn lên?",
+            "pause_after_ms": 220,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          },
+          {
+            "text": "Một phần câu trả lời nằm ở sự chú ý, cách ghi nhớ và cách hồi tưởng; tuổi tác không phải lời giải duy nhất.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-1%",
+              "pitch": "+0Hz"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "narration": "Ta không thể hứa giữ một năm khỏi trôi qua. Nhưng giữa những ngày quen thuộc, vẫn có thể dành chỗ cho điều mình thật sự muốn nhớ.",
+      "pause_after_ms": 180,
+      "delivery": {
+        "intent": "A restrained, warm ending with silence after the final thought.",
+        "segments": [
+          {
+            "text": "Ta không thể hứa giữ một năm khỏi trôi qua.",
+            "pause_after_ms": 380,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          },
+          {
+            "text": "Nhưng giữa những ngày quen thuộc, vẫn có thể dành chỗ cho điều mình thật sự muốn nhớ.",
+            "pause_after_ms": 0,
+            "edge_prosody": {
+              "rate": "-6%",
+              "pitch": "-2Hz"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "delivery": {
+    "version": 1,
+    "basis": "Owner explicitly requested rhythmic, emotionally directed narration. Same selected voice identities; measured pauses, not asserted emotion."
+  }
+}

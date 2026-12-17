@@ -1,0 +1,71 @@
+{
+  "genre": "explainer",
+  "content_id": "black-hole-accretion-2026-12-07",
+  "language": "vi",
+  "title": "Tối ở trong · rực sáng ở ngoài",
+  "caption": "Giải thích khoa học có nguồn; hình mô phỏng và quan sát được phân biệt; giọng AI.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "https://imagine.gsfc.nasa.gov/science/objects/active_galaxies1.html",
+    "https://arxiv.org/abs/astro-ph/0306208",
+    "https://imagine.gsfc.nasa.gov/science/objects/black_holes2.html",
+    "https://esahubble.org/wordbank/quasar/",
+    "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world/",
+    "https://www.eso.org/public/images/eso1907a/",
+    "https://esahubble.org/images/potw1346a/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Show why hot matter outside an event horizon radiates, and why only some active systems can dominate a galaxy.",
+    "resolution": "Dissipation heats accreting gas outside the horizon; escaping radiation is not from inside. Sufficient feeding can power a quasar; quiet systems can remain dark.",
+    "voice_direction": "One curious and lucid science narrator; clear pauses around horizon, transport directions and observed-versus-simulated images. No shouting or horror voice."
+  },
+  "beats": [
+    {
+      "narration": "Không cho ánh sáng thoát ra, nhưng vùng quanh hố đen lại có thể sáng hơn cả một thiên hà. Nghịch lý nằm ở đâu?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Ranh giới quyết định là chân trời sự kiện. Ánh sáng đã ở bên trong không thể trở lại với người quan sát bên ngoài.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đĩa bồi tụ nằm bên ngoài ranh giới ấy. Nguồn sáng rực rỡ là khí nóng quanh hố đen, không phải ánh sáng bật ra từ bên trong.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Khí đến gần thường đã có chuyển động quay. Vì mang mômen động lượng, nó không đơn giản rơi thẳng vào tâm, mà tập hợp thành một đĩa.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Các vùng trong đĩa quay với tốc độ khác nhau. Khí phía trong thường quay nhanh hơn, khiến các cấu trúc khí bị kéo trượt và biến dạng.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Trong khí bị ion hóa, từ trường và nhiễu loạn giúp chuyển mômen động lượng ra ngoài. Một phần khí nhờ đó có thể dịch dần vào trong.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Khi khí tiến vào sâu hơn, năng lượng hấp dẫn được giải phóng. Một phần năng lượng chuyển thành nhiệt qua các quá trình tiêu tán trong dòng khí.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vì vậy, gọi đó là ma sát chỉ là cách nói ngắn. Đây không phải hai khối đá cọ vào nhau, mà là một dòng khí nóng có từ trường và nhiễu loạn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Quanh hố đen khối lượng sao, khí có thể nóng tới hàng triệu độ và phát tia X. Nhiệt độ cùng phổ bức xạ thay đổi theo hệ, không phải mọi đĩa đều giống nhau.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Ánh sáng ấy được phát ra trước khi khí vượt chân trời sự kiện. Câu trả lời đầu tiên là: vật chất còn ở ngoài vẫn có thể chiếu sáng không gian.",
+      "pause_after_ms": 380
+    }
+  ]
+}

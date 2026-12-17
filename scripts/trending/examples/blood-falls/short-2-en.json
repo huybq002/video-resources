@@ -1,0 +1,65 @@
+{
+  "genre": "explainer",
+  "content_id": "blood-falls-2026-12-04",
+  "language": "en",
+  "title": "The boundary with air",
+  "caption": "Original science illustrations, AI narration; sources and limits in description.",
+  "sources": [
+    "https://doi.org/10.1017/jog.2017.16",
+    "https://doi.org/10.3389/fspas.2022.843174"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain both liquid brine and the red surface deposit.",
+    "resolution": "Brine stays liquid through salinity and local freezing heat; oxidation creates iron-bearing colored particles at the outlet.",
+    "voice_direction": "One clear measured narrator, curious without horror."
+  },
+  "beats": [
+    {
+      "narration": "Now where does the red come from? Follow the brine from its oxygen-poor surroundings beneath the ice into contact with air.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "Dissolved iron is oxidized. Tiny iron-bearing particles form, and orange-red material stains the ice around the outlet.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Calling it rust is a useful shortcut, but it misses a detail. The colored particles are not necessarily familiar crystalline rust minerals.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "In a study published in 2022, electron microscopy revealed numerous tiny nanospheres rich in iron and chlorine.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "These particles were amorphous, lacking an ordered crystal lattice. The team found no strong evidence for crystalline iron oxide phases in those samples.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "So the red records a chemical change as the water emerges. It does not prove a pre-existing red lake, or an organism bleeding beneath the glacier.",
+      "pause_after_ms": 250
+    },
+    {
+      "narration": "What about water trapped for millions of years? Ancient salts relate to the valley’s marine and glacial history, but that is not a clock dating every drop.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Even the reservoir has uncertainties: observations can be consistent with water in sediments, separate pools, or a thin layer along the glacier bed.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Blood Falls discharges intermittently. Each event can add orange-red deposits, while melting and ablation reshape the colored fan.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "That red stain is not a wound. It marks the meeting of brine, iron, ice, and air, revealing a water system otherwise hidden from view.",
+      "pause_after_ms": 250
+    }
+  ]
+}

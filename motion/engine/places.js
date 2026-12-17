@@ -5,6 +5,7 @@
 // PixiJS shows each layer as a sprite; the camera moves them at different depths (parallax).
 import paper from 'paper';
 import p5 from 'p5';
+import { SCENERY } from './scenery.js';
 import { mulberry, hash, hex } from './util.js';
 
 export const W = 1920, HGT = 1080;
@@ -82,6 +83,48 @@ function paperLayer(seed, draw) {
 }
 
 const ELEMENTS = {
+  ...SCENERY,
+  room: ({ P, style }, e) => {
+    const y = e.y ?? 730, vx = e.vx ?? 1120;
+    style(new P.Path.Rectangle([0, 0], [W, y]), e.wall || '#e8ddca', 0);
+    style(new P.Path({segments: [[0, 0], [270, 100], [270, y], [0, HGT]], closed: true}), e.side || '#d2c2ab', 0);
+    style(new P.Path({segments: [[0, HGT], [270, y], [W, y], [W, HGT]], closed: true}), e.floor || '#b58b64', 0);
+    style(new P.Path.Line([270, 100], [270, y]), null, 3).opacity = 0.25;
+    style(new P.Path.Line([270, y], [W, y]), null, 12).strokeColor = e.trim || '#8d7259';
+    for (let x = -2400; x < 5000; x += 240) {
+      const end = vx + (x - vx) * (HGT - y) / 650;
+      style(new P.Path.Line([vx + (x - vx) * 0.015, y + 4], [end, HGT]), null, 2).opacity = 0.15;
+    }
+    for (const d of [24, 65, 126, 220, 340]) if (y + d < HGT) style(new P.Path.Line([270 - d * 0.78, y + d], [W, y + d]), null, 2).opacity = 0.12;
+  },
+  rug: ({ P, style }, e) => {
+    const {x, y, w = 640, h = 150} = e;
+    const pts = [[x + w * 0.10, y - h], [x + w * 0.90, y - h], [x + w, y], [x, y]];
+    style(new P.Path({segments: pts, closed: true}), e.color || '#b86957', 3);
+    const line = style(new P.Path({segments: pts.map(([px, py]) => [x + w / 2 + (px - x - w / 2) * 0.88, y - h / 2 + (py - y + h / 2) * 0.72]), closed: true}), null, 3); line.strokeColor = e.trim || '#e3c799';
+  },
+  picture: ({ P, style }, e) => {
+    const {x, y, w = 210, h = 150} = e;
+    style(new P.Path.Rectangle([x - 8, y - 8], [w + 16, h + 16]), e.frame || '#72553e', 3);
+    style(new P.Path.Rectangle([x, y], [w, h]), '#adc7c0', 0);
+    style(new P.Path.Circle([x + w * 0.75, y + h * 0.27], h * 0.13), '#f0d99b', 0);
+    style(new P.Path({segments: [[x,y+h],[x+w*0.32,y+h*0.40],[x+w*0.68,y+h],[x+w,y+h*0.58],[x+w,y+h]], closed:true}), '#668b79', 0);
+  },
+  plant: ({ P, style }, e) => {
+    const {x, y, s = 1} = e;
+    style(new P.Path({segments:[[x-30*s,y-54*s],[x+30*s,y-54*s],[x+22*s,y],[x-22*s,y]],closed:true}), e.pot || '#b16e4b', 3);
+    for (const [dx,dy] of [[-48,-106],[36,-142],[-25,-167],[52,-82],[0,-199]]) {
+      style(new P.Path.Line([x,y-54*s],[x+dx*s,y+dy*s]), null, 4).strokeColor='#537252';
+      style(new P.Path.Ellipse({center:[x+dx*s,y+dy*s],radius:[18*s,32*s]}), e.leaf || '#668b62', 2).rotate(dx*0.7);
+    }
+  },
+  desk: ({ P, style }, e) => {
+    const {x,y,w=440,h=150}=e, col=e.color || '#9c704b';
+    style(new P.Path({segments:[[x,y],[x+34,y-44],[x+w-20,y-44],[x+w,y],[x+w,y+24],[x,y+24]],closed:true}),col,4);
+    for (const dx of [20,w-48]) style(new P.Path.Rectangle([x+dx,y+24],[22,h]),'#725039',3);
+    style(new P.Path.Rectangle([x+w*0.52,y+28],[w*0.40,h*0.70]),col,3);
+    for (const dy of [52,90]) {style(new P.Path.Line([x+w*0.53,y+dy],[x+w*0.91,y+dy]),null,2);style(new P.Path.Circle([x+w*0.73,y+dy-12],3),'#d6bd87',1);}
+  },
   hills: ({ P, rnd, style, rough }, e) => {
     const y = e.y ?? 640, amp = e.amp ?? 60, pts = [];
     for (let x = -40; x <= W + 40; x += 160) pts.push([x, y - amp * (0.4 + rnd() * 0.6)]);
@@ -150,7 +193,11 @@ export function paintPlace(spec, name) {
 
 // props drawn with paper.js (inserts and hand-held objects): name -> canvas (size, anchor)
 export const PROPS = {
-  bag: k => { const { P, style } = k; style(new P.Path({ segments: [[60, 40], [140, 40], [175, 170], [25, 170]], closed: true }).set({}), '#c79a5b', 5); style(new P.Path.Rectangle([70, 20], [60, 26]), '#a77b45', 4); },
+  bag: k => { const { P, style } = k;
+    style(new P.Path({segments:[[60,40],[140,40],[175,170],[25,170]],closed:true}),'#c79a5b',5);
+    const handle=new P.Path();handle.moveTo([80,43]);handle.lineTo([80,27]);handle.cubicCurveTo([80,15],[120,15],[120,27]);handle.lineTo([120,43]);
+    style(handle,null,7).strokeColor='#795537';
+  },
   coin: k => { const { P, style } = k; style(new P.Path.Circle([100, 100], 80), '#e8b84a', 6); style(new P.Path.Circle([100, 100], 54), null, 4); },
   cup: k => { const { P, style } = k; style(new P.Path({ segments: [[50, 40], [150, 40], [135, 170], [65, 170]], closed: true }), '#d9c27a', 5); },
   bread: k => { const { P, style } = k; style(new P.Path.Ellipse([[20, 60], [160, 90]]), '#d99a52', 5); for (const x of [60, 100, 140]) style(new P.Path.Line([x - 10, 80], [x + 10, 120]), null, 4); },

@@ -1,0 +1,209 @@
+{
+  "engine": "VieNeu",
+  "mode": "v3turbo",
+  "note": "Owner-selected five-voice pool. Prefer topic mappings, infer new topics within this pool, and preserve historical approved audio. Metadata is not a new acoustic evaluation.",
+  "policy": "Blacklist and owner allowlist apply before automatic and explicit selection, including normalized aliases. Explicit allowed choices otherwise take precedence.",
+  "profiles": {
+    "comic": {
+      "candidates": [
+        "Mai Anh",
+        "Ngọc Linh",
+        "Hải Đăng"
+      ],
+      "styles": [
+        "tu_nhien"
+      ],
+      "keywords": [
+        "hài tình huống",
+        "tấu hài",
+        "trớ trêu"
+      ]
+    },
+    "reflective": {
+      "candidates": [
+        "Thanh Bình",
+        "Ngọc Linh",
+        "Đức Trí"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": [
+        "tình bạn",
+        "yêu thương",
+        "cô đơn",
+        "kỷ niệm",
+        "chia tay",
+        "trưởng thành",
+        "bông hoa",
+        "tâm lý",
+        "hành vi",
+        "thiên kiến"
+      ]
+    },
+    "dramatic": {
+      "candidates": [
+        "Đức Trí",
+        "Thanh Bình",
+        "Ngọc Linh"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": [
+        "bí ẩn",
+        "mất tích",
+        "dấu vết",
+        "nghi phạm",
+        "điều tra",
+        "bí mật",
+        "giải mã",
+        "voynich",
+        "kim tự tháp"
+      ]
+    },
+    "explanatory": {
+      "candidates": [
+        "Hải Đăng",
+        "Mai Anh"
+      ],
+      "styles": [
+        "tu_nhien",
+        "tin_tuc"
+      ],
+      "keywords": [
+        "nghiên cứu",
+        "phương pháp",
+        "thói quen",
+        "giải thích",
+        "kỹ năng",
+        "thí nghiệm",
+        "khoa học",
+        "vật lý",
+        "dòng chảy",
+        "lực nổi"
+      ]
+    },
+    "gentle": {
+      "candidates": [
+        "Ngọc Linh",
+        "Đức Trí"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": [
+        "ru ngủ",
+        "dịu dàng",
+        "thư giãn",
+        "thiếu nhi",
+        "trước giờ ngủ"
+      ]
+    },
+    "neutral": {
+      "candidates": [
+        "Mai Anh",
+        "Hải Đăng",
+        "Ngọc Linh",
+        "Thanh Bình",
+        "Đức Trí"
+      ],
+      "styles": [
+        "tu_nhien"
+      ],
+      "keywords": []
+    },
+    "narrative": {
+      "candidates": [
+        "Đức Trí",
+        "Ngọc Linh"
+      ],
+      "styles": [
+        "ke_chuyen",
+        "doc_truyen"
+      ],
+      "keywords": []
+    },
+    "cosmic": {
+      "candidates": [
+        "Hải Đăng",
+        "Đức Trí",
+        "Thanh Bình"
+      ],
+      "styles": [
+        "doc_truyen",
+        "ke_chuyen"
+      ],
+      "keywords": [
+        "vũ trụ",
+        "không gian",
+        "không-thời gian",
+        "thiên văn",
+        "hố đen",
+        "sao neutron",
+        "thiên hà",
+        "hành tinh",
+        "siêu tân tinh",
+        "sóng hấp dẫn",
+        "thuyết tương đối",
+        "hấp dẫn",
+        "tinh vân",
+        "quỹ đạo",
+        "kilonova",
+        "magnetar",
+        "ergosphere",
+        "vệ tinh",
+        "vật lý thiên văn",
+        "big bang",
+        "lỗ đen",
+        "sao chổi",
+        "hệ mặt trời"
+      ],
+      "owner_rule": "Owner 2026-12-14 (revised): space-science topics use Hải Đăng, Đức Trí or Thanh Bình, chosen per idea, with no standing preference. Hải Đăng: clear, faster explanation of mechanisms and measurements. Đức Trí: slow, dramatic story or mystery framing. Thanh Bình: reflective or human-scale framing. Set summary.voice explicitly after reading the script; candidate order is only the tie-break for automatic selection."
+    }
+  },
+  "blacklist": [
+    {
+      "voice": "Thiện Minh",
+      "engine": "v3turbo",
+      "aliases": [
+        "Anh Khôi"
+      ],
+      "reason": "Owner rejected the Vietnamese breakup narration as unpleasant on 2026-12-01. Block future automatic and explicit selection; do not rewrite historical audio."
+    }
+  ],
+  "allowed_voices": [
+    "Đức Trí",
+    "Ngọc Linh",
+    "Hải Đăng",
+    "Thanh Bình",
+    "Mai Anh"
+  ],
+  "allowed_aliases": {
+    "Minh Quân": "Hải Đăng",
+    "Minh Quân Pro": "Hải Đăng"
+  },
+  "owner_preferences": {
+    "updated": "2026-12-02",
+    "book-story": [
+      "Đức Trí",
+      "Ngọc Linh"
+    ],
+    "mystery": [
+      "Đức Trí"
+    ],
+    "science": [
+      "Hải Đăng"
+    ],
+    "behavioral-psychology": [
+      "Thanh Bình"
+    ],
+    "flexible": [
+      "Mai Anh"
+    ],
+    "other_topics": "Infer a suitable voice from the five allowed voices; one narrator per video. Preserve historical approved audio."
+  }
+}

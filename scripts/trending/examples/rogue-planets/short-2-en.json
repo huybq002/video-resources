@@ -1,0 +1,52 @@
+{
+  "genre": "explainer",
+  "content_id": "rogue-planets-2026-12-08",
+  "language": "en",
+  "title": "Finding a dark world",
+  "caption": "AI narration; original illustrations and simplified models, not real planetary footage.",
+  "sources": [
+    "https://www.eso.org/public/news/eso2120/",
+    "https://www.eso.org/public/archives/releases/sciencepapers/eso2120/eso2120a_en.pdf",
+    "https://www.nature.com/articles/21811",
+    "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+    "https://arxiv.org/abs/2009.12377"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Finite internal heat and conditional atmospheric insulation explain a warm interior without a host star.",
+    "resolution": "Internal heat can persist; atmospheric insulation is conditional and only slows losses. Detection does not image a surface, ocean or life.",
+    "voice_direction": "One curious narrator; wonder at darkness, clarity through energy budget, cautious evidence, calm finite-heat ending."
+  },
+  "beats": [
+    {
+      "narration": "How do we find an almost invisible planet? Sometimes it crosses our line of sight to a distant star, leaving a trace in that star’s light.",
+      "pause_after_ms": 360
+    },
+    {
+      "narration": "The planet’s gravity bends the light, briefly magnifying the background star before it fades again. This is gravitational microlensing. We measure changing brightness, not the planet’s surface.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "The background star is a chance alignment, not the planet’s sun. Even an undetected host needs careful checking: a very wide orbit can be difficult to rule out.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Another route is infrared emission from young objects still hot after formation. Through a telescope they appear as faint points, not detailed globes with visible surfaces.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Some models allow liquid water beneath very thick hydrogen atmospheres, sustained by internal heat. That is a conditional possibility, not an observed rogue ocean or evidence of life.",
+      "pause_after_ms": 360
+    },
+    {
+      "narration": "A wandering planet can retain heat without a sun. What matters is its thermal reserve and how fast heat escapes. When losses exceed replenishment, it still gradually cools.",
+      "pause_after_ms": 360
+    }
+  ]
+}

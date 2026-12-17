@@ -1,0 +1,61 @@
+{
+  "genre": "explainer",
+  "content_id": "time-perception-2026-12-02",
+  "language": "vi",
+  "title": "Vì sao ta thấy thời gian trôi nhanh hơn khi già đi?",
+  "caption": "Minh họa tỷ lệ 1/tuổi, không phải định luật về cảm giác. Ký ức và bối cảnh cũng góp phần; tuổi tác không giải thích tất cả. Hình và giọng đọc được tạo với công cụ AI; nguồn nghiên cứu trong sources.",
+  "sources": [
+    "https://doi.org/10.2466/pr0.97.3.921-935",
+    "https://doi.org/10.1037/0096-3445.132.4.543"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Distinguish proportional arithmetic from subjective time",
+    "resolution": "The clock is constant; experiences and recollection vary."
+  },
+  "beats": [
+    {
+      "narration": "Một năm với đứa trẻ năm tuổi dài gấp bốn lần với người hai mươi tuổi?",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đúng nếu nói về tỷ lệ cuộc đời đã sống. Còn cảm giác thời gian thì không đơn giản như vậy.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Ở tuổi năm, một năm bằng hai mươi phần trăm cuộc đời. Ở tuổi hai mươi, chỉ còn năm phần trăm.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đến tuổi năm mươi, tỷ lệ ấy còn hai phần trăm. Thanh thời gian nhỏ dần, dù một năm vẫn dài như cũ.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Nhưng đây chỉ là phép so sánh. Nó không chứng minh trẻ cảm thấy một năm dài gấp bốn lần người lớn.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Một cách giải thích khác nằm ở ký ức. Khi nhìn lại, những ngày lặp lại có thể trở nên khó phân biệt.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Thức dậy, đi làm, về nhà. Khi nhiều ngày giống nhau, ta có thể nhớ ít dấu mốc riêng biệt hơn.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Ngược lại, một chuyến đi hay lần đầu học điều mới có thể cho ta nhiều dấu mốc để nhớ lại.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Cũng cần phân biệt lúc đang sống và lúc nhìn lại. Một buổi chờ đợi có thể rất lâu, dù chẳng có mấy chuyện để kể.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Vậy tuổi tác không phải chiếc nút tua nhanh duy nhất. Chiếc đồng hồ vẫn chạy đều; cách ta trải nghiệm và nhớ lại mới khác nhau.",
+      "pause_after_ms": 180
+    }
+  ]
+}

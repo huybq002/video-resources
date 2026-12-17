@@ -1,0 +1,90 @@
+{
+  "genre": "explainer",
+  "content_id": "supercooling-nucleation-and-heat-2026-12-02",
+  "language": "en",
+  "title": "Why Does a Tap Start Ice?",
+  "caption": "Original physics illustrations. Supercooling is not the inverse Mpemba effect. Cloudiness does not establish complete freezing. Calculated values are idealized, not experimental measurements. AI narration.",
+  "sources": [
+    "https://van.physics.illinois.edu/ask/listing/1618",
+    "https://van.physics.illinois.edu/ask/listing/307315",
+    "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+    "https://arxiv.org/abs/1609.05271"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain why a disturbance can start crystal growth in already-supercooled water.",
+    "resolution": "A sufficiently cold liquid remains metastable until effective nucleation; a growing white front does not prove complete freezing.",
+    "voice_direction": "One curious, clear science storyteller; natural pace, no character exchanges or sensational shouting."
+  },
+  "beats": [
+    {
+      "narration": "Why can a gentle tap turn liquid water icy?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Picture a bottle just taken from a freezer. Its water is clear and still flows. After a disturbance, branches of ice appear and spread through the bottle like a white cloud.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The tap is not magic. The first question is why water colder than zero degrees Celsius had remained liquid in the first place.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "This is supercooling: water remaining liquid below its equilibrium freezing temperature. Here we are considering nearly pure water at ordinary atmospheric pressure.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "This is not the inverse Mpemba effect. The Mpemba effect concerns an initially hotter system cooling faster under particular conditions. Its inverse concerns anomalous heating, rather than tapping a bottle to start crystallization.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Zero degrees is an equilibrium boundary, not a switch ordering every molecule into place. Below it, ice can be the more favorable state while the water temporarily remains trapped as a liquid.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "In a liquid, molecules keep moving and changing neighbors. Briefly ordered clusters can appear and disappear. Being cold does not mean a stable ice crystal has already formed.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Freezing needs an ice nucleus stable enough to keep growing. Nucleation is a barrier to getting started. A cluster that is too small can disappear before it becomes the beginning of a crystal.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Once that nucleus exists, nearby molecules can join an existing ice structure. Starting a row is harder than extending one already laid out. That is an analogy, rather than a literal picture of molecular bricks.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Small particles and some surfaces can help ice get started. A clean bottle with few suspended particles and fewer surface imperfections can make that first step harder, allowing supercooling to persist.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Pure water can still freeze. Nor is every dissolved substance a nucleating particle. Suspended particles, container surfaces, and dissolved substances do not all play the same role.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A disturbance can help initiate nucleation. The details depend on the container, its surfaces, and what is in the water. There is no rule that hitting harder will make every bottle freeze.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "A clearer illustration is supercooled water contacting an existing ice crystal. This provides a direct starting point. The important change is the available nucleus, rather than cold somehow created by the tap.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "From that starting point, the crystal network can grow rapidly. Branches extend into liquid water, and existing ice offers a structure for further growth. Every molecule does not change state simultaneously.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "The transformation therefore has two separate requirements: the water was already cold, and crystal growth has now started. A disturbance can trigger the second step. It does not replace the earlier cooling.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "That explains the tap: a supercooled liquid was ready to change phase once a suitable start became available. But a white front crossing the bottle does not prove that every drop has become solid ice.",
+      "pause_after_ms": 280
+    }
+  ]
+}

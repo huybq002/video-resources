@@ -41,6 +41,11 @@ def check_bundle(cut, story_path, max_warn):
 def check_video(video, story_path, aspect, allow_silent):
     video = pathlib.Path(video)
     if not video.exists(): err(f"video not found: {video}"); return
+    film = video.parent / "film.json"
+    if film.exists():
+        r = subprocess.run(["node", str(ROOT / "motion/tools/visual-check.mjs"), str(film)], capture_output=True, text=True)
+        if r.returncode: err("visual preflight: " + (r.stdout + r.stderr).strip()[-2000:])
+        else: notes.append(r.stdout.strip())
     if not shutil.which("ffprobe"): err("ffprobe not found"); return
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type,width,height", "-of", "json", str(video)],
                        capture_output=True, text=True)

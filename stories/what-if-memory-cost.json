@@ -1,0 +1,121 @@
+{
+  "id": "what-if-memory-cost",
+  "title": "What If Every Lie Erased One Memory?",
+  "lang": "en",
+  "style": "B2",
+  "idea": "Every lie erases a memory. A stolen bag costs a friendship even after it is returned.",
+  "topic": "psychology",
+  "keyword": "what if lies erased memories",
+  "format": "character",
+  "duration_min": 0.42,
+  "mood": "tense",
+  "narrator": {
+    "name": "Narrator",
+    "gender": "female",
+    "voice": "en-US-AvaNeural"
+  },
+  "cast": [
+    {
+      "id": "eli",
+      "name": "Eli",
+      "gender": "male",
+      "voice": "en-US-BrianNeural",
+      "look": "Red shirt, navy shorts, short dark hair, a borrowed brown bag."
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "gender": "female",
+      "voice": "en-US-EmmaNeural",
+      "look": "Teal shirt, purple skirt, long dark hair, waiting for her missing bag."
+    }
+  ],
+  "spine": {
+    "want": "Keep a stolen bag without losing his friend",
+    "obstacle": "Every lie erases a memory",
+    "turn": "A second lie erases the way home",
+    "choice": "Return the bag and admit the theft, without recovering the lost memories",
+    "opening_image": "A brown bag on a desk, a friend waiting",
+    "ending_image": "The bag returned, the friend still waiting for her name",
+    "motif": "The brown bag"
+  },
+  "scenes": [
+    {
+      "id": 1,
+      "title": "The first lie",
+      "place": "Eli's sunlit study, the missing brown bag on the desk",
+      "mood": "tense",
+      "value": "-",
+      "lines": [
+        {
+          "who": "narrator",
+          "t": "What if every lie erased one memory?",
+          "emote": "think"
+        },
+        {
+          "who": "eli",
+          "t": "I haven't seen your bag.",
+          "emote": "doubt"
+        },
+        {
+          "who": "narrator",
+          "t": "One lie. One memory gone.",
+          "emote": "worry"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "A stranger",
+      "place": "A quiet street outside Eli's home, unfamiliar doors behind his friend",
+      "mood": "tense",
+      "value": "-",
+      "lines": [
+        {
+          "who": "mira",
+          "t": "You don't remember me?",
+          "emote": "worry"
+        },
+        {
+          "who": "eli",
+          "t": "Of course I do.",
+          "emote": "doubt"
+        },
+        {
+          "who": "narrator",
+          "t": "Another lie. Now he couldn't remember home.",
+          "emote": "sad"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "No refund",
+      "place": "The courtyard outside Mira's gate at dusk, the bag between them",
+      "mood": "sad",
+      "value": "+",
+      "lines": [
+        {
+          "who": "eli",
+          "t": "I took it. I'm sorry.",
+          "emote": "sad"
+        },
+        {
+          "who": "narrator",
+          "t": "The truth stopped the cost. Nothing came back.",
+          "emote": "sad"
+        },
+        {
+          "who": "mira",
+          "t": "What's my name?",
+          "emote": "worry"
+        },
+        {
+          "who": "narrator",
+          "t": "Which truth would you tell first?",
+          "emote": "think"
+        }
+      ]
+    }
+  ]
+}

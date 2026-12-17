@@ -1,0 +1,46 @@
+{
+  "book": "nha-gia-kim",
+  "part": 3,
+  "beats": [
+    {
+      "set": "oasis_defense",
+      "action": "ỐC ĐẢO ĐƯỢC BẢO VỆ",
+      "pan": -12
+    },
+    {
+      "set": "alchemist",
+      "action": "NHÀ GIẢ KIM XUẤT HIỆN",
+      "pan": 12
+    },
+    {
+      "set": "stars",
+      "action": "CÁI GIÁ CỦA VIỆC DỪNG",
+      "pan": -12
+    },
+    {
+      "set": "farewell",
+      "action": "LỜI HẸN VỚI FATIMA",
+      "pan": 12
+    },
+    {
+      "set": "stars",
+      "action": "LẮNG NGHE NỖI SỢ",
+      "pan": -12
+    },
+    {
+      "set": "war_camp",
+      "action": "BỊ CHẶN GIỮA SA MẠC",
+      "pan": 12
+    },
+    {
+      "set": "cliff",
+      "action": "BA NGÀY ĐỂ TÌM ĐÁP ÁN",
+      "pan": -12
+    },
+    {
+      "set": "wind",
+      "action": "CUỘC ĐỐI THOẠI VỚI GIÓ",
+      "pan": 12
+    }
+  ]
+}

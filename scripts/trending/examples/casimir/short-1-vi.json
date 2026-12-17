@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "casimir-2026-12-08",
+  "language": "vi",
+  "title": "Hai tấm chưa chạm nhau",
+  "caption": "Sourced Casimir explainer. Original schematic animation, not experimental footage. AI narration.",
+  "sources": [
+    "https://dwc.knaw.nl/DL/publications/PU00018547.pdf",
+    "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.88.041804",
+    "https://arxiv.org/pdf/hep-th/0503158",
+    "https://arxiv.org/pdf/quant-ph/0203002"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain attraction without a battery through boundary-dependent interaction energy, then test the prediction against real measurement.",
+    "resolution": "Casimir attraction is a material-field quantum interaction, not invisible particle wind, a photograph of vacuum energy or a free-energy cycle.",
+    "voice_direction": "Single curious clear science narrator; pause at whole-system energy, ideal-model limit and experimental inference."
+  },
+  "beats": [
+    {
+      "narration": "Hai tấm kim loại không chạm nhau, đặt cực gần trong chân không, vẫn có thể hút nhau. Không cần nối pin để tạo lực hút Casimir. Nhưng khoảng trống giữa chúng đã thay đổi điều gì?",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Đây không phải cảnh hai miếng thép lớn tự lao vào nhau. Khoảng cách phải rất nhỏ; độ phẳng và độ song song rất quan trọng. Hình đang phóng đại khe hở để ta nhìn được.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Hút hết không khí không có nghĩa trường điện từ biến mất. Trong mô tả lượng tử, ngay trạng thái năng lượng thấp nhất của trường vẫn có dao động. Đừng hình dung chúng thành một cơn gió hạt vô hình.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Bề mặt dẫn điện đặt điều kiện lên trường. Một số dạng dao động phải khớp với khoảng cách giữa hai tấm, giống cách một sóng dừng phải khớp các điểm nút. Các đường sóng ở đây chỉ minh họa một chiều.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Khi đổi khe hở, tập mode điện từ đổi theo. Ta phải so sánh năng lượng tương tác của cả hệ ở hai khoảng cách, có tính cả trường bên ngoài. Không thể chỉ đếm vài đường sóng rồi kết luận ngoài nhiều hơn trong.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Với hai tấm dẫn hoàn hảo trong mô hình lý tưởng ở nhiệt độ không, năng lượng tương tác thấp hơn khi hai tấm gần lại. Độ dốc năng lượng ấy tương ứng lực hút hướng vào nhau. Đó là câu trả lời cho khoảng trống tưởng như không làm gì.",
+      "pause_after_ms": 400
+    }
+  ]
+}

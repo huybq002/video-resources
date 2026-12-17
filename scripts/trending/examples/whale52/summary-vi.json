@@ -1,0 +1,84 @@
+{
+  "genre": "explainer",
+  "content_id": "whale52-science-2026-12-02",
+  "language": "vi",
+  "title": "Cá voi 52 Hz: khác giọng có đồng nghĩa cô đơn?",
+  "caption": "Câu chuyện khoa học và giới hạn bằng chứng về nguồn âm 52 Hz. Hình minh họa nguyên gốc, không phải nhận dạng ngoại hình cá thể; không dùng tiếng cá voi thật. Giọng kể AI.",
+  "sources": [
+    "https://www.pmel.noaa.gov/vents/acoustics/whales/sounds/sounds_52blue.html",
+    "https://doi.org/10.1016/j.dsr.2004.08.006",
+    "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound",
+    "https://www.nature.com/articles/s41586-024-07080-1",
+    "https://www.fisheries.noaa.gov/species/blue-whale",
+    "https://resource.npl.co.uk/acoustics/techguides/soundseawater/",
+    "https://resource.npl.co.uk/acoustics/techguides/seaabsorption/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Hải Đăng",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Distinguish measured unusual calls from an unverified loneliness narrative.",
+    "resolution": "Different pitch does not establish social isolation; scientific curiosity and empathy can coexist with uncertainty.",
+    "voice_direction": "One calm science storyteller, no character dialogue."
+  },
+  "beats": [
+    {
+      "narration": "Cá voi khác giọng có nhất thiết phải cô đơn?",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Ngoài Bắc Thái Bình Dương, các máy thu dưới nước ghi được một tiếng gọi khác thường. Tần số trung tâm của tín hiệu xấp xỉ năm mươi hai héc. Nó trở thành câu chuyện về cá voi cô đơn nhất thế giới.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Nhưng hãy tách hai điều: máy móc ghi được âm thanh. Chúng không ghi được cảm giác cô đơn. Một nguồn phát khác thường chưa đủ chứng minh rằng không con cá voi nào khác nghe thấy hoặc đáp lại.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Héc là số dao động trong một giây. Năm mươi hai héc vẫn là một âm trầm đối với tai người, dù cao hơn nhiều tiếng gọi trầm quen thuộc của cá voi xanh và cá voi vây. Đừng nhầm cao độ với âm lượng.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Con số mười đến bốn mươi héc thường dùng để so sánh những tiếng gọi trầm, không phải toàn bộ vốn âm thanh của hai loài. Và cái tên năm mươi hai không có nghĩa mọi tiếng gọi đều giữ nguyên một tần số.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Vì sao ta nghe thấy một tiếng gọi giữa biển rộng? Âm thanh là dao động áp suất truyền qua nước. Các phần tử nước dao động quanh vị trí cân bằng, truyền năng lượng đi, chứ không bơi cùng âm thanh qua đại dương.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Trong nước biển, âm thanh thường đi khoảng một nghìn năm trăm mét mỗi giây, nhanh hơn trong không khí. Giá trị thật thay đổi theo nhiệt độ, độ mặn và áp suất. Đại dương không phải một khối nước đồng nhất.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Âm trầm thường bị hấp thụ ít hơn âm cao, nên có thể đi rất xa trong điều kiện phù hợp. Nhưng năng lượng vẫn tản ra. Khoảng cách, môi trường và tiếng ồn cùng quyết định tín hiệu còn rõ đến đâu.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Một máy thu nhận được tiếng gọi chỉ chứng minh âm thanh đã tới máy. Nó không cho biết có bao nhiêu bạn đồng hành bên ngoài vùng nghe, và càng không đọc được đời sống tình cảm của nguồn phát.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Vậy vì sao giọng ấy khác? Người ta có thể đặt giả thuyết về lai giống, hoặc một khác biệt ở bộ máy phát âm. Nhưng chưa có mẫu di truyền hay kiểm tra giải phẫu gắn chắc với nguồn âm này để xác nhận nguyên nhân.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Nghiên cứu công bố năm hai nghìn không trăm hai mươi bốn cho thấy cá voi tấm sừng hàm tạo âm bằng những cấu trúc thanh quản chuyên biệt. Thí nghiệm giúp hiểu cơ chế chung. Nó không phải cuộc khám thanh quản của cá voi năm mươi hai héc.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đừng hình dung một chiếc máy bộ đàm: lệch tần số là không thể nghe nhau. Cao độ tiếng gọi không tự xác định giới hạn nghe của đồng loại. Nghe thấy, nhận ra và đáp lại còn là ba câu hỏi khác nhau.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Có lẽ câu chuyện chạm tới ta vì rất dễ hình dung một tiếng gọi không được trả lời. Ta đặt nỗi sợ không được thấu hiểu của mình vào khoảng biển tối. Đó là một cách đọc của con người, không phải chẩn đoán cảm xúc cho cá voi.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Điều đáng giữ lại không phải lời khẳng định nó bị cả đại dương bỏ rơi. Đó là sự tò mò trước một giọng khác biệt, và sự cẩn trọng trước điều chưa biết. Ta có thể thương một tiếng gọi mà không cần biến giả thuyết thành sự thật.",
+      "pause_after_ms": 180
+    }
+  ]
+}
