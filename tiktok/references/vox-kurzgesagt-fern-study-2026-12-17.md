@@ -2,8 +2,7 @@
 
 Source: `doorlessai/explainer-video` @ `87e202fa6ffae90bac864def87792cfb425f0c62` (MIT), styles
 `vox-halftone`, `kurzgesagt-cosmos`, `fern-3d-crime-room`. Read from a shallow clone: STYLE.md, style.json
-and file sizes. **No upstream code was installed or run** (npm install was not permitted in this session), so
-nothing here claims the upstream demos render, pass readcheck or look as described. Viewed no frames.
+and file sizes. Runtime trial was added later the same day, see "Runtime trial" at the end.
 The three names are style cards inspired by those channels, not the channels' own tools or assets.
 
 ## What each style is
@@ -40,3 +39,25 @@ re-trigger the approval fingerprint (`skill_hash.py`) for little gain.
   `npm install`; compare readcheck to our caption/layout gates before any adoption. Pin by the SHA above.
 - Presets are inspiration-level; each video still needs its own scene research and encoded review (AGENTS.md gates).
 - No evidence of audience performance for any of these looks.
+
+## Runtime trial (2026-12-17, isolated clone in the session scratchpad, `npm install` = playwright-core + three)
+- `core/render/readcheck.mjs --aspect both`: passed for all three styles in 16:9 and 9:16 (0 issues; pixel-std 21-48,
+  no frozen/blank frames). It checks text bounds/collisions and blank/frozen frames only, not design quality.
+- Viewed 5 frames per style per aspect (30 PNGs; contact sheets). All three are clearly more finished than a flat
+  cutout: Vox relief map/paper map/inset/isometric tower/night globe; Kurzgesagt flat characters with consistent light;
+  Fern lit vault with clock + ruler + plan. Observed: Vox frame at ~11 s shows an empty yellow keyword strip below the
+  photo (strip leads the word; not verified whether the word appears later); Fern burns in bottom captions plus
+  top HUD (`?nocap=1` hides captions); Vox/Kurzgesagt use filled chips/strips.
+- Real MP4 renders (headless Chromium software GL, no audio): Kurzgesagt 9:16 12 fps 24 s in 21 s (h264 1080x1920);
+  Vox 16:9 4 fps in 12 s (~8 fps -> about 90 s per 24 s at 30 fps); Fern 16:9 6 fps in 142 s (~1 fps -> about 12 min
+  per 24 s at 30 fps per aspect). Fern output 1920x1080 24 s.
+- Not tested: upstream TTS/mix/`build-film`, `npm test`, Foley, any custom scene. Frame review is a sample, not
+  continuous playback.
+
+### Conclusion after the trial
+The runtime works here and is a credible **optional insert-clip generator** (relief map, isometric 3D room, flat
+diagram) for scenes our SVG compiler cannot draw. It is not a drop-in: each scene needs its own authored HTML on
+`core/runtime`; the demos are fixed fictional 24 s pieces; filled chips/strips and burned-in captions conflict with the
+owner's text-only rule (2026-12-07) unless the author removes them; Fern-class 3D costs ~12 min per 24 s per aspect.
+If adopted: pin SHA 87e202f in a lock file, render to silent MP4 clips, composite under our narration/captions, and pass
+our encoded-frame review. Needs an owner decision; nothing here is wired into production.

@@ -833,3 +833,6 @@ style cards were read, not run. Adopted only as data: `scripts/trending/style_pr
 flat-vector-cosmos, reconstruction-plan; palette/type/shot grammar; skeleton color_direction plan; 4 tests pass).
 Upstream Three.js runtime NOT adopted or installed; Kurzgesagt look only for diagram mode, Fern only the timed
 clock/ruler/plan grammar (fiction policy). No render, approval or schedule change.
+Trial same day (isolated clone): upstream readcheck passed 6/6 (3 styles x 2 ratios), 30 frames viewed, real MP4
+renders worked (Kurzgesagt ~21 s for 24 s @12 fps, Vox ~90 s est. @30, Fern ~1 fps i.e. ~12 min per 24 s). Usable as an
+optional silent insert-clip generator; filled chips/burned captions conflict with the text-only rule; not adopted.
