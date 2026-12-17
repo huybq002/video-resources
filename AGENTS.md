@@ -836,3 +836,9 @@ clock/ruler/plan grammar (fiction policy). No render, approval or schedule chang
 Trial same day (isolated clone): upstream readcheck passed 6/6 (3 styles x 2 ratios), 30 frames viewed, real MP4
 renders worked (Kurzgesagt ~21 s for 24 s @12 fps, Vox ~90 s est. @30, Fern ~1 fps i.e. ~12 min per 24 s). Usable as an
 optional silent insert-clip generator; filled chips/burned captions conflict with the text-only rule; not adopted.
+
+### cpp-3d-styles study (2026-12-17)
+Read tiktok/references/cpp-3d-styles-study-2026-12-17.md. petergpt/cpp-3d-styles (MIT, SHA 839fc73): 630 six-second
+C++ CPU-rendered 3D styles with recipes. Only `scripts/media/cpp3d_styles.py` (pinned find/show/extract, verified) was
+added; the C++ was never compiled/run here, render cost unmeasured. Candidate optional silent insert-clip lane; not wired
+into production, no schedule/approval change.
