@@ -1,0 +1,79 @@
+{
+  "genre": "explainer",
+  "content_id": "sleep-paralysis-rem-overlap-2026-12-02",
+  "language": "vi",
+  "title": "Bóng đè: đã tỉnh, vì sao chưa cử động được? — 2/2",
+  "caption": "Giải thích có nguồn y khoa; không thay thế chẩn đoán. Phòng ngủ và trải nghiệm chủ quan là minh họa gốc, không phải ca bệnh hay ảnh chụp não. Có giọng kể AI.",
+  "sources": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://medlineplus.gov/ency/article/000801.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958367/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116464/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6208952/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Hải Đăng",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain REM muscle atonia overlapping waking awareness; distinguish perceived presence from an observed intruder.",
+    "resolution": "The opening hand regains movement; hallucination models are bounded by evidence and repeated distress has a clinical next step.",
+    "voice_direction": "One calm explanatory storyteller, no horror performance or shouted dialogue. Natural pace and measured punctuation."
+  },
+  "beats": [
+    {
+      "narration": "Vậy bóng người cạnh giường đến từ đâu?",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Trong bóng đè, trải nghiệm giống giấc mơ có thể tồn tại cùng cảm giác đang tỉnh. Một người có thể thấy hình ảnh, nghe âm thanh, cảm nhận bị chạm, hoặc chỉ thấy chắc chắn rằng có ai đó trong phòng.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Ở đây, bóng người trong hình là lớp minh họa cho cảm nhận chủ quan. Nó không phải một vị khách mà máy quay đã ghi được. Trải nghiệm rất thật với người đang trải qua, còn nguyên nhân cần được giải thích riêng.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Một số mô hình nghiên cứu đề xuất vai trò của những mạng lưới xử lý đe dọa và cảm xúc, trong đó có hạch hạnh nhân. Nhưng chưa thể kết luận vùng não này hoạt động mạnh và trực tiếp tạo ra mọi bóng đen.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Cơ chế chính xác của các ảo giác vẫn đang được nghiên cứu. Nhiều hệ thống cảm giác, nhận thức về cơ thể và cảm xúc có thể tương tác. Một vùng sáng lên trên sơ đồ không phải bằng chứng chụp não của một cơn bóng đè.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Bóng đè cũng khác với việc chỉ mơ thấy ác mộng. Điểm đặc trưng là cảm giác đã tỉnh nhưng không thể cử động ở ranh giới ngủ và thức. Không nên tự gán cùng một tên cho mọi trải nghiệm đáng sợ về đêm.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Thiếu ngủ và lịch ngủ thất thường có liên quan đến bóng đè. Mối liên hệ ấy không có nghĩa bất kỳ người thức khuya nào cũng sẽ gặp, hay chỉ một yếu tố có thể giải thích mọi trường hợp.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Một hướng thực tế là bảo vệ nhịp ngủ. NHS khuyên người lớn thường xuyên ngủ đủ từ bảy đến chín giờ, với giờ đi ngủ và thức dậy tương đối ổn định.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Nằm ngửa có thể làm bóng đè dễ xảy ra hơn. Đổi tư thế có thể hữu ích với một số người, nhưng không phải mẹo bảo đảm chấm dứt mọi cơn. Hiểu cơ chế cũng không thay thế đánh giá y tế khi cần.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Nếu các cơn lặp lại khiến bạn sợ đi ngủ, mất ngủ hoặc mệt mỏi ban ngày, hãy trao đổi với nhân viên y tế. Mục tiêu là tìm hiểu ảnh hưởng lên giấc ngủ và những vấn đề có thể đi kèm.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Bóng đè đôi khi đi cùng chứng ngủ rũ, nhưng một cơn bóng đè không tự nó chẩn đoán bệnh này. Những triệu chứng khác và việc đánh giá của chuyên gia mới giúp phân biệt.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Trở lại căn phòng ban đầu. Cảm giác có bóng người tan đi, bàn tay cử động trở lại. Hình minh họa này diễn tả một cơn kết thúc; không phải một cách điều trị hay bằng chứng về người ở trong phòng.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Điều đáng sợ nhất đôi khi là không hiểu chuyện gì đang xảy ra. Bóng đè cho thấy cảm giác tỉnh táo, vận động và trải nghiệm giấc mơ không phải lúc nào cũng đổi trạng thái cùng lúc.",
+      "pause_after_ms": 240
+    }
+  ]
+}

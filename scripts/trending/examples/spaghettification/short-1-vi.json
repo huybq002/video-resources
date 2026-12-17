@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "spaghettification-2026-12-07",
+  "language": "vi",
+  "title": "Không trọng lượng · vẫn bị kéo giãn",
+  "caption": "Sourced science explainer; original schematic models and credited artist impression; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/black-holes/",
+    "https://imagine.gsfc.nasa.gov/ask_astro/black_holes.html",
+    "https://www.eso.org/public/news/eso2018/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve weightless free fall versus tidal stretching, then compare mass at specified distances.",
+    "resolution": "Differential inward acceleration stretches radially and compresses transversely; binding, distance and black hole mass determine disruption, not a solid horizon.",
+    "voice_direction": "One clear curious narrator, explanatory rather than horror; pause at the reference-frame change."
+  },
+  "beats": [
+    {
+      "narration": "Một vật rơi tự do không cảm thấy trọng lượng. Vậy tại sao gần hố đen, nó vẫn có thể bị kéo dài như một sợi mì?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hãy thả một khối vật chất mềm, với đầu gần hố đen hơn đầu kia. Cả hai đầu đều rơi, nhưng đầu gần có gia tốc lớn hơn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Chính chênh lệch ấy làm hai đầu tách xa nhau. Trong hệ quy chiếu đi cùng tâm khối, đầu gần tiến về phía hố đen, còn đầu xa tụt lại.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hai bên của khối cũng rơi về cùng một tâm. Hướng rơi hơi chụm vào nhau, nên khối bị ép ngang đồng thời kéo dài theo phương hướng tâm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đó là lực thủy triều. Không có bàn tay kéo ngược từ phía sau: mọi phần vẫn chịu hấp dẫn hướng về hố đen, nhưng không giống hệt nhau.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Nếu ứng suất vượt sức liên kết, vật chất biến dạng rồi đứt rời. Tên gọi spaghettification mô tả sự kéo dọc, ép ngang này, không phải biến vật chất thành mì thật.",
+      "pause_after_ms": 350
+    }
+  ]
+}

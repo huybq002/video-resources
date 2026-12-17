@@ -1,0 +1,52 @@
+{
+  "genre": "explainer",
+  "content_id": "rogue-planets-2026-12-08",
+  "language": "vi",
+  "title": "Không mặt trời, vẫn còn nhiệt?",
+  "caption": "Giọng AI; hình minh họa gốc và mô hình có giản lược, không phải cảnh quay hành tinh thật.",
+  "sources": [
+    "https://www.eso.org/public/news/eso2120/",
+    "https://www.eso.org/public/archives/releases/sciencepapers/eso2120/eso2120a_en.pdf",
+    "https://www.nature.com/articles/21811",
+    "https://science.nasa.gov/exoplanets/how-we-find-and-characterize/",
+    "https://arxiv.org/abs/2009.12377"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Finite internal heat and conditional atmospheric insulation explain a warm interior without a host star.",
+    "resolution": "Internal heat can persist; atmospheric insulation is conditional and only slows losses. Detection does not image a surface, ocean or life.",
+    "voice_direction": "One curious narrator; wonder at darkness, clarity through energy budget, cautious evidence, calm finite-heat ending."
+  },
+  "beats": [
+    {
+      "narration": "Một hành tinh mất ngôi sao chủ, trôi giữa khoảng tối. Không còn bình minh, vì sao bên trong nó vẫn có thể còn nóng?",
+      "pause_after_ms": 360
+    },
+    {
+      "narration": "Một cuộc chạm trán hấp dẫn trong hệ hành tinh có thể hất nó ra ngoài. Nhưng không phải tất cả đều bị đuổi đi; một số có thể hình thành trực tiếp từ đám mây khí.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Không có sao chủ không có nghĩa vũ trụ quanh nó hết sao. Những ngôi sao xa vẫn ở đó, chỉ không cung cấp nguồn sưởi mạnh như một mặt trời gần.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Nhiệt bên trong là một khoản tích lũy từ lúc hình thành. Với hành tinh đá, sự phân rã phóng xạ còn bổ sung nhiệt. Mất ánh nắng không làm kho nhiệt ấy biến mất tức thì.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Nếu giữ được khí quyển hiđrô đủ dày, hành tinh có thể mất nhiệt chậm hơn. Khí hấp thụ bức xạ hồng ngoại, làm đường thoát nhiệt khó hơn; nó không tự tạo năng lượng.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Vì vậy, tối bên ngoài chưa chắc đã lạnh xuyên tới lõi. Nhưng khí quyển dày không phải hành tinh nào cũng có, và nhiệt bên trong không bảo đảm một bề mặt ấm.",
+      "pause_after_ms": 360
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "verified_at": "2026-12-01T03:28:01.214388+00:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "git_head": "8a9a19958c055131717950b064421a28e3b49978",
+  "source_sha256": {
+    "scripts/trending/compose.py": "04a5ab9df85a7d37e42cc3e2e3e92f19bd5377c74e0f76761e555a8716d42f35",
+    "scripts/trending/direction.py": "c40b97b7c09f1fc2899ad03bc8c937c156bf5be553bee69a4e9054a20ce1f65c",
+    "scripts/trending/review_direction.py": "5cff00160d8cf247372ba83f1b0652ec55c2698a1c03062f4d0206df9cd004c2",
+    "scripts/trending/tests/test_compose.py": "b54e97c766704ca5645247b70ef5fc07464ee21a82a9db0cc12bfccca8a4da08",
+    "scripts/trending/tests/test_direction.py": "605d393b2c8c5bfdf75f96c965490a1ccdfa219abc9f07c7e102fbd16b7a0aaa",
+    "scripts/trending/tests/test_regressions.py": "8442ab129b9354c2676710e8cbdb5ebcd852820814dd5c2dfaff7b956524b36a"
+  },
+  "checks": [
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts/trending/tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "log": "command-01.txt"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "scripts/trending/direction.py",
+        "--summary",
+        "scripts/trending/examples/call-back/summary-vi.json",
+        "--plan",
+        "scripts/trending/examples/call-back/plan-vi.json"
+      ],
+      "exit_code": 0,
+      "log": "command-02.txt"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "scripts/trending/direction.py",
+        "--summary",
+        "scripts/trending/examples/call-back/summary-en.json",
+        "--plan",
+        "scripts/trending/examples/call-back/plan-en.json"
+      ],
+      "exit_code": 0,
+      "log": "command-03.txt"
+    },
+    {
+      "command": [
+        "/usr/bin/python3",
+        "-m",
+        "py_compile",
+        "scripts/trending/compose.py",
+        "scripts/trending/direction.py",
+        "scripts/trending/review_direction.py"
+      ],
+      "exit_code": 0,
+      "log": "command-04.txt"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "log": "command-05.txt"
+    }
+  ],
+  "limits": "Synthetic validator fixtures and bounded-read tests, not video decoding/rendering, real narration or a total-process memory benchmark."
+}

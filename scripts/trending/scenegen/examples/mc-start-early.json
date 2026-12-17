@@ -1,0 +1,361 @@
+{
+ "palette": "mc",
+ "lang": "en",
+ "note": "EXAMPLE NUMBERS. 7% A YEAR IS A GUESS. NOT FINANCIAL ADVICE.",
+ "beats": [
+  {
+   "say": "Two friends saved two hundred dollars a month. One stopped after ten years, and still won.",
+   "set": "split",
+   "items": [
+    {
+     "id": "maya",
+     "kind": "figure",
+     "x": 270,
+     "y": 900,
+     "pose": "cheer",
+     "hoodie": "yellow",
+     "hairstyle": "bowl",
+     "hair": "#2b1a12",
+     "skin": "brown",
+     "t": 0.05,
+     "life": "all",
+     "s": 1.2
+    },
+    {
+     "id": "ben",
+     "kind": "figure",
+     "x": 810,
+     "y": 900,
+     "pose": "shrug",
+     "hoodie": "blue",
+     "hairstyle": "flat",
+     "hair": "#d9a93a",
+     "skin": "light",
+     "t": 0.05,
+     "life": "all",
+     "s": 1.2
+    },
+    {
+     "id": "cm",
+     "kind": "cash",
+     "x": 270,
+     "y": 330,
+     "name": "MAYA",
+     "from": 0,
+     "fmt": "$%d",
+     "sub": "PILE",
+     "color": "green",
+     "life": "all",
+     "t": 0.15
+    },
+    {
+     "id": "cb",
+     "kind": "cash",
+     "x": 810,
+     "y": 330,
+     "name": "BEN",
+     "from": 0,
+     "fmt": "$%d",
+     "sub": "PILE",
+     "color": "blue",
+     "life": "all",
+     "t": 0.15
+    },
+    {
+     "id": "tt",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "STOP EARLY, STILL WIN?",
+     "color": "acc",
+     "size": 36,
+     "t": 0.1
+    }
+   ]
+  },
+  {
+   "say": "Maya started at age twenty five. Ben said, I will start later.",
+   "set": "split",
+   "items": [
+    {
+     "id": "tm",
+     "kind": "counter",
+     "x": 540,
+     "y": 112,
+     "from": 25,
+     "fmt": "AGE %d",
+     "size": 48,
+     "pill": true,
+     "w": 380,
+     "life": "all",
+     "t": 0.05
+    },
+    {
+     "id": "t2",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "$200 A MONTH",
+     "color": "green",
+     "size": 34,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "maya",
+     "t": 0.1,
+     "do": "pose",
+     "to": "point"
+    },
+    {
+     "target": "ben",
+     "t": 0.5,
+     "do": "pose",
+     "to": "think"
+    }
+   ]
+  },
+  {
+   "say": "At thirty five, Maya stopped. She had paid in twenty four thousand dollars.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t3",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "PAID IN $24,000",
+     "color": "green",
+     "size": 34,
+     "t": 0.4
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 35,
+     "d": 1.6
+    },
+    {
+     "target": "cm",
+     "t": 0.1,
+     "do": "count",
+     "to": 34617,
+     "d": 1.6
+    },
+    {
+     "target": "maya",
+     "t": 0.5,
+     "do": "pose",
+     "to": "idle"
+    }
+   ]
+  },
+  {
+   "say": "Now Ben began. Two hundred dollars a month, for thirty years.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t4",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "$200 A MONTH",
+     "color": "blue",
+     "size": 34,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "ben",
+     "t": 0.1,
+     "do": "pose",
+     "to": "point"
+    }
+   ]
+  },
+  {
+   "say": "Maya added nothing. Her money just sat there and kept growing.",
+   "set": "split",
+   "items": [],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 50,
+     "d": 2.2
+    },
+    {
+     "target": "cm",
+     "t": 0.1,
+     "do": "count",
+     "to": 98622,
+     "d": 2.2
+    },
+    {
+     "target": "cb",
+     "t": 0.1,
+     "do": "count",
+     "to": 63392,
+     "d": 2.2
+    },
+    {
+     "target": "maya",
+     "t": 0.2,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "At sixty five, Ben had paid in seventy two thousand dollars.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t6",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "PAID IN $72,000",
+     "color": "blue",
+     "size": 34,
+     "t": 0.5
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 65,
+     "d": 2.4
+    },
+    {
+     "target": "ben",
+     "t": 0.3,
+     "do": "pose",
+     "to": "idle"
+    },
+    {
+     "target": "cb",
+     "t": 0.05,
+     "do": "count",
+     "to": 243994,
+     "d": 2.4
+    },
+    {
+     "target": "cm",
+     "t": 0.05,
+     "do": "count",
+     "to": 280968,
+     "d": 2.4
+    }
+   ]
+  },
+  {
+   "say": "His pile grew to about two hundred forty four thousand.",
+   "set": "split",
+   "items": [],
+   "anims": [
+    {
+     "target": "ben",
+     "t": 0.5,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "Maya paid in just twenty four thousand. Her pile grew to about two hundred eighty one thousand dollars.",
+   "set": "split",
+   "items": [],
+   "anims": [
+    {
+     "target": "maya",
+     "t": 0.8,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "Maya paid in a third as much, and ended up with more.",
+   "set": "split",
+   "items": [
+    {
+     "id": "gp",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "$36,974 MORE",
+     "color": "acc",
+     "size": 34,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "gp",
+     "t": 0.6,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "The lesson is time. Starting early can beat saving more. This is an example, not advice.",
+   "set": "split",
+   "items": [
+    {
+     "id": "lp",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "TIME BEATS SIZE",
+     "color": "acc",
+     "size": 36,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.02,
+     "do": "fade",
+     "d": 0.2
+    },
+    {
+     "target": "maya",
+     "t": 0.3,
+     "do": "pose",
+     "to": "wide"
+    },
+    {
+     "target": "ben",
+     "t": 0.3,
+     "do": "pose",
+     "to": "wide"
+    }
+   ]
+  },
+  {
+   "say": "If you could start today or save double later, which would you pick?",
+   "set": "split",
+   "items": [
+    {
+     "id": "qp",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "START NOW OR SAVE MORE LATER?",
+     "color": "acc",
+     "size": 32,
+     "t": 0.2
+    }
+   ]
+  }
+ ]
+}

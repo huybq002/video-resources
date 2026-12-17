@@ -1,0 +1,49 @@
+{
+  "beats": [
+    {
+      "set": "prince_garden",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_fox",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_tame",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_wheat",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_unique",
+      "action": "story-specific acted scene",
+      "framing": "close"
+    },
+    {
+      "set": "prince_train",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_seller",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_thirst",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    },
+    {
+      "set": "prince_walk",
+      "action": "story-specific acted scene",
+      "framing": "wide"
+    }
+  ]
+}

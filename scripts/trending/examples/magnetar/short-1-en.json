@@ -1,0 +1,68 @@
+{
+  "genre": "explainer",
+  "content_id": "magnetar-2026-12-07",
+  "language": "en",
+  "title": "A city-sized monster",
+  "caption": "Science explainer; credited NASA artwork and original models; AI narration.",
+  "sources": [
+    "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "https://www.nasa.gov/universe/nasas-fermi-satellite-finds-hints-of-starquakes-in-magnetar-storm/",
+    "https://www.nasa.gov/vision/universe/watchtheskies/swift_nsu_0205.html",
+    "https://www.nasa.gov/universe/nasa-missions-help-pinpoint-the-source-of-a-unique-x-ray-radio-burst/",
+    "https://science.nasa.gov/photojournal/a-magnetar-loses-mass-artists-concept/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain the small remnant, extraordinary field, stored energy and observed outbursts.",
+    "resolution": "A compact neutron star stores magnetic energy; rearrangements can release radiation. Observed giant flares and a Galactic FRB connect the model to evidence, with limits.",
+    "voice_direction": "One curious, clear science narrator. Measured pauses around dates and scale; no horror performance or shouting."
+  },
+  "beats": [
+    {
+      "narration": "A star only the size of a city carries an astonishing magnetic field. How does the universe build a monster like that?",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Meet the magnetar, a kind of neutron star. It is not a black hole, but an extraordinarily dense stellar remnant.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "When a massive star runs out of fuel, its core can collapse while the outer layers explode in a supernova.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Some collapsing cores become neutron stars: more than the mass of our Sun packed into a sphere roughly twenty kilometers across.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Not every neutron star is a magnetar. The distinction is an exceptionally powerful magnetic field, with an immense store of energy.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "A typical magnetar can have a magnetic field about a thousand times stronger than that of an ordinary neutron star.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Those glowing loops in illustrations represent the magnetic field. They are a visual guide, not luminous wires hanging in space.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In that environment, the magnetic field guides charged material. These curves illustrate that connection; they are not planetary orbits.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The crust and magnetic field are closely coupled. As the field changes, stress can build within the crust.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "So a magnetar is more than an enormous magnet. It is an energy reservoir capable of violent releases.",
+      "pause_after_ms": 320
+    }
+  ]
+}

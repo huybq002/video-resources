@@ -1,0 +1,1562 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "savings-rate-jars",
+  "title": "Same $10,000, two savings rates: 0.4% vs 4% over five years",
+  "why": "Savings-rate comparisons are a steady money-explainer search; this version shows interest as weather over two jars and ends with buying power after inflation.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=Uwl3-jBNEd4",
+    "views": 5322174
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nkT_K8l1rEw",
+    "views": 2353715
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714387493612719393",
+    "views": 228000
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714000296061521191",
+    "views": 190700
+   }
+  ]
+ },
+ "scenegen": {
+  "layout": "lanes",
+  "backdrop": "bank",
+  "palette": "dio",
+  "lang": "en",
+  "silent": true,
+  "note": "EXAMPLE RATES. 3% A YEAR PRICE RISE ASSUMED. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "The same 10,000 dollars grows to 12,167 at 4 percent but only 10,202 at 0.4 percent over five years, and after 3 percent price rises the slow account buys what 8,800 bought.",
+    "audience": "US and UK savers who leave money in a default savings account and never compare the advertised rate.",
+    "metaphor": "Two jars under two kinds of weather: a drizzle cloud (0.4%) and a bright sun (4%); interest is the weather and the jar level is the savings.",
+    "twist": "Both accounts grow on paper, yet the low-rate saver ends up poorer in real buying power once prices rise.",
+    "difference": "Silent diorama built on jars with water levels, drawn weather props and yearly interest popups (+$40 vs +$400) instead of coin piles; a second reveal converts to real buying power."
+   },
+   "cast": [
+    {
+     "name": "Ivy",
+     "role": "Saver who leaves her money in the default 0.4 percent account",
+     "ids": [
+      "iv"
+     ]
+    },
+    {
+     "name": "Leo",
+     "role": "Saver who moves his money to a 4 percent account",
+     "ids": [
+      "le"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "cl",
+     "kind": "shapes",
+     "purpose": "the drizzle cloud that stands for 0.4 percent"
+    },
+    {
+     "id": "su",
+     "kind": "shapes",
+     "purpose": "the sun that stands for 4 percent"
+    },
+    {
+     "id": "j1",
+     "kind": "bucket",
+     "purpose": "Ivy savings jar, level follows the balance"
+    },
+    {
+     "id": "j2",
+     "kind": "bucket",
+     "purpose": "Leo savings jar, level follows the balance"
+    },
+    {
+     "id": "chip",
+     "kind": "counter",
+     "purpose": "the year counter 0 to 5"
+    },
+    {
+     "id": "c1",
+     "kind": "counter",
+     "purpose": "Ivy balance"
+    },
+    {
+     "id": "c2",
+     "kind": "counter",
+     "purpose": "Leo balance"
+    },
+    {
+     "id": "c3",
+     "kind": "counter",
+     "purpose": "Ivy buying power 8,800"
+    },
+    {
+     "id": "c4",
+     "kind": "counter",
+     "purpose": "Leo buying power 10,495"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Same money, two banks",
+     "beats": [
+      0
+     ],
+     "goal": "Introduce both savers with 10,000 dollars each and the two rates",
+     "visual": "Two stacked lanes, each with its saver, jar and weather prop",
+     "motion": "labels drop in, jars fill to half, weather pops"
+    },
+    {
+     "title": "Five years of weather",
+     "beats": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "goal": "Show interest each year: 40 dollars against 400 and growing",
+     "visual": "Jar levels rising unevenly with floating plus-dollar popups",
+     "motion": "cloud shakes, sun bursts, popups float up, balances count"
+    },
+    {
+     "title": "The gap between them",
+     "beats": [
+      6
+     ],
+     "goal": "Name the 1,965 dollar difference",
+     "visual": "Labels and weather fade, a two-line comparison appears with a green badge",
+     "motion": "badge bursts, Leo cheers"
+    },
+    {
+     "title": "Reality check",
+     "beats": [
+      7
+     ],
+     "goal": "Convert to buying power after 3 percent price rises",
+     "visual": "Red warning line, balances switch to WORTH and the jars drop",
+     "motion": "counters count down, jars sink, Ivy gasps"
+    },
+    {
+     "title": "End card",
+     "beats": [
+      8
+     ],
+     "goal": "Leave the two final numbers on screen",
+     "visual": "Two-line end card over the two jars",
+     "motion": "Leo steps forward and cheers"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "fa",
+      "kind": "shapes",
+      "x": 540,
+      "y": 505,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -480,
+        "y": 0,
+        "w": 960,
+        "h": 14,
+        "r": 7,
+        "fill": "#8a5a2b",
+        "stroke": "#1c2b5a"
+       }
+      ],
+      "life": "all",
+      "t": 0.02
+     },
+     {
+      "id": "fb",
+      "kind": "shapes",
+      "x": 540,
+      "y": 965,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -480,
+        "y": 0,
+        "w": 960,
+        "h": 14,
+        "r": 7,
+        "fill": "#8a5a2b",
+        "stroke": "#1c2b5a"
+       }
+      ],
+      "life": "all",
+      "t": 0.03
+     },
+     {
+      "id": "jl",
+      "kind": "text",
+      "x": 540,
+      "y": 1030,
+      "text": "JAR = INTEREST EARNED SO FAR",
+      "size": 36,
+      "color": "ink",
+      "life": "all",
+      "t": 0.5
+     },
+     {
+      "id": "h0",
+      "kind": "text",
+      "x": 540,
+      "y": 175,
+      "text": "SAME $10,000. WHICH BANK WINS?",
+      "size": 42,
+      "color": "ink",
+      "t": 0.06
+     },
+     {
+      "id": "chip",
+      "kind": "counter",
+      "x": 540,
+      "y": 75,
+      "size": 60,
+      "color": "ink",
+      "fmt": "YEAR %d",
+      "sep": "",
+      "from": 0,
+      "life": "all",
+      "t": 0.05
+     },
+     {
+      "id": "lab1",
+      "kind": "box",
+      "x": 300,
+      "y": 275,
+      "w": 340,
+      "h": 96,
+      "text": "BANK A  0.4%",
+      "color": "blue",
+      "size": 40,
+      "life": "all",
+      "t": 0.12
+     },
+     {
+      "id": "lab2",
+      "kind": "box",
+      "x": 300,
+      "y": 640,
+      "w": 340,
+      "h": 96,
+      "text": "BANK B  4%",
+      "color": "green",
+      "size": 40,
+      "life": "all",
+      "t": 0.2
+     },
+     {
+      "id": "iv",
+      "kind": "figure",
+      "x": 225,
+      "y": 505,
+      "s": 0.8,
+      "pose": "idle",
+      "life": "all",
+      "t": 0.3,
+      "style": "kid",
+      "hoodie": "purple",
+      "hairstyle": "bowl",
+      "hair": "#1f1410",
+      "skin": "deep"
+     },
+     {
+      "id": "le",
+      "kind": "figure",
+      "x": 225,
+      "y": 965,
+      "s": 0.8,
+      "pose": "idle",
+      "life": "all",
+      "t": 0.4,
+      "style": "kid",
+      "hoodie": "yellow",
+      "hairstyle": "spiky",
+      "hair": "#6b4a1e",
+      "skin": "light"
+     },
+     {
+      "id": "cl",
+      "kind": "shapes",
+      "x": 900,
+      "y": 430,
+      "s": 0.7,
+      "shapes": [
+       {
+        "t": "ellipse",
+        "cx": -40,
+        "cy": -62,
+        "rx": 48,
+        "ry": 34,
+        "fill": "#b8c4d6"
+       },
+       {
+        "t": "ellipse",
+        "cx": 20,
+        "cy": -80,
+        "rx": 58,
+        "ry": 44,
+        "fill": "#c9d4e4"
+       },
+       {
+        "t": "ellipse",
+        "cx": 70,
+        "cy": -56,
+        "rx": 44,
+        "ry": 30,
+        "fill": "#b8c4d6"
+       },
+       {
+        "t": "rect",
+        "x": -80,
+        "y": -60,
+        "w": 170,
+        "h": 24,
+        "r": 12,
+        "fill": "#c9d4e4",
+        "stroke": "none"
+       },
+       {
+        "t": "line",
+        "x1": -30,
+        "y1": -30,
+        "x2": -36,
+        "y2": -8,
+        "stroke": "#2f7bff",
+        "sw": 5
+       },
+       {
+        "t": "line",
+        "x1": 10,
+        "y1": -30,
+        "x2": 4,
+        "y2": -8,
+        "stroke": "#2f7bff",
+        "sw": 5
+       },
+       {
+        "t": "line",
+        "x1": 50,
+        "y1": -30,
+        "x2": 44,
+        "y2": -8,
+        "stroke": "#2f7bff",
+        "sw": 5
+       }
+      ],
+      "life": "all",
+      "t": 0.45
+     },
+     {
+      "id": "su",
+      "kind": "shapes",
+      "x": 900,
+      "y": 890,
+      "s": 0.7,
+      "shapes": [
+       {
+        "t": "line",
+        "x1": 0,
+        "y1": -70,
+        "x2": 0,
+        "y2": -70,
+        "stroke": "none"
+       },
+       {
+        "t": "line",
+        "x1": 70,
+        "y1": -70,
+        "x2": 104,
+        "y2": -70,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 49,
+        "y1": -21,
+        "x2": 74,
+        "y2": 4,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 0,
+        "y1": 0,
+        "x2": 0,
+        "y2": 34,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -49,
+        "y1": -21,
+        "x2": -74,
+        "y2": 4,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -70,
+        "y1": -70,
+        "x2": -104,
+        "y2": -70,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -49,
+        "y1": -119,
+        "x2": -74,
+        "y2": -144,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 0,
+        "y1": -140,
+        "x2": 0,
+        "y2": -174,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 49,
+        "y1": -119,
+        "x2": 74,
+        "y2": -144,
+        "stroke": "#ffb400",
+        "sw": 7
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -70,
+        "r": 48,
+        "fill": "#ffd23f"
+       }
+      ],
+      "life": "all",
+      "t": 0.5
+     },
+     {
+      "id": "c1",
+      "kind": "counter",
+      "x": 760,
+      "y": 275,
+      "size": 44,
+      "color": "blue",
+      "fmt": "SAVED $%d",
+      "sep": ",",
+      "from": 0,
+      "life": "all",
+      "t": 0.55
+     },
+     {
+      "id": "c2",
+      "kind": "counter",
+      "x": 760,
+      "y": 640,
+      "size": 44,
+      "color": "green",
+      "fmt": "SAVED $%d",
+      "sep": ",",
+      "from": 0,
+      "life": "all",
+      "t": 0.6
+     },
+     {
+      "id": "j1",
+      "kind": "bucket",
+      "x": 620,
+      "y": 505,
+      "s": 0.85,
+      "color": "acc",
+      "life": "all",
+      "t": 0.65
+     },
+     {
+      "id": "j2",
+      "kind": "bucket",
+      "x": 620,
+      "y": 965,
+      "s": 0.85,
+      "color": "acc",
+      "life": "all",
+      "t": 0.7
+     }
+    ],
+    "anims": [
+     {
+      "target": "c1",
+      "t": 0.7,
+      "do": "count",
+      "to": 10000,
+      "d": 1.3
+     },
+     {
+      "target": "c2",
+      "t": 0.72,
+      "do": "count",
+      "to": 10000,
+      "d": 1.3
+     },
+     {
+      "target": "su",
+      "t": 0.9,
+      "do": "pop"
+     },
+     {
+      "target": "cl",
+      "t": 0.95,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "li1",
+      "kind": "text",
+      "x": 430,
+      "y": 420,
+      "text": "+$40",
+      "size": 40,
+      "color": "blue",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "move",
+        "x": 430,
+        "y": 380,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "ri1",
+      "kind": "text",
+      "x": 430,
+      "y": 880,
+      "text": "+$400",
+      "size": 40,
+      "color": "green",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "move",
+        "x": 430,
+        "y": 840,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "h0",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 1,
+      "d": 0.5
+     },
+     {
+      "target": "cl",
+      "t": 0.15,
+      "do": "shake"
+     },
+     {
+      "target": "su",
+      "t": 0.2,
+      "do": "pop"
+     },
+     {
+      "target": "su",
+      "t": 0.55,
+      "do": "burst"
+     },
+     {
+      "target": "j1",
+      "t": 0.4,
+      "do": "grow",
+      "to": 0.016,
+      "d": 1.0
+     },
+     {
+      "target": "j2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 0.164,
+      "d": 1.2
+     },
+     {
+      "target": "c1",
+      "t": 0.45,
+      "do": "count",
+      "to": 10040,
+      "d": 1.2
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 10400,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.92,
+      "do": "pop"
+     },
+     {
+      "target": "iv",
+      "t": 0.5,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "le",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "li2",
+      "kind": "text",
+      "x": 430,
+      "y": 420,
+      "text": "+$40",
+      "size": 40,
+      "color": "blue",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "move",
+        "x": 430,
+        "y": 380,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "ri2",
+      "kind": "text",
+      "x": 430,
+      "y": 880,
+      "text": "+$416",
+      "size": 40,
+      "color": "green",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "move",
+        "x": 430,
+        "y": 840,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "cl",
+      "t": 0.15,
+      "do": "shake"
+     },
+     {
+      "target": "su",
+      "t": 0.2,
+      "do": "pop"
+     },
+     {
+      "target": "su",
+      "t": 0.55,
+      "do": "burst"
+     },
+     {
+      "target": "j1",
+      "t": 0.4,
+      "do": "grow",
+      "to": 0.033,
+      "d": 1.0
+     },
+     {
+      "target": "j2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 0.334,
+      "d": 1.2
+     },
+     {
+      "target": "c1",
+      "t": 0.45,
+      "do": "count",
+      "to": 10080,
+      "d": 1.2
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 10816,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.92,
+      "do": "pop"
+     },
+     {
+      "target": "iv",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "le",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "iv",
+      "t": 0.15,
+      "do": "move",
+      "x": 240,
+      "d": 0.6
+     },
+     {
+      "target": "le",
+      "t": 0.15,
+      "do": "move",
+      "x": 240,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "li3",
+      "kind": "text",
+      "x": 430,
+      "y": 420,
+      "text": "+$40",
+      "size": 40,
+      "color": "blue",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "move",
+        "x": 430,
+        "y": 380,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "ri3",
+      "kind": "text",
+      "x": 430,
+      "y": 880,
+      "text": "+$433",
+      "size": 40,
+      "color": "green",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "move",
+        "x": 430,
+        "y": 840,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 3,
+      "d": 0.5
+     },
+     {
+      "target": "cl",
+      "t": 0.15,
+      "do": "shake"
+     },
+     {
+      "target": "su",
+      "t": 0.2,
+      "do": "pop"
+     },
+     {
+      "target": "su",
+      "t": 0.55,
+      "do": "burst"
+     },
+     {
+      "target": "j1",
+      "t": 0.4,
+      "do": "grow",
+      "to": 0.049,
+      "d": 1.0
+     },
+     {
+      "target": "j2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 0.511,
+      "d": 1.2
+     },
+     {
+      "target": "c1",
+      "t": 0.45,
+      "do": "count",
+      "to": 10120,
+      "d": 1.2
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 11249,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.92,
+      "do": "pop"
+     },
+     {
+      "target": "iv",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "le",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "iv",
+      "t": 0.15,
+      "do": "move",
+      "x": 225,
+      "d": 0.6
+     },
+     {
+      "target": "le",
+      "t": 0.15,
+      "do": "move",
+      "x": 225,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "li4",
+      "kind": "text",
+      "x": 430,
+      "y": 420,
+      "text": "+$41",
+      "size": 40,
+      "color": "blue",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "move",
+        "x": 430,
+        "y": 380,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "ri4",
+      "kind": "text",
+      "x": 430,
+      "y": 880,
+      "text": "+$450",
+      "size": 40,
+      "color": "green",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "move",
+        "x": 430,
+        "y": 840,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 4,
+      "d": 0.5
+     },
+     {
+      "target": "cl",
+      "t": 0.15,
+      "do": "shake"
+     },
+     {
+      "target": "su",
+      "t": 0.2,
+      "do": "pop"
+     },
+     {
+      "target": "su",
+      "t": 0.55,
+      "do": "burst"
+     },
+     {
+      "target": "j1",
+      "t": 0.4,
+      "do": "grow",
+      "to": 0.066,
+      "d": 1.0
+     },
+     {
+      "target": "j2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 0.695,
+      "d": 1.2
+     },
+     {
+      "target": "c1",
+      "t": 0.45,
+      "do": "count",
+      "to": 10161,
+      "d": 1.2
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 11699,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.92,
+      "do": "pop"
+     },
+     {
+      "target": "iv",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "le",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "iv",
+      "t": 0.15,
+      "do": "move",
+      "x": 240,
+      "d": 0.6
+     },
+     {
+      "target": "le",
+      "t": 0.15,
+      "do": "move",
+      "x": 240,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5,
+    "items": [
+     {
+      "id": "li5",
+      "kind": "text",
+      "x": 430,
+      "y": 420,
+      "text": "+$41",
+      "size": 40,
+      "color": "blue",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.35,
+        "do": "move",
+        "x": 430,
+        "y": 380,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     },
+     {
+      "id": "ri5",
+      "kind": "text",
+      "x": 430,
+      "y": 880,
+      "text": "+$468",
+      "size": 40,
+      "color": "green",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "move",
+        "x": 430,
+        "y": 840,
+        "d": 0.7
+       },
+       {
+        "t": 0.8,
+        "do": "fade",
+        "d": 0.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "chip",
+      "t": 0.02,
+      "do": "count",
+      "to": 5,
+      "d": 0.5
+     },
+     {
+      "target": "cl",
+      "t": 0.15,
+      "do": "shake"
+     },
+     {
+      "target": "su",
+      "t": 0.2,
+      "do": "pop"
+     },
+     {
+      "target": "su",
+      "t": 0.55,
+      "do": "burst"
+     },
+     {
+      "target": "j1",
+      "t": 0.4,
+      "do": "grow",
+      "to": 0.083,
+      "d": 1.0
+     },
+     {
+      "target": "j2",
+      "t": 0.45,
+      "do": "grow",
+      "to": 0.886,
+      "d": 1.2
+     },
+     {
+      "target": "c1",
+      "t": 0.45,
+      "do": "count",
+      "to": 10202,
+      "d": 1.2
+     },
+     {
+      "target": "c2",
+      "t": 0.45,
+      "do": "count",
+      "to": 12167,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.92,
+      "do": "pop"
+     },
+     {
+      "target": "iv",
+      "t": 0.5,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "le",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "iv",
+      "t": 0.15,
+      "do": "move",
+      "x": 225,
+      "d": 0.6
+     },
+     {
+      "target": "le",
+      "t": 0.15,
+      "do": "move",
+      "x": 225,
+      "d": 0.6
+     }
+    ]
+   },
+   {
+    "d": 5.5,
+    "items": [
+     {
+      "id": "tx1",
+      "kind": "text",
+      "x": 540,
+      "y": 190,
+      "text": "SAME $10,000. SAME 5 YEARS.",
+      "size": 44,
+      "color": "ink",
+      "t": 0.1
+     },
+     {
+      "id": "tx2",
+      "kind": "text",
+      "x": 540,
+      "y": 260,
+      "text": "0.4% VS 4%: $10,202 VS $12,167",
+      "size": 44,
+      "color": "blue",
+      "t": 0.3
+     },
+     {
+      "id": "df",
+      "kind": "tag",
+      "x": 540,
+      "y": 640,
+      "text": "+$1,965",
+      "color": "green",
+      "size": 40,
+      "t": 0.55
+     }
+    ],
+    "anims": [
+     {
+      "target": "c1",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "c2",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "lab1",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "lab2",
+      "t": 0.03,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "cl",
+      "t": 0.1,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "su",
+      "t": 0.1,
+      "do": "fade",
+      "d": 0.3
+     },
+     {
+      "target": "j2",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "c2",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "le",
+      "t": 0.4,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "iv",
+      "t": 0.4,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "df",
+      "t": 0.75,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "d": 6,
+    "items": [
+     {
+      "id": "tx3",
+      "kind": "text",
+      "x": 540,
+      "y": 190,
+      "text": "BUT PRICES ROSE 3% A YEAR",
+      "size": 44,
+      "color": "red",
+      "t": 0.1
+     },
+     {
+      "id": "c3",
+      "kind": "counter",
+      "x": 760,
+      "y": 275,
+      "size": 44,
+      "color": "red",
+      "fmt": "WORTH $%d",
+      "sep": ",",
+      "from": 10202,
+      "t": 0.3
+     },
+     {
+      "id": "c4",
+      "kind": "counter",
+      "x": 760,
+      "y": 715,
+      "size": 44,
+      "color": "green",
+      "fmt": "WORTH $%d",
+      "sep": ",",
+      "from": 12167,
+      "t": 0.35
+     },
+     {
+      "id": "rt",
+      "kind": "tag",
+      "x": 540,
+      "y": 640,
+      "text": "WHAT IT BUYS TODAY",
+      "color": "red",
+      "size": 34,
+      "t": 0.45
+     }
+    ],
+    "anims": [
+     {
+      "target": "tx1",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "tx2",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "df",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "c1",
+      "t": 0.05,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "c2",
+      "t": 0.05,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "c3",
+      "t": 0.4,
+      "do": "count",
+      "to": 8800,
+      "d": 1.6
+     },
+     {
+      "target": "c4",
+      "t": 0.42,
+      "do": "count",
+      "to": 10495,
+      "d": 1.6
+     },
+     {
+      "target": "j1",
+      "t": 0.45,
+      "do": "grow",
+      "to": 0,
+      "d": 1.4
+     },
+     {
+      "target": "j2",
+      "t": 0.47,
+      "do": "grow",
+      "to": 0.2,
+      "d": 1.4
+     },
+     {
+      "target": "iv",
+      "t": 0.4,
+      "do": "pose",
+      "to": "shock"
+     },
+     {
+      "target": "le",
+      "t": 0.6,
+      "do": "pose",
+      "to": "think"
+     }
+    ]
+   },
+   {
+    "d": 6.5,
+    "items": [
+     {
+      "id": "tx5",
+      "kind": "text",
+      "x": 540,
+      "y": 190,
+      "text": "SAME $10,000. SAME 5 YEARS.",
+      "size": 44,
+      "color": "ink",
+      "t": 0.12
+     },
+     {
+      "id": "tx6",
+      "kind": "text",
+      "x": 540,
+      "y": 260,
+      "text": "WHAT IT BUYS: $8,800 VS $10,495",
+      "size": 42,
+      "color": "blue",
+      "t": 0.35
+     },
+     {
+      "id": "tx7",
+      "kind": "text",
+      "x": 540,
+      "y": 575,
+      "text": "WHAT RATE DOES YOUR SAVINGS PAY?",
+      "size": 38,
+      "color": "ink",
+      "t": 0.55
+     },
+     {
+      "id": "tx8",
+      "kind": "text",
+      "x": 540,
+      "y": 625,
+      "text": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+      "size": 32,
+      "color": "ink",
+      "t": 0.75
+     }
+    ],
+    "anims": [
+     {
+      "target": "tx3",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "rt",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "c4",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "j2",
+      "t": 0.6,
+      "do": "burst"
+     },
+     {
+      "target": "le",
+      "t": 0.4,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "iv",
+      "t": 0.4,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "le",
+      "t": 0.75,
+      "do": "move",
+      "x": 250,
+      "d": 0.5
+     }
+    ]
+   }
+  ]
+ },
+ "publish": {
+  "title": "\\$10,000 for 5 Years: 0.4% vs 4% Savings",
+  "description": "Same \\$10,000. Same 5 years. The only difference is the savings rate.\n\nAt 0.4% a year, \\$10,000 grows to about \\$10,202. At 4% a year, it grows to about \\$12,167: roughly \\$1,965 more.\n\nIf prices rise about 3% a year, that money buys what about \\$8,800 bought at 0.4%, versus about \\$10,495 at 4%.\n\nAssumptions (example only): interest compounds once a year, rates stay the same for 5 years, price rises average 3% a year. Real rates change; check current offers and deposit insurance in your country.\n\nEducation only. The numbers are examples and not financial advice. What rate does your savings account pay?",
+  "hashtags": [
+   "#savings",
+   "#interestrate",
+   "#personalfinance",
+   "#compoundinterest",
+   "#shorts"
+  ]
+ },
+ "facts": [
+  {
+   "claim": "0.4% for 5 years: $10,202",
+   "expr": "10000*1.004**5",
+   "value": 10202,
+   "tol": 0.005
+  },
+  {
+   "claim": "4% for 5 years: $12,167",
+   "expr": "10000*1.04**5",
+   "value": 12167,
+   "tol": 0.005
+  },
+  {
+   "claim": "gap $1,965",
+   "expr": "10000*1.04**5-10000*1.004**5",
+   "value": 1965,
+   "tol": 0.005
+  },
+  {
+   "claim": "0.4% account buys $8,800 after 3% prices",
+   "expr": "10000*1.004**5/1.03**5",
+   "value": 8800,
+   "tol": 0.005
+  },
+  {
+   "claim": "4% account buys $10,495",
+   "expr": "10000*1.04**5/1.03**5",
+   "value": 10495,
+   "tol": 0.005
+  }
+ ]
+}

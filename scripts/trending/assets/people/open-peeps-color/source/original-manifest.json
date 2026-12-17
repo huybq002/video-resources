@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "collection": "Open Peeps",
+  "creator": "Pablo Stanley",
+  "official_url": "https://www.openpeeps.com/",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "mirror_commit": "3bad422845c470ae11531b765fe88451cdb2b66f",
+  "scope": "CC0 illustration files only; no application source code copied.",
+  "sources": [
+    {
+      "file": "source/public/peeps/atoms/face/calm.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/face/calm.svg",
+      "sha256": "d99b62aaf76d9d83fde423216095c3153303600a46f0e896aeeebd52b338ddbb"
+    },
+    {
+      "file": "source/public/peeps/atoms/face/old.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/face/old.svg",
+      "sha256": "9f3a8ce0d169b7943f55c6c4b8bdb9a27390f5f0d7f865205a0b03f9e96d2d66"
+    },
+    {
+      "file": "source/public/peeps/atoms/face/smile.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/face/smile.svg",
+      "sha256": "a48c81e2349a3f34e655b024c6002d55e07438327b5d4b0c052a6d437cddce3f"
+    },
+    {
+      "file": "source/public/peeps/atoms/head/gray-short.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/head/gray-short.svg",
+      "sha256": "2fe1053f51495dd8876da66f11246ca67eb24ad7c96650d40bead37036edc284"
+    },
+    {
+      "file": "source/public/peeps/atoms/head/medium-bangs.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/head/medium-bangs.svg",
+      "sha256": "dc5712b490d48d8face1a77eec210d29738a7f8b87aa9b1a136c9ed59ba9e0b7"
+    },
+    {
+      "file": "source/public/peeps/atoms/head/short-2.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/head/short-2.svg",
+      "sha256": "2219decf0fa8ba8cd1723208eba3ff70fe65c5411c5f583ffc134be3069ea591"
+    },
+    {
+      "file": "source/public/peeps/atoms/pose/sitting/closed-legs-1.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/pose/sitting/closed-legs-1.svg",
+      "sha256": "8048dcda802339475328faa8b3e11fa7d3f12b90907fa881d42d7a6a8bf46a7f"
+    },
+    {
+      "file": "source/public/peeps/atoms/pose/standing/crossed-arms-1.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/pose/standing/crossed-arms-1.svg",
+      "sha256": "5ded7c68420d55c28ad81a073f855d5e3f4e4dc60465c61029d196db18423017"
+    },
+    {
+      "file": "source/public/peeps/atoms/pose/standing/shirt-3.svg",
+      "url": "https://raw.githubusercontent.com/Hantuhan/peepstudio/3bad422845c470ae11531b765fe88451cdb2b66f/public/peeps/atoms/pose/standing/shirt-3.svg",
+      "sha256": "3ccc0ab696f45ae329ca4ad57e72ab7090879bacbeb6cd26572b9181787def82"
+    }
+  ],
+  "assets": [
+    {
+      "id": "linh-standing",
+      "file": "linh-standing.svg",
+      "sha256": "f7457f7933a093c8467520cce213e100705c1d6d2b85556b87708fd3f7d7fe91",
+      "view_box": [
+        -20.0,
+        228.0,
+        1069.76,
+        2878.07
+      ],
+      "stance": "standing",
+      "anchor": [
+        514.88,
+        3106.07
+      ],
+      "sources": [
+        "public/peeps/atoms/pose/standing/crossed-arms-1.svg",
+        "public/peeps/atoms/head/medium-bangs.svg",
+        "public/peeps/atoms/face/calm.svg"
+      ],
+      "modifications": "Original CC0 head, face and body combined; transparent canvas cropped to actual ink bounds. No limb deformation."
+    },
+    {
+      "id": "linh-seated",
+      "file": "linh-seated.svg",
+      "sha256": "694626ea14c7b9d5bf60a6cce97866dd4999bf3485e2366c7a9456040aa8ee6d",
+      "view_box": [
+        93.0,
+        228.0,
+        1347.07,
+        1957.68
+      ],
+      "stance": "seated",
+      "anchor": [
+        766.535,
+        2185.6800000000003
+      ],
+      "sources": [
+        "public/peeps/atoms/pose/sitting/closed-legs-1.svg",
+        "public/peeps/atoms/head/medium-bangs.svg",
+        "public/peeps/atoms/face/calm.svg"
+      ],
+      "modifications": "Original CC0 head, face and body combined; transparent canvas cropped to actual ink bounds. No limb deformation."
+    },
+    {
+      "id": "friend-standing",
+      "file": "friend-standing.svg",
+      "sha256": "083a56b8beaa54b0d285bb0366f10017453434c594dc87a3842c12846d15c8b0",
+      "view_box": [
+        199.0,
+        245.0,
+        894.491,
+        2906.43
+      ],
+      "stance": "standing",
+      "anchor": [
+        646.2455,
+        3151.43
+      ],
+      "sources": [
+        "public/peeps/atoms/pose/standing/shirt-3.svg",
+        "public/peeps/atoms/head/short-2.svg",
+        "public/peeps/atoms/face/smile.svg"
+      ],
+      "modifications": "Original CC0 head, face and body combined; transparent canvas cropped to actual ink bounds. No limb deformation."
+    },
+    {
+      "id": "friend-seated",
+      "file": "friend-seated.svg",
+      "sha256": "8d448097aa6064ec64cc874e740c4c1b80251cf473e892956265b7968970f927",
+      "view_box": [
+        93.0,
+        245.0,
+        1347.07,
+        1940.68
+      ],
+      "stance": "seated",
+      "anchor": [
+        766.535,
+        2185.6800000000003
+      ],
+      "sources": [
+        "public/peeps/atoms/pose/sitting/closed-legs-1.svg",
+        "public/peeps/atoms/head/short-2.svg",
+        "public/peeps/atoms/face/smile.svg"
+      ],
+      "modifications": "Original CC0 head, face and body combined; transparent canvas cropped to actual ink bounds. No limb deformation."
+    },
+    {
+      "id": "older-standing",
+      "file": "older-standing.svg",
+      "sha256": "d9f742824a9e29a644df064788c568a0045a711359abf2f9cabb17cf3c48c38c",
+      "view_box": [
+        199.0,
+        232.0,
+        894.491,
+        2919.43
+      ],
+      "stance": "standing",
+      "anchor": [
+        646.2455,
+        3151.43
+      ],
+      "sources": [
+        "public/peeps/atoms/pose/standing/shirt-3.svg",
+        "public/peeps/atoms/head/gray-short.svg",
+        "public/peeps/atoms/face/old.svg"
+      ],
+      "modifications": "Original CC0 head, face and body combined; transparent canvas cropped to actual ink bounds. No limb deformation."
+    },
+    {
+      "id": "older-seated",
+      "file": "older-seated.svg",
+      "sha256": "1ce0931340edf2c3ebd491214bd9d726fc1fc8a3e6899c39877dd1188ea9fd82",
+      "view_box": [
+        93.0,
+        232.0,
+        1347.07,
+        1953.68
+      ],
+      "stance": "seated",
+      "anchor": [
+        766.535,
+        2185.6800000000003
+      ],
+      "sources": [
+        "public/peeps/atoms/pose/sitting/closed-legs-1.svg",
+        "public/peeps/atoms/head/gray-short.svg",
+        "public/peeps/atoms/face/old.svg"
+      ],
+      "modifications": "Original CC0 head, face and body combined; transparent canvas cropped to actual ink bounds. No limb deformation."
+    }
+  ]
+}

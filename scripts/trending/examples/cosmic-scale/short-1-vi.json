@@ -1,0 +1,59 @@
+{
+  "genre": "explainer",
+  "content_id": "cosmic-scale-2026-12-08",
+  "language": "vi",
+  "title": "Một chiếc thước cho hai cực",
+  "caption": "Sourced spatial-scale explainer; original schematic illustrations and explicit size definitions. AI narration.",
+  "sources": [
+    "https://home.cern/science/physics/standard-model",
+    "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+    "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+    "https://science.nasa.gov/earth/facts/",
+    "https://science.nasa.gov/neptune/facts/",
+    "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+    "https://www.nature.com/articles/nature13674",
+    "https://openstax.org/books/college-physics-2e/pages/33-4-particles-patterns-and-conservation-laws",
+    "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+    "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+    "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Replace impossible linear comparison with a consistent logarithmic length ruler and locate the human reference.",
+    "resolution": "Positions encode approximate characteristic lengths, thumbnails do not; atom to Laniakea spans nearly 35 orders, human position is not the midpoint and depends on chosen bounds.",
+    "voice_direction": "One curious clear narrator. Deliberate pauses at the ruler rule and at boundary qualifications."
+  },
+  "beats": [
+    {
+      "narration": "Đặt một nguyên tử cạnh Trái Đất, ta chỉ thấy Trái Đất. Làm sao nhìn được cả hai mà không đánh lừa mắt? Hãy đổi chiếc thước, thay vì phóng to tùy ý.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Trên thước lôgarit, mỗi khoảng bằng nhau là một lần nhân mười: một mét, mười mét, một trăm mét. Vị trí cho biết kích thước; hình minh họa được phóng riêng để nhận ra vật.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Ở đầu vi mô, electron được mô tả như hạt cơ bản dạng điểm trong Mô hình Chuẩn. Ta chưa có một đường kính đo được để vẽ nó như viên bi. Dấu hỏi ở đây là có chủ ý.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Một nguyên tử có kích thước điển hình khoảng một phần mười tỷ mét. Đám mây electron không phải vỏ cứng; còn hạt nhân nhỏ hơn nguyên tử rất nhiều. Vòng sáng chỉ biểu diễn vùng phân bố.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Một tế bào nhân thực thường rộng khoảng mười đến một trăm micromét. Lấy tế bào hai mươi micromét làm ví dụ: chiều rộng đã gấp khoảng hai trăm nghìn lần nguyên tử điển hình vừa chọn.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Đặt mốc chiều cao người lớn khoảng một phẩy bảy mét lên cùng thước. Từ nguyên tử đến người là hơn mười bậc nhân mười. Vì thế, ngang nhau trên màn hình không có nghĩa là bằng nhau ngoài đời.",
+      "pause_after_ms": 350
+    }
+  ]
+}

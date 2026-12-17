@@ -1,0 +1,2114 @@
+{
+ "type": "nolledge",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "subscriptions-phone",
+  "title": "Five apps vs one: what 15 dollars a month really costs in five years",
+  "why": "Subscription audits are an evergreen money-saving search; this version turns the phone into the visual, cancelling apps one by one with a running bill.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=oImxcKc0qak",
+    "views": 3393430
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zIbNJCSCEjk",
+    "views": 2307619
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MAvHgmewRDM",
+    "views": 1809329
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "mc",
+  "lang": "en",
+  "note": "EXAMPLE NUMBERS. 5% A YEAR IS A GUESS. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "Five apps at 15 dollars each cost 75 dollars a month, 4,500 dollars in five years; keeping one app costs 900 and leaves 3,600, about 4,080 if invested at 5 percent.",
+    "audience": "US and UK phone users who pay for several overlapping subscriptions and rarely add up the yearly cost.",
+    "metaphor": "The phone itself is the leak: five coloured app tiles on one drawn phone get crossed out one by one while a bill card counts the cost.",
+    "twist": "Each app feels tiny at 15 dollars, but the combined bill is 4,500 dollars; cancelling four changes nothing she actually needed.",
+    "difference": "One person and one custom-drawn phone whose tiles are cancelled with red crosses, plus a running YEAR counter, instead of the drawer, shelf and price basket of the inflation video."
+   },
+   "cast": [
+    {
+     "name": "Aisha",
+     "role": "A phone user who pays for five apps and then cancels four of them",
+     "ids": [
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "a4",
+      "a5",
+      "a6",
+      "a7",
+      "a8",
+      "a9",
+      "a10",
+      "a11"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "p0",
+     "kind": "shapes",
+     "purpose": "the drawn phone with five coloured app tiles"
+    },
+    {
+     "id": "c2",
+     "kind": "cash",
+     "purpose": "the 75 dollar monthly bill"
+    },
+    {
+     "id": "y3",
+     "kind": "counter",
+     "purpose": "the year counter"
+    },
+    {
+     "id": "c4",
+     "kind": "cash",
+     "purpose": "the bill counting up to 4,500"
+    },
+    {
+     "id": "m5",
+     "kind": "magnifier",
+     "purpose": "checking which apps she really uses"
+    },
+    {
+     "id": "c7",
+     "kind": "cash",
+     "purpose": "the new 15 dollar bill"
+    },
+    {
+     "id": "s9",
+     "kind": "stack",
+     "purpose": "the 3,600 dollars she keeps"
+    },
+    {
+     "id": "c10",
+     "kind": "cash",
+     "purpose": "the guess at 4,080 dollars"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Five apps",
+     "beats": [
+      0,
+      1,
+      2
+     ],
+     "goal": "Show the five apps and the 75 dollar monthly total",
+     "visual": "A drawn phone with five coloured tiles and a red bill card",
+     "motion": "phone pops, tiles shake, bill counts to 75"
+    },
+    {
+     "title": "The long bill",
+     "beats": [
+      3,
+      4
+     ],
+     "goal": "Add the bill up to 900 after a year and 4,500 after five",
+     "visual": "Year counter and a red cash card",
+     "motion": "years tick, bill counts up and bursts"
+    },
+    {
+     "title": "The audit",
+     "beats": [
+      5,
+      6
+     ],
+     "goal": "Check each app and cancel four",
+     "visual": "A magnifier, then the phone with red crosses on four tiles",
+     "motion": "magnifier pops, tiles grey out and cross out"
+    },
+    {
+     "title": "The new bill",
+     "beats": [
+      7,
+      8,
+      9
+     ],
+     "goal": "Pay 15 a month, 900 in five years, keeping 3,600",
+     "visual": "One lit tile, a green bill and a growing money stack",
+     "motion": "bill counts down, stack grows"
+    },
+    {
+     "title": "The guess",
+     "beats": [
+      10,
+      11
+     ],
+     "goal": "Guess 4,080 at 5 percent and ask which app to cancel",
+     "visual": "Stack beside a blue guess card, then the full phone again",
+     "motion": "stack grows, card counts, phone shakes"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Meet Aisha. Every month, she pays for five apps on her phone.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a0",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p0",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "q0",
+      "kind": "pill",
+      "x": 300,
+      "y": 95,
+      "text": "5 APPS",
+      "color": "acc",
+      "size": 36,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "p0",
+      "t": 0.5,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Music, video, games, storage, and fitness. Each one costs fifteen dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a1",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p1",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "t1",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "$15 EACH",
+      "color": "blue",
+      "size": 36,
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "p1",
+      "t": 0.3,
+      "do": "shake"
+     },
+     {
+      "target": "t1",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Five times fifteen is seventy five dollars a month.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a2",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shock",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p2",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "c2",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "ALL FIVE APPS",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "A MONTH",
+      "color": "red",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "c2",
+      "t": 0.3,
+      "do": "count",
+      "to": 75,
+      "d": 1.4
+     },
+     {
+      "target": "c2",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "After one year, that adds up to nine hundred dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a3",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p3",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "y3",
+      "kind": "counter",
+      "x": 300,
+      "y": 112,
+      "from": 0,
+      "fmt": "YEAR %d",
+      "sep": "",
+      "size": 48,
+      "pill": true,
+      "w": 330,
+      "t": 0.05
+     },
+     {
+      "id": "c3",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "PAID SO FAR",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "APPS ONLY",
+      "color": "red",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "y3",
+      "t": 0.1,
+      "do": "count",
+      "to": 1,
+      "d": 0.6
+     },
+     {
+      "target": "c3",
+      "t": 0.3,
+      "do": "count",
+      "to": 900,
+      "d": 1.6
+     }
+    ]
+   },
+   {
+    "say": "After five years, it is forty five hundred dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a4",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p4",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "y4",
+      "kind": "counter",
+      "x": 300,
+      "y": 112,
+      "from": 1,
+      "fmt": "YEAR %d",
+      "sep": "",
+      "size": 48,
+      "pill": true,
+      "w": 330,
+      "t": 0.05
+     },
+     {
+      "id": "c4",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "PAID SO FAR",
+      "from": 900,
+      "fmt": "$%d",
+      "sub": "APPS ONLY",
+      "color": "red",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "y4",
+      "t": 0.1,
+      "do": "count",
+      "to": 5,
+      "d": 1.6
+     },
+     {
+      "target": "c4",
+      "t": 0.2,
+      "do": "count",
+      "to": 4500,
+      "d": 2.2
+     },
+     {
+      "target": "c4",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "So she checks which apps she really uses.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a5",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p5",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "m5",
+      "kind": "magnifier",
+      "x": 300,
+      "y": 520,
+      "t": 0.3
+     },
+     {
+      "id": "q5",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "CHECK EACH APP",
+      "color": "acc",
+      "size": 34,
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "m5",
+      "t": 0.4,
+      "do": "pop"
+     },
+     {
+      "target": "p5",
+      "t": 0.6,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "She keeps only music, and cancels the other four.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a6",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p6",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "line",
+        "x1": 14,
+        "y1": -222,
+        "x2": 54,
+        "y2": -182,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "line",
+        "x1": 54,
+        "y1": -222,
+        "x2": 14,
+        "y2": -182,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "line",
+        "x1": -54,
+        "y1": -152,
+        "x2": -14,
+        "y2": -112,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "line",
+        "x1": -14,
+        "y1": -152,
+        "x2": -54,
+        "y2": -112,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "line",
+        "x1": 14,
+        "y1": -152,
+        "x2": 54,
+        "y2": -112,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "line",
+        "x1": 54,
+        "y1": -152,
+        "x2": 14,
+        "y2": -112,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "line",
+        "x1": -20,
+        "y1": -82,
+        "x2": 20,
+        "y2": -42,
+        "stroke": "#e0352b",
+        "sw": 8
+       },
+       {
+        "t": "line",
+        "x1": 20,
+        "y1": -82,
+        "x2": -20,
+        "y2": -42,
+        "stroke": "#e0352b",
+        "sw": 8
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "t6",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "4 CANCELLED",
+      "color": "green",
+      "size": 34,
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "p6",
+      "t": 0.2,
+      "do": "pop"
+     },
+     {
+      "target": "t6",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Now she pays just fifteen dollars a month.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a7",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p7",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "c7",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "ONE APP",
+      "from": 75,
+      "fmt": "$%d",
+      "sub": "A MONTH",
+      "color": "green",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "c7",
+      "t": 0.3,
+      "do": "count",
+      "to": 15,
+      "d": 1.2
+     },
+     {
+      "target": "c7",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "In five years, that is only nine hundred dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a8",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p8",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#c9cdd6",
+        "opacity": 0.6
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "y8",
+      "kind": "counter",
+      "x": 300,
+      "y": 112,
+      "from": 0,
+      "fmt": "YEAR %d",
+      "sep": "",
+      "size": 48,
+      "pill": true,
+      "w": 330,
+      "t": 0.05
+     },
+     {
+      "id": "c8",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "PAID SO FAR",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "ONE APP",
+      "color": "green",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "y8",
+      "t": 0.1,
+      "do": "count",
+      "to": 5,
+      "d": 1.8
+     },
+     {
+      "target": "c8",
+      "t": 0.2,
+      "do": "count",
+      "to": 900,
+      "d": 2.2
+     }
+    ]
+   },
+   {
+    "say": "She keeps thirty six hundred dollars in her own pocket.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a9",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "s9",
+      "kind": "stack",
+      "x": 780,
+      "y": 900,
+      "s": 1.3,
+      "n": 0,
+      "to": 12,
+      "t": 0.1
+     },
+     {
+      "id": "t9",
+      "kind": "tag",
+      "x": 780,
+      "y": 420,
+      "text": "$3,600 KEPT",
+      "color": "green",
+      "size": 40,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "s9",
+      "t": 0.15,
+      "do": "grow",
+      "to": 12,
+      "d": 1.6
+     },
+     {
+      "target": "t9",
+      "t": 0.7,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "If she invested it at five percent a year, it could be about forty one hundred dollars. That is only a guess.",
+    "set": "living",
+    "items": [
+     {
+      "id": "a10",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "s10",
+      "kind": "stack",
+      "x": 780,
+      "y": 900,
+      "s": 1.3,
+      "n": 12,
+      "to": 14,
+      "t": 0.1
+     },
+     {
+      "id": "c10",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "GUESS AT 5%",
+      "from": 3600,
+      "fmt": "$%d",
+      "sub": "NOT A PROMISE",
+      "color": "blue",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "c10",
+      "t": 0.3,
+      "do": "count",
+      "to": 4080,
+      "d": 2.4
+     },
+     {
+      "target": "s10",
+      "t": 0.3,
+      "do": "grow",
+      "to": 14,
+      "d": 2.4
+     }
+    ]
+   },
+   {
+    "say": "Small bills add up. This is an example, not financial advice. Which app would you cancel first?",
+    "set": "living",
+    "items": [
+     {
+      "id": "a11",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "red",
+      "hairstyle": "bowl",
+      "hair": "#2b1d12",
+      "skin": "tan",
+      "style": "kid"
+     },
+     {
+      "id": "p11",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.5,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -75,
+        "y": -270,
+        "w": 150,
+        "h": 270,
+        "r": 22,
+        "fill": "#2b2f3a"
+       },
+       {
+        "t": "rect",
+        "x": -66,
+        "y": -258,
+        "w": 132,
+        "h": 246,
+        "r": 14,
+        "fill": "#f4f6fb"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a8a",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -34,
+        "cy": -192,
+        "r": 9,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -220,
+        "w": 5,
+        "h": 30,
+        "r": 2,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -230,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#e04a3a",
+        "opacity": 1
+       },
+       {
+        "t": "path",
+        "d": "M 26 -188 L 26 -216 L 50 -202 Z",
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -62,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#3a8ee0",
+        "opacity": 1
+       },
+       {
+        "t": "rect",
+        "x": -50,
+        "y": -144,
+        "w": 32,
+        "h": 22,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": -40,
+        "cy": -133,
+        "r": 3,
+        "fill": "#3a8ee0"
+       },
+       {
+        "t": "rect",
+        "x": 6,
+        "y": -160,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#7a5ad8",
+        "opacity": 1
+       },
+       {
+        "t": "ellipse",
+        "cx": 34,
+        "cy": -130,
+        "rx": 16,
+        "ry": 10,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "rect",
+        "x": -28,
+        "y": -90,
+        "w": 56,
+        "h": 56,
+        "r": 14,
+        "fill": "#2e9e6b",
+        "opacity": 1
+       },
+       {
+        "t": "circle",
+        "cx": -6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "circle",
+        "cx": 6,
+        "cy": -64,
+        "r": 8,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -61 L 0 -48 L 14 -61 Z",
+        "fill": "#ffffff"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "q11",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "WHICH ONE FIRST?",
+      "color": "acc",
+      "size": 34,
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "p11",
+      "t": 0.5,
+      "do": "shake"
+     }
+    ]
+   }
+  ]
+ },
+ "publish": {
+  "title": "5 Apps vs 1 App: What $15 a Month Really Costs",
+  "description": "Five apps at $15 a month each is $75 a month: $900 in a year and $4,500 in five years. Keep one app and the bill is $900 over five years, leaving $3,600.\n\nIf that $3,600 earned 5% a year it could grow to about $4,080. That last number is only a guess, not a promise.\n\nAssumptions (example only): five apps at $15 each, five years, saved money invested at 5% a year.\n\nEducation only. The numbers are examples and not financial advice. Which app would you cancel first?",
+  "hashtags": [
+   "#subscriptions",
+   "#savemoney",
+   "#personalfinance",
+   "#moneytips",
+   "#shorts"
+  ]
+ }
+}

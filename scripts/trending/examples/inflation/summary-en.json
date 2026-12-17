@@ -1,0 +1,80 @@
+{
+ "genre": "explainer",
+ "content_id": "inflation-how-it-works-trial",
+ "language": "en",
+ "title": "How Inflation Works",
+ "caption": "Educational explainer, not personal money guidance. Every number in the examples is invented and idealized; definitions follow the official explainers listed in the sources. AI narration and illustrations.",
+ "sources": [
+  "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+  "https://www.bankofengland.co.uk/explainers/what-is-inflation",
+  "https://www.federalreserve.gov/faqs/economy_14419.htm",
+  "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+  "https://www.bls.gov/cpi/questions-and-answers.htm",
+  "https://www.bls.gov/opub/hom/cpi/concepts.htm"
+ ],
+ "video_format": "youtube",
+ "visual_style": "layered-cutout-explainer-v1",
+ "voice": "en-US-EmmaNeural",
+ "voice_profile": "explanatory",
+ "retention": {
+  "version": 1,
+  "tail_ms": 1800,
+  "hook_payoff": "Answer why the same basket costs more each year: prices across the economy rise together on average, so each coin buys less.",
+  "resolution": "Inflation is the broad, sustained rise in prices, measured with a weighted basket; it shrinks what money buys, and falling inflation still means rising prices.",
+  "voice_direction": "One calm, plain-spoken explainer; natural pace, no hype, no character exchanges."
+ },
+ "beats": [
+  {
+   "narration": "Why does the same basket of groceries cost more every year?",
+   "pause_after_ms": 300
+  },
+  {
+   "narration": "It can feel like a trick. But it has a name, inflation, and a mechanism you can draw.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Inflation is a broad, sustained rise in prices. Broad matters: not one price, but prices in general. So each coin buys a little less.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Here is an example with invented numbers. Today a basket costs one hundred coins. If prices rise three percent, next year the same basket costs one hundred and three.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "But prices do not all move together. Bread might rise eight percent, milk three, rent three, and fuel might fall two. In this example every item counts equally, so the average is three percent.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Statisticians turn that average into an index. They set the starting basket to one hundred, price it again and again, and weight each item by how much households actually spend on it. An index of one hundred and seven means prices are seven percent higher.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Why do prices rise? One force is demand outrunning supply. When more money chases the same goods, sellers can charge more.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Another is cost. When energy or materials cost more to produce, prices follow. Expectations add a loop: if people expect higher prices, they ask for higher pay, and sellers raise prices to cover it. Economists disagree about how much each force matters, and it differs from one episode to the next.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Why does it matter? Keep one hundred coins in a drawer for ten years. You still have one hundred coins, but at three percent a year they buy only what about seventy-four coins bought at the start.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Pay works the same way. If prices rise three percent a year and your pay rises two, after ten years your pay buys about nine percent less.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "Now notice what falling inflation means. If it drops from eight percent to four, then two, prices still rise every year. They just rise more slowly.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "One number is also an average. A household that spends differently from the average may face a different rate of inflation than the index shows, and a fixed basket cannot show every way people switch to cheaper options.",
+   "pause_after_ms": 200
+  },
+  {
+   "narration": "So why does the same basket cost more every year? Because prices across the economy keep rising together, on average, and a coin buys a little less each time. Inflation is not one price. It is the shrinking value of money, measured in a basket.",
+   "pause_after_ms": 200
+  }
+ ]
+}

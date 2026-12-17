@@ -1,0 +1,593 @@
+{
+ "type": "moneyinmono",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "title": "Rent or buy? Two friends, same pay, one house",
+  "theme": "rent-vs-buy",
+  "why": "Rent-vs-buy math is the biggest single draw in this niche (5.3M and 2.4M views) and moneyinmono's own same-house-same-pay videos do 190-230K; own angle: two friends with identical pay, round example numbers, and an honest 'it depends' ending instead of a verdict.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=Uwl3-jBNEd4",
+    "views": 5322174
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714387493612719393",
+    "views": 228000
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=nkT_K8l1rEw",
+    "views": 2353715
+   },
+   {
+    "url": "https://www.tiktok.com/@moneyinmono/video/7714000296061521191",
+    "views": 190700
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "dio",
+  "lang": "en",
+  "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+  "beats": [
+   {
+    "say": "Two friends. Same pay. Same city.",
+    "caption": "SAME PAY, SAME CITY",
+    "items": [
+     {
+      "id": "me",
+      "kind": "figure",
+      "x": 240,
+      "y": 900,
+      "life": "all",
+      "pose": "idle",
+      "t": 0.05
+     },
+     {
+      "id": "you",
+      "kind": "figure",
+      "x": 840,
+      "y": 900,
+      "life": "all",
+      "pose": "idle",
+      "color": "green",
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.55,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "One of them buys a house.",
+    "caption": "FRIEND A BUYS",
+    "items": [
+     {
+      "id": "h1",
+      "kind": "house",
+      "x": 540,
+      "y": 900,
+      "color": "red",
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 190
+     },
+     {
+      "target": "me",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "h1",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "The other rents a small flat.",
+    "caption": "FRIEND B RENTS",
+    "items": [
+     {
+      "id": "h2",
+      "kind": "house",
+      "x": 540,
+      "y": 900,
+      "color": "blue",
+      "s": 1.1,
+      "t": 0.2
+     },
+     {
+      "id": "rt",
+      "kind": "tag",
+      "x": 540,
+      "y": 500,
+      "text": "RENT",
+      "color": "green",
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 240
+     },
+     {
+      "target": "you",
+      "t": 0.2,
+      "do": "move",
+      "x": 760
+     },
+     {
+      "target": "you",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "Buying starts with a big down payment.",
+    "caption": "DOWN PAYMENT FIRST",
+    "sub": "$60,000 on a $300K home",
+    "items": [
+     {
+      "id": "st",
+      "kind": "stack",
+      "x": 540,
+      "y": 900,
+      "n": 6,
+      "cols": 3,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 15,
+        "d": 1.4
+       }
+      ]
+     },
+     {
+      "id": "dp",
+      "kind": "counter",
+      "x": 540,
+      "y": 440,
+      "size": 100,
+      "color": "red",
+      "fmt": "$%d",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 60000,
+        "d": 2.0
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.4,
+      "do": "pose",
+      "to": "shrug"
+     }
+    ]
+   },
+   {
+    "say": "Then every month, the loan, taxes and repairs.",
+    "caption": "THEN EVERY MONTH",
+    "items": [
+     {
+      "id": "rc",
+      "kind": "receipt",
+      "x": 540,
+      "y": 900,
+      "items": [
+       "LOAN",
+       "TAX",
+       "REPAIRS",
+       "$2,400"
+      ],
+      "size": 30,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.3,
+      "do": "pose",
+      "to": "sad"
+     },
+     {
+      "target": "rc",
+      "t": 0.8,
+      "do": "shake"
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 270
+     }
+    ]
+   },
+   {
+    "say": "Renting costs less. About fifteen hundred a month.",
+    "caption": "RENT: $1,500 A MONTH",
+    "items": [
+     {
+      "id": "cal",
+      "kind": "calendar",
+      "x": 540,
+      "y": 900,
+      "text": "1",
+      "t": 0.15
+     },
+     {
+      "id": "rn",
+      "kind": "counter",
+      "x": 540,
+      "y": 440,
+      "size": 96,
+      "color": "green",
+      "fmt": "$%d",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 1500,
+        "d": 1.6
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "you",
+      "t": 0.4,
+      "do": "pose",
+      "to": "point"
+     }
+    ]
+   },
+   {
+    "say": "The renter invests the difference, about nine hundred.",
+    "caption": "INVEST THE $900",
+    "items": [
+     {
+      "id": "wl",
+      "kind": "wallet",
+      "x": 480,
+      "y": 900,
+      "t": 0.2
+     },
+     {
+      "id": "co7",
+      "kind": "coin",
+      "x": 730,
+      "y": 900,
+      "t": 0.55,
+      "anim": [
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "you",
+      "t": 0.1,
+      "do": "move",
+      "x": 860
+     },
+     {
+      "target": "you",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "wl",
+      "t": 0.85,
+      "do": "burst"
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 230
+     }
+    ]
+   },
+   {
+    "say": "Now let the years pass.",
+    "caption": "YEARS PASS",
+    "items": [
+     {
+      "id": "ck",
+      "kind": "clock",
+      "x": 540,
+      "y": 900,
+      "t": 0.15
+     },
+     {
+      "id": "yr",
+      "kind": "counter",
+      "x": 540,
+      "y": 440,
+      "size": 96,
+      "color": "blue",
+      "fmt": "YEAR %d",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 20,
+        "d": 2.4
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "The house slowly gains value.",
+    "caption": "THE HOUSE GAINS VALUE",
+    "items": [
+     {
+      "id": "h3",
+      "kind": "house",
+      "x": 540,
+      "y": 900,
+      "color": "red",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "scale",
+        "to": 1.4,
+        "d": 2.2
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "you",
+      "t": 0.1,
+      "do": "move",
+      "x": 860
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 220
+     }
+    ]
+   },
+   {
+    "say": "The invested savings grow as well.",
+    "caption": "SAVINGS GROW TOO",
+    "items": [
+     {
+      "id": "tr",
+      "kind": "tree",
+      "x": 540,
+      "y": 900,
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1.7,
+        "d": 2.4
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "you",
+      "t": 0.6,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "you",
+      "t": 0.2,
+      "do": "move",
+      "x": 860
+     }
+    ]
+   },
+   {
+    "say": "Who comes out ahead depends on prices, rates and how long you stay.",
+    "caption": "IT DEPENDS",
+    "items": [
+     {
+      "id": "sc",
+      "kind": "scale",
+      "x": 540,
+      "y": 900,
+      "left": "BUY",
+      "right": "RENT",
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "tilt",
+        "deg": 6
+       }
+      ],
+      "s": 1.0
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.4,
+      "do": "pose",
+      "to": "think"
+     },
+     {
+      "target": "you",
+      "t": 0.4,
+      "do": "pose",
+      "to": "think"
+     },
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 220
+     },
+     {
+      "target": "you",
+      "t": 0.1,
+      "do": "move",
+      "x": 860
+     }
+    ]
+   },
+   {
+    "say": "These are example numbers, not a promise.",
+    "caption": "JUST AN EXAMPLE",
+    "sub": "not financial advice",
+    "items": [
+     {
+      "id": "tg",
+      "kind": "tag",
+      "x": 540,
+      "y": 880,
+      "text": "EXAMPLE",
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.2,
+      "do": "move",
+      "x": 220
+     },
+     {
+      "target": "me",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     },
+     {
+      "target": "you",
+      "t": 0.5,
+      "do": "pose",
+      "to": "shrug"
+     }
+    ]
+   },
+   {
+    "say": "So run your own numbers before you choose.",
+    "caption": "RUN YOUR NUMBERS",
+    "items": [
+     {
+      "id": "cl",
+      "kind": "checklist",
+      "x": 540,
+      "y": 900,
+      "items": [
+       "Price and rate",
+       "Rent in your city",
+       "Years you will stay"
+      ],
+      "s": 0.7,
+      "n": 0,
+      "size": 34,
+      "t": 0.05,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "grow",
+        "to": 3,
+        "d": 1.5
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.1,
+      "do": "move",
+      "x": 200
+     },
+     {
+      "target": "you",
+      "t": 0.1,
+      "do": "move",
+      "x": 860
+     }
+    ]
+   },
+   {
+    "say": "Follow for more simple money pictures.",
+    "caption": "FOLLOW FOR MORE",
+    "items": [
+     {
+      "id": "pg",
+      "kind": "piggy",
+      "x": 540,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "me",
+      "t": 0.3,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "you",
+      "t": 0.3,
+      "do": "pose",
+      "to": "cheer"
+     },
+     {
+      "target": "pg",
+      "t": 0.7,
+      "do": "burst"
+     }
+    ]
+   }
+  ]
+ }
+}

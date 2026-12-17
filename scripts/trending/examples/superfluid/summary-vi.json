@@ -1,0 +1,74 @@
+{
+  "genre": "explainer",
+  "content_id": "superfluid-2026-12-08",
+  "language": "vi",
+  "title": "Heli siêu chảy — Vì sao chất lỏng leo thành cốc?",
+  "caption": "Giọng AI; minh họa thí nghiệm có giản lược, màng được phóng đại.",
+  "sources": [
+    "https://arxiv.org/abs/1807.05685",
+    "https://www.nature.com/articles/141074a0",
+    "https://arxiv.org/html/2307.11877v2"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "A surface film goes over the rim, not through glass.",
+    "resolution": "A continuous adsorbed superfluid film transports helium over the rim under cryogenic conditions; no energy creation.",
+    "voice_direction": "One curious clear narrator; deliberate contrast at the film explanation and calm scientific limitations."
+  },
+  "beats": [
+    {
+      "narration": "Một chiếc cốc không thủng, vậy mà heli bên trong vẫn thoát ra ngoài. Nó không nhảy qua miệng cốc: một lớp màng mỏng đang đi men theo thành.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "Thí nghiệm phải diễn ra trong hệ làm lạnh chuyên dụng. Ở áp suất hơi bão hòa, heli bốn chuyển sang trạng thái siêu chảy dưới khoảng hai phẩy mười bảy kelvin.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đó là gần âm hai trăm bảy mươi mốt độ C, nhưng vẫn cao hơn độ không tuyệt đối. Đây không phải nước lạnh trong chiếc cốc trên bàn bếp.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Trong trạng thái này, thành phần siêu chảy có thể chuyển động không có độ nhớt. Ở nhiệt độ hữu hạn, chất lỏng vẫn có cả thành phần thường; không phải mọi ma sát đều biến mất.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Điểm mấu chốt nằm trên bề mặt: heli tạo một màng hấp phụ rất mỏng dọc thành bình. Trong các thí nghiệm, bề dày chỉ ở cỡ vài chục nanomet.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Khi có đường màng liên tục, dòng siêu chảy có thể đi lên thành trong, qua mép, rồi xuống bên ngoài. Chất lỏng không xuyên qua kính; nó đi vòng trên bề mặt.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "Vì sao chất lỏng không cứ leo mãi? Hãy theo dõi chiếc cốc được nhấc khỏi bể heli lạnh: màng nối lượng heli trong cốc với bề mặt ngoài và điểm thoát phía dưới.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "Ở mặt ngoài, heli tiếp tục men xuống. Với bề mặt kính sạch, lượng thoát nhỏ có thể tụ thành từng giọt rơi xuống bể, trong khi mực trong cốc giảm.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đây không phải máy tạo năng lượng. Dòng chảy cần điều kiện nhiệt độ, bề mặt và chênh lệch thế hóa học phù hợp; hệ làm lạnh cũng cần năng lượng để duy trì.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "Siêu chảy còn có thể đi qua các đường dẫn rất nhỏ mà thành phần thường bị cản mạnh. Nhưng tốc độ không tùy ý: vượt giới hạn thích hợp có thể sinh xoáy và tiêu tán.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Các nhà nghiên cứu còn phải chủ động chặn màng heli để bảo vệ cảm biến lạnh. Một cách là làm bay hơi màng ở một đoạn đường đi; những bề mặt đặc biệt cũng có thể cản màng.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Vậy chiếc cốc không bị phá vỡ quy luật vật lý. Điều bất ngờ là một màng chất lỏng lượng tử, mỏng gần như vô hình, vẫn tạo được đường thoát qua chính mép bình.",
+      "pause_after_ms": 340
+    }
+  ]
+}

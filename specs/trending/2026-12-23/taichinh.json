@@ -1,0 +1,877 @@
+{
+ "type": "taichinh",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "budget-50-30-20",
+  "title": "Lương 15 triệu chia thế nào? Quy tắc 50/30/20 cho người đi làm",
+  "why": "Cách chia lương là nhu cầu rất phổ biến của người đi làm; video dùng bánh tròn ba phần và số liệu cụ thể thay vì mô hình lãi kép.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=pkEiHZAtoro",
+    "views": 1366170
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=x-hYzRncxTc",
+    "views": 759272
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "taichinh",
+  "lang": "vi",
+  "note": "Số liệu chỉ là ví dụ. Tỷ lệ 50/30/20 chỉ là gợi ý. Không phải lời khuyên tài chính.",
+  "plan": {
+   "analysis": {
+    "insight": "Lương 15 triệu chia theo quy tắc 50/30/20 thành 7,5 triệu cho nhu cầu, 4,5 triệu cho mong muốn và 3 triệu để dành, tức 36 triệu để dành sau một năm.",
+    "audience": "Người đi làm Việt Nam mới có lương ổn định nhưng chưa có cách chia tiền, cuối tháng thường không còn gì.",
+    "metaphor": "Một chiếc bánh tròn chia ba phần, mỗi phần mở ra thành một vật cụ thể: ngôi nhà, món quà và con heo đất.",
+    "twist": "Phần để dành chỉ 20% nghe nhỏ, nhưng sau một năm đã thành 36 triệu; điều quan trọng là chuyển khoản để dành trước khi tiêu.",
+    "difference": "Khác video chi phí cơ hội: không có lãi kép hay cái cân mua hay để dành; đây là bài chia ngân sách bằng bánh tròn ba phần và đồng xu chuyển từ ví sang heo đất."
+   },
+   "cast": [
+    {
+     "name": "Hà",
+     "role": "Người đi làm nhận lương 15 triệu và học cách chia tiền theo quy tắc",
+     "ids": [
+      "h0",
+      "h7",
+      "h9",
+      "h12"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "w0",
+     "kind": "wallet",
+     "purpose": "ví đựng lương mười lăm triệu"
+    },
+    {
+     "id": "p1",
+     "kind": "pie",
+     "purpose": "bánh tròn chia 50, 30, 20"
+    },
+    {
+     "id": "hs2",
+     "kind": "house",
+     "purpose": "nhu cầu: tiền nhà và sinh hoạt"
+    },
+    {
+     "id": "gf4",
+     "kind": "gift",
+     "purpose": "mong muốn: quà và giải trí"
+    },
+    {
+     "id": "pg6",
+     "kind": "piggy",
+     "purpose": "khoản để dành hai mươi phần trăm"
+    },
+    {
+     "id": "n3",
+     "kind": "counter",
+     "purpose": "con số bảy triệu năm"
+    },
+    {
+     "id": "n8",
+     "kind": "counter",
+     "purpose": "ba mươi sáu triệu sau một năm"
+    },
+    {
+     "id": "co10",
+     "kind": "coin",
+     "purpose": "đồng xu chuyển từ ví sang heo đất"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Lương và câu hỏi",
+     "beats": [
+      0,
+      1
+     ],
+     "goal": "Hà nhận lương 15 triệu và có quy tắc 50/30/20",
+     "visual": "Chiếc ví và bánh tròn ba phần",
+     "motion": "ví nổ ra, bánh tròn rung"
+    },
+    {
+     "title": "Ba phần của bánh",
+     "beats": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "goal": "Từng phần: nhu cầu 7,5 triệu, mong muốn 4,5 triệu, để dành 3 triệu",
+     "visual": "Bánh tròn nhỏ cạnh ngôi nhà, món quà, heo đất và bộ đếm",
+     "motion": "bộ đếm chạy, vật dụng nổ ra"
+    },
+    {
+     "title": "Một năm sau",
+     "beats": [
+      8
+     ],
+     "goal": "36 triệu để dành sau 12 tháng",
+     "visual": "Lịch mười hai tháng và chồng tiền mọc cao",
+     "motion": "chồng tiền mọc, bộ đếm lên 36 triệu"
+    },
+    {
+     "title": "Cách làm đúng",
+     "beats": [
+      9,
+      10
+     ],
+     "goal": "Tự điều chỉnh tỷ lệ và để dành trước khi tiêu",
+     "visual": "Chiếc cân và đồng xu bay từ ví sang heo đất",
+     "motion": "cân nghiêng, đồng xu di chuyển"
+    },
+    {
+     "title": "Kết thúc video",
+     "beats": [
+      11,
+      12
+     ],
+     "goal": "Nhắc đây chỉ là ví dụ và kêu gọi theo dõi",
+     "visual": "Hóa đơn tóm tắt và mầm cây",
+     "motion": "hóa đơn rung, mầm cây nổ ra"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Hà nhận lương mười lăm triệu đồng. Tiền này nên chia thế nào?",
+    "caption": "LƯƠNG 15 TRIỆU: CHIA THẾ NÀO?",
+    "items": [
+     {
+      "id": "h0",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "teal",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light"
+     },
+     {
+      "id": "w0",
+      "kind": "wallet",
+      "x": 700,
+      "y": 900,
+      "t": 0.3
+     },
+     {
+      "id": "n0",
+      "kind": "counter",
+      "x": 540,
+      "y": 480,
+      "size": 84,
+      "color": "ink",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 15000000,
+        "d": 1.2
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "w0",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ],
+    "sub": "VÍ DỤ MINH HOẠ"
+   },
+   {
+    "say": "Có một cách chia đơn giản, gọi là quy tắc năm mươi, ba mươi, hai mươi.",
+    "caption": "QUY TẮC 50-30-20",
+    "items": [
+     {
+      "id": "p1",
+      "kind": "pie",
+      "x": 540,
+      "y": 900,
+      "s": 1.2,
+      "parts": [
+       [
+        "50%",
+        50,
+        "blue"
+       ],
+       [
+        "30%",
+        30,
+        "acc"
+       ],
+       [
+        "20%",
+        20,
+        "green"
+       ]
+      ],
+      "r": 130,
+      "size": 30,
+      "text": "",
+      "t": 0.15
+     },
+     {
+      "id": "l1a",
+      "kind": "text",
+      "x": 540,
+      "y": 300,
+      "text": "50% NHU CẦU",
+      "size": 40,
+      "color": "blue",
+      "t": 0.3
+     },
+     {
+      "id": "l1b",
+      "kind": "text",
+      "x": 540,
+      "y": 370,
+      "text": "30% MONG MUỐN",
+      "size": 40,
+      "color": "acc",
+      "t": 0.5
+     },
+     {
+      "id": "l1c",
+      "kind": "text",
+      "x": 540,
+      "y": 440,
+      "text": "20% ĐỂ DÀNH",
+      "size": 40,
+      "color": "green",
+      "t": 0.7
+     }
+    ],
+    "anims": [
+     {
+      "target": "p1",
+      "t": 0.3,
+      "do": "pop"
+     },
+     {
+      "target": "p1",
+      "t": 0.9,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Năm mươi phần trăm cho nhu cầu: tiền nhà, ăn uống, đi lại.",
+    "caption": "50% CHO NHU CẦU",
+    "items": [
+     {
+      "id": "p2",
+      "kind": "pie",
+      "x": 300,
+      "y": 900,
+      "s": 0.85,
+      "parts": [
+       [
+        "50%",
+        50,
+        "blue"
+       ],
+       [
+        "30%",
+        30,
+        "#d9dde5"
+       ],
+       [
+        "20%",
+        20,
+        "#d9dde5"
+       ]
+      ],
+      "r": 130,
+      "size": 30,
+      "text": "50%",
+      "t": 0.1
+     },
+     {
+      "id": "hs2",
+      "kind": "house",
+      "x": 740,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "p2",
+      "t": 0.4,
+      "do": "pop"
+     },
+     {
+      "target": "hs2",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "hs2",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Với mười lăm triệu, đó là bảy triệu năm trăm nghìn đồng.",
+    "caption": "7.500.000đ",
+    "items": [
+     {
+      "id": "p3",
+      "kind": "pie",
+      "x": 300,
+      "y": 900,
+      "s": 0.85,
+      "parts": [
+       [
+        "50%",
+        50,
+        "blue"
+       ],
+       [
+        "30%",
+        30,
+        "#d9dde5"
+       ],
+       [
+        "20%",
+        20,
+        "#d9dde5"
+       ]
+      ],
+      "r": 130,
+      "size": 30,
+      "text": "50%",
+      "t": 0.1
+     },
+     {
+      "id": "n3",
+      "kind": "counter",
+      "x": 700,
+      "y": 620,
+      "size": 76,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 7500000,
+        "d": 1.6
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "p3",
+      "t": 0.3,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Ba mươi phần trăm cho mong muốn: đi chơi, mua quà, giải trí.",
+    "caption": "30% CHO MONG MUỐN",
+    "items": [
+     {
+      "id": "p4",
+      "kind": "pie",
+      "x": 300,
+      "y": 900,
+      "s": 0.85,
+      "parts": [
+       [
+        "50%",
+        50,
+        "#d9dde5"
+       ],
+       [
+        "30%",
+        30,
+        "acc"
+       ],
+       [
+        "20%",
+        20,
+        "#d9dde5"
+       ]
+      ],
+      "r": 130,
+      "size": 30,
+      "text": "30%",
+      "t": 0.1
+     },
+     {
+      "id": "gf4",
+      "kind": "gift",
+      "x": 740,
+      "y": 900,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "p4",
+      "t": 0.4,
+      "do": "pop"
+     },
+     {
+      "target": "gf4",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "gf4",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Đó là bốn triệu năm trăm nghìn đồng.",
+    "caption": "4.500.000đ",
+    "items": [
+     {
+      "id": "p5",
+      "kind": "pie",
+      "x": 300,
+      "y": 900,
+      "s": 0.85,
+      "parts": [
+       [
+        "50%",
+        50,
+        "#d9dde5"
+       ],
+       [
+        "30%",
+        30,
+        "acc"
+       ],
+       [
+        "20%",
+        20,
+        "#d9dde5"
+       ]
+      ],
+      "r": 130,
+      "size": 30,
+      "text": "30%",
+      "t": 0.1
+     },
+     {
+      "id": "n5",
+      "kind": "counter",
+      "x": 700,
+      "y": 620,
+      "size": 76,
+      "color": "ink",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 4500000,
+        "d": 1.4
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "p5",
+      "t": 0.3,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Hai mươi phần trăm để dành và đầu tư.",
+    "caption": "20% ĐỂ DÀNH",
+    "items": [
+     {
+      "id": "p6",
+      "kind": "pie",
+      "x": 300,
+      "y": 900,
+      "s": 0.85,
+      "parts": [
+       [
+        "50%",
+        50,
+        "#d9dde5"
+       ],
+       [
+        "30%",
+        30,
+        "#d9dde5"
+       ],
+       [
+        "20%",
+        20,
+        "green"
+       ]
+      ],
+      "r": 130,
+      "size": 30,
+      "text": "20%",
+      "t": 0.1
+     },
+     {
+      "id": "pg6",
+      "kind": "piggy",
+      "x": 740,
+      "y": 900,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "p6",
+      "t": 0.4,
+      "do": "pop"
+     },
+     {
+      "target": "pg6",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "pg6",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Đó là ba triệu đồng mỗi tháng.",
+    "caption": "3.000.000đ MỖI THÁNG",
+    "items": [
+     {
+      "id": "h7",
+      "kind": "figure",
+      "x": 260,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "teal",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light"
+     },
+     {
+      "id": "n7",
+      "kind": "counter",
+      "x": 640,
+      "y": 520,
+      "size": 84,
+      "color": "green",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 3000000,
+        "d": 1.4
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "pg7",
+      "kind": "piggy",
+      "x": 720,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "pg7",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Sau một năm, riêng khoản để dành đã là ba mươi sáu triệu đồng.",
+    "caption": "1 NĂM: 36.000.000đ",
+    "items": [
+     {
+      "id": "cal8",
+      "kind": "calendar",
+      "x": 300,
+      "y": 900,
+      "text": "12",
+      "t": 0.1
+     },
+     {
+      "id": "n8",
+      "kind": "counter",
+      "x": 700,
+      "y": 620,
+      "size": 76,
+      "color": "green",
+      "from": 3000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 36000000,
+        "d": 2.0
+       },
+       {
+        "t": 0.85,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "s8",
+      "kind": "stack",
+      "x": 760,
+      "y": 900,
+      "n": 3,
+      "to": 12,
+      "cols": 4,
+      "color": "acc",
+      "t": 0.35,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "grow",
+        "to": 12,
+        "d": 1.8
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "cal8",
+      "t": 0.3,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Nếu thu nhập hay chi phí khác, bạn có thể đổi tỷ lệ cho hợp với mình.",
+    "caption": "TỰ ĐIỀU CHỈNH TỶ LỆ",
+    "items": [
+     {
+      "id": "h9",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "teal",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light"
+     },
+     {
+      "id": "sc9",
+      "kind": "scale",
+      "x": 700,
+      "y": 900,
+      "s": 1.0,
+      "left": "NHU CẦU",
+      "right": "ĐỂ DÀNH",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "tilt",
+        "deg": -10
+       },
+       {
+        "t": 0.8,
+        "do": "tilt",
+        "deg": 8
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mẹo: chuyển khoản để dành ngay khi nhận lương.",
+    "caption": "MẸO: DÀNH TRƯỚC, TIÊU SAU",
+    "items": [
+     {
+      "id": "w10",
+      "kind": "wallet",
+      "x": 230,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.1
+     },
+     {
+      "id": "co10",
+      "kind": "coin",
+      "x": 300,
+      "y": 700,
+      "t": 0.25,
+      "anim": [
+       {
+        "t": 0.4,
+        "do": "move",
+        "x": 560,
+        "y": 860,
+        "d": 1.0
+       }
+      ]
+     },
+     {
+      "id": "pg10",
+      "kind": "piggy",
+      "x": 790,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "pg10",
+      "t": 0.85,
+      "do": "burst"
+     },
+     {
+      "target": "w10",
+      "t": 0.4,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Số liệu chỉ là ví dụ, không phải lời khuyên tài chính.",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
+    "items": [
+     {
+      "id": "rc11",
+      "kind": "receipt",
+      "x": 540,
+      "y": 900,
+      "items": [
+       "LƯƠNG 15.000.000đ",
+       "50 / 30 / 20"
+      ],
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "rc11",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "rc11",
+      "t": 0.8,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Bấm theo dõi để học thêm nhiều điều hay.",
+    "caption": "BẤM THEO DÕI",
+    "items": [
+     {
+      "id": "h12",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "teal",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light"
+     },
+     {
+      "id": "sp12",
+      "kind": "sprout",
+      "x": 580,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "sp12",
+      "t": 0.5,
+      "do": "burst"
+     },
+     {
+      "target": "sp12",
+      "t": 0.8,
+      "do": "shake"
+     }
+    ],
+    "sub": "để học thêm nhiều điều hay"
+   }
+  ]
+ },
+ "publish": {
+  "title": "Lương 15 triệu chia thế nào? Quy tắc 50/30/20",
+  "description": "Lương 15 triệu chia theo quy tắc 50/30/20: 7.500.000đ cho nhu cầu, 4.500.000đ cho mong muốn, 3.000.000đ để dành. Sau 12 tháng, riêng khoản để dành là 36 triệu (chưa tính lãi).\n\nMẹo: chuyển khoản để dành ngay khi nhận lương, rồi mới tiêu. Tỷ lệ có thể điều chỉnh cho hợp với bạn.\n\nGiả định (chỉ là ví dụ): lương 15 triệu mỗi tháng, tỷ lệ 50/30/20 chỉ là gợi ý. Số liệu chỉ là ví dụ, không phải lời khuyên tài chính. Bấm theo dõi để học thêm nhiều điều hay.",
+  "hashtags": [
+   "#tảichính",
+   "#503020",
+   "#tiếtkiệm",
+   "#quảnlýtiền",
+   "#shorts"
+  ]
+ }
+}

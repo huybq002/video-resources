@@ -1,0 +1,21 @@
+{
+  "id": "mua-1-tang-1-co-that-la-loi",
+  "language": "vi",
+  "brand": "Huy Ba Bit",
+  "note": "Số liệu là ví dụ minh hoạ, không phải giá thật của cửa hàng nào. Giọng chọn bằng quy tắc nội dung (--pack bee). Chưa có người bản xứ duyệt giọng.",
+  "beats": [
+    {"scene": "phone_tag", "title": "Mua 1 tặng 1", "sub": "có thật là lời?", "price": "200.000đ", "stamp": "MUA 1 TẶNG 1",
+     "narration": "Áo thun hai trăm nghìn, mua một tặng một. Nghe như được lời gấp đôi, đúng không?", "pause_ms": 250},
+    {"scene": "equation", "title": "Giá mỗi cái", "sub": "chia đôi", "left": "200.000đ ÷ 2", "right": "100.000đ",
+     "narration": "Thực ra bạn trả hai trăm nghìn cho hai cái. Tức là một trăm nghìn mỗi cái.", "pause_ms": 250},
+    {"scene": "discount", "title": "Nếu chỉ cần 1 cái", "sub": "bạn vẫn trả đủ", "badge": "×2", "old": "100.000đ", "new": "200.000đ",
+     "narration": "Nhưng nếu bạn chỉ cần một cái, bạn vẫn trả đủ hai trăm nghìn. Đắt gấp đôi giá bạn tưởng.", "pause_ms": 250},
+    {"scene": "scale", "title": "So hai cách", "sub": "khuyến mãi và mua lẻ", "left": "200.000đ", "right": "140.000đ", "stamp": "CHÊNH 60.000đ",
+     "narration": "Nơi khác bán lẻ một cái, giảm ba mươi phần trăm, chỉ một trăm bốn mươi nghìn. Chênh sáu mươi nghìn.", "pause_ms": 250},
+    {"scene": "checklist", "title": "Cách kiểm tra", "sub": "ba câu hỏi nhanh",
+     "items": ["Mình có cần cái thứ hai?", "Giá lẻ nơi khác bao nhiêu?", "Giá chia ra mỗi cái"],
+     "narration": "Cách kiểm tra rất đơn giản. Một, mình có thật sự cần cái thứ hai không. Hai, giá lẻ ở nơi khác bao nhiêu. Ba, chia giá ra cho từng cái.", "pause_ms": 250},
+    {"scene": "outro", "title": "Tóm lại", "sub": "cần mới mua", "headline": "CẦN MỚI MUA, ĐỪNG MUA VÌ TẶNG", "cta": "Theo dõi Huy Ba Bit", "foot": "để học thêm nhiều điều hay",
+     "narration": "Cần thì mới mua, đừng mua chỉ vì được tặng. Số liệu chỉ là ví dụ. Theo dõi Huy Ba Bit để học thêm nhiều điều hay.", "pause_ms": 400}
+  ]
+}

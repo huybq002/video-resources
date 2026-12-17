@@ -1,0 +1,790 @@
+{
+ "type": "bee",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "credit-card-minimum",
+  "title": "Thẻ tín dụng nợ 10 triệu: trả tối thiểu mất 26 tháng, trả gấp đôi chỉ 12 tháng",
+  "why": "Bẫy trả mức tối thiểu của thẻ tín dụng; giữ góc tính lãi tháng đầu nhưng thêm so sánh hai cách trả bằng số liệu từ mô hình.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=6ym7XCaoHPo",
+    "views": 32193
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ez3xB-IewUA",
+    "views": 215238
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "bee",
+  "lang": "vi",
+  "note": "Số liệu chỉ là ví dụ. Lãi 2% mỗi tháng là giả định. Không phải lời khuyên tài chính.",
+  "beats": [
+   {
+    "say": "Lan có một thẻ tín dụng, đang nợ mười triệu đồng.",
+    "caption": "LAN NỢ THẺ 10 TRIỆU",
+    "sub": "VÍ DỤ MINH HOẠ",
+    "items": [
+     {
+      "id": "f0",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.1,
+      "hoodie": "purple",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light",
+      "style": "kid"
+     },
+     {
+      "id": "cd",
+      "kind": "card",
+      "x": 640,
+      "s": 1.2,
+      "y": 900,
+      "text": "10.000.000đ",
+      "size": 26,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "cd",
+      "t": 0.7,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Lãi của thẻ là hai phần trăm mỗi tháng.",
+    "caption": "LÃI 2% MỖI THÁNG",
+    "items": [
+     {
+      "id": "cd1",
+      "kind": "card",
+      "x": 310,
+      "y": 900,
+      "s": 0.9,
+      "text": "LÃI 2%",
+      "size": 26,
+      "t": 0.05
+     },
+     {
+      "id": "n0",
+      "kind": "counter",
+      "x": 540,
+      "y": 520,
+      "size": 150,
+      "color": "red",
+      "from": 0,
+      "fmt": "%d%",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 2,
+        "d": 1.0
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "cal0",
+      "kind": "calendar",
+      "x": 540,
+      "y": 900,
+      "text": "1",
+      "t": 0.4
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mỗi tháng, Lan chỉ trả mức tối thiểu, năm trăm nghìn.",
+    "caption": "CHỈ TRẢ 500.000đ MỖI THÁNG",
+    "items": [
+     {
+      "id": "rc",
+      "kind": "receipt",
+      "x": 300,
+      "y": 900,
+      "items": [
+       "TỐI THIỂU",
+       "500.000đ"
+      ],
+      "t": 0.2
+     },
+     {
+      "id": "s1",
+      "kind": "stack",
+      "x": 780,
+      "y": 900,
+      "n": 2,
+      "cols": 3,
+      "color": "acc",
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 9,
+        "d": 1.4
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Nhưng lãi tháng đầu đã mất hai trăm nghìn.",
+    "caption": "LÃI THÁNG ĐẦU 200.000đ",
+    "items": [
+     {
+      "id": "cal",
+      "kind": "calendar",
+      "x": 300,
+      "y": 900,
+      "text": "1",
+      "t": 0.1
+     },
+     {
+      "id": "n2",
+      "kind": "counter",
+      "x": 700,
+      "y": 480,
+      "size": 96,
+      "color": "red",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 200000,
+        "d": 1.6
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Nên nợ gốc chỉ giảm được ba trăm nghìn.",
+    "caption": "NỢ GỐC CHỈ GIẢM 300.000đ",
+    "items": [
+     {
+      "id": "b1",
+      "kind": "bar",
+      "x": 420,
+      "y": 900,
+      "w": 150,
+      "h": 100,
+      "color": "blue",
+      "text": "TRẢ 500K",
+      "size": 30,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "grow",
+        "to": 260,
+        "d": 0.9
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "b2",
+      "kind": "bar",
+      "x": 660,
+      "y": 900,
+      "w": 150,
+      "h": 100,
+      "color": "red",
+      "text": "LÃI 200K",
+      "size": 30,
+      "t": 0.45,
+      "anim": [
+       {
+        "t": 0.55,
+        "do": "grow",
+        "to": 110,
+        "d": 0.9
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Sau sáu tháng, Lan vẫn còn nợ hơn tám triệu.",
+    "caption": "SAU 6 THÁNG: CÒN NỢ 8,1 TRIỆU",
+    "items": [
+     {
+      "id": "f5",
+      "kind": "figure",
+      "x": 245,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.05,
+      "hoodie": "purple",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light",
+      "style": "kid"
+     },
+     {
+      "id": "c5",
+      "kind": "counter",
+      "x": 660,
+      "y": 520,
+      "size": 84,
+      "color": "red",
+      "from": 10000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 8107564,
+        "d": 1.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Phải hai mươi sáu tháng sau, Lan mới hết nợ.",
+    "caption": "26 THÁNG MỚI HẾT NỢ",
+    "items": [
+     {
+      "id": "cal6",
+      "kind": "calendar",
+      "x": 300,
+      "y": 900,
+      "text": "26",
+      "t": 0.1
+     },
+     {
+      "id": "n6",
+      "kind": "counter",
+      "x": 700,
+      "y": 480,
+      "size": 70,
+      "color": "blue",
+      "from": 0,
+      "fmt": "%d THÁNG",
+      "sep": ".",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 26,
+        "d": 1.8
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Tổng cộng, Lan trả gần mười ba triệu, gần ba triệu là tiền lãi.",
+    "caption": "TRẢ 12,9 TRIỆU, LÃI 2,9 TRIỆU",
+    "items": [
+     {
+      "id": "rc7",
+      "kind": "receipt",
+      "x": 540,
+      "y": 900,
+      "items": [
+       "TỔNG TRẢ",
+       "~12,9 TRIỆU",
+       "LÃI ~2,9 TRIỆU"
+      ],
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "rc7",
+      "t": 0.7,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Nếu trả một triệu mỗi tháng, chỉ mười hai tháng là xong.",
+    "caption": "TRẢ 1 TRIỆU: 12 THÁNG",
+    "items": [
+     {
+      "id": "n8",
+      "kind": "counter",
+      "x": 540,
+      "y": 500,
+      "size": 100,
+      "color": "green",
+      "from": 0,
+      "fmt": "%d THÁNG",
+      "sep": ".",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 12,
+        "d": 1.4
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "s8",
+      "kind": "stack",
+      "x": 540,
+      "y": 900,
+      "n": 3,
+      "cols": 3,
+      "color": "acc",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 9,
+        "d": 1.4
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Khi đó, tiền lãi chỉ còn hơn một triệu hai.",
+    "caption": "LÃI CHỈ CÒN 1,27 TRIỆU",
+    "items": [
+     {
+      "id": "b9a",
+      "kind": "bar",
+      "x": 420,
+      "y": 900,
+      "w": 150,
+      "h": 100,
+      "color": "red",
+      "text": "LÃI 2,9 TR",
+      "size": 30,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "grow",
+        "to": 260,
+        "d": 0.9
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "b9b",
+      "kind": "bar",
+      "x": 660,
+      "y": 900,
+      "w": 150,
+      "h": 100,
+      "color": "green",
+      "text": "LÃI 1,27 TR",
+      "size": 30,
+      "t": 0.45,
+      "anim": [
+       {
+        "t": 0.55,
+        "do": "grow",
+        "to": 120,
+        "d": 0.9
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Tiết kiệm được hơn một triệu sáu tiền lãi.",
+    "caption": "TIẾT KIỆM 1,6 TRIỆU",
+    "items": [
+     {
+      "id": "f10",
+      "kind": "figure",
+      "x": 210,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "hoodie": "purple",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light",
+      "style": "kid"
+     },
+     {
+      "id": "c10",
+      "kind": "counter",
+      "x": 660,
+      "y": 480,
+      "size": 84,
+      "color": "green",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 1628728,
+        "d": 1.6
+       },
+       {
+        "t": 0.8,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "pg10",
+      "kind": "piggy",
+      "x": 660,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.4
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mẹo một: trả nhiều hơn mức tối thiểu mỗi tháng.",
+    "caption": "1. TRẢ HƠN MỨC TỐI THIỂU",
+    "items": [
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 720,
+      "y": 900,
+      "s": 0.8,
+      "items": [
+       "Trả hơn mức tối thiểu",
+       "Xem sao kê, biết lãi",
+       "Chỉ tiêu số tiền trả được"
+      ],
+      "n": 0,
+      "size": 28,
+      "life": "all",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1,
+        "d": 0.5
+       }
+      ]
+     },
+     {
+      "id": "st11",
+      "kind": "stack",
+      "x": 210,
+      "y": 900,
+      "n": 3,
+      "cols": 3,
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.6,
+        "do": "grow",
+        "to": 9,
+        "d": 0.8
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Mẹo hai: xem sao kê để biết lãi mỗi tháng.",
+    "caption": "2. XEM SAO KÊ, BIẾT LÃI",
+    "items": [
+     {
+      "id": "rc12",
+      "kind": "receipt",
+      "x": 340,
+      "y": 900,
+      "t": 0.2,
+      "items": [
+       "SAO KÊ",
+       "LÃI 200K"
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "ck",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo ba: chỉ tiêu số tiền chắc chắn trả được.",
+    "caption": "3. CHỈ TIÊU SỐ TIỀN TRẢ ĐƯỢC",
+    "items": [
+     {
+      "id": "wl",
+      "kind": "wallet",
+      "x": 210,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 3,
+      "d": 0.5
+     },
+     {
+      "target": "ck",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Số liệu chỉ là ví dụ, không phải lời khuyên tài chính.",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
+    "items": [
+     {
+      "id": "g1",
+      "kind": "gift",
+      "x": 270,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Bấm theo dõi để học thêm nhiều điều hay.",
+    "caption": "BẤM THEO DÕI",
+    "sub": "để học thêm nhiều điều hay",
+    "items": [
+     {
+      "id": "f15",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "hoodie": "purple",
+      "hairstyle": "bowl",
+      "hair": "#2a1a14",
+      "skin": "light",
+      "style": "kid"
+     },
+     {
+      "id": "pg",
+      "kind": "piggy",
+      "x": 640,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "g1",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "pg",
+      "t": 0.5,
+      "do": "burst"
+     },
+     {
+      "target": "ck",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     }
+    ]
+   }
+  ],
+  "plan": {
+   "analysis": {
+    "insight": "Paying only the minimum on a card keeps the debt alive for 26 months and costs 2.9 million in interest; paying double ends it in 12 months.",
+    "audience": "Vietnamese young adults with a credit card who pay only the minimum and think it is safe.",
+    "metaphor": "A monthly receipt next to a calendar: each month interest eats most of the payment, so the debt barely moves.",
+    "twist": "Paying 500 thousand sounds light, yet 200 thousand of it is only interest in month one.",
+    "difference": "Number-led explainer: one calendar month at a time, then a bar fight between payment and interest, then two timelines compared."
+   },
+   "cast": [
+    {
+     "name": "Lan",
+     "role": "A young cardholder who pays only the minimum and learns the cost",
+     "ids": [
+      "f0",
+      "f5",
+      "f10",
+      "f15"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "cd",
+     "kind": "card",
+     "purpose": "the 10 million debt"
+    },
+    {
+     "id": "rc",
+     "kind": "receipt",
+     "purpose": "the minimum payment slip"
+    },
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "purpose": "month one"
+    },
+    {
+     "id": "b1",
+     "kind": "bar",
+     "purpose": "the payment"
+    },
+    {
+     "id": "b2",
+     "kind": "bar",
+     "purpose": "the interest eating it"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "the three tips"
+    },
+    {
+     "id": "rc12",
+     "kind": "receipt",
+     "purpose": "the statement showing monthly interest"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "The debt",
+     "beats": [
+      0,
+      1,
+      2
+     ],
+     "goal": "Set up 10 million at 2 percent a month, paying the minimum",
+     "visual": "Lan beside a blue card, then a receipt and coin stack",
+     "motion": "card bursts in, receipt slides, stack grows"
+    },
+    {
+     "title": "Where the money goes",
+     "beats": [
+      3,
+      4
+     ],
+     "goal": "Show interest takes 200 thousand of the 500 thousand",
+     "visual": "Calendar page 1 with a red counter, then two bars",
+     "motion": "counter counts up, bars grow and pop"
+    },
+    {
+     "title": "The long road",
+     "beats": [
+      5,
+      6,
+      7
+     ],
+     "goal": "6 months later still 8.1 million; 26 months, 12.9 million paid",
+     "visual": "Sad Lan with the shrinking debt counter, calendar 26, total receipt",
+     "motion": "counters count, receipt pops"
+    },
+    {
+     "title": "Pay double",
+     "beats": [
+      8,
+      9,
+      10
+     ],
+     "goal": "1 million a month ends in 12 months and saves 1.6 million",
+     "visual": "Green 12-month counter, two interest bars, cheering Lan with a piggy bank",
+     "motion": "bars compare, savings counter counts"
+    },
+    {
+     "title": "Three tips and close",
+     "beats": [
+      11,
+      12,
+      13,
+      14,
+      15
+     ],
+     "goal": "Three habits and the follow call",
+     "visual": "Checklist grows beside a stack, statement, wallet, gift, then Lan with the piggy",
+     "motion": "checklist rows tick, shake, burst"
+    }
+   ]
+  }
+ }
+}

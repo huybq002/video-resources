@@ -1,0 +1,1297 @@
+{
+ "type": "nolledge",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "inflation-drawer",
+  "title": "The $1,000 in the drawer: why cash quietly buys less every year",
+  "why": "Inflation leads the explainer searches (millions of views); this angle uses one saver, three places and custom drawn props instead of a split-screen comparison.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=oImxcKc0qak",
+    "views": 3393430
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zIbNJCSCEjk",
+    "views": 2307619
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MAvHgmewRDM",
+    "views": 1809329
+   }
+  ]
+ },
+ "scenegen": {
+  "palette": "mc",
+  "lang": "en",
+  "note": "EXAMPLE NUMBERS. 3% A YEAR IS ASSUMED. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "Money kept as plain cash keeps its number but loses buying power: at about 3% inflation a year, 1,000 dollars buys what 744 dollars bought ten years earlier.",
+    "audience": "US and UK viewers who keep a cushion in cash or a current account and assume that the same number means the same wealth.",
+    "metaphor": "A forgotten drawer of cash next to a grocery shelf that shrinks: the drawer never changes, the shopping it can buy does.",
+    "twist": "Nothing was stolen and the balance never moved, yet Sam is poorer; the loss is invisible because only the prices changed.",
+    "difference": "One person walking through three places (home, market, bank) instead of a two-person split; custom drawn props (drawer chest, grocery shelf) and shrinking objects carry the idea."
+   },
+   "cast": [
+    {
+     "name": "Sam",
+     "role": "A saver who hid cash in a drawer ten years ago and finds out what it buys now",
+     "ids": [
+      "sm0",
+      "sm1",
+      "sm2",
+      "sm3",
+      "sm4",
+      "sm5",
+      "sm6",
+      "sm7",
+      "sm8",
+      "sm9",
+      "sm10",
+      "sm11"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "ch0",
+     "kind": "shapes",
+     "purpose": "the drawer chest that holds the cash"
+    },
+    {
+     "id": "c0",
+     "kind": "cash",
+     "purpose": "the 1,000 dollar balance"
+    },
+    {
+     "id": "sh2",
+     "kind": "shapes",
+     "purpose": "the grocery shelf with bread, milk and apples"
+    },
+    {
+     "id": "yr",
+     "kind": "counter",
+     "purpose": "the year ticking from 2016 to 2026"
+    },
+    {
+     "id": "ct3",
+     "kind": "cart",
+     "purpose": "the shopping basket whose price climbs to 134"
+    },
+    {
+     "id": "c4",
+     "kind": "cash",
+     "purpose": "the money counting down to 744 of buying power"
+    },
+    {
+     "id": "sc5",
+     "kind": "scale",
+     "purpose": "number versus value"
+    },
+    {
+     "id": "co6",
+     "kind": "coin",
+     "purpose": "a coin that shrinks as prices rise"
+    },
+    {
+     "id": "bk8",
+     "kind": "bank",
+     "purpose": "where interest can slow the loss"
+    },
+    {
+     "id": "b9a",
+     "kind": "bar",
+     "purpose": "the interest rate"
+    },
+    {
+     "id": "b9b",
+     "kind": "bar",
+     "purpose": "the inflation rate"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "The drawer",
+     "beats": [
+      0,
+      1
+     ],
+     "goal": "Sam hid 1,000 dollars and it is still 1,000",
+     "visual": "A warm apartment with a wooden chest of drawers and a green balance card",
+     "motion": "card bursts in, the chest shakes open"
+    },
+    {
+     "title": "The market",
+     "beats": [
+      2,
+      3,
+      4
+     ],
+     "goal": "Prices rose 3 percent a year; the basket went from 100 to 134 and the money buys 744 worth",
+     "visual": "A street market with a grocery shelf, a shopping cart and red counters",
+     "motion": "year counter ticks, basket counts up, balance counts down, groceries shrink"
+    },
+    {
+     "title": "The idea",
+     "beats": [
+      5,
+      6
+     ],
+     "goal": "Define inflation: the number stays, the value shrinks",
+     "visual": "A bank interior with a tilting scale and a shrinking coin",
+     "motion": "scale tilts, coin shrinks"
+    },
+    {
+     "title": "What helps",
+     "beats": [
+      7,
+      8,
+      9
+     ],
+     "goal": "Cash earns zero; interest can slow the loss; compare rate to inflation",
+     "visual": "The drawer again, then a bank building with a piggy bank, then two bars racing",
+     "motion": "tag pops, piggy bursts, bars grow to different heights"
+    },
+    {
+     "title": "The closing question",
+     "beats": [
+      10,
+      11
+     ],
+     "goal": "Disclaimer and the drawer-or-bank question",
+     "visual": "A living room with Sam and the chest, blue disclaimer pill and a yellow question pill",
+     "motion": "chest shakes on the question"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Ten years ago, Sam hid one thousand dollars in a drawer.",
+    "set": "apartment",
+    "items": [
+     {
+      "id": "sm0",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "ch0",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.3,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -90,
+        "y": -170,
+        "w": 180,
+        "h": 170,
+        "r": 8,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -160,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -106,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -52,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -137,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -83,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -29,
+        "r": 6,
+        "fill": "#4a2f18"
+       }
+      ],
+      "t": 0.15
+     },
+     {
+      "id": "p0",
+      "kind": "pill",
+      "x": 300,
+      "y": 95,
+      "text": "TEN YEARS AGO",
+      "color": "acc",
+      "size": 36,
+      "t": 0.1
+     },
+     {
+      "id": "c0",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "THE DRAWER",
+      "from": 1000,
+      "fmt": "$%d",
+      "sub": "2016",
+      "color": "green",
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "c0",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Today, Sam opens it. Still one thousand dollars.",
+    "set": "apartment",
+    "items": [
+     {
+      "id": "sm1",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "ch1",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.3,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -90,
+        "y": -170,
+        "w": 180,
+        "h": 170,
+        "r": 8,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -160,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -106,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -52,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -137,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -83,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -29,
+        "r": 6,
+        "fill": "#4a2f18"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "p1",
+      "kind": "pill",
+      "x": 300,
+      "y": 95,
+      "text": "TODAY, 2026",
+      "color": "acc",
+      "size": 36,
+      "t": 0.1
+     },
+     {
+      "id": "c1",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "THE DRAWER",
+      "from": 1000,
+      "fmt": "$%d",
+      "sub": "2026",
+      "color": "green",
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "ch1",
+      "t": 0.2,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "But prices kept rising, about three percent a year.",
+    "set": "street",
+    "items": [
+     {
+      "id": "sm2",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "wide",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "sh2",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.6,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -150,
+        "y": -6,
+        "w": 300,
+        "h": 10,
+        "r": 4,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "ellipse",
+        "cx": -100,
+        "cy": -24,
+        "rx": 48,
+        "ry": 26,
+        "fill": "#e0a458"
+       },
+       {
+        "t": "line",
+        "x1": -120,
+        "y1": -40,
+        "x2": -112,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "line",
+        "x1": -100,
+        "y1": -40,
+        "x2": -92,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "line",
+        "x1": -80,
+        "y1": -40,
+        "x2": -72,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "rect",
+        "x": -14,
+        "y": -74,
+        "w": 48,
+        "h": 74,
+        "r": 4,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -74 L 10 -94 L 34 -74 Z",
+        "fill": "#9ec9ff"
+       },
+       {
+        "t": "text",
+        "x": 10,
+        "y": -30,
+        "text": "MILK",
+        "size": 15,
+        "fill": "#2f6fd0"
+       },
+       {
+        "t": "circle",
+        "cx": 76,
+        "cy": -26,
+        "r": 24,
+        "fill": "#e04a3a"
+       },
+       {
+        "t": "circle",
+        "cx": 124,
+        "cy": -26,
+        "r": 24,
+        "fill": "#e04a3a"
+       },
+       {
+        "t": "path",
+        "d": "M 100 -50 Q 104 -66 116 -68",
+        "fill": "none",
+        "stroke": "#2e9e6b",
+        "sw": 5
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "yr",
+      "kind": "counter",
+      "x": 540,
+      "y": 112,
+      "from": 2016,
+      "fmt": "YEAR %d",
+      "sep": "",
+      "size": 48,
+      "pill": true,
+      "w": 380,
+      "t": 0.05,
+      "anim": [
+       {
+        "t": 0.1,
+        "do": "count",
+        "to": 2026,
+        "d": 2.4
+       }
+      ]
+     },
+     {
+      "id": "t2",
+      "kind": "tag",
+      "x": 780,
+      "y": 432,
+      "text": "+3% A YEAR",
+      "color": "red",
+      "size": 34,
+      "t": 0.3
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "A basket of groceries that cost one hundred dollars then now costs about one hundred thirty-four.",
+    "set": "street",
+    "items": [
+     {
+      "id": "sm3",
+      "kind": "figure",
+      "x": 200,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "ct3",
+      "kind": "cart",
+      "x": 520,
+      "y": 900,
+      "s": 1.3,
+      "t": 0.1
+     },
+     {
+      "id": "c3",
+      "kind": "cash",
+      "x": 560,
+      "y": 300,
+      "name": "THE BASKET",
+      "from": 100,
+      "fmt": "$%d",
+      "sub": "SAME GROCERIES",
+      "color": "red",
+      "t": 0.2
+     },
+     {
+      "id": "sh3",
+      "kind": "shapes",
+      "x": 880,
+      "y": 900,
+      "s": 1.25,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -150,
+        "y": -6,
+        "w": 300,
+        "h": 10,
+        "r": 4,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "ellipse",
+        "cx": -100,
+        "cy": -24,
+        "rx": 48,
+        "ry": 26,
+        "fill": "#e0a458"
+       },
+       {
+        "t": "line",
+        "x1": -120,
+        "y1": -40,
+        "x2": -112,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "line",
+        "x1": -100,
+        "y1": -40,
+        "x2": -92,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "line",
+        "x1": -80,
+        "y1": -40,
+        "x2": -72,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "rect",
+        "x": -14,
+        "y": -74,
+        "w": 48,
+        "h": 74,
+        "r": 4,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -74 L 10 -94 L 34 -74 Z",
+        "fill": "#9ec9ff"
+       },
+       {
+        "t": "text",
+        "x": 10,
+        "y": -30,
+        "text": "MILK",
+        "size": 15,
+        "fill": "#2f6fd0"
+       },
+       {
+        "t": "circle",
+        "cx": 76,
+        "cy": -26,
+        "r": 24,
+        "fill": "#e04a3a"
+       },
+       {
+        "t": "circle",
+        "cx": 124,
+        "cy": -26,
+        "r": 24,
+        "fill": "#e04a3a"
+       },
+       {
+        "t": "path",
+        "d": "M 100 -50 Q 104 -66 116 -68",
+        "fill": "none",
+        "stroke": "#2e9e6b",
+        "sw": 5
+       }
+      ],
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "c3",
+      "t": 0.35,
+      "do": "count",
+      "to": 134,
+      "d": 1.8
+     }
+    ]
+   },
+   {
+    "say": "So Sam’s thousand dollars now buys only what seven hundred forty-four dollars used to.",
+    "set": "street",
+    "items": [
+     {
+      "id": "sm4",
+      "kind": "figure",
+      "x": 240,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "c4",
+      "kind": "cash",
+      "x": 560,
+      "y": 300,
+      "name": "SAM’S MONEY",
+      "from": 1000,
+      "fmt": "$%d",
+      "sub": "BUYING POWER",
+      "color": "red",
+      "t": 0.15
+     },
+     {
+      "id": "sh4",
+      "kind": "shapes",
+      "x": 820,
+      "y": 900,
+      "s": 1.4,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -150,
+        "y": -6,
+        "w": 300,
+        "h": 10,
+        "r": 4,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "ellipse",
+        "cx": -100,
+        "cy": -24,
+        "rx": 48,
+        "ry": 26,
+        "fill": "#e0a458"
+       },
+       {
+        "t": "line",
+        "x1": -120,
+        "y1": -40,
+        "x2": -112,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "line",
+        "x1": -100,
+        "y1": -40,
+        "x2": -92,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "line",
+        "x1": -80,
+        "y1": -40,
+        "x2": -72,
+        "y2": -18,
+        "stroke": "#a8702f",
+        "sw": 4
+       },
+       {
+        "t": "rect",
+        "x": -14,
+        "y": -74,
+        "w": 48,
+        "h": 74,
+        "r": 4,
+        "fill": "#ffffff"
+       },
+       {
+        "t": "path",
+        "d": "M -14 -74 L 10 -94 L 34 -74 Z",
+        "fill": "#9ec9ff"
+       },
+       {
+        "t": "text",
+        "x": 10,
+        "y": -30,
+        "text": "MILK",
+        "size": 15,
+        "fill": "#2f6fd0"
+       },
+       {
+        "t": "circle",
+        "cx": 76,
+        "cy": -26,
+        "r": 24,
+        "fill": "#e04a3a"
+       },
+       {
+        "t": "circle",
+        "cx": 124,
+        "cy": -26,
+        "r": 24,
+        "fill": "#e04a3a"
+       },
+       {
+        "t": "path",
+        "d": "M 100 -50 Q 104 -66 116 -68",
+        "fill": "none",
+        "stroke": "#2e9e6b",
+        "sw": 5
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "t4",
+      "kind": "tag",
+      "x": 560,
+      "y": 432,
+      "text": "SAME $1,000, LESS STUFF",
+      "color": "red",
+      "size": 30,
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "c4",
+      "t": 0.25,
+      "do": "count",
+      "to": 744,
+      "d": 1.8
+     },
+     {
+      "target": "sh4",
+      "t": 0.35,
+      "do": "scale",
+      "to": 0.7,
+      "d": 1.4
+     }
+    ]
+   },
+   {
+    "say": "Nothing was stolen. The number stayed the same, but its value shrank.",
+    "set": "living",
+    "items": [
+     {
+      "id": "sm5",
+      "kind": "figure",
+      "x": 240,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "sc5",
+      "kind": "scale",
+      "x": 800,
+      "y": 900,
+      "s": 0.9,
+      "left": "NUMBER",
+      "right": "VALUE",
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "sc5",
+      "t": 0.45,
+      "do": "tilt",
+      "deg": -12
+     }
+    ]
+   },
+   {
+    "say": "Inflation simply means prices rise over time, so each dollar buys less.",
+    "set": "living",
+    "items": [
+     {
+      "id": "sm6",
+      "kind": "figure",
+      "x": 240,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "p6",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "INFLATION",
+      "color": "acc",
+      "size": 36,
+      "t": 0.1
+     },
+     {
+      "id": "co6",
+      "kind": "coin",
+      "x": 900,
+      "y": 900,
+      "s": 1.6,
+      "t": 0.2
+     },
+     {
+      "id": "t6",
+      "kind": "tag",
+      "x": 620,
+      "y": 432,
+      "text": "PRICES UP, MONEY BUYS LESS",
+      "color": "red",
+      "size": 28,
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "co6",
+      "t": 0.5,
+      "do": "scale",
+      "to": 0.8,
+      "d": 1.2
+     }
+    ]
+   },
+   {
+    "say": "Cash in a drawer earns nothing, so rising prices win.",
+    "set": "apartment",
+    "items": [
+     {
+      "id": "sm7",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "ch7",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.3,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -90,
+        "y": -170,
+        "w": 180,
+        "h": 170,
+        "r": 8,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -160,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -106,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -52,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -137,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -83,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -29,
+        "r": 6,
+        "fill": "#4a2f18"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "c7",
+      "kind": "cash",
+      "x": 780,
+      "y": 300,
+      "name": "THE DRAWER",
+      "from": 1000,
+      "fmt": "$%d",
+      "sub": "EARNS $0",
+      "color": "red",
+      "t": 0.2
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "A savings account that pays interest can slow that loss.",
+    "set": "bank",
+    "items": [
+     {
+      "id": "sm8",
+      "kind": "figure",
+      "x": 240,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "bk8",
+      "kind": "bank",
+      "x": 600,
+      "y": 900,
+      "s": 1.1,
+      "t": 0.1
+     },
+     {
+      "id": "pg8",
+      "kind": "piggy",
+      "x": 900,
+      "y": 900,
+      "s": 1.1,
+      "t": 0.3
+     },
+     {
+      "id": "t8",
+      "kind": "tag",
+      "x": 600,
+      "y": 432,
+      "text": "INTEREST CAN HELP",
+      "color": "green",
+      "size": 32,
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "pg8",
+      "t": 0.6,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Always compare the rate you earn with how fast prices rise.",
+    "set": "living",
+    "items": [
+     {
+      "id": "sm9",
+      "kind": "figure",
+      "x": 240,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "b9a",
+      "kind": "bar",
+      "x": 560,
+      "y": 900,
+      "w": 130,
+      "h": 100,
+      "color": "green",
+      "text": "RATE",
+      "size": 28,
+      "t": 0.15,
+      "anim": [
+       {
+        "t": 0.25,
+        "do": "grow",
+        "to": 170,
+        "d": 0.9
+       }
+      ]
+     },
+     {
+      "id": "b9b",
+      "kind": "bar",
+      "x": 780,
+      "y": 900,
+      "w": 130,
+      "h": 100,
+      "color": "red",
+      "text": "PRICES",
+      "size": 26,
+      "t": 0.4,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 230,
+        "d": 0.9
+       }
+      ]
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "These numbers are only examples, and this is not financial advice.",
+    "set": "living",
+    "items": [
+     {
+      "id": "sm10",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "idle",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "p10",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "EXAMPLE: 3% A YEAR",
+      "color": "blue",
+      "size": 34,
+      "t": 0.1
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Would you keep your money in a drawer?",
+    "set": "living",
+    "items": [
+     {
+      "id": "sm11",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "hoodie": "navy",
+      "hairstyle": "spiky",
+      "hair": "#2b1d12",
+      "skin": "brown",
+      "style": "kid"
+     },
+     {
+      "id": "ch11",
+      "kind": "shapes",
+      "x": 780,
+      "y": 900,
+      "s": 1.3,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -90,
+        "y": -170,
+        "w": 180,
+        "h": 170,
+        "r": 8,
+        "fill": "#b07a46"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -160,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -106,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "rect",
+        "x": -78,
+        "y": -52,
+        "w": 156,
+        "h": 46,
+        "r": 6,
+        "fill": "#c98e55"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -137,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -83,
+        "r": 6,
+        "fill": "#4a2f18"
+       },
+       {
+        "t": "circle",
+        "cx": 0,
+        "cy": -29,
+        "r": 6,
+        "fill": "#4a2f18"
+       }
+      ],
+      "t": 0.1
+     },
+     {
+      "id": "p11",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "DRAWER OR BANK?",
+      "color": "acc",
+      "size": 34,
+      "t": 0.15
+     }
+    ],
+    "anims": [
+     {
+      "target": "ch11",
+      "t": 0.5,
+      "do": "shake"
+     }
+    ]
+   }
+  ]
+ }
+}

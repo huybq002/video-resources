@@ -1,0 +1,888 @@
+{
+ "type": "bee",
+ "language": "vi",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "savings-vs-prices-vn",
+  "title": "Gửi 100 triệu lãi 5%: sau 5 năm sức mua chỉ tăng khoảng 5%",
+  "why": "Bài của Finhay chỉ ra lạm phát làm lãi tiết kiệm gần như không sinh lời; video đo bằng giỏ đi chợ mười món cho người Việt.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=6ym7XCaoHPo",
+    "views": 32193
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=Ez3xB-IewUA",
+    "views": 215238
+   }
+  ]
+ },
+ "publish": {
+  "title": "Gửi tiết kiệm 5%: sức mua sau 5 năm chỉ tăng ~5%",
+  "description": "Lan gửi 100 triệu đồng, lãi 5% một năm. Sau 5 năm sổ có khoảng 127,6 triệu (tăng 27,6%). Nhưng nếu giá cả tăng 4% mỗi năm thì mỗi món đắt hơn khoảng 22%, nên số tiền đó chỉ mua được khoảng 10,5 món thay vì 10 món: sức mua chỉ tăng khoảng 4,9%.\n\nNếu lãi chỉ 3% một năm, 100 triệu thành khoảng 115,9 triệu nhưng sức mua chỉ còn khoảng 95 triệu, ít hơn lúc đầu.\n\nGiả định (chỉ là ví dụ): lãi kép mỗi năm, lãi suất và lạm phát giữ nguyên 5 năm, lạm phát 4% mỗi năm. Lãi suất và lạm phát thật thay đổi, hãy kiểm tra thông tin hiện hành.\n\nSố liệu chỉ là ví dụ, không phải lời khuyên tài chính. Bấm theo dõi để học thêm nhiều điều hay.",
+  "hashtags": [
+   "#tảichínhcánhân",
+   "#tiếtkiệm",
+   "#lạmphát",
+   "#lãisuất",
+   "#shorts"
+  ]
+ },
+ "scenegen": {
+  "palette": "bee",
+  "lang": "vi",
+  "note": "Số liệu chỉ là ví dụ. Lạm phát 4%/năm là giả định. Không phải lời khuyên tài chính.",
+  "plan": {
+   "analysis": {
+    "insight": "Một trăm triệu gửi lãi 5 phần trăm một năm thành khoảng 127,6 triệu sau 5 năm, nhưng với giá tăng 4 phần trăm mỗi năm mỗi món đắt hơn khoảng 22 phần trăm, nên sức mua chỉ tăng khoảng 4,9 phần trăm; lãi 3 phần trăm thì sức mua còn khoảng 95 triệu.",
+    "audience": "Người Việt Nam gửi tiết kiệm ngân hàng và chỉ nhìn lãi suất ghi trên sổ mà không so với giá cả tăng.",
+    "metaphor": "Một giỏ đi chợ cố định: mười món giá mười triệu mỗi món, sau năm năm mỗi món đắt lên nên số tiền lớn hơn chỉ mua thêm nửa món.",
+    "twist": "Sổ tiết kiệm tăng gần 28 phần trăm nhưng giỏ hàng chỉ mua thêm gần 5 phần trăm; với lãi 3 phần trăm thì mua được ít hơn lúc đầu.",
+    "difference": "Khác video nolledge tiếng Anh về lãi suất thực: người Việt, đơn vị đồng, một giỏ cố định mười món thay cho băng chuyền, và so ba mức lãi trên cùng một giỏ."
+   },
+   "cast": [
+    {
+     "name": "Lan",
+     "role": "Người gửi một trăm triệu tiết kiệm và so sánh với giỏ đi chợ",
+     "ids": [
+      "l0",
+      "l4",
+      "l7",
+      "l9",
+      "l13"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "bk0",
+     "kind": "bank",
+     "purpose": "ngân hàng nơi Lan gửi tiền"
+    },
+    {
+     "id": "ct2",
+     "kind": "cart",
+     "purpose": "giỏ đi chợ mười món"
+    },
+    {
+     "id": "n3",
+     "kind": "counter",
+     "purpose": "số tiền trong sổ tăng lên 127,6 triệu"
+    },
+    {
+     "id": "n4",
+     "kind": "counter",
+     "purpose": "giá mỗi món tăng 22 phần trăm"
+    },
+    {
+     "id": "n5",
+     "kind": "counter",
+     "purpose": "giá một món từ 10 lên 12,2 triệu"
+    },
+    {
+     "id": "ba",
+     "kind": "bar",
+     "purpose": "sổ tăng 27,6 phần trăm"
+    },
+    {
+     "id": "bb",
+     "kind": "bar",
+     "purpose": "sức mua tăng 4,9 phần trăm"
+    },
+    {
+     "id": "n9",
+     "kind": "counter",
+     "purpose": "sức mua của lãi 3 phần trăm còn 95 triệu"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "hai mẹo so lãi suất với giá tăng"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "Câu hỏi mở đầu",
+     "beats": [
+      0,
+      1,
+      2
+     ],
+     "goal": "Lan gửi 100 triệu lãi 5 phần trăm; lúc đó 100 triệu mua được 10 món",
+     "visual": "Ngân hàng, bộ đếm tiền và giỏ đi chợ",
+     "motion": "ngân hàng bật lên, bộ đếm chạy, giỏ rung"
+    },
+    {
+     "title": "Sau năm năm",
+     "beats": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "goal": "Sổ có 127,6 triệu nhưng mỗi món đắt 22 phần trăm nên chỉ mua được 10,5 món",
+     "visual": "Bộ đếm xanh tăng, bộ đếm đỏ giá tăng, giỏ hàng",
+     "motion": "số đếm chạy, giỏ nổ ra"
+    },
+    {
+     "title": "So sánh phần trăm",
+     "beats": [
+      7,
+      8,
+      9
+     ],
+     "goal": "Sổ +27,6 phần trăm so với sức mua +4,9; lãi 3 phần trăm còn 95 triệu",
+     "visual": "Hai cột xanh đỏ rồi bộ đếm giảm",
+     "motion": "cột mọc, bộ đếm chạy xuống"
+    },
+    {
+     "title": "Hai mẹo nhỏ",
+     "beats": [
+      10,
+      11
+     ],
+     "goal": "So lãi suất với giá tăng và tính sức mua",
+     "visual": "Danh sách hai mẹo, ngân hàng và giỏ hàng",
+     "motion": "danh sách hiện từng dòng"
+    },
+    {
+     "title": "Kết thúc video",
+     "beats": [
+      12,
+      13
+     ],
+     "goal": "Nhắc đây chỉ là ví dụ và kêu gọi theo dõi",
+     "visual": "Hộp quà rồi con heo đất",
+     "motion": "quà nổ ra, heo đất nổ ra"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Gửi tiết kiệm lãi năm phần trăm. Nhưng bạn có thật sự giàu hơn?",
+    "caption": "LÃI 5% CÓ GIÀU HƠN?",
+    "items": [
+     {
+      "id": "l0",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "green",
+      "hairstyle": "flat",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "bk0",
+      "kind": "bank",
+      "x": 680,
+      "y": 900,
+      "s": 1.1,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "bk0",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "bk0",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ],
+    "sub": "VÍ DỤ MINH HOẠ"
+   },
+   {
+    "say": "Lan gửi một trăm triệu đồng ở ngân hàng, lãi năm phần trăm một năm.",
+    "caption": "LAN GỬI 100 TRIỆU, LÃI 5%/NĂM",
+    "items": [
+     {
+      "id": "bk1",
+      "kind": "bank",
+      "x": 330,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.1
+     },
+     {
+      "id": "n1",
+      "kind": "counter",
+      "x": 670,
+      "y": 560,
+      "size": 76,
+      "color": "green",
+      "from": 0,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.2,
+        "do": "count",
+        "to": 100000000,
+        "d": 1.2
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t1",
+      "kind": "tag",
+      "x": 700,
+      "y": 700,
+      "text": "LÃI 5% MỖI NĂM",
+      "color": "blue",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": []
+   },
+   {
+    "say": "Lúc đó, một trăm triệu mua được mười món trong giỏ đi chợ.",
+    "caption": "100 TRIỆU = 10 MÓN",
+    "items": [
+     {
+      "id": "ct2",
+      "kind": "cart",
+      "x": 420,
+      "y": 900,
+      "s": 1.2,
+      "t": 0.15
+     },
+     {
+      "id": "n2",
+      "kind": "counter",
+      "x": 700,
+      "y": 560,
+      "size": 90,
+      "color": "ink",
+      "from": 0,
+      "fmt": "%d MÓN",
+      "sep": ".",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "count",
+        "to": 10,
+        "d": 1.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t2",
+      "kind": "tag",
+      "x": 700,
+      "y": 700,
+      "text": "MỖI MÓN 10 TRIỆU",
+      "color": "acc",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "ct2",
+      "t": 0.6,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Sau năm năm, sổ tiết kiệm có khoảng một trăm hai mươi bảy triệu sáu.",
+    "caption": "SAU 5 NĂM: ~127,6 TRIỆU",
+    "items": [
+     {
+      "id": "n3",
+      "kind": "counter",
+      "x": 540,
+      "y": 520,
+      "size": 84,
+      "color": "green",
+      "from": 100000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 127628156,
+        "d": 2.4
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "bk3",
+      "kind": "bank",
+      "x": 540,
+      "y": 900,
+      "s": 1.0,
+      "t": 0.3
+     }
+    ],
+    "anims": [
+     {
+      "target": "bk3",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Nhưng giá cả tăng bốn phần trăm mỗi năm, nên mỗi món đắt hơn hai mươi hai phần trăm.",
+    "caption": "GIÁ TĂNG 4%/NĂM → MỖI MÓN ĐẮT HƠN 22%",
+    "items": [
+     {
+      "id": "l4",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "green",
+      "hairstyle": "flat",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "n4",
+      "kind": "counter",
+      "x": 640,
+      "y": 520,
+      "size": 130,
+      "color": "red",
+      "from": 0,
+      "fmt": "+%d%",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 22,
+        "d": 1.6
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t4",
+      "kind": "tag",
+      "x": 640,
+      "y": 680,
+      "text": "GIÁ TĂNG 4% MỖI NĂM",
+      "color": "red",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "t4",
+      "t": 0.8,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Một món từ mười triệu thành hơn mười hai triệu.",
+    "caption": "MỖI MÓN: 10 → 12,2 TRIỆU",
+    "items": [
+     {
+      "id": "ct5",
+      "kind": "cart",
+      "x": 330,
+      "y": 900,
+      "s": 1.1,
+      "t": 0.1
+     },
+     {
+      "id": "n5",
+      "kind": "counter",
+      "x": 680,
+      "y": 560,
+      "size": 80,
+      "color": "red",
+      "from": 10000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.1,
+        "do": "count",
+        "to": 12166529,
+        "d": 1.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t5",
+      "kind": "tag",
+      "x": 700,
+      "y": 700,
+      "text": "MỘT MÓN SAU 5 NĂM",
+      "color": "acc",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "ct5",
+      "t": 0.7,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Một trăm hai mươi bảy triệu sáu giờ chỉ mua được khoảng mười món rưỡi.",
+    "caption": "CHỈ MUA ĐƯỢC ~10,5 MÓN",
+    "items": [
+     {
+      "id": "ct6",
+      "kind": "cart",
+      "x": 420,
+      "y": 900,
+      "s": 1.2,
+      "t": 0.1
+     },
+     {
+      "id": "b6",
+      "kind": "tag",
+      "x": 700,
+      "y": 600,
+      "text": "~10,5 MÓN",
+      "color": "blue",
+      "size": 48,
+      "t": 0.4
+     },
+     {
+      "id": "t6",
+      "kind": "tag",
+      "x": 700,
+      "y": 730,
+      "text": "TRƯỚC LÀ 10 MÓN",
+      "color": "acc",
+      "size": 32,
+      "t": 0.6
+     }
+    ],
+    "anims": [
+     {
+      "target": "ct6",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "b6",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Sổ tăng hai mươi bảy phần trăm, nhưng sức mua chỉ tăng năm phần trăm.",
+    "caption": "SỔ +27,6% NHƯNG SỨC MUA +4,9%",
+    "items": [
+     {
+      "id": "l7",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "think",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "green",
+      "hairstyle": "flat",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "ba",
+      "kind": "bar",
+      "x": 520,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "green",
+      "size": 30,
+      "text": "SỔ +27,6%",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 280,
+        "d": 1.4
+       }
+      ]
+     },
+     {
+      "id": "bb",
+      "kind": "bar",
+      "x": 800,
+      "y": 900,
+      "w": 130,
+      "h": 40,
+      "color": "red",
+      "size": 30,
+      "text": "SỨC MUA +4,9%",
+      "t": 0.3,
+      "anim": [
+       {
+        "t": 0.5,
+        "do": "grow",
+        "to": 55,
+        "d": 1.4
+       }
+      ]
+     }
+    ],
+    "anims": [
+     {
+      "target": "ba",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Nếu lãi chỉ ba phần trăm, một trăm triệu thành một trăm mười sáu triệu.",
+    "caption": "LÃI 3%: 100 → ~115,9 TRIỆU",
+    "items": [
+     {
+      "id": "n8",
+      "kind": "counter",
+      "x": 540,
+      "y": 520,
+      "size": 84,
+      "color": "green",
+      "from": 100000000,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 115927407,
+        "d": 2.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t8",
+      "kind": "tag",
+      "x": 540,
+      "y": 680,
+      "text": "LÃI CHỈ 3% MỖI NĂM",
+      "color": "blue",
+      "size": 34,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "t8",
+      "t": 0.8,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Nhưng sức mua chỉ còn khoảng chín mươi lăm triệu, ít hơn lúc đầu.",
+    "caption": "SỨC MUA CÒN ~95 TRIỆU",
+    "items": [
+     {
+      "id": "l9",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "sad",
+      "t": 0.1,
+      "style": "kid",
+      "hoodie": "green",
+      "hairstyle": "flat",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "n9",
+      "kind": "counter",
+      "x": 640,
+      "y": 520,
+      "size": 84,
+      "color": "red",
+      "from": 115927407,
+      "fmt": "%dđ",
+      "sep": ".",
+      "t": 0.2,
+      "anim": [
+       {
+        "t": 0.15,
+        "do": "count",
+        "to": 95285000,
+        "d": 2.0
+       },
+       {
+        "t": 0.88,
+        "do": "pop"
+       }
+      ]
+     },
+     {
+      "id": "t9",
+      "kind": "tag",
+      "x": 640,
+      "y": 680,
+      "text": "ÍT HƠN 100 TRIỆU LÚC ĐẦU",
+      "color": "red",
+      "size": 32,
+      "t": 0.5
+     }
+    ],
+    "anims": [
+     {
+      "target": "n9",
+      "t": 0.9,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo một: so lãi suất với mức giá tăng, đừng chỉ nhìn lãi suất.",
+    "caption": "1. SO LÃI SUẤT VỚI GIÁ TĂNG",
+    "items": [
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 680,
+      "y": 900,
+      "s": 0.95,
+      "items": [
+       "So lãi suất với giá tăng",
+       "Tính sức mua sau vài năm",
+       "Đừng chỉ nhìn con số trên sổ"
+      ],
+      "n": 0,
+      "size": 30,
+      "life": "all",
+      "t": 0.1,
+      "anim": [
+       {
+        "t": 0.3,
+        "do": "grow",
+        "to": 1,
+        "d": 0.5
+       }
+      ]
+     },
+     {
+      "id": "bk10",
+      "kind": "bank",
+      "x": 250,
+      "y": 900,
+      "s": 0.9,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "bk10",
+      "t": 0.6,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Mẹo hai: tính sức mua sau vài năm, không chỉ số tiền trên sổ.",
+    "caption": "2. TÍNH SỨC MUA SAU VÀI NĂM",
+    "items": [
+     {
+      "id": "ct11",
+      "kind": "cart",
+      "x": 250,
+      "y": 900,
+      "s": 1.0,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0.2,
+      "do": "grow",
+      "to": 2,
+      "d": 0.5
+     },
+     {
+      "target": "ct11",
+      "t": 0.55,
+      "do": "pop"
+     },
+     {
+      "target": "ct11",
+      "t": 0.85,
+      "do": "shake"
+     }
+    ]
+   },
+   {
+    "say": "Số liệu chỉ là ví dụ. Lãi suất và lạm phát thay đổi, không phải lời khuyên tài chính.",
+    "caption": "ĐÂY CHỈ LÀ VÍ DỤ",
+    "items": [
+     {
+      "id": "g12",
+      "kind": "gift",
+      "x": 270,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "ck",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "ct11",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "g12",
+      "t": 0.35,
+      "do": "pop"
+     },
+     {
+      "target": "g12",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "g12",
+      "t": 0.85,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Bấm theo dõi để học thêm nhiều điều hay.",
+    "caption": "BẤM THEO DÕI",
+    "items": [
+     {
+      "id": "l13",
+      "kind": "figure",
+      "x": 250,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "style": "kid",
+      "hoodie": "green",
+      "hairstyle": "flat",
+      "hair": "#2a1a14",
+      "skin": "tan"
+     },
+     {
+      "id": "pg13",
+      "kind": "piggy",
+      "x": 640,
+      "y": 900,
+      "t": 0.2
+     }
+    ],
+    "anims": [
+     {
+      "target": "g12",
+      "t": 0,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "pg13",
+      "t": 0.5,
+      "do": "burst"
+     },
+     {
+      "target": "pg13",
+      "t": 0.7,
+      "do": "shake"
+     },
+     {
+      "target": "l13",
+      "t": 0.8,
+      "do": "pose",
+      "to": "idle"
+     },
+     {
+      "target": "pg13",
+      "t": 0.95,
+      "do": "pop"
+     }
+    ],
+    "sub": "để học thêm nhiều điều hay"
+   }
+  ]
+ },
+ "facts": [
+  {
+   "claim": "100M at 5% for 5 years",
+   "expr": "1e8*1.05**5",
+   "value": 127628156,
+   "tol": 0.005
+  },
+  {
+   "claim": "item price after 4% x5",
+   "expr": "1e7*1.04**5",
+   "value": 12166529,
+   "tol": 0.005
+  },
+  {
+   "claim": "items bought",
+   "expr": "1e8*1.05**5/(1e7*1.04**5)",
+   "value": 10.49,
+   "tol": 0.005
+  },
+  {
+   "claim": "3% account",
+   "expr": "1e8*1.03**5",
+   "value": 115927407,
+   "tol": 0.005
+  }
+ ]
+}

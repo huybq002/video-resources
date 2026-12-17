@@ -1,0 +1,60 @@
+{
+  "genre": "explainer",
+  "content_id": "diamond-rain-2026-12-08",
+  "language": "vi",
+  "title": "Mưa ở đâu, kim cương từ đâu?",
+  "caption": "Sourced science explainer; AI narration; NASA Voyager observations and original qualitative diagrams. Planetary diamond rain remains an inference.",
+  "sources": [
+    "https://www6.slac.stanford.edu/news/2022-09-02-diamond-rain-giant-icy-planets-could-be-more-common-previously-thought",
+    "https://science.nasa.gov/neptune/facts/",
+    "https://science.nasa.gov/uranus/facts/",
+    "https://www6.slac.stanford.edu/news/2017-08-21-scientists-create-diamond-rain-forms-interior-icy-giant-planets",
+    "https://www.nature.com/articles/s41550-023-02147-x"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Explain deep interior carbon separation and crystallisation, then distinguish laboratory evidence from planetary inference.",
+    "resolution": "Suitable carbon-bearing material can crystallise diamond under extreme laboratory conditions. Denser crystals may sink in ice giant interiors; real planetary composition, kinetics and transport remain uncertain.",
+    "voice_direction": "One clear, curious science narrator; deliberate question and conclusion pauses; no unsupported emotion parameters."
+  },
+  "beats": [
+    {
+      "narration": "Mưa kim cương trên Sao Hải Vương và Sao Thiên Vương: nếu có, nó diễn ra sâu bên trong, không phải những viên đá quý rơi xuống từ mây. Carbon biến thành kim cương bằng cách nào?",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Đây là ảnh hai hành tinh do Voyager chụp. Chúng cho thấy lớp ngoài; chưa có tàu thăm dò nào quan sát được mưa kim cương trong tầng sâu.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Tên gọi hành tinh băng khổng lồ dễ gây nhầm. Bên dưới khí quyển là vật chất nóng, đặc, chứa nước, amoniac và methane; không phải một quả cầu băng lạnh cứng.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Càng xuống sâu, áp suất và nhiệt độ càng lớn. Trong những điều kiện phù hợp, các liên kết hóa học có thể sắp xếp lại; chỉ ép mạnh thôi chưa đủ để giải thích toàn bộ quá trình.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Methane là ví dụ dễ hình dung: một nguyên tử carbon liên kết với bốn nguyên tử hydro. Vật chất thật bên trong hành tinh phức tạp hơn phân tử đơn giản này.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Trong thí nghiệm, hỗn hợp chứa carbon và hydro có thể tách thành những vùng giàu carbon và giàu hydro. Carbon tập hợp lại, rồi kết tinh khi điều kiện thích hợp.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "Kim cương là carbon trong một mạng tinh thể có trật tự. Những hạt được tạo trong các thí nghiệm xung rất nhỏ, không phải đá quý đã được mài thành các mặt lấp lánh.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Nếu hình thành trong chất lưu hành tinh, các tinh thể đặc hơn môi trường xung quanh có thể chìm xuống. Đó là ý nghĩa của mưa kim cương: một quá trình bên trong, hiện vẫn được suy ra từ mô hình và thí nghiệm.",
+      "pause_after_ms": 400
+    }
+  ]
+}

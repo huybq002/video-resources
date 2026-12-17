@@ -1,0 +1,1883 @@
+{
+ "type": "nolledge",
+ "language": "en",
+ "engine": "scenegen",
+ "idea": {
+  "theme": "no-spend-month",
+  "title": "No-spend month: what four small habits are worth in 30 days",
+  "why": "No-spend challenges and cutting small habits are a steady personal-finance search topic; this version prices four generic habits and totals them with a calendar.",
+  "evidence": [
+   {
+    "url": "https://www.youtube.com/watch?v=oImxcKc0qak",
+    "views": 3393430
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=zIbNJCSCEjk",
+    "views": 2307619
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=MAvHgmewRDM",
+    "views": 1809329
+   }
+  ]
+ },
+ "publish": {
+  "title": "No-Spend Month: 4 Small Habits = $403 in 30 Days",
+  "description": "What are four small habits worth in a month? Here is an example no-spend month.\n\nHabit 1: a \\$5 coffee on 22 workdays = \\$110.\nHabit 2: home lunch (\\$4) instead of takeaway (\\$13) on 22 days = \\$198.\nHabit 3: one subscription you never open = \\$15.\nHabit 4: four impulse orders of \\$20 = \\$80.\n\nTotal: about \\$403 in 30 days, or about \\$4,836 over 12 months if the habits hold.\n\nAssumptions (example only): prices and days are illustrative; your numbers will differ. You do not have to cut everything. Keep what you will not miss.\n\nEducation only. The numbers are examples and not financial advice. Which habit would you skip first?",
+  "hashtags": [
+   "#nospendmonth",
+   "#savemoney",
+   "#personalfinance",
+   "#budgeting",
+   "#shorts"
+  ]
+ },
+ "scenegen": {
+  "palette": "mc",
+  "lang": "en",
+  "note": "EXAMPLE PRICES. NOT FINANCIAL ADVICE.",
+  "plan": {
+   "analysis": {
+    "insight": "Four ordinary habits at example prices (a 5 dollar coffee on 22 workdays, 9 dollars saved on 22 lunches, a 15 dollar unused subscription, 4 impulse orders of 20 dollars) add up to 403 dollars in 30 days and about 4,836 over a year.",
+    "audience": "US and UK 20 to 35 year olds who feel a no-spend challenge is vague and want to see what small habits are worth.",
+    "metaphor": "A month calendar whose days get crossed off one week at a time while a SAVED card climbs habit by habit.",
+    "twist": "No single habit looks big, but four together are about 400 dollars a month.",
+    "difference": "A habit-by-habit tally in four different places (cafe, supermarket, apartment, living room) that ends on a crossed-out thirty-day calendar and a keep-what-you-will-not-miss checklist, unlike the interest and inflation videos."
+   },
+   "cast": [
+    {
+     "name": "Ria",
+     "role": "A viewer-like person trying a no-spend month",
+     "ids": [
+      "n0",
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6",
+      "n7",
+      "n8"
+     ]
+    }
+   ],
+   "props": [
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "purpose": "the thirty-day month"
+    },
+    {
+     "id": "cf",
+     "kind": "coffee",
+     "purpose": "the daily coffee habit"
+    },
+    {
+     "id": "ct",
+     "kind": "cart",
+     "purpose": "groceries for home-cooked lunches"
+    },
+    {
+     "id": "ph",
+     "kind": "phone",
+     "purpose": "the unused subscription app"
+    },
+    {
+     "id": "rc",
+     "kind": "receipt",
+     "purpose": "impulse orders"
+    },
+    {
+     "id": "wk0",
+     "kind": "shapes",
+     "purpose": "crossed-out calendar days"
+    },
+    {
+     "id": "bk",
+     "kind": "bank",
+     "purpose": "the twelve-month total"
+    },
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "purpose": "pick habits you will not miss"
+    },
+    {
+     "id": "tot",
+     "kind": "cash",
+     "purpose": "running saved total"
+    }
+   ],
+   "scenes": [
+    {
+     "title": "The no-spend month",
+     "beats": [
+      0
+     ],
+     "goal": "Introduce 30 days and four habits",
+     "visual": "Apartment, a 30 calendar and a SAVED card",
+     "motion": "calendar pops, tag bursts"
+    },
+    {
+     "title": "Four small habits",
+     "beats": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "goal": "Price each habit and add it to the SAVED card",
+     "visual": "Cafe, supermarket, apartment and living room props each with a price tag",
+     "motion": "card counts up after each habit"
+    },
+    {
+     "title": "Thirty days crossed",
+     "beats": [
+      5
+     ],
+     "goal": "Show 403 dollars after a crossed-out month",
+     "visual": "Five calendar rows with red crosses",
+     "motion": "rows pop in one by one"
+    },
+    {
+     "title": "Twelve months",
+     "beats": [
+      6
+     ],
+     "goal": "Scale to 4,836 dollars a year",
+     "visual": "Bank and a twelve-month card",
+     "motion": "card counts to 4,836"
+    },
+    {
+     "title": "Keep what you love",
+     "beats": [
+      7,
+      8
+     ],
+     "goal": "Pick habits you will not miss and ask the viewer",
+     "visual": "A checklist then an end tag",
+     "motion": "checks appear, tag bursts"
+    }
+   ]
+  },
+  "beats": [
+   {
+    "say": "Try a no-spend month. Skip four small habits for thirty days.",
+    "set": "apartment",
+    "items": [
+     {
+      "id": "n0",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "q0",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "NO-SPEND MONTH",
+      "color": "acc",
+      "size": 38,
+      "t": 0.1
+     },
+     {
+      "id": "cal",
+      "kind": "calendar",
+      "x": 640,
+      "y": 900,
+      "s": 1.7,
+      "text": "30",
+      "t": 0.25
+     },
+     {
+      "id": "t0",
+      "kind": "tag",
+      "x": 640,
+      "y": 560,
+      "text": "30 DAYS",
+      "color": "red",
+      "size": 36,
+      "t": 0.4
+     },
+     {
+      "id": "tot",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "SAVED",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "THIS MONTH",
+      "color": "green",
+      "t": 0.45
+     }
+    ],
+    "anims": [
+     {
+      "target": "cal",
+      "t": 0.5,
+      "do": "pop"
+     },
+     {
+      "target": "t0",
+      "t": 0.8,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Habit one, the daily coffee. Five dollars on twenty-two workdays is one hundred ten dollars.",
+    "set": "restaurant",
+    "items": [
+     {
+      "id": "n1",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "cf",
+      "kind": "coffee",
+      "x": 620,
+      "y": 900,
+      "s": 1.7,
+      "t": 0.25
+     },
+     {
+      "id": "t1",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "$5 × 22 DAYS",
+      "color": "blue",
+      "size": 36,
+      "t": 0.4
+     },
+     {
+      "id": "tt1",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "SAVED",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "THIS MONTH",
+      "color": "green",
+      "t": 0.12
+     }
+    ],
+    "anims": [
+     {
+      "target": "tt1",
+      "t": 0.35,
+      "do": "count",
+      "to": 110,
+      "d": 1.4
+     },
+     {
+      "target": "cf",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "tt1",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Habit two, takeaway lunch. Cooking costs four dollars instead of thirteen, so nine dollars saved a day is one hundred ninety-eight.",
+    "set": "supermarket",
+    "items": [
+     {
+      "id": "n2",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "ct",
+      "kind": "cart",
+      "x": 640,
+      "y": 900,
+      "s": 1.7,
+      "t": 0.25
+     },
+     {
+      "id": "t2",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "$13 → $4",
+      "color": "blue",
+      "size": 38,
+      "t": 0.4
+     },
+     {
+      "id": "tt2",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "SAVED",
+      "from": 110,
+      "fmt": "$%d",
+      "sub": "THIS MONTH",
+      "color": "green",
+      "t": 0.12
+     }
+    ],
+    "anims": [
+     {
+      "target": "tt2",
+      "t": 0.4,
+      "do": "count",
+      "to": 308,
+      "d": 1.6
+     },
+     {
+      "target": "ct",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "tt2",
+      "t": 0.92,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Habit three, a subscription you never open. Fifteen dollars a month.",
+    "set": "apartment",
+    "items": [
+     {
+      "id": "n3",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "ph",
+      "kind": "phone",
+      "x": 640,
+      "y": 900,
+      "s": 1.7,
+      "text": "APP",
+      "t": 0.25
+     },
+     {
+      "id": "t3",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "$15 / MONTH",
+      "color": "blue",
+      "size": 36,
+      "t": 0.4
+     },
+     {
+      "id": "u3",
+      "kind": "tag",
+      "x": 640,
+      "y": 560,
+      "text": "NEVER OPENED",
+      "color": "red",
+      "size": 30,
+      "t": 0.55
+     },
+     {
+      "id": "tt3",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "SAVED",
+      "from": 308,
+      "fmt": "$%d",
+      "sub": "THIS MONTH",
+      "color": "green",
+      "t": 0.12
+     }
+    ],
+    "anims": [
+     {
+      "target": "tt3",
+      "t": 0.4,
+      "do": "count",
+      "to": 323,
+      "d": 1.0
+     },
+     {
+      "target": "ph",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "tt3",
+      "t": 0.9,
+      "do": "pop"
+     }
+    ]
+   },
+   {
+    "say": "Habit four, impulse orders. Four orders of twenty dollars is eighty.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n4",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "wide",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "rc",
+      "kind": "receipt",
+      "x": 640,
+      "y": 900,
+      "s": 1.7,
+      "t": 0.25
+     },
+     {
+      "id": "t4",
+      "kind": "tag",
+      "x": 270,
+      "y": 520,
+      "text": "4 × $20",
+      "color": "blue",
+      "size": 38,
+      "t": 0.4
+     },
+     {
+      "id": "tt4",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "SAVED",
+      "from": 323,
+      "fmt": "$%d",
+      "sub": "THIS MONTH",
+      "color": "green",
+      "t": 0.12
+     }
+    ],
+    "anims": [
+     {
+      "target": "tt4",
+      "t": 0.4,
+      "do": "count",
+      "to": 403,
+      "d": 1.2
+     },
+     {
+      "target": "rc",
+      "t": 0.6,
+      "do": "shake"
+     },
+     {
+      "target": "tt4",
+      "t": 0.9,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "Cross off thirty days, and the four habits add up to four hundred three dollars.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n5",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "cheer",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "wk0",
+      "kind": "shapes",
+      "x": 770,
+      "y": 560,
+      "s": 0.95,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -245,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -214,
+        "y": -18,
+        "text": "1",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -239,
+        "y1": -46,
+        "x2": -189,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -189,
+        "y1": -46,
+        "x2": -239,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -144,
+        "y": -18,
+        "text": "2",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -169,
+        "y1": -46,
+        "x2": -119,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -119,
+        "y1": -46,
+        "x2": -169,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -74,
+        "y": -18,
+        "text": "3",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -99,
+        "y1": -46,
+        "x2": -49,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -49,
+        "y1": -46,
+        "x2": -99,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -4,
+        "y": -18,
+        "text": "4",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -29,
+        "y1": -46,
+        "x2": 21,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 21,
+        "y1": -46,
+        "x2": -29,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 66,
+        "y": -18,
+        "text": "5",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 41,
+        "y1": -46,
+        "x2": 91,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 91,
+        "y1": -46,
+        "x2": 41,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 136,
+        "y": -18,
+        "text": "6",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 111,
+        "y1": -46,
+        "x2": 161,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 161,
+        "y1": -46,
+        "x2": 111,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 206,
+        "y": -18,
+        "text": "7",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 181,
+        "y1": -46,
+        "x2": 231,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 231,
+        "y1": -46,
+        "x2": 181,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       }
+      ],
+      "t": 0.08
+     },
+     {
+      "id": "wk1",
+      "kind": "shapes",
+      "x": 770,
+      "y": 622,
+      "s": 0.95,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -245,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -214,
+        "y": -18,
+        "text": "8",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -239,
+        "y1": -46,
+        "x2": -189,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -189,
+        "y1": -46,
+        "x2": -239,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -144,
+        "y": -18,
+        "text": "9",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -169,
+        "y1": -46,
+        "x2": -119,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -119,
+        "y1": -46,
+        "x2": -169,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -74,
+        "y": -18,
+        "text": "10",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -99,
+        "y1": -46,
+        "x2": -49,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -49,
+        "y1": -46,
+        "x2": -99,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -4,
+        "y": -18,
+        "text": "11",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -29,
+        "y1": -46,
+        "x2": 21,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 21,
+        "y1": -46,
+        "x2": -29,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 66,
+        "y": -18,
+        "text": "12",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 41,
+        "y1": -46,
+        "x2": 91,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 91,
+        "y1": -46,
+        "x2": 41,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 136,
+        "y": -18,
+        "text": "13",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 111,
+        "y1": -46,
+        "x2": 161,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 161,
+        "y1": -46,
+        "x2": 111,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 206,
+        "y": -18,
+        "text": "14",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 181,
+        "y1": -46,
+        "x2": 231,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 231,
+        "y1": -46,
+        "x2": 181,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       }
+      ],
+      "t": 0.22999999999999998
+     },
+     {
+      "id": "wk2",
+      "kind": "shapes",
+      "x": 770,
+      "y": 684,
+      "s": 0.95,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -245,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -214,
+        "y": -18,
+        "text": "15",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -239,
+        "y1": -46,
+        "x2": -189,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -189,
+        "y1": -46,
+        "x2": -239,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -144,
+        "y": -18,
+        "text": "16",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -169,
+        "y1": -46,
+        "x2": -119,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -119,
+        "y1": -46,
+        "x2": -169,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -74,
+        "y": -18,
+        "text": "17",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -99,
+        "y1": -46,
+        "x2": -49,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -49,
+        "y1": -46,
+        "x2": -99,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -4,
+        "y": -18,
+        "text": "18",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -29,
+        "y1": -46,
+        "x2": 21,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 21,
+        "y1": -46,
+        "x2": -29,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 66,
+        "y": -18,
+        "text": "19",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 41,
+        "y1": -46,
+        "x2": 91,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 91,
+        "y1": -46,
+        "x2": 41,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 136,
+        "y": -18,
+        "text": "20",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 111,
+        "y1": -46,
+        "x2": 161,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 161,
+        "y1": -46,
+        "x2": 111,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 206,
+        "y": -18,
+        "text": "21",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 181,
+        "y1": -46,
+        "x2": 231,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 231,
+        "y1": -46,
+        "x2": 181,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       }
+      ],
+      "t": 0.38
+     },
+     {
+      "id": "wk3",
+      "kind": "shapes",
+      "x": 770,
+      "y": 746,
+      "s": 0.95,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -245,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -214,
+        "y": -18,
+        "text": "22",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -239,
+        "y1": -46,
+        "x2": -189,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -189,
+        "y1": -46,
+        "x2": -239,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -144,
+        "y": -18,
+        "text": "23",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -169,
+        "y1": -46,
+        "x2": -119,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -119,
+        "y1": -46,
+        "x2": -169,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -74,
+        "y": -18,
+        "text": "24",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -99,
+        "y1": -46,
+        "x2": -49,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -49,
+        "y1": -46,
+        "x2": -99,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -4,
+        "y": -18,
+        "text": "25",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -29,
+        "y1": -46,
+        "x2": 21,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 21,
+        "y1": -46,
+        "x2": -29,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 35,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 66,
+        "y": -18,
+        "text": "26",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 41,
+        "y1": -46,
+        "x2": 91,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 91,
+        "y1": -46,
+        "x2": 41,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 105,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 136,
+        "y": -18,
+        "text": "27",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 111,
+        "y1": -46,
+        "x2": 161,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 161,
+        "y1": -46,
+        "x2": 111,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": 175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": 206,
+        "y": -18,
+        "text": "28",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": 181,
+        "y1": -46,
+        "x2": 231,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": 231,
+        "y1": -46,
+        "x2": 181,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       }
+      ],
+      "t": 0.5299999999999999
+     },
+     {
+      "id": "wk4",
+      "kind": "shapes",
+      "x": 770,
+      "y": 808,
+      "s": 0.95,
+      "shapes": [
+       {
+        "t": "rect",
+        "x": -245,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -214,
+        "y": -18,
+        "text": "29",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -239,
+        "y1": -46,
+        "x2": -189,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -189,
+        "y1": -46,
+        "x2": -239,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "rect",
+        "x": -175,
+        "y": -52,
+        "w": 62,
+        "h": 52,
+        "r": 8,
+        "fill": "paper"
+       },
+       {
+        "t": "text",
+        "x": -144,
+        "y": -18,
+        "text": "30",
+        "size": 26,
+        "fill": "ink"
+       },
+       {
+        "t": "line",
+        "x1": -169,
+        "y1": -46,
+        "x2": -119,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       },
+       {
+        "t": "line",
+        "x1": -119,
+        "y1": -46,
+        "x2": -169,
+        "y2": -6,
+        "stroke": "#ff5a4a",
+        "sw": 7
+       }
+      ],
+      "t": 0.6799999999999999
+     },
+     {
+      "id": "t5c",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "SAVED",
+      "from": 0,
+      "fmt": "$%d",
+      "sub": "IN 30 DAYS",
+      "color": "green",
+      "t": 0.1
+     }
+    ],
+    "anims": [
+     {
+      "target": "t5c",
+      "t": 0.12,
+      "do": "count",
+      "to": 403,
+      "d": 1.0
+     },
+     {
+      "target": "t5c",
+      "t": 0.85,
+      "do": "burst"
+     },
+     {
+      "target": "n5",
+      "t": 0.5,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "Keep it up for twelve months, and that is four thousand eight hundred thirty-six dollars.",
+    "set": "bank",
+    "items": [
+     {
+      "id": "n6",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "point",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "bk",
+      "kind": "bank",
+      "x": 640,
+      "y": 900,
+      "s": 1.9,
+      "t": 0.25
+     },
+     {
+      "id": "q6",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "× 12 MONTHS",
+      "color": "acc",
+      "size": 38,
+      "t": 0.1
+     },
+     {
+      "id": "c6",
+      "kind": "cash",
+      "x": 780,
+      "y": 330,
+      "name": "IN 12 MONTHS",
+      "from": 403,
+      "fmt": "$%d",
+      "sub": "IF IT HOLDS",
+      "color": "green",
+      "t": 0.35
+     }
+    ],
+    "anims": [
+     {
+      "target": "c6",
+      "t": 0.45,
+      "do": "count",
+      "to": 4836,
+      "d": 1.8
+     },
+     {
+      "target": "bk",
+      "t": 0.6,
+      "do": "pop"
+     },
+     {
+      "target": "c6",
+      "t": 0.92,
+      "do": "burst"
+     }
+    ]
+   },
+   {
+    "say": "You do not have to cut everything. Pick the habits you will not miss.",
+    "set": "living",
+    "items": [
+     {
+      "id": "n7",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "think",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "ck",
+      "kind": "checklist",
+      "x": 640,
+      "y": 760,
+      "s": 1.0,
+      "size": 34,
+      "items": [
+       "COFFEE",
+       "TAKEAWAY LUNCH",
+       "UNUSED APP",
+       "IMPULSE ORDERS"
+      ],
+      "n": 0,
+      "t": 0.25
+     }
+    ],
+    "anims": [
+     {
+      "target": "c6",
+      "t": 0.02,
+      "do": "fade",
+      "d": 0.2
+     },
+     {
+      "target": "ck",
+      "t": 0.45,
+      "do": "grow",
+      "to": 2,
+      "d": 1.0
+     },
+     {
+      "target": "n7",
+      "t": 0.7,
+      "do": "pose",
+      "to": "cheer"
+     }
+    ]
+   },
+   {
+    "say": "Example prices only, not financial advice. Which habit would you skip first?",
+    "set": "living",
+    "items": [
+     {
+      "id": "n8",
+      "kind": "figure",
+      "x": 270,
+      "y": 900,
+      "pose": "shrug",
+      "t": 0.05,
+      "s": 1.2,
+      "style": "kid",
+      "hoodie": "blue",
+      "hairstyle": "spiky",
+      "hair": "#8a3b12",
+      "skin": "tan"
+     },
+     {
+      "id": "q8",
+      "kind": "pill",
+      "x": 540,
+      "y": 95,
+      "text": "WHICH ONE FIRST?",
+      "color": "acc",
+      "size": 38,
+      "t": 0.1
+     },
+     {
+      "id": "t8",
+      "kind": "tag",
+      "x": 640,
+      "y": 420,
+      "text": "EXAMPLE ONLY",
+      "color": "blue",
+      "size": 36,
+      "t": 0.4
+     }
+    ],
+    "anims": [
+     {
+      "target": "t8",
+      "t": 0.6,
+      "do": "burst"
+     },
+     {
+      "target": "n8",
+      "t": 0.5,
+      "do": "pose",
+      "to": "point"
+     }
+    ]
+   }
+  ]
+ },
+ "facts": [
+  {
+   "claim": "coffee habit",
+   "expr": "5*22",
+   "value": 110,
+   "tol": 0.005
+  },
+  {
+   "claim": "lunch habit",
+   "expr": "(13-4)*22",
+   "value": 198,
+   "tol": 0.005
+  },
+  {
+   "claim": "total",
+   "expr": "5*22+(13-4)*22+15+4*20",
+   "value": 403,
+   "tol": 0.005
+  },
+  {
+   "claim": "year",
+   "expr": "(5*22+(13-4)*22+15+4*20)*12",
+   "value": 4836,
+   "tol": 0.005
+  }
+ ]
+}

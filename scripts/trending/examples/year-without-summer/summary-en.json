@@ -1,0 +1,76 @@
+{
+  "genre": "explainer",
+  "content_id": "year-without-summer-2026-12-09",
+  "language": "en",
+  "title": "1816 — The Missing Summer and the Birth of Frankenstein",
+  "caption": "AI narration. Original historical illustrations and qualitative atmospheric diagrams, with credited NASA modern Tambora photograph. Climate helped set the literary context; it did not mechanically cause a novel.",
+  "sources": [
+    "https://scied.ucar.edu/learning-zone/how-climate-works/how-volcanoes-influence-climate",
+    "https://doi.org/10.1088/1748-9326/ab3a10",
+    "https://www.gutenberg.org/files/42324/42324-h/42324-h.htm",
+    "https://images.nasa.gov/details/iss020e006563",
+    "https://www.gutenberg.org/files/41445/41445-h/41445-h.htm"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Trace eruption, aerosols, regional cold and literary circumstances without an overnight-origin myth.",
+    "resolution": "Weather helped create circumstances; Shelley developed the novel, published in1818, and recalled its origin in1831.",
+    "voice_direction": "One narrator; concerned for harvest losses, curious in the literary passage, restrained reflective resolution."
+  },
+  "beats": [
+    {
+      "narration": "Snow in June. In eighteen sixteen, northeastern North America suffered summer cold spells that damaged crops. What connects that weather to the creation of Frankenstein?",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "The trail leads back to April of the previous year. Mount Tambora, on Indonesia’s Sumbawa island, erupted violently. It devastated communities nearby, and its effects reached far beyond the island.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "This was not simply a black ash cloud hiding the whole world for a year. Most heavy ash fell out quickly. Sulfur gases reaching the stratosphere were crucial to the longer cooling.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "There, sulfur dioxide formed tiny sulfuric-acid aerosol droplets. They scattered some incoming sunlight back into space. Less energy reached the surface, helping it cool.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "Winds spread the aerosols. The following year, many parts of the North Atlantic region had an unusually cold summer. Snow did not fall everywhere, every day; circulation also shaped the rain and cold.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "Frost, cold and excessive rain ruined harvests in many places. For people depending on those crops, this was a food crisis, not a romantic summer. The damage was uneven across regions.",
+      "pause_after_ms": 550
+    },
+    {
+      "narration": "That summer, Mary Shelley was staying near Lake Geneva, close to Byron’s circle. She later recalled incessant rain repeatedly confining them indoors for days. That was the setting, not the whole explanation.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "They read ghost stories, and Byron proposed that each person write one. Mary did not find her idea immediately. Conversations about life and the possibility of animating matter helped feed her imagination.",
+      "pause_after_ms": 380
+    },
+    {
+      "narration": "In an introduction written years later, Mary recalled a haunting vision of a creator horrified by the being he had made. That seed grew into a novel, rather than a finished book produced in one rainy night.",
+      "pause_after_ms": 450
+    },
+    {
+      "narration": "Frankenstein appeared in eighteen eighteen. Keep three dates separate: Tambora’s eruption in eighteen fifteen, the extraordinary summer of eighteen sixteen, and the book’s publication in eighteen eighteen.",
+      "pause_after_ms": 600
+    },
+    {
+      "narration": "Tambora made the cold summer more likely; it did not determine every rainstorm. And the famous account of the idea’s arrival is the author’s eighteen thirty-one recollection, not a diary entry written that night.",
+      "pause_after_ms": 500
+    },
+    {
+      "narration": "An eruption can alter sunlight, weather and human circumstances. But weather did not write Frankenstein. It helped set the stage; Mary Shelley transformed fear and questions about life into literature.",
+      "pause_after_ms": 0
+    }
+  ]
+}

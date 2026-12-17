@@ -1,0 +1,73 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-evidence-2026-12-03",
+  "language": "vi",
+  "title": "Nấm mốc: nguy cơ hay bằng chứng?",
+  "caption": "Minh họa gốc, giọng AI. Tách thống kê lịch sử, nguy cơ nấm có thật và nguyên nhân chưa xác nhận.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Đức Trí",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Test the death-list narrative against the full cohort and distinguish fungal hazard from historical causation.",
+    "resolution": "No association detected in a limited cohort; Aspergillus is a real general hazard but not an established cause of these historical deaths.",
+    "voice_direction": "One restrained documentary storyteller, curious rather than horror or character dialogue."
+  },
+  "beats": [
+    {
+      "narration": "Nấm mốc có thể gây bệnh thật. Nhưng điều đó có chứng minh nấm đã gây ra lời nguyền Tutankhamun?",
+      "pause_after_ms": 260
+    },
+    {
+      "narration": "Theo CDC, Aspergillus là nấm mốc phổ biến trong môi trường. Bào tử rất nhỏ có thể đi theo không khí và được hít vào. Không cần một lăng mộ cổ mới có thể gặp chúng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Phần lớn người hít bào tử không mắc bệnh. Cơ thể thường xử lý được sự tiếp xúc ấy. Vì thế, bào tử xuất hiện không đồng nghĩa mọi người có mặt sẽ bị viêm phổi.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Người suy giảm miễn dịch hoặc có bệnh phổi dễ gặp vấn đề hơn. Trong thể xâm lấn nặng, nhiễm nấm có thể từ phổi lan sang nơi khác. Đây là cơ chế bệnh đã biết, không phải chẩn đoán cho đoàn khai quật.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Hãy tách ba câu hỏi: có tác nhân trong môi trường không; một người có thật sự phơi nhiễm không; và chính tác nhân ấy có gây ra bệnh của họ không? Mỗi bước đều cần bằng chứng riêng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Để nối nấm với một ca bệnh, cần dữ liệu phù hợp như mẫu bệnh phẩm, xét nghiệm và diễn biến lâm sàng. Chỉ thấy bụi, hay nghe chữ viêm phổi trong một ghi chép cũ, chưa nối được chuỗi ấy.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Câu chuyện bào tử ngủ yên hàng nghìn năm nghe rất hợp với một căn phòng đóng kín. Nhưng các nguồn ở đây không chứng minh bào tử gây bệnh trong vụ này đã sống từ thời an táng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Phát hiện nấm ngày nay cũng không tự xác định được nó có mặt từ bao giờ. Một phát hiện môi trường, tuổi của vật liệu khảo cổ, và nguyên nhân một cái chết là ba điều khác nhau.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Bởi vậy, ta không cần chọn giữa phép thuật và một lời giải nấm chắc chắn. Có thể bác bỏ cách kể thiếu bằng chứng, đồng thời thừa nhận nguy cơ sinh học thật mà chưa quy nó cho ca bệnh lịch sử.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Khi quay lại cánh cửa ấy, hãy mang theo cả danh sách người sống, người chết và khoảng trống hồ sơ. Khi nhìn một bào tử, hãy hỏi nó chứng minh sự hiện diện, sự phơi nhiễm, hay nguyên nhân bệnh.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Kết luận có hai phần: nghiên cứu lịch sử không tìm thấy bằng chứng ủng hộ tử vong sớm vì lời nguyền; Aspergillus có thể gây bệnh nặng ở người dễ tổn thương, nhưng chưa được xác nhận là thủ phạm của những cái chết này.",
+      "pause_after_ms": 260
+    },
+    {
+      "narration": "Bí ẩn hấp dẫn nhất không phải một vị vua đang trừng phạt người mở mộ. Đó là cách một cái chết, một tiêu đề và những phần dữ liệu bị bỏ quên kết hợp thành điều ta tưởng đã được chứng minh.",
+      "pause_after_ms": 260
+    }
+  ]
+}

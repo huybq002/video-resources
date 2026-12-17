@@ -60,12 +60,37 @@ FRANCHISE = re.compile(
 
 PLACEHOLDER = re.compile(r"\b(TODO|TBD|xxx|lorem ipsum|<[a-z_]+>)\b", re.I)
 
+# Institutions a channel may NAME WHEN CITING A SOURCE (explainer channels: "a study at Harvard found ...").
+# Off by default: the list comes from channel.json `policy.cite_institutions`, so a fiction channel keeps the strict rule.
+# Only entries that are also in REAL_ENTITY matter; a company, scandal, law-enforcement body or coin can never be
+# allowed this way, and a listed name outside a citation phrase is still a problem.
+CITE_ORGS = set()
+_ATTR_BEFORE = re.compile(
+    r"(according to|a (?:\w+ )?(?:study|survey|paper|report|analysis)\s+(?:by|from|at|of)|"
+    r"(?:researchers|scientists|economists|psychologists|authors)\s+(?:at|from)|"
+    r"(?:research|data|figures|statistics|numbers|findings|guidance)\s+(?:by|from|at|of)|"
+    r"published by|sources?:|cited by|"
+    r"theo|nghiên cứu (?:của|tại|từ)|số liệu (?:của|từ)|báo cáo (?:của|từ)|(?:các )?nhà (?:nghiên cứu|khoa học|kinh tế) (?:ở|tại|của))"
+    r"\s+(?:the |a |an )?$", re.I)
+_ATTR_AFTER = re.compile(
+    r"^\s+(?:university\s+)?(?:study|studies|researchers?|team|paper|report|survey|data|economists|psychologists|scientists|"
+    r"guidance|nghiên cứu|các nhà|báo cáo)\b", re.I)
+
+
+def cited_as_source(text, m):
+    """True when the matched institution is only being credited as a source (and the channel allows that name)."""
+    if m.group(0) not in CITE_ORGS:
+        return False
+    before = text[max(0, m.start() - 60):m.start()]
+    return bool(_ATTR_BEFORE.search(before) or _ATTR_AFTER.search(text[m.end():m.end() + 40]))
+
+
 problems, notes = [], []
 
 
 def scan(text, where, news=False):
     """news=True (lane news, data/news-lane.md): real organisations may be named as sources state them, so REAL_ENTITY is not applied;
-    every other rule still is."""
+    every other rule still is. A name in CITE_ORGS is also allowed when cited as a source (see cited_as_source)."""
     for rx, msg in (
         (TRUTH_CLAIM, "claims the story is true. Crime stories here are FICTION: remove the claim "
                       "(channel.json mystery.hard_rules, data/platform-policy.md)"),
@@ -76,6 +101,8 @@ def scan(text, where, news=False):
         (PLACEHOLDER, "left a placeholder in text that ships"),
     ):
         for m in ([] if (news and rx is REAL_ENTITY) else rx.finditer(text)):
+            if rx is REAL_ENTITY and cited_as_source(text, m):
+                continue
             frag = text[max(0, m.start() - 40):m.end() + 40].replace("\n", " ")
             problems.append(f"{where}: {msg} -> ...{frag.strip()}...")
 
@@ -193,6 +220,7 @@ def main() -> int:
         print(f"not found: {p}", file=sys.stderr)
         return 1
     cfg = json.load(open(a.channel, encoding="utf-8")) if pathlib.Path(a.channel).is_file() else {}
+    CITE_ORGS.update(str(x) for x in (cfg.get("policy") or {}).get("cite_institutions", []))
 
     if a.kind == "task":
         text = p.read_text(encoding="utf-8"); fm = frontmatter(text)

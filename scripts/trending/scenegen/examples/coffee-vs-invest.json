@@ -1,0 +1,476 @@
+{
+ "palette": "cream",
+ "lang": "en",
+ "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+ "beats": [
+  {
+   "say": "One coffee a day.",
+   "caption": "ONE COFFEE A DAY",
+   "items": [
+    {
+     "id": "me",
+     "kind": "figure",
+     "x": 240,
+     "y": 900,
+     "life": "all",
+     "t": 0.02
+    },
+    {
+     "id": "cup",
+     "kind": "circle",
+     "x": 520,
+     "y": 780,
+     "r": 70,
+     "color": "acc",
+     "text": "$5",
+     "size": 54,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.6,
+     "do": "pose",
+     "to": "think"
+    }
+   ]
+  },
+  {
+   "say": "Five dollars. Every single day.",
+   "caption": "$5. EVERY DAY",
+   "items": [
+    {
+     "kind": "coin",
+     "x": 560,
+     "y": 900,
+     "t": 0.15
+    },
+    {
+     "kind": "coin",
+     "x": 680,
+     "y": 900,
+     "t": 0.4
+    },
+    {
+     "kind": "coin",
+     "x": 800,
+     "y": 900,
+     "t": 0.65
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.2,
+     "do": "pose",
+     "to": "idle"
+    }
+   ]
+  },
+  {
+   "say": "That is one hundred fifty dollars a month.",
+   "caption": "$150 A MONTH",
+   "items": [
+    {
+     "id": "n1",
+     "kind": "counter",
+     "x": 620,
+     "y": 520,
+     "size": 140,
+     "color": "red",
+     "from": 0,
+     "fmt": "$%d",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.15,
+       "do": "count",
+       "to": 150,
+       "d": 1.6
+      }
+     ]
+    },
+    {
+     "id": "s1",
+     "kind": "stack",
+     "x": 660,
+     "y": 900,
+     "n": 2,
+     "cols": 3,
+     "color": "acc",
+     "t": 0.3,
+     "anim": [
+      {
+       "t": 0.4,
+       "do": "grow",
+       "to": 8,
+       "d": 1.6
+      }
+     ]
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "Now, skip the coffee.",
+   "caption": "SKIP THE COFFEE",
+   "items": [
+    {
+     "id": "tg",
+     "kind": "tag",
+     "x": 640,
+     "y": 760,
+     "text": "NO COFFEE",
+     "color": "red",
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.4,
+     "do": "pose",
+     "to": "cheer"
+    },
+    {
+     "target": "tg",
+     "t": 0.5,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "And invest the same money instead.",
+   "caption": "INVEST IT INSTEAD",
+   "items": [
+    {
+     "id": "you",
+     "kind": "figure",
+     "x": 790,
+     "y": 900,
+     "life": "all",
+     "pose": "cheer",
+     "color": "green",
+     "t": 0.05
+    },
+    {
+     "id": "bag",
+     "kind": "bag",
+     "x": 540,
+     "y": 900,
+     "t": 0.3
+    },
+    {
+     "id": "ar",
+     "kind": "arrow",
+     "x": 540,
+     "y": 640,
+     "dx": 0,
+     "dy": -120,
+     "color": "green",
+     "t": 0.6
+    }
+   ],
+   "anims": [
+    {
+     "target": "bag",
+     "t": 0.8,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "Same one hundred fifty dollars, every month.",
+   "caption": "SAME $150, EVERY MONTH",
+   "items": [
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "x": 500,
+     "y": 900,
+     "text": "1",
+     "t": 0.1
+    },
+    {
+     "id": "n2",
+     "kind": "counter",
+     "x": 680,
+     "y": 560,
+     "size": 110,
+     "color": "green",
+     "from": 0,
+     "fmt": "$%d",
+     "t": 0.3,
+     "anim": [
+      {
+       "t": 0.35,
+       "do": "count",
+       "to": 150,
+       "d": 1.4
+      }
+     ]
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "Now, give it twenty years.",
+   "caption": "NOW GIVE IT 20 YEARS",
+   "items": [
+    {
+     "id": "clk",
+     "kind": "clock",
+     "x": 480,
+     "y": 620,
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.15,
+       "do": "tilt",
+       "deg": 720,
+       "d": 2.2
+      }
+     ]
+    },
+    {
+     "id": "tr",
+     "kind": "tree",
+     "x": 600,
+     "y": 900,
+     "s": 0.5,
+     "life": "all",
+     "t": 0.3
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "Like a tree, it grows quietly.",
+   "caption": "IT GROWS QUIETLY",
+   "items": [],
+   "anims": [
+    {
+     "target": "tr",
+     "t": 0.1,
+     "do": "scale",
+     "to": 0.9,
+     "d": 1.6
+    },
+    {
+     "target": "you",
+     "t": 0.5,
+     "do": "pose",
+     "to": "idle"
+    }
+   ]
+  },
+  {
+   "say": "About seven percent a year, in this example.",
+   "caption": "ABOUT 7% A YEAR",
+   "items": [
+    {
+     "id": "pg",
+     "kind": "tag",
+     "x": 470,
+     "y": 470,
+     "text": "7% / YEAR",
+     "color": "green",
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "tr",
+     "t": 0.3,
+     "do": "scale",
+     "to": 1.0,
+     "d": 1.6
+    }
+   ],
+   "sub": "AN EXAMPLE, NOT A PROMISE"
+  },
+  {
+   "say": "After twenty years, about seventy eight thousand dollars.",
+   "caption": "$78,000 AFTER 20 YEARS",
+   "items": [
+    {
+     "id": "n3",
+     "kind": "counter",
+     "x": 560,
+     "y": 400,
+     "size": 110,
+     "color": "green",
+     "from": 0,
+     "fmt": "$%d",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.15,
+       "do": "count",
+       "to": 78000,
+       "d": 3.0
+      }
+     ]
+    }
+   ],
+   "anims": [
+    {
+     "target": "tr",
+     "t": 0.2,
+     "do": "scale",
+     "to": 1.2,
+     "d": 2.4
+    },
+    {
+     "target": "tr",
+     "t": 0.8,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "But you only put in thirty six thousand.",
+   "caption": "YOU ONLY PUT IN $36,000",
+   "items": [
+    {
+     "id": "b1",
+     "kind": "bar",
+     "x": 470,
+     "y": 900,
+     "w": 150,
+     "h": 120,
+     "color": "blue",
+     "text": "$36K",
+     "t": 0.15,
+     "anim": [
+      {
+       "t": 0.25,
+       "do": "grow",
+       "to": 150,
+       "d": 0.9
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "kind": "bar",
+     "x": 660,
+     "y": 900,
+     "w": 150,
+     "h": 120,
+     "color": "green",
+     "text": "$78K",
+     "t": 0.45,
+     "anim": [
+      {
+       "t": 0.55,
+       "do": "grow",
+       "to": 300,
+       "d": 1.2
+      }
+     ]
+    }
+   ],
+   "anims": [
+    {
+     "target": "tr",
+     "t": 0,
+     "do": "fade",
+     "d": 0.3
+    }
+   ]
+  },
+  {
+   "say": "The rest, forty two thousand, is just time.",
+   "caption": "THE REST IS JUST TIME",
+   "items": [
+    {
+     "id": "bx",
+     "kind": "box",
+     "x": 540,
+     "y": 560,
+     "w": 500,
+     "h": 110,
+     "color": "red",
+     "text": "$42K FROM TIME",
+     "size": 38,
+     "t": 0.15
+    },
+    {
+     "id": "ar2",
+     "kind": "arrow",
+     "x": 540,
+     "y": 900,
+     "dx": 0,
+     "dy": -150,
+     "color": "green",
+     "t": 0.5
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "That is the power of compounding.",
+   "caption": "THE POWER OF COMPOUNDING",
+   "items": [
+    {
+     "id": "g1",
+     "kind": "gift",
+     "x": 540,
+     "y": 900,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "g1",
+     "t": 0.5,
+     "do": "burst"
+    },
+    {
+     "target": "you",
+     "t": 0.4,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "Same money. Two very different futures.",
+   "caption": "SAME MONEY. TWO FUTURES.",
+   "items": [
+    {
+     "id": "t2",
+     "kind": "tag",
+     "x": 400,
+     "y": 470,
+     "text": "COFFEE",
+     "t": 0.15
+    },
+    {
+     "id": "t3",
+     "kind": "tag",
+     "x": 700,
+     "y": 470,
+     "text": "INVEST",
+     "color": "green",
+     "t": 0.45
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.3,
+     "do": "pose",
+     "to": "sad"
+    },
+    {
+     "target": "you",
+     "t": 0.5,
+     "do": "burst"
+    }
+   ]
+  }
+ ]
+}

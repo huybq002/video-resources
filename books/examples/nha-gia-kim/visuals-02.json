@@ -1,0 +1,61 @@
+{
+  "book": "nha-gia-kim",
+  "part": 2,
+  "beats": [
+    {
+      "set": "caravan",
+      "action": "VƯỢT QUA BIỂN CÁT",
+      "pan": 12
+    },
+    {
+      "set": "englishman",
+      "action": "NGƯỜI BẠN CÙNG ĐƯỜNG",
+      "pan": -12
+    },
+    {
+      "set": "books",
+      "action": "SÁCH VÀ ĐỜI SỐNG",
+      "pan": 12
+    },
+    {
+      "set": "camp",
+      "action": "CHỈ CÒN HIỆN TẠI",
+      "pan": -12
+    },
+    {
+      "set": "war_route",
+      "action": "CHIẾN SỰ TRÊN ĐƯỜNG",
+      "pan": 12
+    },
+    {
+      "set": "oasis",
+      "action": "ỐC ĐẢO AL FAYOUM",
+      "pan": -12
+    },
+    {
+      "set": "well",
+      "action": "CUỘC GẶP BÊN GIẾNG",
+      "pan": 12
+    },
+    {
+      "set": "fatima",
+      "action": "ĐIỀU GÌ GIỮ CẬU LẠI",
+      "pan": -12
+    },
+    {
+      "set": "alchemy_student",
+      "action": "NGƯỜI ANH BẮT ĐẦU THỬ",
+      "pan": 12
+    },
+    {
+      "set": "hawks",
+      "action": "HAI CON CHIM TRÊN TRỜI",
+      "pan": -12
+    },
+    {
+      "set": "chiefs",
+      "action": "MỘT LỜI CẢNH BÁO",
+      "pan": 12
+    }
+  ]
+}

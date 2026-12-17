@@ -1,0 +1,76 @@
+{
+  "genre": "storytelling",
+  "category": "situational-comedy",
+  "fiction": true,
+  "content_id": "original-call-back-demo",
+  "language": "vi",
+  "title": "Cuộc gọi cứ để lát nữa",
+  "caption": "Original fictional directing example; not a researched trend.",
+  "sources": [],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "The missed call becomes a real conversation.",
+    "resolution": "Minh calls back and listens instead of continuing to scroll."
+  },
+  "beats": [
+    {
+      "narration": "Minh nhìn cuộc gọi nhỡ. Cậu tưởng mình sẽ gọi lại ngay.",
+      "stage": "hook",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Notices the missed call",
+        "emotion": "curious",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    },
+    {
+      "narration": "Rồi một thông báo mới xuất hiện. Minh lại đọc tiếp.",
+      "stage": "escalation",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Reads a new alert",
+        "emotion": "worried",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    },
+    {
+      "narration": "Màn hình sáng thêm lần nữa. Minh chợt nhớ người đang chờ.",
+      "stage": "twist",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Remembers the caller",
+        "emotion": "shock",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    },
+    {
+      "narration": "Cậu ngừng lướt, gọi lại và lắng nghe. Cuộc trò chuyện bắt đầu.",
+      "stage": "closing",
+      "shot": {
+        "place": "Home desk at night",
+        "framing": "medium",
+        "action": "Calls back and listens",
+        "emotion": "resolved",
+        "props": [
+          "phone",
+          "desk lamp"
+        ]
+      }
+    }
+  ]
+}

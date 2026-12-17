@@ -66,3 +66,23 @@ The next night publishes full videos again, until the skill or tool changes.
 - Before starting a task or a render the job checks the time left (render takes about 7 s per video second). It does not start work it cannot finish.
 - On a usage-limit error, or with less than 15 minutes left, Claude stops at once, commits its notes and leaves the task in `tasks/pending/` with `status: in-progress`. The next night picks it up again and continues from the notes.
 - Bundles and voice-over of unfinished tasks are kept in the Actions cache (restored the next night; the cache is evicted after about 7 days without use).
+
+## Trending job (4 video types, 8 videos a night)
+
+Separate from the night job above; its tasks live in `tasks/trending/` so the legacy job never picks them up.
+OFF until the repository variable `TRENDING_JOB_ENABLED` is `true` (the manual "Run workflow" button always works).
+
+1. `trending-research.yml` (00:00 Vietnam): `scripts/trending/job/research.py` ranks trending / high-view videos for the 4 types
+   (`data/trending-types.json`: moneyinmono, nolledge, bee, taichinh), `plan.py` puts the best new idea of each on the queue
+   (`tasks/trending/DATE-TYPE.md`, no repeats: `data/trending/history.json`), Claude writes `specs/trending/DATE/TYPE.json`
+   (`.github/prompts/trending-specs.md`), `specs.py check` marks the task `ready` and stamps `data/trending/last_update.json`.
+2. `trending-render.yml`: starts `delay_minutes` (10) after the last task update and makes, per type, a 9:16 and a 16:9 video
+   (`render.py`): voice by the content rule, pack build, render, motion gate (`scripts/refs/gate.py`), `manifest.json`.
+   Outputs: workflow artifact `trending-DATE` (`TYPE-9x16.mp4`, `TYPE-16x9.mp4`, `manifest.json`).
+No repeats: `data/trending/themes.json` keeps a theme taxonomy and history; a theme is blocked for `cooldown_days` (30) for every video type,
+`plan.py` ranks by how far a video beat its batch (not raw views) and `specs.py check` rejects a spec whose `idea.theme` is cooling down.
+Idea-specific scenes: a spec with `engine: scenegen` carries its own scene script (`scripts/trending/scenegen/`, a small DSL of figures, coins, stacks, bars,
+trees, counters...) written for that idea; each type keeps its own look (`palette`: moneyinmono=dio bright toy-room diorama, nolledge=nol bright paper line drawing, bee=bee squared paper, taichinh=taichinh news cards; checked by `specs.py`), both 9:16 and 16:9 are laid out natively (no blurred side bars), the voice is made first and every beat lasts as long as its sentence (narration-driven: voiced about 85% of the time, like the reference channels); `specs.py check` builds it in both formats and reports overlaps, off-canvas text and dead stretches until it is clean.
+The video is marked `needs_review` with a contact sheet. Without it, the fixed packs below only vary numbers and wording.
+Limits: moneyinmono is SILENT (music + sound effects only, `scenegen.silent`), nolledge is a fixed-metaphor template (numbers, currency, wording and narration change; a new metaphor needs a new scene).
+16:9 is native for nolledge; for the other three it is the portrait video centred on a blurred copy (`layout: pillarbox` in the manifest).

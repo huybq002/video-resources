@@ -1,0 +1,157 @@
+{
+  "genre": "explainer",
+  "fiction": true,
+  "content_id": "after-breakup-fate-part-2",
+  "language": "vi",
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice_profile": "reflective",
+  "title": "Còn duyên, hai người có quay lại? · 2",
+  "caption": "Câu chuyện hư cấu. Nghiên cứu là nền giải thích, không dự đoán chuyện tình của một cá nhân. Hình ảnh hoạt họa gốc; có hỗ trợ AI.",
+  "sources": [
+    "https://doi.org/10.1177/0146167209352250",
+    "https://doi.org/10.1111/fare.12336"
+  ],
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Missing someone is not a promise of reunion; both choose whether to try again.",
+    "resolution": "Nhi returns the scarf; both choose a bounded opportunity to reconnect without promising an ending.",
+    "voice_direction": "Reflective, conversational narrator. No promised per-line emotional acting."
+  },
+  "beats": [
+    {
+      "narration": "Vậy đây sẽ là một lần quay lại, hay chỉ là bắt đầu lại chính vòng lặp cũ? Câu hỏi ấy đi cùng họ đến chiếc bàn quen.",
+      "pause_after_ms": 180,
+      "stage": "hook",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Chiếc khăn nằm giữa hai người. Không ai vội chạm vào. Nhi từng nghĩ gặp lại sẽ khiến khoảng cách biến mất. Hóa ra, họ vẫn phải học cách ngồi cùng khoảng cách ấy.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhi thừa nhận trước đây cô thường im lặng, rồi chờ An tự hiểu. Cô nhìn xuống một lúc mới ngẩng lại. Lần này, cô không muốn gọi sự im lặng ấy là duyên.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "nhi",
+        "action": "nhi reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An đặt cốc xuống. Anh chưa nói đến chuyện quay lại. Anh muốn biết, nếu một ngày vấn đề cũ trở về, lần này hai người sẽ làm gì khác.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "an",
+        "action": "an reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Họ nhớ lại cánh cửa đã khép. Một người càng sợ mất nhau càng hỏi dồn. Người kia càng bị hỏi càng tránh đi. Cuối cùng, cả hai đều đứng ngoài điều người kia thật sự cần.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "hallway",
+        "action": "hallway reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Một nghiên cứu ghi nhận mối liên hệ giữa những lần chia tay rồi tái hợp và căng thẳng tâm lý. Đó là một liên hệ được quan sát, không phải bằng chứng về nguyên nhân.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "research",
+        "action": "research reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Và càng không phải lời tiên đoán về mọi cặp đôi. Nhi và An không thể lấy một kết quả nghiên cứu làm câu trả lời sẵn. Họ vẫn phải nhìn vào cách mình đối xử với nhau.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "limits",
+        "action": "limits reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Giữa cuộc nói chuyện, Nhi xin một khoảng dừng. Cô nhìn xuống, rồi chủ động nhìn lại An. Anh chờ cô nói tiếp. Một việc rất nhỏ, nhưng khác với ngày cánh cửa còn khép.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "listen",
+        "action": "listen reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Vài tuần sau, họ vẫn gặp nhau. Không ai lấy một buổi chiều dịu dàng để xóa những lần làm nhau tổn thương. Điều họ nhìn vào là những thay đổi còn ở lại qua nhiều cuộc gặp.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Rồi Nhi trả chiếc khăn. Cô không còn cần giữ một món đồ để níu một người. Trả lại không có nghĩa là hết yêu. Chỉ là chiếc khăn không phải giữ hộ cô câu trả lời nữa.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "return",
+        "action": "return reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Họ chọn tiếp tục tìm hiểu nhau, chậm hơn. Cả hai vẫn có quyền đổi ý. Lần này, một lời đồng ý không biến thành món nợ buộc người kia phải ở lại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "together",
+        "action": "together reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nếu gọi đó là còn duyên, thì duyên đã cho họ một mái hiên để gặp lại. Nhưng đứng gần nhau dưới mưa vẫn chưa trả lời được họ sẽ sống cùng nhau ra sao.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "shelter",
+        "action": "shelter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Có quay lại hay không, họ chưa thể biết hết. Nhưng lần này, Nhi không phải im lặng để thử xem An có hiểu. Và An không phải đoán. Câu chuyện còn mở, còn cách họ bắt đầu đã khác.",
+      "pause_after_ms": 180,
+      "stage": "closing",
+      "shot": {
+        "place": "ending",
+        "action": "ending reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    }
+  ],
+  "voice": "Ngọc Linh",
+  "narration_mode": "single-third-person-storyteller",
+  "editorial_revision": "narrator-emotional-arc-v4"
+}

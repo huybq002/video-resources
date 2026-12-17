@@ -1,0 +1,7 @@
+$ git diff --check
+
+STDOUT:
+
+STDERR:
+
+EXIT_CODE=0

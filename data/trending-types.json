@@ -1,0 +1,77 @@
+{
+ "_readme": "The four video types the trending job makes every night. One idea per type, researched from what is actually getting views, then built into a 9:16 and a 16:9 video. Edit keywords/language here to steer the job.",
+ "delay_minutes": 10,
+ "types": {
+  "moneyinmono": {
+   "pack": "diorama",
+   "language": "en",
+   "style": "NO VOICE: one continuous two-sided diorama (labels on each side, a YEAR chip counting up, the same money, two choices, years pass), a heavy beat + a sound for every coin/hit, a two-line end card",
+   "tiktok_refs": [
+    "moneyinmono"
+   ],
+   "keywords": [
+    "two people same salary different choices",
+    "loan vs saving money comparison",
+    "what happens if you invest 500 a month",
+    "renting vs buying explained"
+   ],
+   "palette": "dio",
+   "silent": true
+  },
+  "nolledge": {
+   "pack": "nolledge",
+   "language": "en",
+   "style": "two-person comparison in bright sets: a kid-style cast on a split screen, live money cards, a day/month counter, one outlined karaoke word, a yellow title pill, the same money and two choices, then the result in numbers",
+   "tiktok_refs": [
+    "nolledge",
+    "MoneyChoices1"
+   ],
+   "keywords": [
+    "two people same money different choices",
+    "minimum payment vs fixed payment credit card",
+    "start investing early vs late",
+    "emergency fund vs credit card repair"
+   ],
+   "palette": "mc",
+   "legacy_palettes": [
+    "nol"
+   ]
+  },
+  "bee": {
+   "pack": "bee",
+   "language": "vi",
+   "style": "cream paper explainer: one card built step by step, karaoke word at the bottom",
+   "tiktok_refs": [
+    "bee.bo176"
+   ],
+   "keywords": [
+    "trả góp 0% có thật là 0%",
+    "mẹo chi tiêu thông minh",
+    "khuyến mãi có thật sự lời",
+    "thẻ tín dụng trả tối thiểu"
+   ],
+   "palette": "bee"
+  },
+  "taichinh": {
+   "pack": "taichinh",
+   "language": "vi",
+   "style": "news hook: dark b-roll with a huge number, then infographic cards, a debate card and 3 tips",
+   "tiktok_refs": [
+    "88taichinh"
+   ],
+   "keywords": [
+    "giá xăng giảm",
+    "lãi suất tiết kiệm",
+    "lạm phát là gì",
+    "giá vàng hôm nay vì sao"
+   ],
+   "palette": "taichinh"
+  }
+ },
+ "plan_required_from": "2026-12-19",
+ "_plan": "Every scenegen spec dated plan_required_from or later must carry scenegen.plan (analysis, cast, props, scenes): the idea is analysed and storyboarded first, then the scenes are built to match it (scenegen/director.py).",
+ "formats": [
+  "9x16"
+ ],
+ "_formats": "Aspect ratios the nightly job builds and QA-checks. 16:9 is switched off for now; set [\"9x16\", \"16x9\"] to turn it back on."
+}

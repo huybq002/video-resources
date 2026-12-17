@@ -1,0 +1,120 @@
+{
+  "genre": "explainer",
+  "content_id": "voynich-evidence-2026-12-02",
+  "language": "vi",
+  "title": "Voynich: đọc được nét chữ, chưa hiểu lời người viết",
+  "caption": "Tài liệu khám phá dựa trên nguồn Yale; minh họa phương pháp được phân biệt với kết quả nghiên cứu. Ảnh bản thảo thuộc phạm vi công cộng; các mô hình là minh họa nguyên gốc. Giọng kể tổng hợp bằng AI. Chưa có lời giải được công nhận.",
+  "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM",
+    "https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Ngọc Linh",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate physical evidence from semantic decipherment and explain what a testable reading needs.",
+    "resolution": "Physical evidence is knowable; no accepted decipherment is claimed. The viewer understands how to evaluate proposed readings.",
+    "voice_direction": "Single restrained curious documentary narrator; punctuation and measured pauses only, no promise of emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "Chữ vẫn còn. Vì sao chúng ta chưa đọc được?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Trước mắt là một trang bản thảo thật: những dòng chữ màu nâu, một thân cây xanh, vài cánh hoa. Ta nhìn rõ từng nét. Nhưng nhìn thấy chữ chưa có nghĩa là hiểu được người viết.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Cuốn sách này thường được gọi là bản thảo Voynich. Thư viện Beinecke của Đại học Yale lưu giữ nó dưới ký hiệu M S bốn trăm linh tám. Tác giả và ý nghĩa văn bản vẫn chưa được xác định.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Muốn tìm lời giải, trước tiên phải tách hai câu hỏi. Cuốn sách được làm từ thứ gì, vào thời nào? Và những dấu mực trên đó đang nói điều gì? Mỗi câu hỏi cần một loại bằng chứng.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Theo Yale, các kiểm tra khoa học cho thấy vật liệu phù hợp với bản thảo được làm trong thế kỷ mười lăm. Đó là một manh mối về tuổi của vật thể đang nằm trước mắt chúng ta.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Nhưng tuổi tấm da không tự động cho biết ngày viết chữ. Càng không cho biết tên người viết, ngôn ngữ hay nội dung. Một kết quả đo có thể thu hẹp bí ẩn mà chưa giải được toàn bộ bí ẩn.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Báo cáo phân tích vật liệu năm hai nghìn không trăm linh chín mô tả các trang bằng da và những dòng mực nâu đen. Nhà nghiên cứu có thể khảo sát một dấu mực như vật chất, dù chưa hiểu nó như một từ.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Tranh vẽ mở ra một lối khác. Có những trang cây cỏ, những hình tròn mang chi tiết thiên văn và những hình giống bình đựng dược liệu. Yale phân chia bản thảo thành sáu phần dựa vào các hình minh họa.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Tuy nhiên, nhận ra hình một cái cây không có nghĩa là đọc được tên cây. Cũng chưa đủ để kết luận dòng bên cạnh là một bài thuốc. Bức tranh gợi hướng tìm kiếm; phần chữ vẫn cần được kiểm chứng riêng.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Đó là sức hút kỳ lạ của cuốn sách: mọi thứ dường như đang mời ta hiểu. Một bông hoa, một nhãn viết tay, một dòng kế tiếp. Nhưng mỗi dấu hiệu quen thuộc lại dẫn tới một câu hỏi chưa có đáp án.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Có thể đặt những giả thuyết: một ngôn ngữ chưa nhận diện, một cách viết tắt, hoặc văn bản được mã hóa. Đây là những khả năng để kiểm tra. Gọi tên một khả năng chưa biến nó thành lời giải.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Vậy khoa học đã biết được gì? Ta có vật thể, vật liệu và những trang có thể quan sát. Nhưng chưa có cách đọc được chấp nhận. Khoảng cách giữa biết tuổi một cuốn sách và hiểu nó vẫn còn nguyên.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Làm thế nào phân biệt một lời giải thật với một câu chuyện nghe rất hợp lý? Với Voynich, đây có lẽ là câu hỏi quan trọng hơn việc ai tuyên bố mình đã đọc được vài từ.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Hãy bắt đầu bằng quy tắc. Nếu một ký hiệu được đọc theo một cách, người giải mã phải giải thích khi nào quy tắc ấy áp dụng, khi nào thay đổi. Không thể đổi cách đọc tùy theo câu mình muốn tìm.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Ta có thể quan sát nét chữ và sự lặp lại. Nhưng một mẫu lặp chưa tự cho ta nghĩa của từ. Biết hai dấu giống nhau vẫn khác với biết chúng chỉ một loài cây hay một ý niệm.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Hãy hình dung một phép thử: xây dựng cách đọc từ một số trang, rồi dùng chính quy tắc ấy cho một trang chưa dùng để xây dựng nó. Đây là minh họa nguyên tắc kiểm tra, không phải kết quả giải mã bản thảo.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Nếu mỗi trang mới đều cần một bộ ngoại lệ mới, lời giải đang yếu đi. Nếu quy tắc tiếp tục tạo ra văn bản nhất quán, nó đáng được kiểm tra sâu hơn. Một câu dịch đẹp chỉ là điểm khởi đầu.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Người khác cũng cần áp dụng được phương pháp đó. Họ phải nhìn thấy các bước nối từ dấu mực đến âm, từ, rồi ý nghĩa. Sự thuyết phục nằm trong bằng chứng có thể kiểm tra, không chỉ ở sự tự tin.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Máy tính có thể giúp tổ chức dữ liệu và tìm mẫu. Nhưng một đoạn văn trôi chảy do máy tạo ra chưa đủ chứng minh cuốn sách nói như vậy. Nó vẫn phải vượt qua những phép thử vừa nêu.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Cũng có giả thuyết rằng các dấu ấy không mã hóa một thông điệp có nghĩa. Khả năng này cần bằng chứng như những khả năng khác. Chưa đọc được một văn bản chưa đủ để kết luận nó vô nghĩa.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Có một điều dễ nhầm ngay từ tên gọi. Yale ghi nhận cuốn sách xuất hiện trên thị trường sách hiếm năm một nghìn chín trăm mười hai qua người buôn sách Wilfrid Voynich. Tên ông không phải bằng chứng ông đã viết nó.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Theo thông tin giới thiệu của Yale được đối chiếu cho video này, chữ viết và ý nghĩa vẫn chưa được giải mã. Vì thế, một tuyên bố mới cần được xem như điều phải kiểm tra, trước khi được kể lại như một khám phá đã xác nhận.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Sự thiếu vắng một bản dịch không khiến mọi nghiên cứu trở nên vô ích. Ta vẫn có thể hiểu vật liệu, lịch sử lưu giữ và cấu trúc trang sách. Mỗi kết quả chắc chắn vẽ rõ thêm ranh giới của điều chưa biết.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Điều khiến Voynich cuốn hút không chỉ là một mật mã có thể tồn tại. Đó còn là cảm giác ở rất gần một người viết đã xa: nét mực vẫn ở đây, còn điều họ muốn nói thì chúng ta vẫn đang tìm cách lắng nghe.",
+      "pause_after_ms": 220
+    }
+  ]
+}

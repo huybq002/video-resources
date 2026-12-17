@@ -1,0 +1,83 @@
+{
+  "genre": "explainer",
+  "content_id": "cosmic-scale-2026-12-08",
+  "language": "en",
+  "title": "From Atoms to Superclusters — Where Do Humans Fit?",
+  "caption": "Sourced spatial-scale explainer; original schematic illustrations and explicit size definitions. AI narration.",
+  "sources": [
+    "https://home.cern/science/physics/standard-model",
+    "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+    "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+    "https://science.nasa.gov/earth/facts/",
+    "https://science.nasa.gov/neptune/facts/",
+    "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+    "https://www.nature.com/articles/nature13674",
+    "https://openstax.org/books/college-physics-2e/pages/33-4-particles-patterns-and-conservation-laws",
+    "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+    "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+    "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Replace impossible linear comparison with a consistent logarithmic length ruler and locate the human reference.",
+    "resolution": "Positions encode approximate characteristic lengths, thumbnails do not; atom to Laniakea spans nearly 35 orders, human position is not the midpoint and depends on chosen bounds.",
+    "voice_direction": "One curious clear narrator. Deliberate pauses at the ruler rule and at boundary qualifications."
+  },
+  "beats": [
+    {
+      "narration": "Put an atom beside Earth and only Earth remains visible. How can we compare both without fooling our eyes? Change the ruler, rather than enlarging things arbitrarily.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "On a logarithmic ruler, equal steps mean multiplying by ten: one meter, ten meters, one hundred meters. Position represents size; each illustration is enlarged separately so we can recognize it.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "At the microscopic end, the Standard Model describes the electron as a pointlike elementary particle. We have no measured diameter to draw it as a little marble. This question mark is deliberate.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "A typical atom is roughly one ten-billionth of a meter across. Its electron cloud is not a hard shell, and its nucleus is much smaller. The glow represents a distribution, not a solid surface.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "A eukaryotic cell is commonly about ten to one hundred micrometers wide. Choose a twenty-micrometer example: its width is roughly two hundred thousand times that of our representative atom.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Now mark a representative adult height of one point seven meters on the same ruler. Atom to person spans more than ten powers of ten. Equal screen sizes do not mean equal physical sizes.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Where do we sit on the cosmic ruler? Start at one meter. Earth’s equatorial diameter is about twelve thousand seven hundred fifty-six kilometers: more than ten million meters.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "For the Solar System, choose a boundary first. Neptune is about thirty astronomical units from the Sun. The diameter across that planetary region is nearly sixty units, or about nine trillion meters.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "That is not the entire Solar System. The proposed Oort Cloud extends vastly farther. Our Neptune circle is a chosen comparison boundary, not a wall where the Sun’s influence suddenly ends.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "The Milky Way’s disk is about one hundred thousand light-years across, roughly ten to the twenty-first meters. A light-year measures distance. Our planetary system has become just a location within the galaxy.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Farther out, Laniakea is defined through galaxy flow patterns and spans about one hundred sixty megaparsecs, over five hundred million light-years. It is neither a solid sphere nor necessarily one gravitationally bound object.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Atom to Laniakea covers nearly thirty-five powers of ten. Humans are not halfway along this ruler; any midpoint depends on the chosen endpoints. The ruler reveals proportions, not a privileged human position in the universe.",
+      "pause_after_ms": 350
+    }
+  ]
+}

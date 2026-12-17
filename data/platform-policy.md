@@ -24,6 +24,13 @@ places, dates, jobs, outcome. The video never claims to be a real case, and no t
 or caption says "true story", "real case" or anything equivalent. `policy_check.py` fails the build
 when it finds such a claim or a recognizable real entity.
 
+**Naming a source (money-mechanics branch).** An explainer may credit an institution as the source of
+a claim ("a study at Harvard found ...", "data from the CDC"). `channel.json` `policy.cite_institutions`
+lists the names allowed, and `policy_check.py` accepts a listed name only inside such a credit phrase.
+Everywhere else in the script the name is still rejected, and companies, scandals, law-enforcement
+bodies and coins are never allowed this way. The check cannot verify the claim: it has to be in the
+claim ledger with its source and date, quoted as published. A channel without that key keeps the strict rule.
+
 ## YouTube
 
 - **Inauthentic content** (renamed from "repetitious content" on 15 July 2025): mass-produced and

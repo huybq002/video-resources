@@ -1,0 +1,62 @@
+name: Trending research
+
+# Step 1+2 of the trending job (owner request 2026-12-11):
+#   research trending / high-view ideas for the 4 video types -> add one task per type to tasks/trending/ -> Claude writes the 4 specs.
+#   The render job starts delay_minutes (data/trending-types.json, 10) after the last task update.
+# OFF until the owner turns it on: set the repository variable TRENDING_JOB_ENABLED to 'true'.
+# 17:00 UTC = 00:00 Asia/Ho_Chi_Minh. GitHub may start scheduled runs late; the render job just waits for its own 10 minutes.
+on:
+  schedule:
+    - cron: "0 17 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: trending-research
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: github.event_name == 'workflow_dispatch' || vars.TRENDING_JOB_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    permissions:
+      contents: write
+      packages: read
+      id-token: write
+      actions: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Date
+        run: echo "DATE=$(TZ=Asia/Ho_Chi_Minh date +%F)" >> "$GITHUB_ENV"
+      - name: Research trending ideas
+        run: python3 scripts/trending/job/research.py --out "outputs/trending/$DATE"
+      - name: Put one idea per type on the task queue
+        run: python3 scripts/trending/job/plan.py --research "outputs/trending/$DATE/research.json" --date "$DATE"
+      - name: Write the 4 specs
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            Today is ${{ env.DATE }} (use it as DATE). Follow .github/prompts/trending-specs.md.
+          claude_args: --max-turns 40
+      - name: Every task ready?
+        run: |
+          n=$(grep -l '^status: ready' tasks/trending/$DATE-*.md | wc -l)
+          echo "$n of 4 tasks ready"
+          test "$n" -ge 1
+      - name: Commit tasks and specs
+        run: |
+          git config user.name "trending-job"; git config user.email "trending-job@users.noreply.github.com"
+          git add tasks/trending specs/trending data/trending
+          git commit -m "Trending job $DATE: 4 ideas researched, specs written" || echo "nothing to commit"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+      - name: Start the render job (it waits for the 10 minutes)
+        run: gh workflow run trending-render.yml --ref "${GITHUB_REF_NAME}" -f date="$DATE"

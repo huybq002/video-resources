@@ -1,0 +1,328 @@
+{
+ "palette": "nol",
+ "lang": "en",
+ "note": "EXAMPLE NUMBERS. NOT FINANCIAL ADVICE.",
+ "beats": [
+  {
+   "say": "Your pay goes up.",
+   "caption": "A RAISE",
+   "sub": "lifestyle creep",
+   "items": [
+    {
+     "id": "me",
+     "kind": "figure",
+     "x": 300,
+     "y": 900,
+     "life": "all",
+     "pose": "cheer",
+     "t": 0.05
+    },
+    {
+     "id": "cash",
+     "kind": "bag",
+     "x": 700,
+     "y": 900,
+     "t": 0.4,
+     "text": "+$"
+    }
+   ],
+   "anims": [
+    {
+     "target": "cash",
+     "t": 0.8,
+     "do": "burst"
+    }
+   ]
+  },
+  {
+   "say": "So your spending quietly goes up too.",
+   "caption": "SPENDING CLIMBS",
+   "sub": "too",
+   "items": [
+    {
+     "id": "up",
+     "kind": "arrow",
+     "x": 700,
+     "y": 760,
+     "dx": 0,
+     "dy": -160,
+     "color": "red",
+     "t": 0.3
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "A nicer phone. A bigger rent. Dinner out.",
+   "caption": "SMALL UPGRADES",
+   "sub": "one at a time",
+   "items": [
+    {
+     "id": "ph",
+     "kind": "phone",
+     "x": 560,
+     "y": 900,
+     "text": "NEW",
+     "t": 0.15
+    },
+    {
+     "id": "rc",
+     "kind": "receipt",
+     "x": 800,
+     "y": 900,
+     "items": [
+      "RENT",
+      "+$200",
+      "DINNER",
+      "+$60"
+     ],
+     "t": 0.55
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "Each upgrade feels small.",
+   "caption": "FEELS SMALL",
+   "items": [
+    {
+     "id": "co1",
+     "kind": "coin",
+     "x": 560,
+     "y": 900,
+     "t": 0.1
+    },
+    {
+     "id": "co2",
+     "kind": "coin",
+     "x": 640,
+     "y": 900,
+     "t": 0.35
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.2,
+     "do": "pose",
+     "to": "idle"
+    }
+   ]
+  },
+  {
+   "say": "But they never go away.",
+   "caption": "THEY STAY",
+   "sub": "every month",
+   "items": [
+    {
+     "id": "cal",
+     "kind": "calendar",
+     "x": 720,
+     "y": 900,
+     "text": "1",
+     "t": 0.1
+    }
+   ],
+   "anims": [
+    {
+     "target": "cal",
+     "t": 0.7,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "So the gap between pay and spending shrinks.",
+   "caption": "THE GAP SHRINKS",
+   "items": [
+    {
+     "id": "b1",
+     "kind": "bar",
+     "x": 520,
+     "y": 900,
+     "w": 130,
+     "h": 260,
+     "color": "green",
+     "text": "PAY",
+     "t": 0.1,
+     "anim": [
+      {
+       "t": 0.3,
+       "do": "grow",
+       "to": 300,
+       "d": 1.0
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "kind": "bar",
+     "x": 700,
+     "y": 900,
+     "w": 130,
+     "h": 120,
+     "color": "red",
+     "text": "COST",
+     "t": 0.4,
+     "anim": [
+      {
+       "t": 0.55,
+       "do": "grow",
+       "to": 280,
+       "d": 1.2
+      }
+     ]
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "You earn more but you save the same.",
+   "caption": "SAVE THE SAME",
+   "items": [
+    {
+     "id": "pg",
+     "kind": "piggy",
+     "x": 640,
+     "y": 900,
+     "t": 0.1
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.2,
+     "do": "pose",
+     "to": "shrug"
+    },
+    {
+     "target": "pg",
+     "t": 0.7,
+     "do": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Try this. When your pay rises, raise your savings first.",
+   "caption": "SAVE FIRST",
+   "sub": "a simple rule",
+   "items": [
+    {
+     "id": "lad",
+     "kind": "ladder",
+     "x": 680,
+     "y": 900,
+     "n": 5,
+     "h": 360,
+     "t": 0.15
+    },
+    {
+     "id": "arr",
+     "kind": "arrow",
+     "x": 800,
+     "y": 880,
+     "dx": 0,
+     "dy": -220,
+     "color": "green",
+     "t": 0.6
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.3,
+     "do": "pose",
+     "to": "point"
+    }
+   ]
+  },
+  {
+   "say": "Even half of the raise changes the picture.",
+   "caption": "HALF OF IT",
+   "items": [
+    {
+     "id": "pie",
+     "kind": "pie",
+     "x": 680,
+     "y": 900,
+     "r": 120,
+     "text": "50%",
+     "parts": [
+      [
+       "save",
+       50,
+       "green"
+      ],
+      [
+       "spend",
+       50,
+       "red"
+      ]
+     ],
+     "t": 0.2
+    }
+   ],
+   "anims": []
+  },
+  {
+   "say": "An example, not a promise. It is not financial advice.",
+   "caption": "JUST AN EXAMPLE",
+   "sub": "not financial advice",
+   "items": [
+    {
+     "id": "tg",
+     "kind": "tag",
+     "x": 700,
+     "y": 880,
+     "text": "EXAMPLE",
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.3,
+     "do": "pose",
+     "to": "think"
+    }
+   ]
+  },
+  {
+   "say": "Raise the savings before the spending.",
+   "caption": "SAVINGS FIRST",
+   "items": [
+    {
+     "id": "ck",
+     "kind": "checklist",
+     "x": 700,
+     "y": 900,
+     "items": [
+      "Pay rises",
+      "Save half first",
+      "Then spend"
+     ],
+     "n": 0,
+     "size": 34,
+     "t": 0.05,
+     "anim": [
+      {
+       "t": 0.2,
+       "do": "grow",
+       "to": 3,
+       "d": 1.4
+      }
+     ],
+     "s": 0.85
+    }
+   ],
+   "anims": [
+    {
+     "target": "me",
+     "t": 0.5,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  }
+ ]
+}

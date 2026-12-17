@@ -1,0 +1,51 @@
+name: Trending render
+
+# Step 3 of the trending job: 4 types x 2 formats (9:16, 16:9) from specs/trending/DATE/*.json.
+# Started by trending-research.yml (GITHUB_TOKEN pushes do not trigger workflows, so it dispatches this one).
+# It waits until delay_minutes (10) after the last task update (data/trending/last_update.json), then renders.
+# A newer dispatch cancels an older one that is still waiting, so a re-updated queue restarts the 10 minutes.
+on:
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Spec date (YYYY-MM-DD)"
+        required: true
+      wait:
+        description: "Wait for the delay after the last task update"
+        default: "true"
+
+concurrency:
+  group: trending-render
+  cancel-in-progress: true
+
+jobs:
+  render:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    container:
+      image: ghcr.io/huybq002/video-resources-runner:latest
+      credentials:
+        username: ${{ github.actor }}
+        password: ${{ secrets.GITHUB_TOKEN }}
+    permissions:
+      contents: write
+      packages: read
+    env:
+      HF_HOME: ${{ github.workspace }}/.hf
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render 8 videos
+        run: |
+          W=""; [ "${{ inputs.wait }}" = "true" ] && W="--wait"
+          python3 scripts/trending/job/render.py --date "${{ inputs.date }}" --out "outputs/trending/${{ inputs.date }}" $W
+      - name: Upload videos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: trending-${{ inputs.date }}
+          path: |
+            outputs/trending/${{ inputs.date }}/*.mp4
+            outputs/trending/${{ inputs.date }}/manifest.json
+            outputs/trending/${{ inputs.date }}/research.md
+          retention-days: 14

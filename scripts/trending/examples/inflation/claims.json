@@ -1,0 +1,92 @@
+{
+ "status": "source claims taken from search-result summaries of the listed pages; the pages were NOT opened and read in full. Verify each claim against its page, and date the check, before production.",
+ "claims": [
+  {
+   "id": "c1",
+   "beat": 2,
+   "text": "Inflation is a broad, sustained rise in prices across goods and services, not a rise in one price.",
+   "sources": [
+    "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+    "https://www.bankofengland.co.uk/explainers/what-is-inflation",
+    "https://www.federalreserve.gov/faqs/economy_14419.htm"
+   ]
+  },
+  {
+   "id": "c2",
+   "beat": 2,
+   "text": "When prices rise broadly, each unit of money buys less.",
+   "sources": [
+    "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+   ]
+  },
+  {
+   "id": "c3",
+   "beat": 5,
+   "text": "Official price indexes track a basket of goods and services over time and weight items by what households actually spend.",
+   "sources": [
+    "https://www.bls.gov/cpi/questions-and-answers.htm",
+    "https://www.bls.gov/opub/hom/cpi/concepts.htm"
+   ]
+  },
+  {
+   "id": "c4",
+   "beat": 5,
+   "text": "An index is set to 100 in a base period; a value of 107 means prices are 7% higher than in that base period.",
+   "sources": [
+    "https://www.bls.gov/cpi/questions-and-answers.htm"
+   ]
+  },
+  {
+   "id": "c5",
+   "beat": 6,
+   "text": "Demand outrunning supply is one recognised cause of rising prices.",
+   "sources": [
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+   ]
+  },
+  {
+   "id": "c6",
+   "beat": 7,
+   "text": "Rising production costs (for example energy) and expectations of higher prices are recognised forces; economists differ on their relative weight.",
+   "sources": [
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+    "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+   ]
+  },
+  {
+   "id": "c7",
+   "beat": 9,
+   "text": "When pay rises more slowly than prices, real income (what pay can buy) falls.",
+   "sources": [
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"
+   ]
+  },
+  {
+   "id": "c8",
+   "beat": 10,
+   "text": "A falling inflation rate means the price level still rises, only more slowly.",
+   "sources": [
+    "https://www.bankofengland.co.uk/explainers/what-is-inflation",
+    "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html"
+   ],
+   "note": "Follows from the definition in c1; the source pages define inflation as a rate of change of prices."
+  },
+  {
+   "id": "c9",
+   "beat": 11,
+   "text": "An index describes an average basket; a household's own spending pattern can give a different rate, and a fixed basket does not capture substitution to cheaper goods.",
+   "sources": [
+    "https://www.bls.gov/cpi/questions-and-answers.htm"
+   ]
+  }
+ ],
+ "invented_example_numbers": [
+  "Basket cost 100 coins, rising 3% to 103 (idealized).",
+  "Item changes bread +8%, milk +3%, rent +3%, fuel -2%; equal weights give an average of 3% (idealized; real indexes weight by spending).",
+  "100 coins over 10 years at 3% a year buys what about 74.4 coins bought: 100 / 1.03^10.",
+  "Pay +2% a year against prices +3% a year: after 10 years pay buys about 9.3% less: 1 - 1.02^10 / 1.03^10.",
+  "Inflation of 8%, then 4%, then 2% gives a price level of 108, 112.32, 114.57 from a start of 100.",
+  "Price tags 103, 116 and 134 after 1, 5 and 10 years at 3% a year."
+ ]
+}

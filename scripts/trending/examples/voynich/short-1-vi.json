@@ -1,0 +1,78 @@
+{
+  "genre": "explainer",
+  "content_id": "voynich-evidence-2026-12-02",
+  "language": "vi",
+  "title": "Vì sao vẫn chưa đọc được Voynich?",
+  "caption": "Tài liệu khám phá dựa trên nguồn Yale; minh họa phương pháp được phân biệt với kết quả nghiên cứu. Ảnh bản thảo thuộc phạm vi công cộng; các mô hình là minh họa nguyên gốc. Giọng kể tổng hợp bằng AI. Chưa có lời giải được công nhận.",
+  "sources": [
+    "https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+    "https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.HTM",
+    "https://library.yale.edu/sites/default/files/2026-06/voynich_analysis.pdf"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Ngọc Linh",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate physical evidence from semantic decipherment and explain what a testable reading needs.",
+    "resolution": "Physical evidence is knowable; no accepted decipherment is claimed. The viewer understands how to evaluate proposed readings.",
+    "voice_direction": "Single restrained curious documentary narrator; punctuation and measured pauses only, no promise of emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "Chữ vẫn còn. Vì sao chúng ta chưa đọc được?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Trước mắt là một trang bản thảo thật: những dòng chữ màu nâu, một thân cây xanh, vài cánh hoa. Ta nhìn rõ từng nét. Nhưng nhìn thấy chữ chưa có nghĩa là hiểu được người viết.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Cuốn sách này thường được gọi là bản thảo Voynich. Thư viện Beinecke của Đại học Yale lưu giữ nó dưới ký hiệu M S bốn trăm linh tám. Tác giả và ý nghĩa văn bản vẫn chưa được xác định.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Muốn tìm lời giải, trước tiên phải tách hai câu hỏi. Cuốn sách được làm từ thứ gì, vào thời nào? Và những dấu mực trên đó đang nói điều gì? Mỗi câu hỏi cần một loại bằng chứng.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Theo Yale, các kiểm tra khoa học cho thấy vật liệu phù hợp với bản thảo được làm trong thế kỷ mười lăm. Đó là một manh mối về tuổi của vật thể đang nằm trước mắt chúng ta.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Nhưng tuổi tấm da không tự động cho biết ngày viết chữ. Càng không cho biết tên người viết, ngôn ngữ hay nội dung. Một kết quả đo có thể thu hẹp bí ẩn mà chưa giải được toàn bộ bí ẩn.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Báo cáo phân tích vật liệu năm hai nghìn không trăm linh chín mô tả các trang bằng da và những dòng mực nâu đen. Nhà nghiên cứu có thể khảo sát một dấu mực như vật chất, dù chưa hiểu nó như một từ.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Tranh vẽ mở ra một lối khác. Có những trang cây cỏ, những hình tròn mang chi tiết thiên văn và những hình giống bình đựng dược liệu. Yale phân chia bản thảo thành sáu phần dựa vào các hình minh họa.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Tuy nhiên, nhận ra hình một cái cây không có nghĩa là đọc được tên cây. Cũng chưa đủ để kết luận dòng bên cạnh là một bài thuốc. Bức tranh gợi hướng tìm kiếm; phần chữ vẫn cần được kiểm chứng riêng.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Đó là sức hút kỳ lạ của cuốn sách: mọi thứ dường như đang mời ta hiểu. Một bông hoa, một nhãn viết tay, một dòng kế tiếp. Nhưng mỗi dấu hiệu quen thuộc lại dẫn tới một câu hỏi chưa có đáp án.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Có thể đặt những giả thuyết: một ngôn ngữ chưa nhận diện, một cách viết tắt, hoặc văn bản được mã hóa. Đây là những khả năng để kiểm tra. Gọi tên một khả năng chưa biến nó thành lời giải.",
+      "pause_after_ms": 100
+    },
+    {
+      "narration": "Vậy khoa học đã biết được gì? Ta có vật thể, vật liệu và những trang có thể quan sát. Nhưng chưa có cách đọc được chấp nhận. Khoảng cách giữa biết tuổi một cuốn sách và hiểu nó vẫn còn nguyên.",
+      "pause_after_ms": 220
+    }
+  ],
+  "series": {
+    "id": "voynich-evidence",
+    "title": "Bản thảo Voynich",
+    "part": 1,
+    "total": 2
+  }
+}

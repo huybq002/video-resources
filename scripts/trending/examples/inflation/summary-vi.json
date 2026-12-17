@@ -1,0 +1,80 @@
+{
+  "genre": "explainer",
+  "content_id": "inflation-how-it-works-trial-vi",
+  "language": "vi",
+  "title": "Lạm phát hoạt động thế nào",
+  "caption": "Giải thích kiến thức, không phải lời khuyên tài chính cá nhân. Mọi con số trong ví dụ đều là giả định; định nghĩa theo các nguồn chính thức nêu bên dưới. Giọng đọc và hình ảnh do AI tạo.",
+  "sources": [
+    "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/what_is_inflation.en.html",
+    "https://www.bankofengland.co.uk/explainers/what-is-inflation",
+    "https://www.federalreserve.gov/faqs/economy_14419.htm",
+    "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation",
+    "https://www.bls.gov/cpi/questions-and-answers.htm",
+    "https://www.bls.gov/opub/hom/cpi/concepts.htm"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Ngọc Linh",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Answer why the same basket costs more each year: prices across the economy rise together on average, so each coin buys less.",
+    "resolution": "Inflation is the broad, sustained rise in prices, measured with a weighted basket; it shrinks what money buys, and falling inflation still means rising prices.",
+    "voice_direction": "One calm, plain-spoken explainer; natural pace, no hype, no character exchanges."
+  },
+  "beats": [
+    {
+      "narration": "Vì sao cùng một giỏ hàng, giá lại cao hơn mỗi năm?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Nghe như một trò ảo thuật. Nhưng nó có tên gọi, là lạm phát, và một cơ chế bạn có thể vẽ ra.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Lạm phát là mức giá nói chung tăng lên trên diện rộng và kéo dài. Chữ diện rộng rất quan trọng: không phải một món, mà là mặt bằng giá. Vì vậy mỗi đồng xu mua được ít đi một chút.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đây là ví dụ với số liệu giả định. Hôm nay một giỏ hàng giá một trăm xu. Nếu giá tăng ba phần trăm, năm sau cùng giỏ hàng đó có giá một trăm lẻ ba xu.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Nhưng giá không tăng đồng đều. Bánh mì có thể tăng tám phần trăm, sữa ba, tiền thuê nhà ba, còn nhiên liệu có thể giảm hai. Trong ví dụ này mỗi món tính ngang nhau, nên mức trung bình là ba phần trăm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Các nhà thống kê biến mức trung bình đó thành một chỉ số. Họ đặt giỏ hàng ban đầu bằng một trăm, rồi tính giá lại hết lần này đến lần khác, và gán trọng số cho từng món theo mức chi tiêu thực tế của các hộ gia đình. Chỉ số một trăm lẻ bảy nghĩa là giá cao hơn bảy phần trăm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vì sao giá tăng? Một lực là cầu vượt cung. Khi nhiều tiền cùng đuổi theo một lượng hàng, người bán có thể đòi giá cao hơn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Một lực khác là chi phí. Khi năng lượng hay nguyên liệu đắt lên, giá bán cũng tăng theo. Kỳ vọng tạo thêm một vòng lặp: nếu mọi người tin giá sẽ tăng, họ đòi lương cao hơn, và người bán tăng giá để bù lại. Các nhà kinh tế còn tranh luận mỗi lực quan trọng đến đâu, và mỗi giai đoạn lại khác nhau.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Điều này quan trọng ra sao? Cất một trăm xu trong ngăn kéo suốt mười năm. Bạn vẫn có một trăm xu, nhưng với ba phần trăm mỗi năm, số tiền đó chỉ mua được bằng khoảng bảy mươi bốn xu của lúc đầu.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Lương cũng vậy. Nếu giá tăng ba phần trăm mỗi năm còn lương tăng hai, sau mười năm lương của bạn mua được ít hơn khoảng chín phần trăm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Giờ hãy hiểu đúng khi lạm phát giảm. Nếu nó hạ từ tám phần trăm xuống bốn, rồi hai, giá vẫn tăng mỗi năm. Chỉ là tăng chậm hơn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Một con số cũng chỉ là trung bình. Hộ gia đình chi tiêu khác mức trung bình có thể gặp tỷ lệ lạm phát khác với chỉ số, và một giỏ hàng cố định không phản ánh hết cách người ta chuyển sang món rẻ hơn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vậy vì sao cùng một giỏ hàng lại đắt hơn mỗi năm? Vì mặt bằng giá của cả nền kinh tế cùng tăng, tính trung bình, và mỗi đồng xu mua được ít đi một chút. Lạm phát không phải một mức giá. Đó là giá trị đồng tiền co lại, đo bằng một giỏ hàng.",
+      "pause_after_ms": 200
+    }
+  ]
+}

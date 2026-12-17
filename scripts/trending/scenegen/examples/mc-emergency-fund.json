@@ -1,0 +1,437 @@
+{
+ "palette": "mc",
+ "lang": "en",
+ "note": "EXAMPLE NUMBERS. 24% A YEAR IS ASSUMED. NOT FINANCIAL ADVICE.",
+ "beats": [
+  {
+   "say": "Two friends had the same bad morning. Their cars broke down, and each repair cost twelve hundred dollars.",
+   "set": "split",
+   "items": [
+    {
+     "id": "omar",
+     "kind": "figure",
+     "x": 270,
+     "y": 900,
+     "pose": "shock",
+     "hoodie": "teal",
+     "hairstyle": "flat",
+     "hair": "#3a2a1a",
+     "skin": "tan",
+     "t": 0.05,
+     "life": "all",
+     "s": 1.2
+    },
+    {
+     "id": "chloe",
+     "kind": "figure",
+     "x": 810,
+     "y": 900,
+     "pose": "shock",
+     "hoodie": "green",
+     "hairstyle": "bowl",
+     "hair": "#6b3f1d",
+     "skin": "light",
+     "t": 0.05,
+     "life": "all",
+     "s": 1.2
+    },
+    {
+     "id": "co",
+     "kind": "cash",
+     "x": 270,
+     "y": 300,
+     "name": "OMAR",
+     "from": 1200,
+     "fmt": "$%d",
+     "sub": "SAVED",
+     "color": "green",
+     "life": "all",
+     "t": 0.15
+    },
+    {
+     "id": "cc",
+     "kind": "cash",
+     "x": 810,
+     "y": 300,
+     "name": "CHLOE",
+     "from": 0,
+     "fmt": "$%d",
+     "sub": "OWES",
+     "color": "red",
+     "life": "all",
+     "t": 0.15
+    },
+    {
+     "id": "tt",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "SAME BREAKDOWN",
+     "color": "acc",
+     "size": 36,
+     "t": 0.1
+    },
+    {
+     "id": "car1",
+     "kind": "car",
+     "x": 540,
+     "y": 432,
+     "s": 0.6,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "car1",
+     "t": 0.6,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "Omar had saved twelve hundred dollars in a small emergency fund.",
+   "set": "split",
+   "items": [
+    {
+     "id": "pg",
+     "kind": "piggy",
+     "x": 540,
+     "y": 432,
+     "s": 0.6,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "omar",
+     "t": 0.1,
+     "do": "pose",
+     "to": "cheer"
+    },
+    {
+     "target": "pg",
+     "t": 0.5,
+     "do": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Chloe had saved nothing. She put the repair on a credit card.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t3",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "24% A YEAR",
+     "color": "red",
+     "size": 34,
+     "t": 0.2
+    },
+    {
+     "id": "cd",
+     "kind": "card",
+     "x": 540,
+     "y": 432,
+     "s": 0.6,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "chloe",
+     "t": 0.1,
+     "do": "pose",
+     "to": "sad"
+    },
+    {
+     "target": "cc",
+     "t": 0.4,
+     "do": "count",
+     "to": 1200,
+     "d": 1.2
+    }
+   ]
+  },
+  {
+   "say": "Omar paid in cash. His car was fixed, and the problem was over.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t4",
+     "kind": "tag",
+     "x": 270,
+     "y": 415,
+     "text": "CASH",
+     "color": "green",
+     "size": 30,
+     "t": 0.2
+    },
+    {
+     "id": "car2",
+     "kind": "car",
+     "x": 540,
+     "y": 432,
+     "s": 0.6,
+     "t": 0.45
+    }
+   ],
+   "anims": [
+    {
+     "target": "co",
+     "t": 0.2,
+     "do": "count",
+     "to": 0,
+     "d": 1.2
+    },
+    {
+     "target": "omar",
+     "t": 0.3,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "Chloe paid sixty dollars a month on the card.",
+   "set": "split",
+   "items": [
+    {
+     "id": "tm",
+     "kind": "counter",
+     "x": 540,
+     "y": 112,
+     "from": 0,
+     "fmt": "MONTH %d",
+     "size": 48,
+     "pill": true,
+     "w": 380,
+     "life": "all",
+     "t": 0.05
+    },
+    {
+     "id": "t5",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "$60 A MONTH",
+     "color": "blue",
+     "size": 34,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 6,
+     "d": 1.6
+    },
+    {
+     "target": "cc",
+     "t": 0.1,
+     "do": "count",
+     "to": 973,
+     "d": 1.6
+    },
+    {
+     "target": "chloe",
+     "t": 0.3,
+     "do": "pose",
+     "to": "think"
+    }
+   ]
+  },
+  {
+   "say": "Every month, the interest added a little more to her bill.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t6",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "+ INTEREST",
+     "color": "red",
+     "size": 34,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 12,
+     "d": 1.6
+    },
+    {
+     "target": "cc",
+     "t": 0.1,
+     "do": "count",
+     "to": 717,
+     "d": 1.6
+    }
+   ]
+  },
+  {
+   "say": "After twenty six months, Chloe finally finished paying.",
+   "set": "split",
+   "items": [],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.05,
+     "do": "count",
+     "to": 26,
+     "d": 1.8
+    },
+    {
+     "target": "cc",
+     "t": 0.1,
+     "do": "count",
+     "to": 0,
+     "d": 1.8
+    },
+    {
+     "target": "chloe",
+     "t": 0.7,
+     "do": "pose",
+     "to": "cheer"
+    }
+   ]
+  },
+  {
+   "say": "In total, she paid about fifteen hundred fifty dollars for a twelve hundred dollar repair.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t8",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "PAID $1,548",
+     "color": "red",
+     "size": 34,
+     "t": 0.3
+    }
+   ],
+   "anims": [
+    {
+     "target": "chloe",
+     "t": 0.5,
+     "do": "pose",
+     "to": "shrug"
+    }
+   ]
+  },
+  {
+   "say": "That is about three hundred fifty dollars of interest.",
+   "set": "split",
+   "items": [
+    {
+     "id": "ex",
+     "kind": "tag",
+     "x": 810,
+     "y": 432,
+     "text": "$348 EXTRA",
+     "color": "red",
+     "size": 34,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "ex",
+     "t": 0.5,
+     "do": "shake"
+    }
+   ]
+  },
+  {
+   "say": "Omar then started refilling his fund, a little each month.",
+   "set": "split",
+   "items": [
+    {
+     "id": "t10",
+     "kind": "tag",
+     "x": 270,
+     "y": 432,
+     "text": "REFILLING",
+     "color": "green",
+     "size": 34,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "co",
+     "t": 0.2,
+     "do": "count",
+     "to": 300,
+     "d": 1.4
+    },
+    {
+     "target": "omar",
+     "t": 0.2,
+     "do": "pose",
+     "to": "point"
+    }
+   ]
+  },
+  {
+   "say": "An emergency fund does not make you rich. It stops one bad day from costing extra.",
+   "set": "split",
+   "items": [
+    {
+     "id": "lp",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "FUND = NO EXTRA COST",
+     "color": "acc",
+     "size": 34,
+     "t": 0.2
+    }
+   ],
+   "anims": [
+    {
+     "target": "tm",
+     "t": 0.02,
+     "do": "fade",
+     "d": 0.2
+    },
+    {
+     "target": "omar",
+     "t": 0.3,
+     "do": "pose",
+     "to": "wide"
+    },
+    {
+     "target": "chloe",
+     "t": 0.3,
+     "do": "pose",
+     "to": "wide"
+    }
+   ]
+  },
+  {
+   "say": "How many months of repairs could your savings cover today?",
+   "set": "split",
+   "items": [
+    {
+     "id": "qp",
+     "kind": "pill",
+     "x": 540,
+     "y": 95,
+     "text": "HOW LONG WOULD IT LAST?",
+     "color": "acc",
+     "size": 30,
+     "t": 0.2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "_note": "Ideas waiting to be built (owner 2026-12-16). Build one at a time with the director workflow, review with review.py, then send.",
+ "pending": [
+  {
+   "id": "tc-emergency-fund",
+   "type": "taichinh",
+   "lang": "vi",
+   "title": "Quỹ dự phòng 3 tháng: lương 15 triệu cần để sẵn bao nhiêu",
+   "metaphor": "Chiếc phao cứu sinh có ba vòng, mỗi vòng một tháng chi phí",
+   "note": "Khác 50/30/20: tập trung vào khoản dự phòng; số liệu ví dụ"
+  }
+ ]
+}
