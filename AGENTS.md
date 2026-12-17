@@ -805,3 +805,11 @@ Layout per topic (owner request 2026-12-16): the two-sided split is only one arr
 
 ## Reference channels Vox, Kurzgesagt, Fern: what we took (owner request 2026-12-17)
 All three are YouTube channels, not code (the GitHub project `fern-api/fern` is an unrelated API-docs/SDK generator). Researched via WebSearch only (secondary sources; vendors' marketing pages are weak evidence). Taken: **Kurzgesagt** verifies every fact and plans a visual metaphor per scene before drawing, so `review.py` S12 now recomputes every stated number from `facts` [{claim, expr, value, tol}] in the spec (spec fails if under 3 facts or any formula disagrees; expressions run with no builtins except sum/range/abs/round/min/max/math); **Vox** uses a highlight sweep behind key words, so a `text` item with `sweep: true` and a `sweep` anim (`d` seconds) wipes a marker bar behind the words (keep sweep text under ~25 characters or QA flags it off-canvas); both channels record narration first, which `scenegen` already does. Not taken: Fern is long-form (about 21 minutes) documentary animation, which does not fit 20-58 s Shorts; Kurzgesagt-scale illustration (about 1,200 hours a video) and After Effects are out of reach. Every spec built from 2026-12-20 on carries `facts`.
+
+## 3D test renderer (`scripts/trending/render3d/`)
+
+Experimental, silent, one scene only: "$6 a day" as two 3D coin towers (copper = spent, gold = grown at 7%).
+`towers.cpp` is an original CPU SDF raymarcher (no code taken from petergpt/cpp-3d-styles); `render3d.py OUTDIR [--width 720] [--spp 2]`
+compiles it, renders every frame, overlays text with PIL and encodes `coins3d-9x16.mp4` via ffmpeg.
+Cost: ~5 min for 14.6 s at 720 px / 2 spp on 4 cores. Numbers must match the 2D spec `2026-12-27/moneyinmono.json`.
+It is NOT part of the scenegen pipeline, has no voice and no review.py coverage; still run `scripts/refs/gate.py` on its output.
