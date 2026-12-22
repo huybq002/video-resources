@@ -842,3 +842,8 @@ Read tiktok/references/cpp-3d-styles-study-2026-12-17.md. petergpt/cpp-3d-styles
 C++ CPU-rendered 3D styles with recipes. Only `scripts/media/cpp3d_styles.py` (pinned find/show/extract, verified) was
 added; the C++ was never compiled/run here, render cost unmeasured. Candidate optional silent insert-clip lane; not wired
 into production, no schedule/approval change.
+
+### "kutzergast" Drive skill study (2026-12-22)
+Read tiktok/references/kutzergast-drive-study-2026-12-22.md. Drive folder (Canvas 1920x1080@30 puppeteer studio,
+voice-first, own mix) read only as text docs; scripts not opened, nothing imported/run. Unlicensed, fixed 16:9/30 fps, so
+not integrated; needs owner licence OK + source archive + 9:16/60 fps decision. No pipeline change.
