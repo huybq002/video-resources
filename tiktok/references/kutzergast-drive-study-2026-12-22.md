@@ -36,3 +36,17 @@ Direction passes (blocking -> depth -> shape -> acting -> timing -> sound), a sh
 word time, anticipation, contact frame, camera, effect peak, exit pose), 0.1 s = 3 frames timing discipline, transient on
 the contact frame, ducking with lookahead, and the release check. These agree with our existing criteria.md and review gates;
 no rule was changed.
+
+## Addendum 2026-12-22: the two sibling folders
+- "Giải thích khoa học 30 triệu view" (`1Zp46t...`): one Google Doc (untitled, identical to the install guide below) and
+  `Giải thích khoa học.zip` (45 KB). Zip contents NOT read (binary; the connector cannot save it to disk). At 45 KB it is
+  probably documentation/scripts, not the 249 KB+ studio, but that is a guess.
+- "Skill Hoạt hình thế mặt Hoodie guy" (`1cGQ2I...`): the same install guide doc and `Ghép mặt hoạt hình Hoodie Guy.zip`
+  (55.9 MB, NOT read). The guide names Node.js, Python, ffmpeg, `toon.ts` and `three.module.js`, so it is likely a
+  Three.js toon-shaded animated character with a face composite; unverified.
+- The guide (Vietnamese, for Claude Code on the user's own machine): unzip into a folder, ask Claude Code to check
+  Node/Python/ffmpeg, run `setup.sh`/`setup.ps1`, test the first 20 s at 480p/720p, then give timestamped feedback with a
+  lock ("fix only the glitch at 0:03, change nothing else"). The lock-the-rest feedback rule matches our approved-work
+  preservation rules; the 20 s low-res trial matches our hard-passage-first rule.
+- Not integrable yet: the actual skills are inside zips we cannot fetch. Needs the user to place the zips (or repos) in
+  this environment/repo, plus licence confirmation, then inspect source before running (setup.sh runs installs).
