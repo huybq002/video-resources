@@ -1,0 +1,51 @@
+{
+  "genre": "explainer",
+  "content_id": "black-hole-2026-12-07",
+  "language": "en",
+  "title": "Where is the surface?",
+  "caption": "AI narration; credited NASA simulation and original causal diagrams.",
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/",
+    "https://www.damtp.cam.ac.uk/user/tong/gr/six.pdf",
+    "https://www.nasa.gov/universe/nasa-visualization-shows-a-black-holes-warped-world/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Distinguish emitting gas, causal horizon and lensed shadow.",
+    "resolution": "A horizon is a causal boundary, not material; outside light reveals its imprint. The inward-future claim is bounded to Schwarzschild classical geometry.",
+    "voice_direction": "One curious, clear narrator; pause around the distinction between horizon and shadow."
+  },
+  "beats": [
+    {
+      "narration": "Why do we have images of black holes, yet nobody sees their surface? Is that bright ring a burning shell?",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "No. Hot matter outside can emit light. Gravity bends its light, making an accretion disk appear to wrap above and below the black hole.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "The event horizon is neither rock nor a material wall. It bounds a region from which signals cannot escape to distant observers.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Consider a spacetime diagram: upward means future, and sideways means outward distance. The edges of a light cone bound the possible directions of signals.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Outside, an outward light ray can move farther away. A massive object must travel within the cone, because it cannot outrun light.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "That gives our first answer: we observe light escaping from outside, rather than photographing a solid black-hole surface.",
+      "pause_after_ms": 320
+    }
+  ]
+}

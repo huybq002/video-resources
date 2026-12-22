@@ -75,11 +75,75 @@ class Film:
         sc = dict(id=sid, place=place, t0=round(t0, 3), t1=round(t1, 3), cast={k: {"y": 900, **v} for k, v in cast.items()}, actions=[], props=[], spills=[], hangers=[], ambient=[], particles=[], **kw)
         self.scenes.append(sc); return sc
 
+    def block(self, sc, who, mark, **overrides):
+        """Place a cast member at an authored floor mark; preserve look/identity overrides."""
+        marks = self.places[sc["place"]].get("marks", {})
+        if mark not in marks:
+            raise ValueError(f"unknown floor mark {mark!r} in {sc['place']}")
+        if who not in sc["cast"]:
+            raise ValueError(f"actor {who!r} is not in scene {sc['id']}")
+        sc["cast"][who].update(marks[mark], **overrides)
+        return sc["cast"][who]
+
+    def prop_on(self, sc, pid, prop, surface, s=0.4, offset=0, bottom=0.95, **kw):
+        """Rest a prop on a named surface. bottom is its painted lower edge in the 0..1 texture.
+
+        Props use a 512 px texture at half scale in the renderer. An offset is measured
+        along the surface from its centre.
+        """
+        surfaces = self.places[sc["place"]].get("surfaces", {})
+        if surface not in surfaces:
+            raise ValueError(f"unknown surface {surface!r} in {sc['place']}")
+        a = surfaces[surface]
+        half = 128 * s
+        if abs(offset) + half > a["w"] / 2:
+            raise ValueError(f"prop {pid!r} extends beyond surface {surface!r}")
+        x = a["x"] + a["w"] / 2 + offset
+        y = a["y"] - (bottom - 0.5) * 256 * s
+        return self.prop(sc, pid, prop, x, y, s=s, **kw)
+
     def act(self, sc, who, verb, t0, t1, **kw):
         sc["actions"].append(dict(who=who, verb=verb, t0=round(t0, 3), t1=round(t1, 3), **kw)); return sc["actions"][-1]
 
     def prop(self, sc, pid, prop, x, y, s=0.4, **kw):
         sc["props"].append(dict(id=pid, prop=prop, x=x, y=y, s=s, **kw)); return sc["props"][-1]
+
+    def gaze(self, sc, who, target, t0, t1):
+        """Direct the eyes toward a cast member, prop id or world point; no idle gaze loops."""
+        cue = dict(who=who, target=target, t0=round(t0,3), t1=round(t1,3))
+        sc.setdefault("attention", []).append(cue)
+        return cue
+
+    def rest(self, sc, who, support, t0, t1, **kw):
+        """Sit/lie on a named support; its coordinates must describe the drawn seat or mattress."""
+        anchors = self.places[sc["place"]].get("supports", {})
+        if support not in anchors or who not in sc["cast"]:
+            raise ValueError("rest needs a named support and a scene cast member")
+        anchor = anchors[support]
+        if anchor.get("kind") not in ("seat", "bed"):
+            raise ValueError("rest support kind must be seat or bed")
+        if anchor["kind"] == "bed" and t1-t0 < 2.4:
+            raise ValueError("bed rest needs at least 2.4 seconds for sitting/reclining before release")
+        return self.act(sc, who, "sit" if anchor["kind"] == "seat" else "lie", t0, t1,
+                        support=dict(anchor), **kw)
+
+    def handoff(self, sc, pid, giver, receiver, t0, t1, *, point, contact=None,
+                from_hand="front", to_hand="front"):
+        """Reach a shared point, switch ownership on contact, then release/retract."""
+        prop = next((p for p in sc["props"] if p["id"] == pid), None)
+        contact = (t0+t1)/2 if contact is None else contact
+        if prop is None or giver not in sc["cast"] or receiver not in sc["cast"]:
+            raise ValueError("handoff needs an existing prop and two scene cast members")
+        if not sc["t0"] <= t0 < contact < t1 <= sc["t1"] or giver == receiver:
+            raise ValueError("handoff needs t0 < contact < t1 within the scene and distinct actors")
+        if prop.get("held") or any(tr["prop"] == pid for tr in sc.get("transfers", [])):
+            raise ValueError("handoff owns the prop's held timeline; use one handoff per prop per scene")
+        prop["held"] = [dict(who=giver, hand=from_hand, t0=sc["t0"], t1=contact),
+                        dict(who=receiver, hand=to_hand, t0=contact, t1=sc["t1"])]
+        transfer = dict(prop=pid, **{"from":giver}, to=receiver, t0=t0, contact=contact, t1=t1,
+                        point=list(point), fromHand=from_hand, toHand=to_hand)
+        sc.setdefault("transfers", []).append(transfer)
+        return transfer
 
     def spill(self, sc, sid, t, prop="coin", n=6, frm=(960, 600), vel=(0, -200), floor=905, **kw):
         sc["spills"].append(dict(id=sid, t=round(t, 3), prop=prop, n=n, **{"from": list(frm)}, vel=list(vel), floor=floor, **kw)); self.sfx(t + 0.35, "coins")
@@ -113,14 +177,21 @@ class Film:
             who = on if isinstance(on, str) else None
             if who: x, y, s = self._pos(sc, who, tm)
             else: x, y, s = on[0], on[1], 1
-            z = {"medium": 1.5, "close": 2.0, "detail": 2.3, "over": 1.65}[kind]
+            z = kw.get("z", min(6.5, {"medium": 2.3, "close": 4.0, "detail": 2.3, "over": 2.5}[kind] / max(0.2, s)))
             fy = y - ACTOR_H * s * (0.55 if kind == "medium" else 0.86 if kind == "close" else 0.6) if who else y
             if kind == "over" and kw.get("from"): fx0 = self._pos(sc, kw["from"], tm)[0]; x = x + (fx0 - x) * 0.32
             cam = dict(z=[z, z + push * (1.6 if kind == "close" else 1)], c=[[x - pan, fy], [x + pan, fy]])
+            if who and kind != "detail":
+                cam.update(subject=who, framing=kind, lookroom=kw.get("lookroom", 0.10), pan=pan)
+                if kind == "over" and kw.get("from"): cam["partner"] = kw["from"]
         elif kind == "two":
             a, b = on; xa, ya, sa = self._pos(sc, a, tm); xb, yb, sb = self._pos(sc, b, tm)
-            mx, my = (xa + xb) / 2, (ya + yb) / 2 - ACTOR_H * 0.5
-            z = max(1.0, min(1.6, 1500 / max(300, abs(xa - xb) + 520)))
+            left, right = min(xa - 80 * sa, xb - 80 * sb), max(xa + 80 * sa, xb + 80 * sb)
+            top, bottom = min(ya - ACTOR_H * sa, yb - ACTOR_H * sb), max(ya, yb)
+            mx, my = (left + right) / 2, (top + bottom) / 2
+            # Fit both silhouettes with room for hands, headroom and captions, even at different depths.
+            z = max(1.0, min(2.6, 1920 * 0.78 / max(1, right - left), 1080 * 0.76 / max(1, bottom - top)))
+            push = min(push, max(0, z * 0.05))
             cam = dict(z=[z, z + push], c=[[mx - pan, my], [mx + pan, my]])
         elif kind == "track":
             cam = dict(z=[kw.get("z", 1.45)] * 2, follow=on, lead=kw.get("lead", 160), c=[[960, 540]])
@@ -150,9 +221,16 @@ class Film:
         caps = []
         for (sid, i), L in sorted(self.lines.items(), key=lambda kv: kv[1]["k"]):
             ws = [w for w in self.words if w.get("line") == L["k"]]
-            if not ws:      # no word timings: spread the text over the line
-                toks = L["text"].split(); n = len(toks)
-                ws = [dict(w=tk, t0=L["t0"] + (L["t1"] - L["t0"]) * j / n, t1=L["t0"] + (L["t1"] - L["t0"]) * (j + 1) / n) for j, tk in enumerate(toks)]
+            toks = L["text"].split()
+            # Captions show the story's own words (the recogniser writes digits, drops or mishears words); the recogniser only
+            # supplies the timing. Same count of words: pair them one to one; otherwise spread the story's words by their length.
+            if ws and len(ws) == len(toks):
+                ws = [dict(w=tk, t0=w["t0"], t1=w["t1"]) for tk, w in zip(toks, ws)]
+            else:
+                a0, a1 = (ws[0]["t0"], ws[-1]["t1"]) if ws else (L["t0"], L["t1"])
+                tot = sum(len(tk) + 1 for tk in toks); acc = 0; ws = []
+                for tk in toks:
+                    ws.append(dict(w=tk, t0=a0 + (a1 - a0) * acc / tot, t1=a0 + (a1 - a0) * (acc + len(tk) + 1) / tot)); acc += len(tk) + 1
             chunk = []
             for j, w in enumerate(ws):
                 chunk.append(w)
@@ -170,7 +248,7 @@ class Film:
         self.shots.sort(key=lambda s: s["t0"])
         # who speaks: map voice speakers to cast ids (the story's `who`)
         words = [dict(who=w.get("who"), t0=w["t0"], t1=w["t1"]) for w in self.words if w.get("who") and w.get("who") != "narrator"]
-        film = dict(fps=self.fps, size=self.size, duration=self.duration, cast=self.cast, places=self.places, scenes=self.scenes, shots=self.shots,
+        film = dict(style=self.story.get("style", "B2"), fps=self.fps, size=self.size, duration=self.duration, cast=self.cast, places=self.places, scenes=self.scenes, shots=self.shots,
                     captions=self._captions(), words=words, cards=self.cards, events=sorted(self.events, key=lambda e: e["t"]), score=self.score, models=self.models,
                     theme=dict(size=44))
         problems = self.check(film)

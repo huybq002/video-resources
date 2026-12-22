@@ -1,0 +1,37 @@
+{
+  "output": "outputs/publish/hoang-tu-be-ready-to-post",
+  "archive": "outputs/publish/hoang-tu-be-va-truyen-moi.zip",
+  "folder": "hoang-tu-be-va-truyen-moi",
+  "videos": [
+    {
+      "name": "hoang-tu-be-tiktok-01",
+      "project": "outputs/publish/hoang-tu-be/tiktok-01/project"
+    },
+    {
+      "name": "hoang-tu-be-tiktok-02",
+      "project": "outputs/publish/hoang-tu-be/tiktok-02/project"
+    },
+    {
+      "name": "hoang-tu-be-tiktok-03",
+      "project": "outputs/publish/hoang-tu-be/tiktok-03/project"
+    },
+    {
+      "name": "hoang-tu-be-tiktok-04",
+      "project": "outputs/publish/hoang-tu-be/tiktok-04/project"
+    },
+    {
+      "name": "hoang-tu-be-youtube",
+      "project": "outputs/publish/hoang-tu-be/youtube/project",
+      "chapters": "outputs/publish/hoang-tu-be/chapters.json",
+      "thumbnail": {
+        "seconds": 390,
+        "title": "HOÀNG TỬ BÉ",
+        "hook": "ĐIỀU GÌ\nTHẬT SỰ\nQUAN TRỌNG?"
+      }
+    },
+    {
+      "name": "thue-ban-than-ngay-mai",
+      "project": "outputs/publish/ban-than-ngay-mai/project"
+    }
+  ]
+}

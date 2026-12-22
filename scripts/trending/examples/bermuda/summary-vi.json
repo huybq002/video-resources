@@ -1,0 +1,139 @@
+{
+  "genre": "explainer",
+  "content_id": "bermuda-physics-evidence-2026-12-02",
+  "language": "vi",
+  "title": "Bermuda: bỏ đường tam giác, nhìn vào đại dương",
+  "caption": "Giải thích khoa học dựa trên NOAA, NCEI và nghiên cứu vật lý. Mọi bản đồ, tuyến tàu, thí nghiệm và tai nạn minh họa là mô hình nguyên gốc, không phải dữ liệu hành trình hay tái dựng một vụ mất tích. Giọng kể AI.",
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/bermudatri.html",
+    "https://www.ncei.noaa.gov/products/magnetic-declination",
+    "https://oceanservice.noaa.gov/facts/gulfstreamspeed.html",
+    "https://oceanservice.noaa.gov/facts/roguewaves.html",
+    "https://doi.org/10.1119/1.1582187",
+    "https://openstax.org/books/university-physics-volume-1/pages/14-4-archimedes-principle-and-buoyancy"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Ngọc Linh",
+  "retention": {
+    "version": 1,
+    "tail_ms": 2000,
+    "hook_payoff": "Separate maritime mechanisms, exposure and incident-specific evidence.",
+    "resolution": "The viewer distinguishes known hazards, conditional experiments and unproven explanations without assuming supernatural or universal natural causes.",
+    "voice_direction": "One restrained curious documentary storyteller. Measured punctuation and PCM pauses; no promised emotional synthesis."
+  },
+  "beats": [
+    {
+      "narration": "Đường kẻ này có làm biển nguy hiểm hơn?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Trên bản đồ, người ta thường nối Florida, Bermuda và Puerto Rico thành một tam giác. Nhưng đây không phải vùng biển có ranh giới chính thức. Đường kẻ nổi tiếng ấy không phải một bức tường ngoài khơi.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bên trong và quanh vùng biển này, tàu thuyền cùng máy bay vẫn qua lại. Một nơi có nhiều chuyến đi cũng có nhiều cơ hội xảy ra sự cố. Chỉ đếm chuyện mất tích chưa cho biết mức nguy hiểm.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Hãy hình dung hai tuyến biển có cùng rủi ro cho mỗi chuyến. Tuyến có nhiều chuyến hơn vẫn có thể có nhiều tai nạn hơn. Đây là ví dụ về cách so sánh, không phải số liệu tai nạn Bermuda.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Theo cơ quan đại dương Mỹ, chưa có bằng chứng rằng những vụ mất tích bí ẩn ở đây thường xuyên hơn tại các vùng biển lớn, đông tàu khác. Điều đó không có nghĩa đại dương này an toàn tuyệt đối.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Muốn hiểu nguy hiểm thật, hãy bỏ đường tam giác đi một lúc. Một con tàu vẫn phải đối mặt với mây giông, sóng, dòng chảy và giới hạn của người điều khiển. Những yếu tố ấy có thể cùng xuất hiện.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bão nhiệt đới và cuồng phong đi qua khu vực này. Khi gió mạnh lên, mặt biển và tầm nhìn có thể đổi khác. Trước thời dự báo hiện đại, người đi biển còn ít thông tin để nhận ra điều đang tới.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Dưới mặt nước cũng có địa hình. Nhiều đảo và vùng nước nông ở Caribe tạo ra nguy cơ hàng hải. Mặt biển nhìn trống không có nghĩa phía dưới không có vật cản.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Gulf Stream là một dòng hải lưu mạnh, đưa nước ấm từ vịnh Mexico ra Đại Tây Dương. Hãy xem nó như một khối nước đang chuyển động, chứ không phải chiếc phễu hút mọi thứ xuống đáy.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Con tàu chạy trong khối nước đó. Hướng tàu đi so với nước và hướng nó thực sự dịch chuyển trên mặt đất có thể khác nhau. Trong mô hình này, dòng chảy làm đường đi bị lệch sang bên.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Dòng chảy cũng mang theo vật nổi. Một dấu vết trôi khỏi nơi gặp nạn khiến việc tìm kiếm phức tạp hơn. Nhưng không thể từ đó kết luận hải lưu đã xóa sạch bằng chứng của mọi vụ việc.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Còn chiếc la bàn? Bắc thật là hướng về cực Bắc địa lý. Kim la bàn phản ứng với từ trường tại vị trí của nó. Hai hướng này có thể tạo thành một góc, gọi là độ lệch từ.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Góc ấy thay đổi theo nơi chốn và thời gian, nên cần được tính khi đọc hướng. Nơi độ lệch bằng không chỉ là nơi hai hướng trùng nhau. Nó không làm kim quay loạn, và không phải quyền năng riêng của Bermuda.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Vậy phần nguy hiểm đã biết nằm ở đâu? Trong thời tiết, địa hình, dòng chảy và cách định hướng giữa chúng. Ta có thể nghiên cứu những yếu tố đó mà không cần biến đường kẻ trên bản đồ thành một lời nguyền.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Một bong bóng khí có thể làm chìm tàu không?",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Muốn trả lời, hãy nhìn từ dưới thân tàu. Nước bị tàu chiếm chỗ tạo ra lực đẩy nổi. Một vật nổi cân bằng khi lực đẩy lên cân bằng trọng lượng kéo xuống.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Nếu có rất nhiều khí trong vùng nước bên dưới, chuyển động và khả năng nâng đỡ có thể thay đổi. Mô hình lực đơn giản giúp hình dung vấn đề, nhưng chưa mô tả hết dòng chảy quanh một bong bóng lớn.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Một nghiên cứu vật lý năm hai nghìn không trăm ba đã dùng thí nghiệm và mô phỏng để khảo sát vật nổi phía trên một bong bóng khí lớn. Vật có thể chìm trong những điều kiện nhất định. Động cơ nghiên cứu là nguy cơ ở Biển Bắc.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Đó chưa phải bằng chứng cho Bermuda. Muốn gắn metan với một vụ chìm tàu, còn phải chứng minh khí xuất hiện đúng nơi, đúng lúc, với quy mô phù hợp. Cơ chế có thể xảy ra không đồng nghĩa nó đã gây ra vụ việc.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Với sóng bất thường, câu chuyện khác đi: hiện tượng này có thật. Cơ quan đại dương Mỹ mô tả những con sóng có thể cao hơn gấp đôi các sóng xung quanh, xuất hiện bất ngờ như một bức tường nước.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Một cơ chế là các đợt sóng tăng cường lẫn nhau. Trong mô hình minh họa, khi hai đỉnh sóng gặp nhau đúng lúc, mặt nước dâng cao hơn. Ngoài biển, nhiều thành phần sóng cùng tương tác, phức tạp hơn hình vẽ này.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Dòng chảy ngược hướng sóng cũng có thể tập trung năng lượng và tạo điều kiện cho sóng lớn. Đây là tương tác giữa nước đang chảy và sóng đang truyền, không phải mặt biển bỗng sinh ra một hố hút.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Nhưng sóng bất thường không phải đặc quyền của Bermuda. Biết một hiện tượng tồn tại cũng chưa đủ để quy nó cho một con tàu cụ thể. Cần quan trắc hoặc dấu vết phù hợp, chứ không chỉ một bức ảnh đáng sợ.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Thực tế hàng hải còn có những chuỗi sự cố. Thời tiết xấu có thể gặp sai sót định hướng, trục trặc thiết bị hoặc giới hạn của con tàu. Nhiều yếu tố nhỏ cùng lúc có thể nghiêm trọng hơn một nguyên nhân đơn lẻ.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Vì thế, một cuộc điều tra cần dựng lại hành trình: vị trí cuối, thời điểm, thời tiết và tình trạng phương tiện. Mỗi mảnh thông tin giúp kiểm tra giả thuyết. Một chỗ trống trong hồ sơ vẫn chỉ là chỗ trống.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Không giải thích được trọn vẹn một tai nạn không chứng minh có lực siêu nhiên. Ngược lại, thiếu bằng chứng cũng không cho phép khẳng định chắc chắn metan hay sóng lớn đã gây ra nó. Cả hai kết luận đều đi xa hơn dữ liệu.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bây giờ, hãy xóa đường tam giác. Gió vẫn thổi, nước vẫn chảy, la bàn vẫn cần được đọc đúng. Đại dương không đổi tính chất chỉ vì con người đặt cho một vùng biển cái tên đáng sợ.",
+      "pause_after_ms": 120
+    },
+    {
+      "narration": "Bermuda bớt huyền bí khi ta hỏi đúng câu hỏi. Không phải con quỷ nào đang chờ ngoài khơi, mà là điều gì đã xảy ra, và bằng chứng nào cho phép ta nói như vậy. Biển vẫn đáng kính sợ, ngay cả khi không có lời nguyền.",
+      "pause_after_ms": 220
+    }
+  ]
+}

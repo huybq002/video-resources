@@ -1,0 +1,90 @@
+{
+  "genre": "explainer",
+  "content_id": "supercooling-nucleation-and-heat-2026-12-02",
+  "language": "vi",
+  "title": "Vì sao gõ chai, nước hóa băng?",
+  "caption": "Giải thích vật lý bằng minh họa gốc. Không phải Mpemba ngược; chuyển trắng không đồng nghĩa đông cứng hoàn toàn. Số liệu tính toán là mô hình lý tưởng, không phép đo. Có giọng kể AI.",
+  "sources": [
+    "https://van.physics.illinois.edu/ask/listing/1618",
+    "https://van.physics.illinois.edu/ask/listing/307315",
+    "https://openstax.org/books/university-physics-volume-2/pages/1-5-phase-changes",
+    "https://arxiv.org/abs/1609.05271"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Hải Đăng",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain why a disturbance can start crystal growth in already-supercooled water.",
+    "resolution": "A sufficiently cold liquid remains metastable until effective nucleation; a growing white front does not prove complete freezing.",
+    "voice_direction": "One curious, clear science storyteller; natural pace, no character exchanges or sensational shouting."
+  },
+  "beats": [
+    {
+      "narration": "Vì sao gõ nhẹ, nước bỗng hóa băng?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Hãy hình dung một chai nước vừa lấy khỏi ngăn đá. Nước vẫn trong và còn chảy. Nhưng sau một cú chạm, những nhánh băng xuất hiện, rồi lan qua chai như một làn sương trắng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Điều kỳ lạ không phải cú gõ có phép thuật. Câu hỏi đầu tiên là: vì sao nước đã lạnh dưới không độ mà trước đó vẫn chưa đóng băng?",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Đây là hiện tượng nước siêu lạnh: nước vẫn ở thể lỏng dưới nhiệt độ đông đặc cân bằng. Trong câu chuyện này, ta xét nước gần tinh khiết ở áp suất khí quyển thông thường.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nó không phải hiệu ứng Mpemba ngược. Mpemba thường nói đến việc mẫu ban đầu nóng hơn có thể nguội nhanh hơn trong những điều kiện nhất định. Bản ngược nói về quá trình làm nóng, không phải gõ chai để tạo băng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Không độ là mốc cân bằng giữa băng và nước, chứ không phải công tắc bắt mọi phân tử lập tức xếp hàng. Dưới mốc ấy, băng có thể là trạng thái thuận lợi hơn mà nước vẫn tạm mắc lại ở thể lỏng.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Ở thể lỏng, các phân tử vẫn chuyển động và liên tục đổi láng giềng. Những cụm có trật tự có thể thoáng xuất hiện, rồi tan mất. Lạnh không có nghĩa chúng đã tạo được một tinh thể bền.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Để bắt đầu, cần một mầm băng đủ bền để tiếp tục lớn lên. Tạo mầm là bước khó vượt qua; một cụm quá nhỏ có thể biến mất trước khi trở thành điểm khởi đầu cho tinh thể.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Một khi mầm ấy tồn tại, những phân tử xung quanh có thể gia nhập cấu trúc băng đã có. Giống như bắt đầu một hàng gạch khó hơn nối tiếp một hàng đã đặt đúng, dù phân tử không thật sự là những viên gạch.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Bụi nhỏ và một số bề mặt có thể giúp băng bắt đầu hình thành. Chai sạch, ít hạt lơ lửng và thành chai ít khuyết tật có thể làm bước khởi đầu ấy khó hơn, giúp trạng thái siêu lạnh tồn tại lâu hơn.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Nhưng đừng hiểu là nước tinh khiết không bao giờ đông. Cũng không phải mọi chất hòa tan đều là hạt tạo mầm. Tạp chất dạng hạt, bề mặt và chất hòa tan không có cùng vai trò.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Khi chai bị rung hoặc chạm nhẹ, sự nhiễu động có thể giúp khởi phát tạo mầm. Chi tiết còn phụ thuộc chai, bề mặt và những gì có trong nước. Không có quy luật cứ gõ đủ mạnh là mọi chai đều đông.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Một cách minh họa cơ chế rõ hơn là cho nước siêu lạnh tiếp xúc một tinh thể băng có sẵn. Khi đó, ta đưa vào một điểm khởi đầu trực tiếp, thay vì tưởng cú gõ tự tạo ra cái lạnh.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Từ điểm ấy, mạng tinh thể có thể phát triển nhanh. Những nhánh băng lan vào vùng nước còn lỏng; băng đã hình thành lại tạo chỗ cho phần tiếp theo phát triển. Không phải mọi phân tử đồng loạt đổi trạng thái trong một khoảnh khắc.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Vì thế, màn hóa băng có hai điều kiện khác nhau: nước đã đủ lạnh từ trước, và quá trình tạo tinh thể vừa được khởi động. Cú chạm có thể kích hoạt bước thứ hai, nhưng không thay thế bước làm lạnh.",
+      "pause_after_ms": 160
+    },
+    {
+      "narration": "Đó là lời giải cho cú gõ: trạng thái lỏng siêu lạnh đã sẵn sàng chuyển pha, chỉ còn thiếu một khởi đầu thuận lợi. Nhưng làn trắng chạy hết chai vẫn chưa chứng minh toàn bộ nước đã thành băng cứng.",
+      "pause_after_ms": 280
+    }
+  ]
+}

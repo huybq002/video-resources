@@ -9,6 +9,25 @@ import { mulberry, hash, noise1, clamp, lerp, smooth, hex } from './util.js';
 const INK = 0x2b2622;
 
 export const AMBIENT = {
+  // Curtain hangs from a fixed rail; only its lower edge responds to the breeze.
+  curtain(g, t, e) {
+    const {x,y,w=55,h=290}=e, sway=Math.sin(t*1.1+(e.phase||0))*5;
+    g.moveTo(x,y).lineTo(x+w,y).bezierCurveTo(x+w-8,y+h*.4,x+w+sway,y+h*.8,x+w+sway-7,y+h)
+      .quadraticCurveTo(x+w*.4,y+h+10,x+sway,y+h-3).bezierCurveTo(x+14,y+h*.6,x+5,y+h*.3,x,y).closePath()
+      .fill(hex(e.color||'#b8a58b')).stroke({width:2,color:0x65594b,alpha:0.65});
+    for(let i=1;i<4;i++)g.moveTo(x+i*w/4,y+5).quadraticCurveTo(x+i*w/4+3,y+h*.5,x+i*w/4+sway,y+h-7).stroke({width:1.4,color:0x65594b,alpha:0.22});
+  },
+  // A planted tree with visible wind in the canopy, kept to the edge of the acting area.
+  foliage(g,t,e) {
+    const {x,y,s=1}=e, wind=noise1(t*.55,e.seed||73)*11*s;
+    g.moveTo(x,y).quadraticCurveTo(x-8*s,y-100*s,x+wind*.35,y-250*s).stroke({width:13*s,color:0x79624a,cap:'round'});
+    for(const [dx,dy,r] of [[-60,-215,44],[5,-280,55],[62,-225,49],[-20,-190,52],[45,-170,40]]) {
+      const xx=x+dx*s+wind*(Math.abs(dy)/280), yy=y+dy*s;
+      g.moveTo(x,y-125*s).lineTo(xx,yy).stroke({width:4*s,color:0x79624a});
+      g.ellipse(xx,yy,r*s,r*.73*s).fill(hex(e.color||'#6e8d63')).stroke({width:1.5*s,color:0x486349,alpha:.65});
+      for(let j=0;j<5;j++)g.ellipse(xx+(j-2)*r*.25*s,yy+Math.sin(j*2)*r*.24*s,11*s,5*s).fill({color:0xa2b57d,alpha:.34});
+    }
+  },
   // drifting clouds: {n, y, speed, color}
   clouds(g, t, e) {
     const r = mulberry(hash('cl' + (e.seed || 0)));

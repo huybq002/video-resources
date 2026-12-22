@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import asyncio
+import os
 import shutil
 import subprocess
 import tempfile
@@ -26,6 +27,8 @@ class VieNeuAdapter:
     mode: str = "v3turbo"
 
     def __post_init__(self) -> None:
+        from .voice_policy import require_allowed
+        require_allowed(self.voice)
         try:
             from vieneu import Vieneu
         except ImportError as error:
@@ -34,6 +37,8 @@ class VieNeuAdapter:
         self.sample_rate = int(getattr(self.engine, "sample_rate", 48000))
 
     def synthesize(self, text: str) -> np.ndarray:
+        from .voice_policy import require_allowed
+        require_allowed(self.voice)
         kwargs: dict[str, str] = {}
         if self.voice:
             kwargs["voice"] = self.voice
@@ -156,7 +161,7 @@ class EdgeTTSAdapter:
                 tried.append(voice)
                 for attempt in range(4):
                     try:
-                        asyncio.run(edge_tts.Communicate(text, voice, **pro).save(str(mp3)))
+                        asyncio.run(edge_tts.Communicate(text, voice, **pro, **({'proxy': os.environ['HTTPS_PROXY']} if os.environ.get('HTTPS_PROXY') else {})).save(str(mp3)))
                         break
                     except Exception:
                         if attempt == 1 and pro: pro = {}                 # a rejected prosody value: read it plainly

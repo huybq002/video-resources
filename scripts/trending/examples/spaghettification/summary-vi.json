@@ -1,0 +1,75 @@
+{
+  "genre": "explainer",
+  "content_id": "spaghettification-2026-12-07",
+  "language": "vi",
+  "title": "Hố đen — Vì sao rơi tự do vẫn bị kéo thành sợi?",
+  "caption": "Sourced science explainer; original schematic models and credited artist impression; AI narration.",
+  "sources": [
+    "https://science.nasa.gov/black-holes/",
+    "https://imagine.gsfc.nasa.gov/ask_astro/black_holes.html",
+    "https://www.eso.org/public/news/eso2018/",
+    "https://science.nasa.gov/universe/black-holes/anatomy/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Resolve weightless free fall versus tidal stretching, then compare mass at specified distances.",
+    "resolution": "Differential inward acceleration stretches radially and compresses transversely; binding, distance and black hole mass determine disruption, not a solid horizon.",
+    "voice_direction": "One clear curious narrator, explanatory rather than horror; pause at the reference-frame change."
+  },
+  "beats": [
+    {
+      "narration": "Một vật rơi tự do không cảm thấy trọng lượng. Vậy tại sao gần hố đen, nó vẫn có thể bị kéo dài như một sợi mì?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hãy thả một khối vật chất mềm, với đầu gần hố đen hơn đầu kia. Cả hai đầu đều rơi, nhưng đầu gần có gia tốc lớn hơn.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Chính chênh lệch ấy làm hai đầu tách xa nhau. Trong hệ quy chiếu đi cùng tâm khối, đầu gần tiến về phía hố đen, còn đầu xa tụt lại.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hai bên của khối cũng rơi về cùng một tâm. Hướng rơi hơi chụm vào nhau, nên khối bị ép ngang đồng thời kéo dài theo phương hướng tâm.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Đó là lực thủy triều. Không có bàn tay kéo ngược từ phía sau: mọi phần vẫn chịu hấp dẫn hướng về hố đen, nhưng không giống hệt nhau.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Nếu ứng suất vượt sức liên kết, vật chất biến dạng rồi đứt rời. Tên gọi spaghettification mô tả sự kéo dọc, ép ngang này, không phải biến vật chất thành mì thật.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hố đen càng nặng thì xé vật càng mạnh, đúng không? Muốn so sánh lực thủy triều, trước hết phải nói rõ ta đứng cách tâm bao xa.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Ở cùng khoảng cách, thêm khối lượng làm chênh lệch hấp dẫn lớn hơn. Nhưng khi tiến gần tâm, chênh lệch ấy tăng rất nhanh; trong xấp xỉ Newton, nó tỉ lệ nghịch với khoảng cách mũ ba.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Còn chân trời của hố đen siêu nặng nằm xa tâm hơn rất nhiều. Với mô hình không quay, tại chính chân trời, lực thủy triều trên cùng một vật lại giảm khi khối lượng hố đen tăng.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vì vậy, vật nhỏ có thể qua chân trời của một hố đen siêu nặng trước khi bị xé, nếu bỏ qua khí nóng và bức xạ. Điều đó không tạo đường thoát: lực thủy triều tăng khi nó rơi sâu hơn.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Hiện tượng không chỉ tồn tại trong tưởng tượng. Các kính thiên văn đã theo dõi ánh sáng từ sao bị phá vỡ bởi lực thủy triều. Bức hình này là tranh minh họa, không phải ảnh chụp cận cảnh sự kiện.",
+      "pause_after_ms": 200
+    },
+    {
+      "narration": "Vậy điều quyết định không chỉ là hấp dẫn mạnh đến đâu, mà là nó đổi khác bao nhiêu trên chiều dài của vật. Rơi tự do không xóa được chênh lệch ấy: đó là lý do vật chất bị kéo thành sợi.",
+      "pause_after_ms": 350
+    }
+  ]
+}

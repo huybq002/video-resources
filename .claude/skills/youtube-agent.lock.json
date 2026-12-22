@@ -1,0 +1,16 @@
+{
+  "repository": "https://github.com/Jakeschincariol/youtube-agent-skill",
+  "commit": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+  "license": "MIT",
+  "files": {
+    ".claude/skills/yt-viral/SKILL.md": "2dae2b23919464450e66dde15eaa0fd6d82dac4ca5c6c553d8bf2d604d38bdb4",
+    ".claude/skills/yt-viral/swipe.py": "8035c0868f66929d8b63dfa4997c8b1abc3ac29a19165ba17487242616cb0d96",
+    ".claude/skills/yt-script/SKILL.md": "23fe2c4c52b4dbdae03295d71a8bdede254a94b3d6b0da83b025e8b622020366",
+    ".claude/skills/yt-script/hooks.json": "76c47b4ad410a8856c9d27aa489d7c447b3ebe30a9024f03e2d59fefe267f5cb",
+    ".claude/skills/yt-script/hookscore.py": "8205dca03de1d5d8e25614e7c0d8d40fd756a99b838320462195b342d5eb0545",
+    ".claude/skills/yt-package/SKILL.md": "0347a791664ff5d05eda87b2535e34ef8177c9e9b5e5c077c2f8113942108506",
+    ".claude/skills/yt-package/title.py": "e5f2ba4e205cc5d4bca9c8c0dd92890ea964158ee8266759e2c75c3958cef723",
+    ".claude/skills/yt-seo/SKILL.md": "7ce49d03104f4f94698ba57a3ef7aa826b697cd01cbc95d7d18dca912287c046",
+    ".claude/skills/youtube-agent-LICENSE": "857c8d5276809c8196b3cd7cb3300324768bfc562b2b6281b06d6865058e186c"
+  }
+}

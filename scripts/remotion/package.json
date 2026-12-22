@@ -1,0 +1,15 @@
+{
+  "name": "hezb-remotion",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Remotion (React) picture renderer for authored explainers; owner-requested 2026-12-14. Audio is muxed by Python.",
+  "scripts": {"render": "remotion render"},
+  "dependencies": {
+    "@remotion/cli": "4.0.250",
+    "@remotion/transitions": "4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.250"
+  },
+  "devDependencies": {"@types/react": "18.3.3", "typescript": "5.5.4"}
+}

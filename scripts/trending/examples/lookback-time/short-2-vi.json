@@ -1,0 +1,52 @@
+{
+  "genre": "explainer",
+  "content_id": "lookback-time-2026-12-08",
+  "language": "vi",
+  "title": "Đọc dấu vết trong phổ",
+  "caption": "Original sourced light-travel-time explainer. Licensed Webb observation and original illustrative diagrams. AI narration.",
+  "sources": [
+    "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+    "https://science.nasa.gov/sun/facts/",
+    "https://esawebb.org/news/weic2209/",
+    "https://esawebb.org/images/weic2209a/",
+    "https://arxiv.org/pdf/astro-ph/0609593"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1700,
+    "hook_payoff": "The received image carries the emission epoch because light travels at finite speed.",
+    "resolution": "We receive past light now; present distance requires cosmic expansion and one deep field samples many epochs.",
+    "voice_direction": "One calm curious narrator; clear pauses around emission versus reception and time versus distance; no horror delivery."
+  },
+  "beats": [
+    {
+      "narration": "Nhưng làm sao biết ánh sáng xa xôi đã đi bao lâu? Các nhà thiên văn phân tích phổ, tìm những mẫu vạch quen thuộc và đo độ dịch của chúng. Không thể chỉ nhìn một chấm đỏ rồi kết luận nó cổ xưa.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Trong vũ trụ giãn nở, bước sóng của ánh sáng truyền qua không gian có thể bị kéo dài. Tín hiệu ban đầu ở vùng tử ngoại hoặc khả kiến có thể tới kính dưới dạng hồng ngoại. Đó là một lý do Webb quan sát ở hồng ngoại.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Kết hợp độ dịch đỏ với mô hình lịch sử giãn nở, ta suy ra thời gian ánh sáng đã đi. Khoảng cách hiện nay không đơn giản bằng thời gian ấy nhân tốc độ ánh sáng, vì không gian đã giãn nở trong suốt hành trình.",
+      "pause_after_ms": 420
+    },
+    {
+      "narration": "Trong ảnh trường sâu đầu tiên của Webb, cụm SMACS không bảy hai ba hiện ra như khoảng bốn phẩy sáu tỷ năm trước. Còn có sao gần và thiên hà nằm xa hơn. Một ảnh chứa nhiều khoảng cách, nhiều thời điểm phát sáng.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Nhờ so sánh các quần thể thiên hà ở những thời kỳ khác nhau, ta nghiên cứu chúng hình thành và thay đổi ra sao. Đây không phải phim tua nhanh theo dõi cùng một thiên hà qua hàng tỷ năm. Chúng là các mẫu quan sát khác nhau.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Nhìn sâu là nhận những thông điệp cũ đang tới ở hiện tại. Muốn biết một thiên hà xa đang thế nào, ta phải chờ ánh sáng mới hơn đến nơi. Kính thiên văn mở một kho lưu trữ bằng ánh sáng, chứ không mở màn hình trực tiếp của toàn vũ trụ.",
+      "pause_after_ms": 420
+    }
+  ]
+}

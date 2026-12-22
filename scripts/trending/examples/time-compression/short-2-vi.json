@@ -1,0 +1,86 @@
+{
+  "genre": "explainer",
+  "content_id": "time-compression-2026-12-04",
+  "language": "vi",
+  "title": "Tuổi tác có lấy mất thời gian?",
+  "caption": "Original illustrative story and diagrams; AI narration; scientific sources and limits in description.",
+  "sources": [
+    "https://link.springer.com/article/10.3758/s13423-025-02833-z",
+    "https://link.springer.com/article/10.3758/s13421-026-01879-1",
+    "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0195397"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Thanh Bình",
+  "voice_profile": "behavioral-psychology",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Distinguish time passing now from a duration reconstructed later.",
+    "resolution": "Subjective time involves attention, encoding and reconstructing experience; age is not a universal accelerator, and a counted-memory-only explanation is not established.",
+    "voice_direction": "One calm, warm, restrained storyteller. Reflective piano, no multi-character dialogue or exaggerated emotional promises."
+  },
+  "beats": [
+    {
+      "narration": "Nhưng tại sao cảm giác năm tháng vụt qua thường được gắn với việc lớn tuổi? Liệu tuổi tác có tự động lấy bớt thời gian của chúng ta?",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Những lần đầu của tuổi nhỏ rất dễ nhận ra: lớp học mới, tự đi xe, một nơi chưa biết. Khi trưởng thành, nhiều việc trở nên quen thuộc hơn.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Đó là một cách giải thích hợp lý về trải nghiệm, nhưng chưa đủ chứng minh nguyên nhân của mọi thay đổi theo tuổi. Kết quả còn tùy quãng thời gian được hỏi.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Một nghiên cứu trên một trăm hai mươi người, từ hai mươi đến chín mươi mốt tuổi, ghi nhận tuổi cao hơn đi cùng cảm giác mười năm qua trôi nhanh hơn.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Nhưng nhóm nghiên cứu không tìm thấy mối liên hệ tương tự giữa cảm giác ấy và số kỷ niệm tự truyện được kể lại. Người lớn tuổi còn báo cáo ký ức sống động hơn.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Khả năng ghi nhớ thông tin mới có liên hệ trong nghiên cứu này. Tuy nhiên, đó là dữ liệu tương quan, không chứng minh chỉ cần đổi lịch sinh hoạt là thời gian sẽ chậm lại.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Vì vậy, không nên kết luận người lớn tuổi ít kỷ niệm hơn, hay tuổi tác là một nút tăng tốc cố định. Cảm nhận thời gian có nhiều thành phần.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Và lịch trình quen thuộc không phải kẻ thù. Nó giúp ta làm việc, nghỉ ngơi và chăm sóc người khác. Không cần biến mỗi ngày thành một cuộc phiêu lưu.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Linh không bỏ công việc để chạy đua với lịch. Một chiều, cô chọn đường về qua công viên, dừng lại bên giàn hoa đang nở.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Cuối tuần, cô thử nặn một chiếc bát méo. Lần đầu đất sét đổ xuống, cô bật cười. Một chi tiết cụ thể đã khác với những ngày trước.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Trong bữa tối với một người bạn, cô cất điện thoại. Câu chuyện không làm chiếc đồng hồ đổi tốc độ; nó có cơ hội được chú ý đầy đủ hơn.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Tối đó, Linh ghi lại một chi tiết mình muốn nhớ. Đây là cách cô giữ dấu cho trải nghiệm, không phải phương pháp đã được chứng minh để kéo dài tuổi thọ hay chữa trí nhớ.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Về cuối tháng, cô mở cuốn sổ. Giữa những trang công việc vẫn có con đường hoa, chiếc bát méo và bữa tối. Tháng ấy có những điểm riêng để tìm về.",
+      "pause_after_ms": 280
+    },
+    {
+      "narration": "Vì sao thời gian có vẻ nhanh hơn khi ta lớn lên? Một phần câu trả lời nằm ở sự chú ý, cách ghi nhớ và cách hồi tưởng; tuổi tác không phải lời giải duy nhất.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Ta không thể hứa giữ một năm khỏi trôi qua. Nhưng giữa những ngày quen thuộc, vẫn có thể dành chỗ cho điều mình thật sự muốn nhớ.",
+      "pause_after_ms": 280
+    }
+  ]
+}

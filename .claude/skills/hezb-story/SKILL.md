@@ -76,6 +76,8 @@ What a story must have:
 
 The picture is made by our own engine in `motion/`. It replaces the stickman-video-director runtime. Read
 `motion/README.md` and the worked example `motion/examples/prodigal-son/direct.py` before you direct.
+Also read `references/visual-quality.md` for every topic: shared character anatomy/wardrobe/hair, story-specific
+settings, automatic preflight, and mandatory full-body review. These requirements apply to every new film.
 
 1. **Word timings**: `python motion/align.py outputs/<id>/voice --model small` writes `voice/words.json`. Fix any line it
    reports with `CHECK`.
@@ -85,7 +87,8 @@ The picture is made by our own engine in `motion/`. It replaces the stickman-vid
    - per line, the verbs (`f.act`), the objects (`f.prop`, `f.spill`, `f.hanger`, insert3d), the shots (`f.shot`, 1-3 per
      line) and the sound (`f.sfx`, `f.section`, `f.hit`).
 3. **Look before rendering**: run `python motion/make_film.py --voice outputs/<id>/voice --direct outputs/<id>/direct.py --out outputs/<id>/landscape --stills-only`
-   and look at `stills/contact-sheet.png`. Then run the same command without `--stills-only` to get
+   and look at **both** `stills/contact-sheet.png` and `stills/body-sheet.png` (including feet without captions).
+   Fix preflight errors and visual defects, then run the same command without `--stills-only` to get
    `outputs/<id>/landscape/output.mp4`.
 
 Rules (owner, 2026-11-17):

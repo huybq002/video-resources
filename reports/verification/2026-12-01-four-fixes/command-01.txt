@@ -1,0 +1,29 @@
+$ /usr/bin/python3 -m unittest discover -s scripts/trending/tests -v
+
+STDOUT:
+
+STDERR:
+test_blocks_long_static_cut_and_unsupported_transition (test_compose.CompileTests.test_blocks_long_static_cut_and_unsupported_transition) ... ok
+test_compose_native_formats_and_keep_prepared_audio (test_compose.CompileTests.test_compose_native_formats_and_keep_prepared_audio) ... ok
+test_measured_cuts_cover_tail_and_preserve_input (test_compose.CompileTests.test_measured_cuts_cover_tail_and_preserve_input) ... ok
+test_rejects_custom_asset_wrong_aspect (test_compose.CompileTests.test_rejects_custom_asset_wrong_aspect) ... ok
+test_rejects_missing_native_plan_and_identity_drift (test_compose.CompileTests.test_rejects_missing_native_plan_and_identity_drift) ... ok
+test_custom_character_requires_real_phase_assets (test_direction.DirectionTests.test_custom_character_requires_real_phase_assets) ... ok
+test_each_axis_is_required_and_claims_are_bound (test_direction.DirectionTests.test_each_axis_is_required_and_claims_are_bound) ... ok
+test_final_review_rejects_stale_video (test_direction.DirectionTests.test_final_review_rejects_stale_video) ... ok
+test_invalid_speech_timing_fails_before_picture_compilation (test_direction.DirectionTests.test_invalid_speech_timing_fails_before_picture_compilation) ... ok
+test_labels_alone_are_not_acting_and_future_cause_is_rejected (test_direction.DirectionTests.test_labels_alone_are_not_acting_and_future_cause_is_rejected) ... ok
+test_preflight_rejects_missing_or_empty_native_shots (test_direction.DirectionTests.test_preflight_rejects_missing_or_empty_native_shots) ... ok
+test_render_marker_requires_receipt_and_legacy_books_still_work (test_direction.DirectionTests.test_render_marker_requires_receipt_and_legacy_books_still_work) ... ok
+test_transition_bounds_and_native_acting_rendering_and_integrity (test_direction.DirectionTests.test_transition_bounds_and_native_acting_rendering_and_integrity) ... ok
+test_hash_matches_sha256_without_whole_file_reads (test_regressions.FourFixRegressions.test_hash_matches_sha256_without_whole_file_reads) ... ok
+test_preflight_checks_both_native_editions_and_accepts_valid_plan (test_regressions.FourFixRegressions.test_preflight_checks_both_native_editions_and_accepts_valid_plan) ... ok
+test_review_requires_actor_phases_and_transition_samples (test_regressions.FourFixRegressions.test_review_requires_actor_phases_and_transition_samples) ... ok
+test_timeline_accepts_pauses_and_rejects_bad_duration (test_regressions.FourFixRegressions.test_timeline_accepts_pauses_and_rejects_bad_duration) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.040s
+
+OK
+
+EXIT_CODE=0

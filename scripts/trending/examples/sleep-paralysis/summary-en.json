@@ -1,0 +1,131 @@
+{
+  "genre": "explainer",
+  "content_id": "sleep-paralysis-rem-overlap-2026-12-02",
+  "language": "en",
+  "title": "Sleep Paralysis: Awake, So Why Can You Not Move?",
+  "caption": "Sourced sleep science, not a diagnosis. Original illustrative bedroom and subjective experiences, not a patient recording or brain scan. AI narration.",
+  "sources": [
+    "https://www.nhs.uk/conditions/sleep-paralysis/",
+    "https://medlineplus.gov/ency/article/000801.htm",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4958367/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116464/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6208952/"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Explain REM muscle atonia overlapping waking awareness; distinguish perceived presence from an observed intruder.",
+    "resolution": "The opening hand regains movement; hallucination models are bounded by evidence and repeated distress has a clinical next step.",
+    "voice_direction": "One calm explanatory storyteller, no horror performance or shouted dialogue. Natural pace and measured punctuation."
+  },
+  "beats": [
+    {
+      "narration": "You are awake. Why will your hand not move?",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Imagine recognizing your bedroom and hearing the clock. You try to turn over. You know you want to move, but your arm remains still on the blanket.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Some people also feel pressure on their chest, or a presence beside the bed. The experience can be frightening. Feeling someone is there does not establish that someone actually is.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "This is sleep paralysis. It can occur while waking up or while falling asleep. A shadow figure is not required, and hallucinations do not occur in every episode.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "To understand it, do not picture the entire brain switching on at once. Sleep has several states, and features of sleep and wakefulness can briefly overlap.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Across the night, we cycle through non-REM and REM sleep. REM involves rapid eye movements and is commonly associated with vivid dreaming. REM is not another name for deep sleep.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "During REM, the tone of many voluntary muscles is strongly reduced. The nervous system maintains this inhibition, rather than allowing the body to perform every movement occurring in a dream.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Dreaming that you are running therefore need not send your legs running. This is a simplified account of a complex mechanism. It does not mean the whole body has switched off.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "In sleep paralysis, awareness of the surroundings is present while REM-related muscle atonia persists. These features have not completed their transition together.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "You try to lift your hand, but the intention does not produce the movement you expect. Our diagram uses a closed gate to illustrate inhibition. There is no literal lock inside the body.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The diaphragm continues working for breathing, although accessory respiratory muscles can be affected. Breathlessness or chest pressure may be felt. That sensation does not mean an object is sitting on your chest.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Episodes are usually brief, lasting seconds to minutes before movement returns. Even a short interval can feel distressingly long when you are frightened.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The key is an overlap between waking awareness and REM muscle atonia. That explains how you can recognize the room while temporarily being unable to move.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Then where does the figure beside the bed come from?",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "During sleep paralysis, dream-like experiences can coexist with awareness. A person may see images, hear sounds, feel touch, or simply sense with conviction that someone else is in the room.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The figure shown here represents a subjective perception. It is not a visitor recorded by a camera. An experience can feel real while its cause still requires a separate explanation.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Some research models propose a role for networks involved in threat and emotion, including the amygdala. That does not establish that heightened activity in this one region directly creates every shadow figure.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "The exact mechanisms of these hallucinations remain under investigation. Sensation, body perception, and emotion may interact. A highlighted diagram is not a brain scan proving what happened during an episode.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Sleep paralysis also differs from simply having a nightmare. Its defining feature is awareness with an inability to move at the sleep-wake boundary. Not every frightening nighttime experience belongs to the same condition.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Insufficient sleep and irregular sleep schedules are associated with sleep paralysis. This does not mean everyone who stays up late will experience it, or that one factor explains every case.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "A practical starting point is protecting a regular sleep routine. The NHS recommends regularly getting seven to nine hours of sleep and keeping reasonably consistent bedtime and waking hours.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Sleeping on your back may make episodes more likely. Changing position may help some people, but it is not a guaranteed cure. Understanding the mechanism does not replace medical assessment when needed.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "If repeated episodes make you afraid to sleep, disrupt your rest, or leave you tired during the day, speak with a healthcare professional. The aim is to assess their impact and possible associated problems.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Sleep paralysis can occur with narcolepsy, but an episode by itself does not diagnose that condition. Other symptoms and professional assessment help distinguish the possibilities.",
+      "pause_after_ms": 240
+    },
+    {
+      "narration": "Return to the opening bedroom. The perceived figure fades and movement returns to the hand. This illustration shows an episode ending, not a treatment or evidence that a visitor was present.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Sometimes the most frightening part is not understanding what is happening. Sleep paralysis shows that awareness, movement, and dream-like experience do not always change state together.",
+      "pause_after_ms": 240
+    }
+  ]
+}

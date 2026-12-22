@@ -1,0 +1,50 @@
+{
+  "genre": "explainer",
+  "content_id": "superfluid-2026-12-08",
+  "language": "en",
+  "title": "Why not climb forever?",
+  "caption": "AI narration; simplified experimental illustration with exaggerated film thickness.",
+  "sources": [
+    "https://arxiv.org/abs/1807.05685",
+    "https://www.nature.com/articles/141074a0",
+    "https://arxiv.org/html/2307.11877v2"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "A surface film goes over the rim, not through glass.",
+    "resolution": "A continuous adsorbed superfluid film transports helium over the rim under cryogenic conditions; no energy creation.",
+    "voice_direction": "One curious clear narrator; deliberate contrast at the film explanation and calm scientific limitations."
+  },
+  "beats": [
+    {
+      "narration": "Why does it not climb forever? Follow a cup lifted above a cold helium bath. The film connects the helium inside to the outer surface and an outlet below.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "Outside, helium continues downward. On clean glass, the small escaping flow can collect into individual drops falling into the bath, while the level inside falls.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "This is not an energy machine. The flow needs suitable temperature, surfaces and a chemical potential difference. Keeping the system cold also requires energy.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "Superflow can also pass through tiny channels where the normal component is strongly impeded. Speed is not unlimited. Beyond suitable thresholds, vortices and dissipation can appear.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Researchers sometimes need to stop helium films to protect cold sensors. One method evaporates the film along part of its path. Special surfaces can also block it.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The cup does not break the laws of physics. The surprise is a quantum liquid film, almost invisibly thin, forming an escape route over the container rim.",
+      "pause_after_ms": 340
+    }
+  ]
+}

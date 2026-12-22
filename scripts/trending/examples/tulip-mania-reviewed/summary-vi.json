@@ -1,0 +1,73 @@
+{
+  "genre": "explainer",
+  "content_id": "tulip-mania-2026-12-09",
+  "language": "vi",
+  "title": "Cơn sốt tulip: Giá hứa mua hay tiền đã trả?",
+  "caption": "Sourced historical explainer; original schematic illustrations; AI narration. No investment advice.",
+  "sources": [
+    "https://press.uchicago.edu/Misc/Chicago/301259.html",
+    "https://press.uchicago.edu/ucp/books/book/chicago/T/bo5414939.html"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Đức Trí",
+  "voice_profile": "narrative",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Separate bulb, quoted price, contract and paid money; qualify the house-price legend.",
+    "resolution": "Rare tulip prices and broken contracts were real; nationwide ruin and a completed bulb-for-house swap are not established by the popular comparison.",
+    "voice_direction": "One measured historical narrator, curious opening and restrained conclusion."
+  },
+  "beats": [
+    {
+      "narration": "Một củ tulip đáng giá bằng một căn nhà? Câu chuyện nổi tiếng ở Hà Lan thế kỷ mười bảy có thật, nhưng phần nào là giá hứa mua, phần nào là tiền đã trả?",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Khi ấy, tulip là món sưu tầm mới lạ và hiếm. Những bông có màu sắc khác thường thu hút người chơi hoa giàu có, trước khi trở thành biểu tượng đầu cơ.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Từ khoảng mùa hè năm một nghìn sáu trăm ba mươi sáu, giá một số giống tăng rất mạnh. Không phải mọi củ tulip đều đắt, và không phải cả nước cùng lao vào mua.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Một chi tiết thay đổi cách hiểu câu chuyện: phần lớn thời gian, củ hoa vẫn nằm dưới đất. Người ta có thể ký hợp đồng, hẹn giao củ và trả tiền về sau.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Vì vậy, một con số trên giấy không tự chứng minh rằng từng ấy tiền đã được trao. So giá một củ hiếm với căn nhà cũng không đồng nghĩa có người thực sự đổi nhà lấy củ.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Mua vì yêu hoa và mua vì chờ giá cao hơn có thể cùng tồn tại. Khi mức giá tăng kéo kỳ vọng đi lên, lời hứa giao dịch trở nên dễ bị nhầm với của cải chắc chắn.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Đầu tháng hai năm một nghìn sáu trăm ba mươi bảy, thị trường đảo chiều. Nhiều người mua không chịu thanh toán; người bán bị bỏ lại với củ hoa và những lời hứa không thành.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Cơn đảo chiều nhanh không có nghĩa mọi tranh chấp kết thúc sau vài ngày. Hợp đồng bị phá vỡ để lại câu hỏi ai còn nợ ai, và danh dự của người đã hứa mua.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Sử gia Anne Goldgar lần theo tư liệu lưu trữ và chỉ ra nhiều chuyện quen thuộc được truyền từ những bài châm biếm, rồi kể lại như sự thật đã kiểm chứng.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Theo nghiên cứu ấy, thị trường liên quan những mạng lưới người buôn và người chơi hoa cụ thể. Giá sụp không phá hủy cả nền kinh tế Hà Lan như huyền thoại thường kể.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Bởi vậy, gọi đây là bong bóng tài chính đầu tiên là một nhãn quen thuộc, không phải kết luận cần chấp nhận mà không xét định nghĩa và bằng chứng.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Điều đáng nhớ không chỉ là giá của một bông hoa. Một củ hiếm, giá chào, hợp đồng và khoản tiền đã trả là bốn điều khác nhau. Nhầm chúng với nhau mới khiến huyền thoại lớn hơn lịch sử.",
+      "pause_after_ms": 350
+    }
+  ]
+}

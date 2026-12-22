@@ -1,0 +1,59 @@
+{
+  "genre": "explainer",
+  "content_id": "cosmic-scale-2026-12-08",
+  "language": "vi",
+  "title": "Trái Đất · khoảng 10⁷ m",
+  "caption": "Sourced spatial-scale explainer; original schematic illustrations and explicit size definitions. AI narration.",
+  "sources": [
+    "https://home.cern/science/physics/standard-model",
+    "https://openstax.org/books/chemistry-2e/pages/2-2-evolution-of-atomic-theory",
+    "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+    "https://science.nasa.gov/earth/facts/",
+    "https://science.nasa.gov/neptune/facts/",
+    "https://science.nasa.gov/solar-system/solar-system-facts/",
+    "https://imagine.gsfc.nasa.gov/science/objects/milkyway1.html",
+    "https://www.nature.com/articles/nature13674",
+    "https://openstax.org/books/college-physics-2e/pages/33-4-particles-patterns-and-conservation-laws",
+    "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+    "https://openstax.org/books/chemistry-2e/pages/6-3-development-of-quantum-theory",
+    "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "Hải Đăng",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1600,
+    "hook_payoff": "Replace impossible linear comparison with a consistent logarithmic length ruler and locate the human reference.",
+    "resolution": "Positions encode approximate characteristic lengths, thumbnails do not; atom to Laniakea spans nearly 35 orders, human position is not the midpoint and depends on chosen bounds.",
+    "voice_direction": "One curious clear narrator. Deliberate pauses at the ruler rule and at boundary qualifications."
+  },
+  "beats": [
+    {
+      "narration": "Con người nằm đâu trên thước vũ trụ? Bắt đầu từ mốc một mét, đường kính xích đạo Trái Đất khoảng mười hai nghìn bảy trăm năm mươi sáu kilômét: hơn mười triệu mét.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Đến Hệ Mặt Trời, phải chọn ranh giới. Sao Hải Vương cách Mặt Trời khoảng ba mươi đơn vị thiên văn. Vậy đường kính vùng quỹ đạo đến đó gần sáu mươi đơn vị, khoảng chín nghìn tỷ mét.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Nhưng đó chưa phải toàn bộ Hệ Mặt Trời. Đám mây Oort được cho là còn trải xa hơn rất nhiều. Vòng đến Hải Vương là mốc so sánh đã chọn, không phải một bức tường nơi ảnh hưởng Mặt Trời chấm dứt.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Đĩa Ngân Hà rộng khoảng một trăm nghìn năm ánh sáng, cỡ mười mũ hai mươi mốt mét. Năm ánh sáng là đơn vị khoảng cách. Hệ hành tinh vừa thấy giờ chỉ còn là một vị trí trong thiên hà.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Xa hơn, Laniakea được xác định từ dòng chuyển động của các thiên hà, trải khoảng một trăm sáu mươi megaparsec, tức hơn năm trăm triệu năm ánh sáng. Đó không phải một quả cầu đặc hay một khối chắc chắn gắn chặt bởi hấp dẫn.",
+      "pause_after_ms": 220
+    },
+    {
+      "narration": "Từ nguyên tử đến Laniakea là gần ba mươi lăm bậc nhân mười. Con người không ở chính giữa thước này; vị trí giữa còn phụ thuộc hai đầu được chọn. Điều chiếc thước cho ta là tỷ lệ, không phải một vị trí đặc biệt của con người trong vũ trụ.",
+      "pause_after_ms": 350
+    }
+  ]
+}

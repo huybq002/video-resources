@@ -1,0 +1,157 @@
+{
+  "genre": "explainer",
+  "fiction": true,
+  "content_id": "after-breakup-fate-part-1",
+  "language": "vi",
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice_profile": "reflective",
+  "title": "Còn duyên, hai người có quay lại? · 1",
+  "caption": "Câu chuyện hư cấu. Nghiên cứu là nền giải thích, không dự đoán chuyện tình của một cá nhân. Hình ảnh hoạt họa gốc; có hỗ trợ AI.",
+  "sources": [
+    "https://doi.org/10.1177/0146167209352250",
+    "https://doi.org/10.1111/fare.12336"
+  ],
+  "retention": {
+    "version": 1,
+    "tail_ms": 1800,
+    "hook_payoff": "Missing someone is not a promise of reunion; both choose whether to try again.",
+    "resolution": "Missing each other does not decide for both people.",
+    "voice_direction": "Reflective, conversational narrator. No promised per-line emotional acting."
+  },
+  "beats": [
+    {
+      "narration": "Còn duyên, liệu họ có quay lại?",
+      "pause_after_ms": 180,
+      "stage": "hook",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Ba tháng sau chia tay, Nhi trở lại quán cũ. Cô vẫn chọn chiếc bàn ấy. Chỉ khác là lần này, chiếc ghế đối diện không có ai.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "cafe",
+        "action": "cafe reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Trong túi cô vẫn còn chiếc khăn của An. Nhi đã giặt sạch từ lâu. Vậy mà mỗi lần định mang trả, cô lại cất nó vào.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "scarf",
+        "action": "scarf reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Chiếc khăn nhắc cô nhớ buổi hai người trú mưa. Khi ấy, đứng sát nhau dưới một mái hiên chật cũng đủ khiến cô thấy mình có một nơi để về.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "shelter",
+        "action": "shelter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nhưng ký ức còn một cánh cửa khác. An chờ bên ngoài, Nhi im lặng bên trong. Ngày ấy, cô mong anh tự hiểu. Anh càng hỏi, cô càng khép lại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "hallway",
+        "action": "hallway reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Sau chia tay, Nhi không chỉ nhớ An. Cô còn nhớ người mình từng là khi ở bên anh. Đứng trước gương, có lúc cô thấy chính mình cũng trở nên xa lạ.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "identity",
+        "action": "identity reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nghiên cứu về chia tay từng ghi nhận những thay đổi trong cách con người nhìn bản thân, cùng cảm giác đau buồn. Nhưng điều đó không nói thay được câu chuyện của Nhi.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "research",
+        "action": "research reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Nỗi nhớ có thể rất thật. Còn kết luận rằng hai người nhất định phải quay về bên nhau, lại là điều Nhi chưa thể biết. Hai điều ấy không giống nhau.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "separate",
+        "action": "separate reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Cô bắt đầu gặp lại một người bạn cũ. Chiếc ghế bên cạnh dần có người ngồi. Cuộc sống không hết buồn, nhưng không còn chỉ xoay quanh một người đã rời đi.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "friends",
+        "action": "friends reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Một tối, Nhi viết lời mời An gặp mặt. Cô chỉ hỏi anh có muốn nói chuyện không. Lần đầu, cô để trong lời mời ấy cả khả năng anh sẽ từ chối.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "letter",
+        "action": "letter reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "An đồng ý. Nhi đọc câu trả lời rồi đặt xuống. Một cuộc hẹn đã được nhận lời. Chưa có lời nào hứa rằng họ sẽ bắt đầu lại.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "reply",
+        "action": "reply reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Ngày gặp nhau, cô mang theo chiếc khăn. Lần này, Nhi muốn đủ bình tĩnh để nghe một câu trả lời mình có thể không thích, thay vì chỉ chờ điều mình mong.",
+      "pause_after_ms": 100,
+      "stage": "escalation",
+      "shot": {
+        "place": "scarf",
+        "action": "scarf reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    },
+    {
+      "narration": "Cô vẫn nhớ anh. Nhưng nỗi nhớ chỉ thuộc về một người. Để quay lại, cần hai lựa chọn cùng hướng về nhau. Nhi không thể chọn thay phần của An.",
+      "pause_after_ms": 180,
+      "stage": "closing",
+      "shot": {
+        "place": "choice",
+        "action": "choice reveals a changed relationship state",
+        "emotion": "reflective"
+      }
+    }
+  ],
+  "voice": "Ngọc Linh",
+  "narration_mode": "single-third-person-storyteller",
+  "editorial_revision": "narrator-emotional-arc-v4"
+}

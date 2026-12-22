@@ -1,0 +1,50 @@
+{
+  "genre": "explainer",
+  "content_id": "superfluid-2026-12-08",
+  "language": "en",
+  "title": "No hole, yet helium escapes",
+  "caption": "AI narration; simplified experimental illustration with exaggerated film thickness.",
+  "sources": [
+    "https://arxiv.org/abs/1807.05685",
+    "https://www.nature.com/articles/141074a0",
+    "https://arxiv.org/html/2307.11877v2"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "A surface film goes over the rim, not through glass.",
+    "resolution": "A continuous adsorbed superfluid film transports helium over the rim under cryogenic conditions; no energy creation.",
+    "voice_direction": "One curious clear narrator; deliberate contrast at the film explanation and calm scientific limitations."
+  },
+  "beats": [
+    {
+      "narration": "A cup has no hole, yet helium inside can escape. It does not jump over the rim. A thin film travels along the surface.",
+      "pause_after_ms": 340
+    },
+    {
+      "narration": "The experiment needs a specialized cryogenic system. At saturated vapor pressure, helium four becomes superfluid below about two point one seven kelvin.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "That is about minus two hundred seventy-one degrees Celsius, still above absolute zero. This is not cold water in a kitchen glass.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The superfluid component can move without viscosity. At finite temperature, a normal component remains too. This does not mean every kind of friction disappears.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The key lies on the surface. Helium forms an extremely thin adsorbed film along the container wall. In experiments, its thickness is on the scale of tens of nanometers.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "With a continuous film path, superflow can travel up the inner wall, over the rim and down the outside. It goes around the glass surface, not through the glass.",
+      "pause_after_ms": 340
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "genre": "explainer",
+  "content_id": "methuselah-2026-12-09",
+  "language": "en",
+  "title": "Methuselah — Why Did a Star Seem Older Than the Universe?",
+  "caption": "AI narration; original qualitative stellar/parallax/model illustrations, not resolved stellar imagery or reproduced measurement data. Historical 2013 age and one 2025 model result, with uncertainties.",
+  "sources": [
+    "https://science.nasa.gov/missions/hubble/hubble-finds-birth-certificate-of-oldest-known-star/",
+    "https://arxiv.org/abs/1302.3180",
+    "https://arxiv.org/abs/2510.11532"
+  ],
+  "video_format": "youtube",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "explanatory",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Read the uncertainty and the model alongside the headline age.",
+    "resolution": "HD140283 is ancient, but neither historical nor cited later estimates establish a star predating the universe.",
+    "voice_direction": "One curious science narrator, deliberate numerical comparisons, calm evidence-based resolution."
+  },
+  "beats": [
+    {
+      "narration": "A star older than the universe? In twenty thirteen, the Methuselah star had an estimated age of fourteen point five billion years. The universe was about thirteen point eight billion. What was wrong?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "HD one four zero two eight three is a nearby star in Libra. Its scarcity of heavy elements points to an ancient stellar population. But how ancient?",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "No one reads a birth date from a stellar surface. Age is inferred by comparing measurements with models of stellar evolution. The answer therefore carries uncertainties.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "First comes distance. From opposite sides of Earth’s orbit, a nearby star appears to shift against distant background stars. This parallax measures distance geometrically.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Distance converts apparent brightness into intrinsic luminosity. A distant source can look faint while emitting substantial light. A wrong distance changes the information used to estimate age.",
+      "pause_after_ms": 300
+    },
+    {
+      "narration": "Methuselah is a subgiant. Its luminosity, temperature and chemical composition are compared with evolutionary tracks. This is model comparison, not a directly ticking clock.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Oxygen abundance and the transport of material inside the star also affect the result. A better distance cannot remove every uncertainty in composition and modelling.",
+      "pause_after_ms": 400
+    },
+    {
+      "narration": "The missing part of the headline was fourteen point five billion years, plus or minus about zero point eight billion. That was a reported uncertainty, not an exact age.",
+      "pause_after_ms": 550
+    },
+    {
+      "narration": "Subtracting that uncertainty gives about thirteen point seven billion years, reaching the universe’s age. An uncertainty interval is not a guaranteed boundary, but the estimates need not conflict.",
+      "pause_after_ms": 450
+    },
+    {
+      "narration": "A twenty twenty-five study also used stellar oscillations measured by TESS. Its models gave fourteen point two, plus or minus zero point four billion years. The authors still stressed the need for improved modelling.",
+      "pause_after_ms": 500
+    },
+    {
+      "narration": "The universe’s age comes from cosmological evidence, including the microwave background and expansion models. Comparing independent estimates tests our understanding, rather than discarding an inconvenient number.",
+      "pause_after_ms": 350
+    },
+    {
+      "narration": "Methuselah does not establish a star existing before the Big Bang. It shows why we must read the number, its uncertainty and its assumptions together. The ancient star remains, while the calculation keeps being tested.",
+      "pause_after_ms": 0
+    }
+  ]
+}

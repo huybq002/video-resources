@@ -1,0 +1,61 @@
+{
+  "book": "nha-gia-kim",
+  "part": 4,
+  "beats": [
+    {
+      "set": "storm",
+      "action": "CƠN GIÓ ĐỔI THAY",
+      "pan": -12
+    },
+    {
+      "set": "monastery",
+      "action": "DỪNG CHÂN Ở TU VIỆN",
+      "pan": 12
+    },
+    {
+      "set": "pyramids",
+      "action": "CHẶNG CUỐI ĐI MỘT MÌNH",
+      "pan": -12
+    },
+    {
+      "set": "digging",
+      "action": "ĐÀO XUỐNG LÒNG CÁT",
+      "pan": 12
+    },
+    {
+      "set": "thieves",
+      "action": "LẠI MẤT NHỮNG GÌ ĐANG CÓ",
+      "pan": -12
+    },
+    {
+      "set": "reveal",
+      "action": "GIẤC MƠ CỦA KẺ KHÁC",
+      "pan": 12
+    },
+    {
+      "set": "return",
+      "action": "MỌI THỨ NỐI LẠI",
+      "pan": -12
+    },
+    {
+      "set": "treasure_home",
+      "action": "KHO BÁU DƯỚI GỐC CÂY",
+      "pan": 12
+    },
+    {
+      "set": "reflection",
+      "action": "VÌ SAO PHẢI ĐI XA",
+      "pan": -12
+    },
+    {
+      "set": "reflection",
+      "action": "GIỮ MỘT KHOẢNG TỈNH TÁO",
+      "pan": 12
+    },
+    {
+      "set": "home_sunset",
+      "action": "MỘT HÀNH TRÌNH KHÉP LẠI",
+      "pan": -12
+    }
+  ]
+}

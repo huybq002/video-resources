@@ -1,0 +1,66 @@
+{
+  "genre": "explainer",
+  "content_id": "pharaoh-revision-2026-12-03",
+  "language": "vi",
+  "title": "Nấm mốc có giải mã lời nguyền?",
+  "caption": "Minh họa gốc và giọng AI; nguồn và giới hạn khoa học trong mô tả.",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC139048/",
+    "https://www.cdc.gov/aspergillosis/about/index.html",
+    "https://www.griffith.ox.ac.uk/discoveringTut/"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "voice": "Đức Trí",
+  "voice_profile": "mystery",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Count the living and test a clinical explanation against case evidence.",
+    "resolution": "No significant association in a limited historical cohort; real fungal hazards do not establish the historical cause.",
+    "voice_direction": "One restrained storyteller. Short spoken sentences; no character dialogue or repeated recap."
+  },
+  "beats": [
+    {
+      "narration": "Aspergillus là nấm mốc phổ biến; bào tử của nó có thể có trong không khí thường ngày, không chỉ trong lăng cổ.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Khi ta hít vào, những hạt rất nhỏ ấy có thể theo luồng khí vào đường hô hấp.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Phần lớn người tiếp xúc không mắc bệnh; các cơ chế bảo vệ của cơ thể thường xử lý được bào tử đã hít vào.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Với người suy giảm miễn dịch hoặc có bệnh phổi, sự phòng vệ ấy có thể kém hiệu quả hơn và nguy cơ mắc bệnh tăng lên.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Trong thể bệnh xâm lấn nặng, nấm có thể phát triển ở phổi và lan sang các cơ quan khác.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Nhưng để quy nấm cho một ca tử vong cụ thể, cần bằng chứng bệnh phẩm, xét nghiệm và diễn biến lâm sàng phù hợp.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Chữ viêm phổi trong một ghi chép cũ không cung cấp những bằng chứng ấy; nguyên nhân nấm trong các ca lịch sử này chưa được xác nhận.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Tuổi của lăng mộ cũng không phải tuổi của bào tử: các nguồn được kiểm tra không chứng minh chúng đã sống từ thời an táng.",
+      "pause_after_ms": 140
+    },
+    {
+      "narration": "Vì vậy, lời giải khoa học có hai giới hạn rõ: thống kê không ủng hộ lời nguyền, còn nguy cơ nấm có thật chưa xác định thủ phạm năm xưa.",
+      "pause_after_ms": 230
+    },
+    {
+      "narration": "Điều cần mở ra sau cánh cửa không phải một lời nguyền mới, mà là phần hồ sơ câu chuyện giật gân đã bỏ quên.",
+      "pause_after_ms": 230
+    }
+  ],
+  "scene_contract": 1
+}

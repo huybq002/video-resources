@@ -1,0 +1,71 @@
+{
+  "genre": "explainer",
+  "content_id": "magnetar-atoms-2026-12-07",
+  "language": "en",
+  "title": "Magnetars — The Universe’s Magnetic Monsters",
+  "caption": "Science explainer; credited NASA artwork and original models; AI narration.",
+  "sources": [
+    "https://imagine.gsfc.nasa.gov/science/objects/neutron_stars1.html",
+    "https://www.nasa.gov/universe/nasas-fermi-satellite-finds-hints-of-starquakes-in-magnetar-storm/",
+    "https://www.nasa.gov/vision/universe/watchtheskies/swift_nsu_0205.html",
+    "https://www.nasa.gov/universe/nasa-missions-help-pinpoint-the-source-of-a-unique-x-ray-radio-burst/",
+    "https://science.nasa.gov/photojournal/a-magnetar-loses-mass-artists-concept/",
+    "https://arxiv.org/html/astro-ph/0009333",
+    "https://www.kioxia.com/en-jp/rd/technology/nand-flash.html",
+    "https://www.magtek.com/content/documentationfiles/d99800004.pdf"
+  ],
+  "video_format": "tiktok",
+  "visual_style": "layered-cutout-explainer-v1",
+  "scene_contract": 1,
+  "voice": "en-US-EmmaNeural",
+  "voice_profile": "science",
+  "retention": {
+    "version": 1,
+    "tail_ms": 1500,
+    "hook_payoff": "Explain the small remnant, extraordinary field, stored energy and observed outbursts.",
+    "resolution": "Distinguish magnetic recording from charge-based flash, explain transverse confinement of ground-state hydrogen, and resolve the imaginary approach with physical limits.",
+    "voice_direction": "One curious, clear science narrator. Measured pauses around dates and scale; no horror performance or shouting."
+  },
+  "beats": [
+    {
+      "narration": "How violent can a magnetar become? Start with a stressed crust and the energy stored in its magnetic field.",
+      "pause_after_ms": 320
+    },
+    {
+      "narration": "Crustal motion can accompany a rearrangement of the field, releasing X-rays and gamma rays. The detailed trigger remains under investigation.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "On December twenty-seventh, two thousand four, a giant magnetar flare reached Earth. Its source was SGR eighteen-oh-six, minus twenty.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "In roughly a tenth of a second, it released energy comparable to over a hundred thousand years of sunlight, according to NASA estimates.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Satellites detected the radiation, and Earth’s ionosphere was disturbed. This was arriving radiation, not the distant star pulling Earth toward it.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Another clue arrived on April twenty-eighth, twenty twenty: an extremely short radio flash from a magnetar in our own Milky Way.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "The radio flash accompanied X-rays from SGR nineteen-thirty-five, plus twenty-one-fifty-four. Independent instruments detected the event across different wavelengths.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "That showed magnetars can produce fast radio bursts. It did not prove that every fast radio burst has the same origin.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "We study these objects through the light and signals reaching our telescopes. Close-up artwork is a model, not a photograph of the surface.",
+      "pause_after_ms": 180
+    },
+    {
+      "narration": "Changing a stripe’s recording and changing atomic structure are different effects. Radiation, heat and gravity also make our imagined phone experiment impossible.",
+      "pause_after_ms": 320
+    }
+  ]
+}

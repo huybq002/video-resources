@@ -1,0 +1,21 @@
+$ /usr/bin/python3 scripts/trending/direction.py --summary scripts/trending/examples/call-back/summary-en.json --plan scripts/trending/examples/call-back/plan-en.json
+
+STDOUT:
+{
+  "version": 1,
+  "criteria": [
+    "acting",
+    "setting",
+    "lighting",
+    "palette",
+    "camera",
+    "transition",
+    "script"
+  ],
+  "status": "structural-contract-checked",
+  "limitations": "Source mapping and causal links are author assertions; review facts, acting, framing and actual edit images."
+}
+
+STDERR:
+
+EXIT_CODE=0
