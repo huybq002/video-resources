@@ -847,3 +847,7 @@ into production, no schedule/approval change.
 Read tiktok/references/kutzergast-drive-study-2026-12-22.md. Drive folder (Canvas 1920x1080@30 puppeteer studio,
 voice-first, own mix) read only as text docs; scripts not opened, nothing imported/run. Unlicensed, fixed 16:9/30 fps, so
 not integrated; needs owner licence OK + source archive + 9:16/60 fps decision. No pipeline change.
+Drive zips opened 2026-12-22 (owner-allowed drive.google.com): painterly-health-short (Mac-only, health-advice topic) and
+ghep-mat-hoat-hinh (1:1 recreation of others' Shorts, real-people photo collage) read as text, nothing run or copied. Only
+`scripts/media/shorts_zones.py` (advisory Shorts UI zones, 4 tests) was added; see the study's Addendum 2. Owner bottom
+captions still override the bottom zone.

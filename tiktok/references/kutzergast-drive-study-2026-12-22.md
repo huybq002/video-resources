@@ -50,3 +50,35 @@ no rule was changed.
   preservation rules; the 20 s low-res trial matches our hard-passage-first rule.
 - Not integrable yet: the actual skills are inside zips we cannot fetch. Needs the user to place the zips (or repos) in
   this environment/repo, plus licence confirmation, then inspect source before running (setup.sh runs installs).
+
+## Addendum 2: the two zips, actually opened (2026-12-22)
+Downloaded from the shared links after the owner allowed drive.google.com / drive.usercontent.google.com for the
+`video-resources` environment (sizes matched: 45,438 B and 55,862,790 B). Unpacked in the session scratchpad only; read
+SKILL.md, guides and scripts as text, viewed 4 of 47 sample frames. **Nothing was run** (no setup.sh, no render) and **no
+third-party file was copied into the repo** (the 47 sample frames are cut from other creators' Shorts).
+
+### A. `painterly-health-short` (45 KB) - from "Giải thích khoa học 30 triệu view"
+Vertical 1080x1920 30 fps, 20-40 s, "3D painted" (WebGL Kuwahara + ink lines) acupressure / ice-cube health tips.
+Workflow: script.txt + video.json (scene list from a fixed catalogue of 11 foot/ice/liver/X-ray scenes) -> mlx-whisper word
+timing -> stills sheet -> render.sh (3 parallel Chrome jobs, ~1 s/frame, ~9 min per 30 s on a Mac) -> -14 LUFS mux.
+Requires macOS Apple Silicon, Google Chrome path, mlx-whisper. Voice and music are NOT produced (voice file supplied).
+| Verdict | Reason |
+|---|---|
+| Not integrated | Scene catalogue is a single health-tip topic; content is health/acupressure advice and claims, which our policy forbids (no advice, no unverified claims). Mac-only toolchain; our box is Linux. Keyword-highlight boxes conflict with the owner's text-only caption rule. |
+| Ideas worth keeping | scene list as JSON with per-scene `start/end/out`; range re-render (`render.sh P name t0 t1`); a one-image stills contact sheet as the review step; rule "do not read engine code, change parameters". We already have the equivalents (shot plans, direction review). |
+
+### B. `ghep-mat-hoat-hinh` "Hoodie Guy" collage face (55.9 MB) - from "Skill Hoạt hình thế mặt Hoodie guy"
+Real photos of people/animals with flat 2D cartoon faces/eyes pasted on, 1080x1920 30 fps, fast cuts (1.5-3.5 s), Vietnamese
+narration (Edge TTS `vi-VN-NamMinhNeural`/`HoaiMyNeural` at +18%, ~240 syllables/min), one-word ALL-CAPS captions
+(Montserrat/Be Vietnam Pro, white with black outline), comic SFX (pop/whoosh/beep). The guide is a 1:1 reconstruction spec of
+four specific Shorts; `tap-lenh/giong_doc.py` (96 lines) calls edge-tts for audio + word-boundary timing.
+| Verdict | Reason |
+|---|---|
+| Not adopted as a style | It rebuilds particular creators' videos 1:1 from their frames (rights/originality risk, and the 47 frames must not be redistributed). Pasting faces on photos of real people conflicts with our "no real people" rule; animal photos from Wikimedia/NASA-class sources would be acceptable. Its Vietnamese voices are Edge cloud voices, outside our VI allowlist (local VieNeu only). Captions are one word at a time at TOP by default; the owner wants bottom captions. Mac Chrome path. |
+| Adopted (small) | Shorts UI overlap zones for faces/props/in-story text: top y<130, right column x>940 & y>980, bottom y>1620 -> `scripts/media/shorts_zones.py` (advisory, 4 tests pass). Note: the owner's bottom caption (bottom=220 px) overlaps the bottom zone on purpose and stays. |
+| Ideas worth keeping | deterministic seeded RNG for blinks; contact shadows for grounded cut-outs; waterline clipping; discrete mouth states held >=3 frames; Vietnamese all-caps diacritic headroom (~0.25 em) measured with `measureText`; 2 fps contact sheet from the final MP4 as a mandatory check; no unreadable tone fallbacks (`document.fonts.ready` before frame 0). All consistent with existing gates. |
+
+### Updated overall verdict on the Drive folder
+Docs + two zips are now fully read. None of the three engines (kutzergast Canvas studio, painterly-health, Hoodie collage) is
+adopted: each is a fixed-topic or fixed-16:9/Mac-only tool, or reconstructs others' videos, and each overlaps an existing
+engine here. The kutzergast engine still needs its licence confirmed and its `.cjs` files read (not in these zips).
